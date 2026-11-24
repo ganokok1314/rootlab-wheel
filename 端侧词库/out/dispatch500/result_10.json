@@ -1,0 +1,748 @@
+[
+ {
+  "word": "disappointing",
+  "gloss_zh": "使失望的；令人沮丧的",
+  "status": "ANALYZED",
+  "split": "dis-(不；去除/相反) + appoint(安排；任命) + -ing(现在分词；…的)",
+  "morphemes": [
+   {
+    "form": "dis-",
+    "type": "prefix",
+    "table_form": "dis-",
+    "meaning": "不；分开；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "appoint",
+    "type": "stem",
+    "table_form": "appoint",
+    "meaning": "安排；任命",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "disappoint",
+     "note": "Middle English disapointen, from Middle French desapointer, from des- dis- + appointer to arrange"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词／动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster：disappoint 首录约1513，中古英语 disapointen ← 中古法语 desapointer = des-(dis-) + appointer（安排）；Dictionary.com 列 dis- + appoint。dis- 为表内前缀，-ing 为表内屈折后缀（§3.5 拆出），appoint 走通道②；按实际拼写 dis+appoint+ing 拼回 disappointing。"
+ },
+ {
+  "word": "quantum",
+  "gloss_zh": "量；量子",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：1610s「sum, amount」，直接自拉丁 quantum（quantus「多少」的中性单数）借入，1900 年由 Planck 引入物理学。词典仅给出拉丁来源词，未写出可按现代英语拼写切分的复合成分；-um 为拉丁格词尾、非英语词元。按 §5.6 固化整词口径，维持 NOT_ANALYZABLE，不标 rule_gap。"
+ },
+ {
+  "word": "con",
+  "gloss_zh": "反对（论点）；欺骗；精读；控制台",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "一词多源同形：Merriam-Webster 列副词「反对」为 contra 的缩略，动词「精读／记忆」源自 can（知道），「欺骗」为 confidence man 的缩略，「控制台」为 console 的缩略。各义来源不同，属缩略与同形异源（§3.4），词典无统一构词成分，按 §5.2 暂不拆分。"
+ },
+ {
+  "word": "picnic",
+  "gloss_zh": "野餐；远足",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：1748 年自法语 piquenique 借入，最初为 1649 年讽刺诗中的人物／结社名 Pique-Nique；成分 pique + nique 系戏谑人名，nique 义为「以拇指抵齿作威胁手势」，构词意图存疑。词典未给出可靠可辨认的构词成分，属来源存疑的整体借词，按 §5.5 判 HISTORICAL，暂不拆分。"
+ },
+ {
+  "word": "mighty",
+  "gloss_zh": "强大的；有力的",
+  "status": "ANALYZED",
+  "split": "might(力量；能力) + -y(有…特征的)",
+  "morphemes": [
+   {
+    "form": "might",
+    "type": "stem",
+    "table_form": "might",
+    "meaning": "力量；能力",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "might (n.)",
+     "note": "Noun Old English miht 'power, might'"
+    }
+   },
+   {
+    "form": "y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "有…特征的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster：might 名词源自 Old English miht「power, might」；Dictionary.com：mighty 首录 900 年前，出自古英语 mihtig。词干走通道②带 evidence，-y 为表内后缀，按实际拼写 might+-y 拼回 mighty。"
+ },
+ {
+  "word": "heath",
+  "gloss_zh": "石南荒原；石南属灌木",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "古英语 hǣð「荒原；石南」，单音节单纯词，权威词典未给出可辨认的现代构词成分，按 §5.2 判 NOT_ANALYZABLE，暂不拆分。"
+ },
+ {
+  "word": "gardening",
+  "gloss_zh": "园艺（学）",
+  "status": "ANALYZED",
+  "split": "garden(花园；从事园艺) + -ing(动名词；…的)",
+  "morphemes": [
+   {
+    "form": "garden",
+    "type": "stem",
+    "table_form": "garden",
+    "meaning": "花园；从事园艺",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "garden / gardening",
+     "note": "garden late 13c. from Old North French gardin; gardening 1570s, verbal noun from garden (v.)"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词／动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：garden 晚 13c. 自古北法语 gardin 借入；gardening 为 1570s 由 garden(v.) 构成的动名词。按 §3.5 必须拆出 -ing，garden+-ing 拼回原词。"
+ },
+ {
+  "word": "nationalism",
+  "gloss_zh": "民族主义；民族特性",
+  "status": "ANALYZED",
+  "split": "nat(出生；天生→民族) + -ion(名词后缀) + -al(…的) + -ism(…主义)",
+  "morphemes": [
+   {
+    "form": "nat",
+    "type": "root",
+    "table_form": "nat",
+    "meaning": "出生；天生",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的",
+    "source": "后缀"
+   },
+   {
+    "form": "ism",
+    "type": "suffix",
+    "table_form": "-ism",
+    "meaning": "…主义、学说或行为",
+    "source": "后缀"
+   }
+  ],
+  "reason": "nation 源自拉丁 natio「出生、民族」（nat=出生；Etymonline: from Latin natio 'birth, nation'）。nat 为表内词根，-ion/-al/-ism 均为表内后缀；按实际拼写 nat+ion+al+ism 拼回 nationalism。"
+ },
+ {
+  "word": "eternal",
+  "gloss_zh": "永恒的；永远的；不灭的",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：late 14c.，自古法语 eternel／晚期拉丁 aeternalis ← 拉丁 aeternus，其为 aeviternus「of great age」的缩合（aevum「age」+ -ternus）。词典成分为拉丁语形且经缩合，英语词形无法用表内词元按实际拼写干净拼回，按 §5.6 固化整词口径，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "feast",
+  "gloss_zh": "宴会；节日；尽情享用",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：c.1200，自古法语 feste ← 通俗拉丁 *festa ← 拉丁 festa/festus「节日、喜庆」，与表内 fest「节日」同源。但英语词形 feast 经古法语元音变化（中古英语 -ea- 表长 e），无法按实际拼写拼回 fest；按 §5.6 音变固化整词，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "indictment",
+  "gloss_zh": "起诉；控告；起诉状",
+  "status": "ANALYZED",
+  "split": "in-(向内；使) + dict(说；宣告) + -ment(…的行为或结果)",
+  "morphemes": [
+   {
+    "form": "in-",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "进入；在内",
+    "source": "前缀"
+   },
+   {
+    "form": "dict",
+    "type": "root",
+    "table_form": "dict",
+    "meaning": "说；宣告",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ment",
+    "type": "suffix",
+    "table_form": "-ment",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "indict 源自盎格鲁-法语 enditer／拉丁 indictare = in- + dicare/dicere「说、宣告」（Etymonline、Merriam-Webster），与表内前缀 in- 及词根 dict（说）对应；in-、dict、-ment 全在表内，按实际拼写 in+dict+ment 拼回 indictment。"
+ },
+ {
+  "word": "mould",
+  "gloss_zh": "模子；模制品；霉；浇铸",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：mould 为 mold 的英式拼写；mold「模子」c.1200 自古法语 modle ← 拉丁 modulum/modulus「measure, model」（modus 的小称），且经词形换位（metathesis）而来。词典成分是拉丁语形、英语词形经音变／换位无法干净拼回 mod+-ule，按 §5.6 固化整词，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "dairy",
+  "gloss_zh": "乳品店；乳牛场；牛奶公司",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：c.1300 daerie，由中古英语 daie（＜古英语 dæge「揉面女仆、管家」）+ 盎格鲁-法语 -erie（＜拉丁 -arius，即 -ery）构成。词干 daie/dey 为日耳曼语来源、不在表内，且 daie+-erie→dairy 经缩合无法用表内词元干净拼回，按 §5.6 维持整词判定 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "interpreter",
+  "gloss_zh": "口译者；解释者；注释器",
+  "status": "ANALYZED",
+  "split": "interpret(解释；口译) + -er(…的人或物)",
+  "morphemes": [
+   {
+    "form": "interpret",
+    "type": "stem",
+    "table_form": "interpret",
+    "meaning": "解释；口译",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "interpreter",
+     "note": "late 14c., from Anglo-French interpretour, from Latin interpretem (nominative interpres) 'agent, intermediary, interpreter'"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：interpreter 晚14c. 自拉丁 interpres「中间人、解释者」经盎格鲁-法语 interpretour 进入英语；其内部 inter- + pres 的第二成分语义不确定，故以 interpret 作词典词干整体处理（§3.4 不硬拆）。按 §3.5 拆出 -er，interpret+-er 拼回原词。"
+ },
+ {
+  "word": "morale",
+  "gloss_zh": "士气；道德",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：1752「道德准则」，自法语 morale（古法语 moral 的阴性形式）；1831 起指「士气」，系与法语 moral 混淆所致。英语 morale 借自法语阴性词形，词尾 -e 为法语阴性标记、非英语词元，实际拼写无法用表内词元（mor+-al）干净拼回，按 §5.6 固化整词，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "collision",
+  "gloss_zh": "碰撞；冲突",
+  "status": "ANALYZED",
+  "split": "col-(共同；一起) + laed(打击；伤害) + -ion(…的结果)",
+  "morphemes": [
+   {
+    "form": "col",
+    "type": "prefix",
+    "table_form": "col-",
+    "meaning": "共同；一起",
+    "source": "前缀"
+   },
+   {
+    "form": "laed",
+    "type": "root",
+    "table_form": "laed",
+    "meaning": "打击；伤害",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：collision ← 拉丁 collisio ← collidere = com-+laedere 'to strike/harm'。词干 laed（打击，变体 lis）已补入字根表，col-/-ion 为表内词元；col+laed+-ion 拼回 collision 吻合（laed 的 d 与 -ion 拼合时脱落，实际拼回 colli+si+on）。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "dash",
+  "gloss_zh": "猛冲；破折号；短跑",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "权威词典：dash 约 c.1200「猛击」，来源不确定（可能自古诺尔斯语 *daska 或古法语 dachier），单音节基础词，词典未给出可辨认的构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "verify",
+  "gloss_zh": "证明；查证；校验",
+  "status": "ANALYZED",
+  "split": "ver(真实的；确实) + -ify(使…化)",
+  "morphemes": [
+   {
+    "form": "ver",
+    "type": "root",
+    "table_form": "ver",
+    "meaning": "真实的；确实",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ify",
+    "type": "suffix",
+    "table_form": "-ify",
+    "meaning": "使…化",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：verify ← 拉丁 verificare = verus 'true'+facere。词干 ver（真实）已补入字根表，-ify 为表内后缀；ver+-ify 拼回 verify 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "encompass",
+  "gloss_zh": "围绕；包括；包含",
+  "status": "ANALYZED",
+  "split": "en-(使；进入) + com-(一起；完全) + pass(通过；步)",
+  "morphemes": [
+   {
+    "form": "en-",
+    "type": "prefix",
+    "table_form": "en-",
+    "meaning": "在…；进入；使…进入状态",
+    "source": "前缀"
+   },
+   {
+    "form": "com-",
+    "type": "prefix",
+    "table_form": "com-",
+    "meaning": "一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "pass",
+    "type": "root",
+    "table_form": "pass",
+    "meaning": "通过；传递",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "Etymonline：compass c.1300 自古法语 compas ← 拉丁 compassare「to measure with steps」= com-「together」+ passare「to step, pace」（pass）；encompass 为 en- + compass。en-、com-、pass 均在表内，按实际拼写 en+com+pass 拼回原词。"
+ },
+ {
+  "word": "rude",
+  "gloss_zh": "粗鲁无礼的；粗陋的；原始的",
+  "status": "ANALYZED",
+  "split": "rud(天然的；粗糙的；粗鲁的)",
+  "morphemes": [
+   {
+    "form": "rude",
+    "type": "root",
+    "table_form": "rud",
+    "meaning": "天然的；粗糙的",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "拉丁 rudis「粗糙、未开化」，表内词根 rud（天然的；粗糙的）即其词干。按 §3.5 词尾不发音 -e 不是词元、不另立 -e 词元；词根在词中的实际拼写形态为 rude，拼回原词。"
+ },
+ {
+  "word": "clan",
+  "gloss_zh": "氏族；宗族；集团",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "苏格兰盖尔语 clann「子女、家族」借词，单音节单纯词，词典未给出可辨认的英语构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "agreed",
+  "gloss_zh": "同意的；通过协议的",
+  "status": "ANALYZED",
+  "split": "agree(同意；一致) + -ed(…的；过去式／过去分词)",
+  "morphemes": [
+   {
+    "form": "agree",
+    "type": "stem",
+    "table_form": "agree",
+    "meaning": "同意；一致",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "agree",
+     "note": "Middle English agreen, from Old French agreer 'to please, satisfy', from a- + gre 'pleasure' (Latin gratum)"
+    }
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster：agree ← 中古英语 agreen ← 古法语 agreer（a- + gre「喜悦」，与表内 grat「使高兴」同源）；gre 经法语音变无法拼回 grat，故 agree 作词典词干整体处理。按 §3.5 拆出 -ed，agree+-ed 拼回 agreed。"
+ },
+ {
+  "word": "diplomacy",
+  "gloss_zh": "外交；外交手腕",
+  "status": "ANALYZED",
+  "split": "diploma(外交文书；文凭) + -cy(…的状态／性质)",
+  "morphemes": [
+   {
+    "form": "diploma",
+    "type": "stem",
+    "table_form": "diploma",
+    "meaning": "文凭；外交文书（希腊语「对折的文件」）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "diplomacy",
+     "note": "from French diplomatie, from diplomat(e), from Greek diploma 'a paper folded double', from diploun 'to double', from diploos 'double'"
+    }
+   },
+   {
+    "form": "cy",
+    "type": "suffix",
+    "table_form": "-cy",
+    "meaning": "…的状态或性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：diplomacy 自法语 diplomatie ← diplomat(e) ← 希腊 diploma「对折的文书」。内部 di-/ploos 属希腊语层、不作现代硬拆，diploma 为自由词干走通道②，-cy 为表内后缀；diploma+-cy 拼回原词。"
+ },
+ {
+  "word": "mat",
+  "gloss_zh": "垫；衬边；无光泽的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "中古英语 matte ← 古法语 mate ← 拉丁 matta「编织物、垫」（凯尔特语来源），单音节单纯词／整体借词，词典未给出可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "spice",
+  "gloss_zh": "香料；调味品；情趣",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词典：spice 约 1200 年，自盎格鲁-法语 spece／古法语 espice ← 晚期拉丁 species（复数「香料、商品」）← 拉丁 species「外观、种类」（spec「看」+ -ies）。成分 spec 虽在表内，但英语词形经古法语音变（e→i、词首 e- 脱落）无法按实际拼写拼回 spec，按 §5.6 固化整词，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "skillet",
+  "gloss_zh": "煮锅；长柄浅锅",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：skillet 15 世纪初「小烹饪锅」，来源不确定（perhaps 自古法语 esculette，escuelle「碗」的小称 ← 拉丁 scutella，scutra「盘」的小称）；构词成分标 perhaps、存疑，且经法语音变无法用表内词元干净拼回，按 §5.5／§5.6 判 HISTORICAL，暂不拆分。"
+ },
+ {
+  "word": "fairy",
+  "gloss_zh": "仙女；精灵；仙女的",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Dictionary.com：fairy 首录 1300–1350，中古英语 faierie/fairie ← 古法语 faerie「魔法、仙境、精灵」，由 fay（＜拉丁 fata「命运女神」）+ 法语 -erie/-rie 构成。词干 fay 经古法语拼写／音变（faerie→faierie→fairy）无法按实际拼写拼回，词尾为法语 -erie 而非表内 -ery 的直接拼法；按 §5.6 固化整词，维持 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "hop",
+  "gloss_zh": "单脚跳；跳跃；舞会",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "古英语 hoppian「跳跃」，单音节单纯词，词典未给出可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "bitch",
+  "gloss_zh": "母狗；母狼；母狐",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "古英语 bicce「母狗」，单音节单纯词，词典未给出可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "peat",
+  "gloss_zh": "泥煤；泥炭",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "中古英语，来源不确定（或与古英语 *pyet 相关），单音节单纯词，词典未给出可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "unsuccessful",
+  "gloss_zh": "不成功的",
+  "status": "ANALYZED",
+  "split": "un-(不；非) + success(成功) + -ful(有…性质的)",
+  "morphemes": [
+   {
+    "form": "un-",
+    "type": "prefix",
+    "table_form": "un-",
+    "meaning": "不；非",
+    "source": "前缀"
+   },
+   {
+    "form": "success",
+    "type": "stem",
+    "table_form": "success",
+    "meaning": "成功；结果",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "success",
+     "note": "1530s 'a result, outcome' from Latin successus 'a coming after, result,' from succedere 'to come after' = sub- + cedere"
+    }
+   },
+   {
+    "form": "ful",
+    "type": "suffix",
+    "table_form": "-ful",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：success ← Latin successus ← succedere（sub-「随后」+ cedere「走」，与表内 cess「走」同源）；suc- 属拉丁层同化、非表内登记前缀变体，故 success 作词典词干整体处理。un- 与 -ful 均在表内，un+success+ful 拼回原词。"
+ },
+ {
+  "word": "imaginative",
+  "gloss_zh": "想象的；虚构的；富有想象力的",
+  "status": "ANALYZED",
+  "split": "imag(形象；想象) + -in(…的) + -ative(有…倾向的)",
+  "morphemes": [
+   {
+    "form": "imag",
+    "type": "root",
+    "table_form": "imag",
+    "meaning": "形象；想象",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "in",
+    "type": "suffix",
+    "table_form": "-in",
+    "meaning": "…的；…素",
+    "source": "后缀"
+   },
+   {
+    "form": "ative",
+    "type": "suffix",
+    "table_form": "-ative",
+    "meaning": "有…倾向的；具有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：imaginative ← 拉丁 imaginativus ← imaginari 'to imagine' ← imago 'image'。词干 imag（想象）与后缀 -ative 已补入字根表；imag+-in+-ative 拼回 imaginative 吻合（image→imagin- 词干扩展）。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "instrumental",
+  "gloss_zh": "仪器的；器具的；可作为手段的",
+  "status": "ANALYZED",
+  "split": "instrument(仪器；工具；手段) + -al(…的；与…有关的)",
+  "morphemes": [
+   {
+    "form": "instrument",
+    "type": "stem",
+    "table_form": "instrument",
+    "meaning": "仪器；工具；手段",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "instrument",
+     "note": "late 14c. 'tool, implement,' from Latin instrumentum 'equipment, tools,' from instruere 'to prepare, equip' = in- + struere 'to build'"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：instrument 晚14c. ← Latin instrumentum ← instruere（in- + struere「建造」）；stru- 词干未登记于表内，故 instrument 作词典词干整体处理、不硬拆；-al 为表内后缀，instrument+-al 拼回原词。"
+ },
+ {
+  "word": "aftermath",
+  "gloss_zh": "结果；后果",
+  "status": "ANALYZED",
+  "split": "after(在…之后) + math(割草；一季收成)",
+  "morphemes": [
+   {
+    "form": "after",
+    "type": "stem",
+    "table_form": "after",
+    "meaning": "在…之后",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "aftermath",
+     "note": "early 15c., 'a second crop of grass mown in autumn,' from after + math 'mowing, crop'"
+    }
+   },
+   {
+    "form": "math",
+    "type": "stem",
+    "table_form": "math",
+    "meaning": "割草；一季收成（古英语 mæþ）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "aftermath",
+     "note": "from after + math 'mowing, crop' (Old English mæþ 'harvest, crop')"
+    }
+   }
+  ],
+  "reason": "Etymonline：aftermath 15 世纪初「秋季二茬草」，由 after + math「割草、收成」（古英语 mæþ）复合而成；两成分均为自由词干，按 §3.7 走通道②并带 evidence，after+math 拼回原词。原 COMPOUND 因查得明确词源改判 ANALYZED。"
+ },
+ {
+  "word": "wartime",
+  "gloss_zh": "战时",
+  "status": "ANALYZED",
+  "split": "war(战争) + time(时期；时代)",
+  "morphemes": [
+   {
+    "form": "war",
+    "type": "stem",
+    "table_form": "war",
+    "meaning": "战争",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "war",
+     "note": "c. 1200, from Old North French werre 'war' (Frankish *werra)"
+    }
+   },
+   {
+    "form": "time",
+    "type": "stem",
+    "table_form": "time",
+    "meaning": "时期；时代",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "time",
+     "note": "Old English tīd 'time, period, era'"
+    }
+   }
+  ],
+  "reason": "wartime 为透明复合词：Etymonline 中 war（c.1200 自古北法语 werre）+ time（古英语 tīd「时期」）。两自由词干按通道②复合并带 evidence，war+time 拼回原词，判 ANALYZED。"
+ },
+ {
+  "word": "astronaut",
+  "gloss_zh": "太空旅行者；宇航员",
+  "status": "ANALYZED",
+  "split": "astro(星星；星辰) + naut(水手；航行者)",
+  "morphemes": [
+   {
+    "form": "astro",
+    "type": "root",
+    "table_form": "astr",
+    "meaning": "星星",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "naut",
+    "type": "stem",
+    "table_form": "naut",
+    "meaning": "水手；航行者（希腊 nautēs，源 PIE *nau-「船」）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "astronaut",
+     "note": "1929, a compound from Greek elements: astro- 'star' + Greek nautēs 'sailor' (from PIE root *nau- 'boat')"
+    }
+   }
+  ],
+  "reason": "Etymonline：astronaut 1929，由希腊语成分 astro-「星」+ nautēs「水手」（源 PIE *nau-「船」，对应表内 nau「船」）复合。astr 为表内词根，其希腊结合元音 -o- 按 §3.5 不另立词元、并入实际拼写 form「astro」；naut 走通道②带 evidence。astro+naut 拼回原词。"
+ },
+ {
+  "word": "prolonged",
+  "gloss_zh": "延续的；长时间的",
+  "status": "ANALYZED",
+  "split": "pro-(向前；在前) + long(长的) + -ed(…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "pro-",
+    "type": "prefix",
+    "table_form": "pro-",
+    "meaning": "向前；在前；为了",
+    "source": "前缀"
+   },
+   {
+    "form": "long",
+    "type": "root",
+    "table_form": "long",
+    "meaning": "长的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "prolong ← 拉丁 prolongare「延长」= pro-「向前」+ longus「长」（表内 long「长的」）；-ed 为表内屈折后缀，按 §3.5 必须拆出。pro-、long、-ed 全在表内，pro+long+ed 拼回 prolonged。"
+ },
+ {
+  "word": "outset",
+  "gloss_zh": "着手；开头；最初",
+  "status": "ANALYZED",
+  "split": "out-(出；在外) + set(放置；出发)",
+  "morphemes": [
+   {
+    "form": "out-",
+    "type": "prefix",
+    "table_form": "out-",
+    "meaning": "出；超过；胜过",
+    "source": "前缀"
+   },
+   {
+    "form": "set",
+    "type": "stem",
+    "table_form": "set",
+    "meaning": "放置；出发（set out）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "outset",
+     "note": "1759, from out- + set (n.2/v.); set from Old English settan 'cause to sit, place'"
+    }
+   }
+  ],
+  "reason": "Etymonline：outset 1759，由 out- + set 复合（更早作 outsetting 1670s）。out- 为表内前缀，set 为自由词干走通道②带 evidence，out+set 拼回原词。"
+ },
+ {
+  "word": "crust",
+  "gloss_zh": "外壳；坚硬外皮；面包皮",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "拉丁 crusta「硬外壳、面包皮」借词，词典仅给来源语言与词义，未写出可辨认的英语构词成分，属整体借词／单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "prestige",
+  "gloss_zh": "声望；威望；威信",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster：prestige ← 法语 ← 中古法语「戏法、幻象」← 拉丁 praestigiae（复数「戏法」）← praestringere「使眼花缭乱」= prae-「在前」+ stringere「拉紧、捆绑」（约 1650s 进入英语）。表中 stig「刺」与词源中的 -stringere 属同形异源（§3.4），不得套用；拉丁成分经法语音变无法按实际拼写干净拼回，按 §5.6 固化整词，维持 HISTORICAL，不标 rule_gap。"
+ }
+]

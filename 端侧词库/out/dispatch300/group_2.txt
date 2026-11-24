@@ -1,0 +1,41 @@
+# 第2组 40词
+1. brandy | W005890 | 现切分:brandy | 词义:白兰地酒 | [化] 白兰地
+2. mosque | W005891 | 现切分:mosque | 词义:清真寺
+3. closing | W005892 | 现切分:close + -ing | 词义:结束 | 结束的
+4. excellence | W005893 | 现切分:excel + -ence | 词义:优秀, 卓越, 优点
+5. counsellor | W005894 | 现切分:counsel + -or | 词义:顾问, 辅导员, 律师
+6. recycle | W005895 | 现切分:re- + cycle | 词义:使再循环, 重新利用, 再制 | 再循环
+7. par | W005896 | 现切分:-par- | 词义:标准, 票面价值, 平均数量, 同等水平 | 票面的, 平常的, 标准的, 平价的 | [计] 重新传输的肯定回答
+8. harmful | W005897 | 现切分:harm + -ful | 词义:有害的, 伤害的
+9. ant | W005898 | 现切分:ant | 词义:蚂蚁
+10. ministerial | W005899 | 现切分:minister + -ial | 词义:部长的, 内阁的, 执政的 | [法] 部长的, 部的, 公使的
+11. feminine | W005900 | 现切分:-femin- + -ine | 词义:女性的, 阴性的, 柔弱的 | [医] 女性的, 雌性的
+12. symphony | W005901 | 现切分:sym- + phony | 词义:交响乐, 交响曲
+13. tuition | W005902 | 现切分:tuition | 词义:学费, 讲授
+14. destructive | W005903 | 现切分:de- + -struct- + -ive | 词义:毁灭性的, 破坏的, 有害的 | [医] 破坏的, 毁坏的
+15. gregory | W005904 | 现切分:greg + -ory | 词义:格雷戈里（男子名, 古代罗马教皇之名）
+16. absorption | W005905 | 现切分:ab- + -sorpt- + -ion | 词义:吸收, 专心, 全神贯注 | [化] 吸收; 吸收作用
+17. governmental | W005906 | 现切分:government + -al | 词义:政治的, 统治上的, 政府的 | [法] 政府的, 统治的, 政治上的
+18. inhibition | W005907 | 现切分:inhibit + -ion | 词义:禁止, 抑制, 压抑 | [计] 禁止
+19. accumulation | W005908 | 现切分:accumulate + -ion | 词义:积聚, 累积, 积聚物 | [医] 蓄积, 累积
+20. niche | W005909 | 现切分:niche | 词义:壁龛 | 放入壁龛, 安顿
+21. inexpensive | W005910 | 现切分:in- + expensive | 词义:便宜的, 不贵重的
+22. sleeping | W005911 | 现切分:sleep + -ing | 词义:睡眠 | 睡着的
+23. ellis | W005912 | 现切分:ellis | 词义:埃利斯（男子名, 等于Elias）
+24. minimise | W005913 | 现切分:minimise | 词义:使减到最少/最小, 使降到最低限度, 使缩到最小, 极度轻视
+25. supplementary | W005914 | 现切分:supplement + -ary | 词义:补足的, 补充的, 追加的 | [经] 追加的, 补充的, 增补的
+26. terrify | W005915 | 现切分:-terri- + -fy | 词义:使恐惧, 恐吓
+27. vegetation | W005916 | 现切分:vegetation | 词义:植物 | [医] 贽生物, 贽疣, 增殖体; 生长, 增殖
+28. monarchy | W005917 | 现切分:monarchy | 词义:君主政体, 君主国, 君主政治 | [法] 君主政体, 君主制度, 君主国
+29. bark | W005918 | 现切分:bark | 词义:树皮, 吠声 | 吠, 叫骂 | 喊出, 剥树皮
+30. fascinate | W005919 | 现切分:fascinate | 词义:令人入神, 使着迷 | 入迷
+31. bowler | W005920 | 现切分:bowl + -er | 词义:玩滚球的人, 玩球戏的人, 投球手
+32. default | W005921 | 现切分:de- + fault | 词义:违约, 不履行责任, 缺席, 默认值 | 疏怠职责, 缺席, 拖欠, 默认 | [计] 默认; 默认值; 缺省值
+33. generator | W005922 | 现切分:generate + -or | 词义:产生器, 发电机, 生产者 | [计] 发生器
+34. cafe | W005923 | 现切分:-cafe- | 词义:咖啡馆, 酒店
+35. licensing | W005924 | 现切分:license + -ing | 词义:许可；批准（license的ing形式）
+36. adjective | W005925 | 现切分:ad- + -ject- + -ive | 词义:形容词 | 形容词的, 从属的
+37. failed | W005926 | 现切分:fail + -ed | 词义:已失败的 | [计] 失败的
+38. allan | W005927 | 现切分:allan | 词义:艾伦（男子名, 等于Alan）
+39. underscore | W005928 | 现切分:under- + score | 词义:划线于...下 | (表强调的)下划线 | [计] 底线
+40. prop | W005929 | 现切分:prop | 词义:支柱, 支持者, 倚靠人, 道具, 螺旋桨 | 支撑, 维持

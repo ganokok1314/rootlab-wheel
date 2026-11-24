@@ -732,6 +732,18 @@ voc | 呼喊；声音 | v3.4补录：源 vocare/vox；invoke/vocal
 vok | 呼喊；声音 | v3.4补录：voc 变体；invoke
 und | 波浪 | v3.4补录：源 unda/undare；abundance/undulate
 iatr | 治疗；医生 | v3.4补录：源 iatros/iatreia；psychiatric/psychiatry
+mel | 歌曲 | v3.4补录：源 Greek melos；melody（词源存疑须注明）
+mol | 建造；堆；大块 | v3.4补录：源 Latin moliri/moles；demolish
+eld | 年长；长辈 | v3.4补录：古英语 eldra；elder/eldest
+tim | 最…的；内部（拉丁 -timus 最高级） | v3.4补录：intimus；intimacy
+imag | 形象；想象 | v3.4补录：源 Latin imago/imaginari；imaginative/image
+ver | 真实的；确实 | v3.4补录：源 Latin verus；verify/verdict
+laed | 打击；伤害 | v3.4补录：源 Latin laedere；collision/collide（变体 lis）
+simplic | 单纯的；简单的 | v3.4补录：源 Latin simplex/simplic-；simplicity
+luct | 挣扎；角力 | v3.4补录：源 Latin luctari；reluctant/reluctance
+lexic | 词汇；词语 | v3.4补录：源希腊 lexis/lexikos；lexical
+mnest | 记忆；回想 | v3.4补录：源希腊 mnestis/mnaomai, PIE *men-；amnesty
+viv | 活着；生命 | v3.4补录：源 Latin vivus, PIE *gwei-；vivid
 
 # 字根-变体
 字根 | 变体
@@ -1035,6 +1047,7 @@ il- | （in- 在 l 前的同化变体）①进入；在内 ②不；非；相反
 ir- | （in- 在 r 前的同化变体）①进入；在内 ②不；非；相反 | 据权威补充
 
 e- | 出；向外（ex- 在辅音前同化形） | v3.4补录：源 ex-；evolve/evade
+ac- | 朝向；使一致（ad- 在 c 前同化形） | v3.4补录：源 ad-；accord/accept
 
 # 后缀
 词元 | 含义 | 来源
@@ -1093,6 +1106,7 @@ e- | 出；向外（ex- 在辅音前同化形） | v3.4补录：源 ex-；evolve
 -ance | …的状态或行为 | CSV词典已收录
 -ancy | …的状态 | CSV词典已收录
 -cy | …的状态或性质 | CSV词典已收录
+-acy | …的状态或性质（-cy 变体） | v3.4补录：intimacy/democracy
 -dom | …的领域或状态；…的场所 | CSV词典已收录
 -hood | …的状态或时期 | CSV词典已收录
 -head | …的状态（hood 的变体） | 据权威补充
@@ -1156,6 +1170,7 @@ e- | 出；向外（ex- 在辅音前同化形） | v3.4补录：源 ex-；evolve
 -opsy | 检查；检视（医学） | 据权威补充
 -ious | 有…性质的；充满…的（-ous 的变体） | 据权威补充
 -anda | 拉丁动形容词后缀：可被…的；应被…的（propaganda，v3.4 补录） | 词典词源
+-andum | 拉丁动形容词中性后缀：应被…的；可被…的（memorandum，v3.4补录） | 词典词源
 -llion | 大数后缀：百万量级（million/trillion/billion，v3.4 补录） | 词典词源
 
 -ity | …的状态／性质（抽象名词后缀） | v3.4补录：源 Latin -itas；clarity/locality/solidarity/ethnicity
@@ -1163,3 +1178,11 @@ e- | 出；向外（ex- 在辅音前同化形） | v3.4补录：源 ex-；evolve
 -ence | …的状态／性质（抽象名词后缀） | v3.4补录：源 Latin -entia，-ance 变体；innocence/difference
 -oir | …的场所／集合（名词后缀） | v3.4补录：源 Latin -orium（-ory 同源）；reservoir
 -iatric | …治疗的；…医学的 | v3.4补录：源 Greek iatreia；psychiatric/geriatric
+-ful | 充满…的；有…性质的 | v3.4补录：源古英语 full；delightful/colourful
+-ual | …的；与…有关的（-al变体） | v3.4补录：源 Latin -ualis；eventual
+-ody | 歌；颂 | v3.4补录：源 Greek oide；melody
+-iment | …的行为／结果（名词后缀） | v3.4补录：源 Latin -imentum；sediment
+-ative | 有…倾向的；具有…性质的 | v3.4补录：imaginative/creative
+-est | 最…的（最高级） | v3.4补录：eldest/greatest
+-ation | …的动作／结果／状态 | v3.4补录：源 Latin -atio；realization/admiration
+-ue | …的名词后缀（源拉丁 -uum/-uus 中性词尾） | v3.4补录：residue/residuum

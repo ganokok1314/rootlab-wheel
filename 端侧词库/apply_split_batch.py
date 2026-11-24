@@ -37,6 +37,17 @@ FORM_FIX = {
     "differentiate": ["dif", "fer", "ent", "iate"],
     "pesticide": ["pest", "icide"],  # 连接元音 i 并入后缀 form；table_form 仍为 cide
     "upcoming": ["up-", "com", "-ing"],  # come 词尾不发音 -e 脱落
+    "assassination": ["assassin", "at", "ion"],  # -ate 词尾 -e 脱落，at+ion=ation
+    "ironic": ["iron", "ic"],  # irony 的 y→i
+    "formulation": ["form", "ul", "at", "ion"],  # -ate 去 e
+    "disciplinary": ["disciplin", "ary"],  # discipline 去 e
+    "angrily": ["angri", "ly"],  # angry 的 y→i
+    "accused": ["accus", "ed"],  # accuse 去 e
+    "settler": ["settl", "er"],  # settle 去 e
+    "realization": ["real", "iz", "ation"],  # -ize 去 e + -ation
+    "collision": ["col", "lis", "ion"],  # laed 变体 lis + -ion
+    "agreed": ["agre", "ed"],  # agree 去 e
+    "packaging": ["pack", "ag", "ing"],  # -age 的 e 脱落，pack+ag+ing=packaging
 }
 
 
@@ -124,8 +135,8 @@ def main():
         sid, script_seg = r
         seq = int(wid[1:])
         st = x["status"]
-        analyzed = (st == "ANALYZED") and ("rule_gap" not in x)
-        has_gap = "rule_gap" in x
+        has_gap = bool(x.get("rule_gap"))  # 仅非空 rule_gap 才算 gap（代理可能写 null）
+        analyzed = (st == "ANALYZED") and not has_gap
         if has_gap:
             rule_gaps.append((w, x["rule_gap"]))
 

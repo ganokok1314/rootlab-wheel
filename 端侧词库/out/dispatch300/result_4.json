@@ -1,0 +1,413 @@
+[
+  {
+    "word": "saying",
+    "gloss_zh": "说；言论；话",
+    "status": "ANALYZED",
+    "split": "say(说；讲述) + -ing(现在分词/动名词)",
+    "morphemes": [
+      {"form":"say","type":"stem","table_form":"say","meaning":"说；讲述","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"saying","note":"say (v.) 自古英语 secgan 'to say'；saying = say + -ing（动名词/现在分词）"}},
+      {"form":"ing","type":"suffix","table_form":"-ing","meaning":"现在分词、动名词；…的","source":"后缀"}
+    ],
+    "reason": "v3.3 强制：屈折/派生后缀 -ing 必须拆出。say 为英语自由词干（古英语 secgan），不在字根表内，走通道②并附 Etymonline 词源；-ing 为表内后缀（CSV词典已收录）。say+ing 拼回 saying 吻合，三重门槛全过。"
+  },
+  {
+    "word": "velocity",
+    "gloss_zh": "速度；迅速",
+    "status": "ANALYZED",
+    "split": "veloc(迅速；快) + -ity(性质/状态)",
+    "morphemes": [
+      {"form":"veloc","type":"stem","table_form":"veloc","meaning":"迅速；快","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"velocity","note":"1560s, from Latin velocitas 'swiftness' ← velox (gen. velocis) 'swift' + -itas"}},
+      {"form":"ity","type":"suffix","table_form":"-ity","meaning":"…的状态／性质","source":"后缀"}
+    ],
+    "reason": "Etymonline：velocity 源自拉丁 velocitas（velox '快的' + -itas），词典给出明确构词成分，按第0条铁律必须拆。veloc 为词典词干走通道②，-ity 为 v3.4 补录后缀（源 Latin -itas）。veloc+ity 拼回 velocity 吻合。"
+  },
+  {
+    "word": "attainment",
+    "gloss_zh": "达到；成就",
+    "status": "ANALYZED",
+    "split": "attain(达到；获得) + -ment(行为/结果)",
+    "morphemes": [
+      {"form":"attain","type":"stem","table_form":"attain","meaning":"达到；获得","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"attainment","note":"attain (v.) early 14c. from Old French ataindre ← Vulgar Latin *attangere (ad- + tangere 'to touch')；attain + -ment"}},
+      {"form":"ment","type":"suffix","table_form":"-ment","meaning":"…的行为或结果","source":"后缀"}
+    ],
+    "reason": "attainment = attain（达到，自由词干，源自 ad-+tangere '触'，其词根 tang 非表中 ten/tain '持有'，避免同形异源，故整体作词典词干走通道②）+ -ment（表内后缀）。attain+ment 拼回吻合。"
+  },
+  {
+    "word": "endeavor",
+    "gloss_zh": "努力；尽力",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：endeavor 源自古法语短语 en devoir 'in duty'（en- 'in' + devoir 'duty' ＜ 拉丁 debere 'to owe'），14 世纪凝固为单个借词。词典所给成分为法语/拉丁语形，devoir 并非现代英语自由词干，无法按现行拼写干净拼回（§5.6），三重门槛第①条不满足，维持整体借词整词判定。"
+  },
+  {
+    "word": "intriguing",
+    "gloss_zh": "吸引人的；有趣的",
+    "status": "ANALYZED",
+    "split": "intrigue(使好奇；密谋) + -ing(现在分词/形容词尾)",
+    "morphemes": [
+      {"form":"intrigue","type":"stem","table_form":"intrigue","meaning":"使好奇；密谋","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"intriguing","note":"intrigue (v.) 1640s from French intrigue ← Italian intrigo/intriegare 'to entangle' (in- + -trigare ← Latin tricae 'tricks')；+ -ing"}},
+      {"form":"ing","type":"suffix","table_form":"-ing","meaning":"现在分词、动名词；…的","source":"后缀"}
+    ],
+    "reason": "v3.3：-ing 必须拆出。intrigue 为英语自由词干（源自意大利语 intrigo），表内无对应词元，走通道②附 Etymonline 词源；intrigue 中的 in- 与 -trigare 来自拉丁 tricae，非可独立拼回的现代词元，故整体作词干。intrigue+ing 拼回 intriguing 吻合。"
+  },
+  {
+    "word": "aviation",
+    "gloss_zh": "航空；航空学；飞行术",
+    "status": "ANALYZED",
+    "split": "avi(鸟；飞行) + -ation(行为/结果)",
+    "morphemes": [
+      {"form":"avi","type":"root","table_form":"avi","meaning":"鸟","source":"字根-中文含义"},
+      {"form":"ation","type":"suffix","table_form":"-ation","meaning":"…的动作／结果／状态","source":"后缀"}
+    ],
+    "reason": "avi 为字根表'字根-中文含义'段登记的'鸟'（表第50行），-ation 为 v3.4 补录后缀（源 Latin -atio，表第1187行）。Etymonline：aviation（1880s）源自法语 aviation ＜ 拉丁 avis 'bird' + -ation，与词元含义一致。avi+ation 拼回 aviation 吻合。"
+  },
+  {
+    "word": "maximize",
+    "gloss_zh": "使最大化；取…最大值",
+    "status": "ANALYZED",
+    "split": "maxim(最大) + -ize(使…化)",
+    "morphemes": [
+      {"form":"maxim","type":"stem","table_form":"maxim","meaning":"最大；最大化","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"maximize","note":"maximize (v.) 1859, from maximum + -ize；maximum ← Latin maximus 'greatest' (superlative of magnus)"}},
+      {"form":"ize","type":"suffix","table_form":"-ize","meaning":"使…化","source":"后缀"}
+    ],
+    "reason": "Etymonline：maximize = maximum + -ize，maximum 源自拉丁 maximus '最大的'（magnus 的最高级）。maxim 作词典词干走通道②（maximum 去 -um 的构词干），-ize 为表内后缀。maxim+ize 拼回 maximize 吻合；表中 magn '很大的'为同源不同形，不在本词中作独立词元，避免硬拆。"
+  },
+  {
+    "word": "advisor",
+    "gloss_zh": "顾问；劝告者；指导教师",
+    "status": "ANALYZED",
+    "split": "advis(劝告；建议) + -or(…的人)",
+    "morphemes": [
+      {"form":"advis","type":"stem","table_form":"advis(e)","meaning":"劝告；建议","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"advisor","note":"advise (v.) late 14c. from Old French aviser ← Latin ad- 'to' + videre 'to see'；advisor = advise + -or，词尾不发音 -e 脱落"}},
+      {"form":"or","type":"suffix","table_form":"-or","meaning":"…的人或物","source":"后缀"}
+    ],
+    "reason": "advisor = advise + -or，词尾不发音 -e 脱落，form 写 advis，拼回 advis+or=advisor 吻合。advise 源自拉丁 ad-+videre '看'，为自由词干走通道②（词根 vid/vis 不在字根表，不硬拆），-or 为表内施事后缀。"
+  },
+  {
+    "word": "voltage",
+    "gloss_zh": "电压；伏特数",
+    "status": "ANALYZED",
+    "split": "volt(伏特) + -age(量；集合)",
+    "morphemes": [
+      {"form":"volt","type":"stem","table_form":"volt","meaning":"伏特（电压单位）","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"voltage","note":"voltage (n.) 1890s, from volt（单位，得名自电学家 Alessandro Volta）+ -age"}},
+      {"form":"age","type":"suffix","table_form":"-age","meaning":"…的行为／集合／费用","source":"后缀"}
+    ],
+    "reason": "Etymonline：voltage = volt + -age（1890s）。volt 在现代英语中是自由词干（电压单位名，追源为电学家 Volta 之名；专名本身不拆，此处只作词干用），走通道②，-age 为表内后缀。volt+age 拼回 voltage 吻合。"
+  },
+  {
+    "word": "para",
+    "gloss_zh": "帕拉（货币单位）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "词条词义为[经]'帕拉'，指土耳其/前南地区货币单位 para，源自土耳其语 para ＜ 波斯语 pāra '块、片'（Etymonline/Wiktionary）。作为整体借词/音译名，无现代英语可辨认的前后缀构词成分，按单纯音译借词整词处理。注意与表内前缀 para- '旁边/辅助'同形异源，不可套用其义。"
+  },
+  {
+    "word": "footage",
+    "gloss_zh": "英尺长度；(影片的)连续镜头",
+    "status": "ANALYZED",
+    "split": "foot(脚；英尺) + -age(集合/量)",
+    "morphemes": [
+      {"form":"foot","type":"stem","table_form":"foot","meaning":"脚；英尺","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"footage","note":"footage originally a length in feet, from foot + -age；'motion-picture length' sense early 20c."}},
+      {"form":"age","type":"suffix","table_form":"-age","meaning":"…的行为／集合／费用","source":"后缀"}
+    ],
+    "reason": "footage = foot + -age。foot 为英语自由词干（古英语 fōt），不在字根表（表中 ped/pod 为'脚'的希腊/拉丁词根，英文 foot 非其变体，不混用），走通道②并附证据；-age 为表内后缀。foot+age 拼回吻合。"
+  },
+  {
+    "word": "lender",
+    "gloss_zh": "出借人；贷方",
+    "status": "ANALYZED",
+    "split": "lend(借出) + -er(…的人)",
+    "morphemes": [
+      {"form":"lend","type":"stem","table_form":"lend","meaning":"借出；借给","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"lender","note":"lender mid-14c., from lend (Old English lǣnan 'to lend') + -er (agent noun)"}},
+      {"form":"er","type":"suffix","table_form":"-er","meaning":"…的人或物","source":"后缀"}
+    ],
+    "reason": "lender = lend + -er。lend 为英语自由词干（古英语 lǣnan），属通道②；-er 为表内施事名词后缀（CSV词典已收录）。lend+er 拼回 lender 吻合。"
+  },
+  {
+    "word": "substantive",
+    "gloss_zh": "实质的；大量的；名词的",
+    "status": "ANALYZED",
+    "split": "sub-(在下) + stant(站立；存在) + -ive(…的)",
+    "morphemes": [
+      {"form":"sub","type":"prefix","table_form":"sub-","meaning":"在下；次；接近","source":"前缀"},
+      {"form":"stant","type":"stem","table_form":"stant","meaning":"站立；存在","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"substantive","note":"substantive late 14c. from Old French substantif ← Latin substantivus 'of substance' ← substantia ← sub- 'under' + stare 'to stand' (pp. stans, gen. stantis)"}},
+      {"form":"ive","type":"suffix","table_form":"-ive","meaning":"有…性质的；…的","source":"后缀"}
+    ],
+    "reason": "Etymonline：substantive 源自拉丁 substantivus ＜ substantia（sub- + stare 'stand'）。sub- 为表内前缀，stant 为词典词干（对应 stare 的现在分词 stans，与表中 st(a) '站'同源，但 stant 整体作词干避免拆出非词元碎片），-ive 为表内后缀。sub+stant+ive 拼回 substantive 吻合。"
+  },
+  {
+    "word": "hectare",
+    "gloss_zh": "公顷",
+    "status": "ANALYZED",
+    "split": "hect(百) + are(公亩；面积单位)",
+    "morphemes": [
+      {"form":"hect","type":"prefix","table_form":"hecto-","meaning":"百","source":"前缀"},
+      {"form":"are","type":"stem","table_form":"are","meaning":"公亩（面积单位）","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"hectare","note":"hectare 1840s from French hectare, from hecto- 'hundred' + are 'unit of area' (French are ← Latin area 'level ground')"}}
+    ],
+    "reason": "Etymonline：hectare = 法语 hecto-'百' + are'面积单位'（源拉丁 area）。hecto- 为表内前缀（百），拼回时元音前的 -o 脱落写 hect；are 为自由词干（公亩）走通道②。hect+are 拼回 hectare 吻合。"
+  },
+  {
+    "word": "gall",
+    "gloss_zh": "胆汁；五倍子；恼怒；磨损",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单音节单纯词。Etymonline：gall '胆汁' 源自古英语 gealla（与希腊 cholē '胆汁'同源），'五倍子'义另源自拉丁 galla，'使恼怒/磨损'义为另一词源，均为单词素词，无前后缀可分。字根表 chol '胆汁'为希腊语同源根而非本词构词成分，不套用，整词处理。"
+  },
+  {
+    "word": "grammatical",
+    "gloss_zh": "语法的；合乎语法的",
+    "status": "ANALYZED",
+    "split": "grammat(文字；语法) + -ical(…的)",
+    "morphemes": [
+      {"form":"grammat","type":"stem","table_form":"grammat","meaning":"文字；语法","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"grammatical","note":"grammatical late 14c. from Old French grammatik / Latin grammaticus ← Greek grammatikos 'of letters/learning' ← gramma 'letter' (root gram 'write')"}},
+      {"form":"ical","type":"suffix","table_form":"-ical","meaning":"…的","source":"后缀"}
+    ],
+    "reason": "grammatical = grammat + -ical。Etymonline 给出希腊 gramma（词根 gram '写'，见表）→ grammatikos → 英语 grammatical；grammat 作词典词干走通道②（gram + 'mat' 中 -mat 非独立词元，不硬拆），-ical 为表内后缀。grammat+ical 拼回吻合。"
+  },
+  {
+    "word": "prevalence",
+    "gloss_zh": "普遍；流行；广泛",
+    "status": "ANALYZED",
+    "split": "pre-(在前；预先) + val(强；有效) + -ence(状态/性质)",
+    "morphemes": [
+      {"form":"pre","type":"prefix","table_form":"pre-","meaning":"在前；预先","source":"前缀"},
+      {"form":"val","type":"stem","table_form":"val","meaning":"强健；有效","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"prevalence","note":"prevalent 1726 from Latin praevalere 'be more able' ← prae 'before' + valere 'to be strong, be well'；prevalence = pre- + val + -ence"}},
+      {"form":"ence","type":"suffix","table_form":"-ence","meaning":"…的状态／性质","source":"后缀"}
+    ],
+    "reason": "Etymonline：prevalent 源自拉丁 praevalere（prae 'before' + valere '强壮'）。pre- 为表内前缀；val（强壮/有效）不在字根表，作词典词干走通道②；-ence 为 v3.4 补录后缀。注意表中无 val 词元，不与其他形近根混用。pre+val+ence 拼回 prevalence 吻合。"
+  },
+  {
+    "word": "franco",
+    "gloss_zh": "免费的；(费用)全包的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "词条词义为[经]'全部费用在内价、运费准免'，即意大利语/西班牙语借词 franco '免费的'（＜ Frank '自由人'，与 frank 同源）。作为单个外来词，无英语前后缀；末尾 -o 为罗曼语阳性词尾而非英语派生后缀，无法按规则拆为合法词元。字根表 franc '自由的；免费的'仅为同源词根，不构成 franco 的构词成分，故整词处理。"
+  },
+  {
+    "word": "plasma",
+    "gloss_zh": "血浆；原生质；等离子体",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：plasma 源自希腊 plasma '塑形之物' ＜ plassein 'to mold/form'（词根 plas '形成'，见表）。但现代英语词形中 -ma 为希腊语中性名词词尾，不构成有独立意义的英语后缀，无法按实际拼写拆为通道①/②的合法词元（§5.6 拼回门槛不满足），属希腊语整体借词，维持整词判定。"
+  },
+  {
+    "word": "strap",
+    "gloss_zh": "带；皮带；捆扎",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单音节单纯词。Etymonline：strap（15c.）为 strope '带、皮带'的变体，源古英语 stropp 或与 strip 相关，无前缀/词根/后缀的可辨认现代构词结构，整词处理。"
+  },
+  {
+    "word": "vector",
+    "gloss_zh": "矢量；传病媒介；导航",
+    "status": "ANALYZED",
+    "split": "vect(运送；携带) + -or(…的人或物)",
+    "morphemes": [
+      {"form":"vect","type":"stem","table_form":"vect","meaning":"运送；携带","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"vector","note":"vector early 19c. from Latin vector 'carrier, bearer' ← vehere 'to carry' (past participle vectus)"}},
+      {"form":"or","type":"suffix","table_form":"-or","meaning":"…的人或物；…的行为或结果","source":"后缀"}
+    ],
+    "reason": "Etymonline：vector 源自拉丁 vector '搬运者' ＜ vehere '携带'（过去分词词干 vect-）。vect 不在字根表，作词典词干走通道②；-or 为表内后缀。vect+or 拼回 vector 吻合。"
+  },
+  {
+    "word": "unfamiliar",
+    "gloss_zh": "不熟悉的",
+    "status": "ANALYZED",
+    "split": "un-(不；非) + familiar(熟悉的)",
+    "morphemes": [
+      {"form":"un","type":"prefix","table_form":"un-","meaning":"不；非","source":"前缀"},
+      {"form":"familiar","type":"stem","table_form":"familiar","meaning":"熟悉的","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"unfamiliar","note":"familiar late 14c. from Old French familier ← Latin familiaris 'of the household' ← familia 'family'；unfamiliar = un- + familiar"}}
+    ],
+    "reason": "unfamiliar = un- + familiar。un- 为表内前缀（不；非）；familiar 为英语自由词干（源自拉丁 familiaris），走通道②并附证据。un+familiar 拼回吻合。"
+  },
+  {
+    "word": "conductor",
+    "gloss_zh": "指挥者；售票员；导体",
+    "status": "ANALYZED",
+    "split": "con-(共同；一起) + duct(引导) + -or(…的人/物)",
+    "morphemes": [
+      {"form":"con","type":"prefix","table_form":"con-","meaning":"一起；共同；完全","source":"前缀"},
+      {"form":"duct","type":"root","table_form":"duct","meaning":"引导","source":"字根-中文含义"},
+      {"form":"or","type":"suffix","table_form":"-or","meaning":"…的人或物","source":"后缀"}
+    ],
+    "reason": "conductor = con- + duct + -or。con- 为 com- 的同化形式（表内前缀），duct 为字根表'引导'词元（duce|duct 变体关系见表），-or 为表内施事后缀。Etymonline：conductor 源自拉丁 conductor ＜ conducere（com-+ducere 'lead'）。con+duct+or 拼回吻合。"
+  },
+  {
+    "word": "receptor",
+    "gloss_zh": "受体；感觉器官；接受器",
+    "status": "ANALYZED",
+    "split": "re-(回；再) + cept(拿；捉住) + -or(…的人/物)",
+    "morphemes": [
+      {"form":"re","type":"prefix","table_form":"re-","meaning":"再；回；向后","source":"前缀"},
+      {"form":"cept","type":"root","table_form":"cept","meaning":"拿；捉住","source":"字根-中文含义"},
+      {"form":"or","type":"suffix","table_form":"-or","meaning":"…的人或物","source":"后缀"}
+    ],
+    "reason": "receptor = re- + cept + -or。re- 为表内前缀，cept 为字根表'拿；捉住'词元（cap|cept 变体见表），-or 为表内后缀。Etymonline：receptor 源自拉丁 receptus ＜ recipere（re-+capere 'take'）。re+cept+or 拼回吻合。"
+  },
+  {
+    "word": "aquarium",
+    "gloss_zh": "水族馆；养鱼池",
+    "status": "ANALYZED",
+    "split": "aqu(水) + -arium(…的场所)",
+    "morphemes": [
+      {"form":"aqu","type":"root","table_form":"aqua","meaning":"水","source":"字根-中文含义"},
+      {"form":"arium","type":"suffix","table_form":"-arium","meaning":"…的场所／集合","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"aquarium","note":"aquarium 1850s from Latin aquarium 'watering place' ← aqua 'water' + -arium (place suffix, cf. -ary)"}}
+    ],
+    "reason": "Etymonline：aquarium 源自拉丁 aquarium（aqua '水' + -arium '场所'）。aqua 为字根表'水'词元，拼回时词尾 a 与后缀首 a 合并，form 写 aqu；-arium 为词典后缀（与表内 -ary/-ium '场所'同源），走通道②附 evidence。aqu+arium 拼回 aquarium 吻合。"
+  },
+  {
+    "word": "secretion",
+    "gloss_zh": "分泌；分泌物",
+    "status": "ANALYZED",
+    "split": "se-(分开) + cret(分开) + -ion(行为/结果)",
+    "morphemes": [
+      {"form":"se","type":"prefix","table_form":"se-","meaning":"分开；离开","source":"前缀"},
+      {"form":"cret","type":"root","table_form":"cret","meaning":"分开","source":"字根-中文含义"},
+      {"form":"ion","type":"suffix","table_form":"-ion","meaning":"…的动作或结果","source":"后缀"}
+    ],
+    "reason": "secretion = se- + cret + -ion。Etymonline：secret ＜ 拉丁 secretus（se- 'apart' + cernere 的过去分词 cretus '分开'）。se- 为表内前缀，cret 为字根表'分开'词元（cern|cret 变体见表），-ion 为表内后缀。se+cret+ion 拼回吻合。"
+  },
+  {
+    "word": "bosnia",
+    "gloss_zh": "波斯尼亚（地名）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Bosnia 为东南欧国家/地区专有地名（音译'波斯尼亚'），属专名；按规则专名不拆（类比 v3.4 §5.6 canterbury 固化整词口径），整词处理。"
+  },
+  {
+    "word": "toddler",
+    "gloss_zh": "学步的幼儿",
+    "status": "ANALYZED",
+    "split": "toddle(蹒跚行走) + -er(…的人)",
+    "morphemes": [
+      {"form":"toddl","type":"stem","table_form":"toddle","meaning":"蹒跚行走；摇摇晃晃地走","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"toddler","note":"toddle (v.) 1590s dialect, origin uncertain；toddler = toddle + -er (one who toddles)"}},
+      {"form":"er","type":"suffix","table_form":"-er","meaning":"…的人或物","source":"后缀"}
+    ],
+    "reason": "toddler = toddle + -er，词尾不发音 -e 脱落，form 写 toddl，拼回 toddl+er=toddler 吻合。toddle 为英语自由词干（来源未详，Etymonline 标 origin uncertain），走通道②；-er 为表内施事后缀。"
+  },
+  {
+    "word": "logo",
+    "gloss_zh": "徽标；商标；连合活字",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：logo（20c.）为 logotype 的缩略（希腊 logos 'word' + typos 'impression/type'）。按 v3.4 §5.6，截短词无法按现代拼写干净拼回为合法词元（log+o 中 -o 非词元），维持整词判定。注意字根 log '说'为本词远源，不在缩略形 logo 中作可拼回词元。"
+  },
+  {
+    "word": "intensify",
+    "gloss_zh": "加强；强化",
+    "status": "ANALYZED",
+    "split": "in-(向内；加强) + tens(拉伸) + -ify(使…化)",
+    "morphemes": [
+      {"form":"in","type":"prefix","table_form":"in-","meaning":"进入；在内","source":"前缀"},
+      {"form":"tens","type":"root","table_form":"tens","meaning":"拉伸；伸展","source":"字根-中文含义"},
+      {"form":"ify","type":"suffix","table_form":"-ify","meaning":"使…化","source":"后缀"}
+    ],
+    "reason": "按规则 §12 规格：Etymonline intensify = intense（拉丁 intensus ＜ in-+tendere 'stretch'，pp. tensus）+ -ify。in- 为表内前缀（词典义 toward/加强，表中义'进入；在内'，语义对应已在 reason 说明），tens 为字根表'拉伸'词元（tend|tens 变体见表），-ify 为表内后缀。in+tens+ify 拼回吻合。"
+  },
+  {
+    "word": "melissa",
+    "gloss_zh": "蜜蜂花；蜜里萨香草",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "按规则 §10 判定表：整体借词/专名（希腊 melissa '蜜蜂'，人名/药草名）。字根表 mell '蜂蜜'仅为远亲（B类禁令：melissa/mell 远亲不得作为构词成分），无法据以拆为合法词元，维持整词。"
+  },
+  {
+    "word": "biopsy",
+    "gloss_zh": "活组织检查",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "按规则 §10 判定表：C4 连接元音缩合默认关闭。Etymonline biopsy = bio-'life' + -opsy'检查'，但 bio-+ -opsy 拼接时需省去一个 o（bi(o)+opsy），按实际拼写无法干净拼回（§5.3/5.6），维持 NEEDS_REVIEW，待用户开启 C4 后再复核。"
+  },
+  {
+    "word": "arc",
+    "gloss_zh": "弧；弧形；弧光",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "按规则 §10 判定表：单纯词。Etymonline：arc（14c.）源自拉丁 arcus 'bow, arch'，单词素，无前后缀可分，整词处理。"
+  },
+  {
+    "word": "colitis",
+    "gloss_zh": "结肠炎",
+    "status": "ANALYZED",
+    "split": "col(大肠) + -itis(炎症)",
+    "morphemes": [
+      {"form":"col","type":"root","table_form":"col","meaning":"大肠","source":"字根-中文含义"},
+      {"form":"itis","type":"suffix","table_form":"-itis","meaning":"炎症；…炎（医学）","source":"后缀"}
+    ],
+    "reason": "按规则 §10 判定表：col 为字根表'大肠'词元（表第147行，与 col'耕种'同形异源，此处取大肠义），-itis 为表内医学后缀'炎症'。col+itis 拼回 colitis 吻合。"
+  },
+  {
+    "word": "sway",
+    "gloss_zh": "摇摆；影响；支配",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "按规则 §10 判定表：单纯词。古英语 swingan 相关，单词素，无可辨认的前后缀构词结构，整词处理。"
+  },
+  {
+    "word": "whichever",
+    "gloss_zh": "无论哪一个；任何一个",
+    "status": "ANALYZED",
+    "split": "which(哪一个) + ever(无论；究竟)",
+    "morphemes": [
+      {"form":"which","type":"stem","table_form":"which","meaning":"哪一个（疑问/关系代词）","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"whichever","note":"whichever (pron.) late 14c. from which + ever；扩展形 whichsoever"}},
+      {"form":"ever","type":"stem","table_form":"ever","meaning":"无论何时；一直","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"whichever","note":"ever from Old English æfre, used since late Old English to generalize when/what/where/which"}}
+    ],
+    "reason": "按规则 §10/§11 判定表：Etymonline whichever = which + ever（late 14c.，扩展形 whichsoever）。which 与 ever 均为英语自由词干，走通道②并附 evidence；which+ever 拼回吻合。"
+  },
+  {
+    "word": "vicious",
+    "gloss_zh": "邪恶的；恶毒的；恶性的",
+    "status": "ANALYZED",
+    "split": "vic(缺陷；罪恶) + -ious(…的)",
+    "morphemes": [
+      {"form":"vic","type":"root","table_form":"vic","meaning":"缺陷；罪恶","source":"字根-中文含义"},
+      {"form":"ious","type":"suffix","table_form":"-ious","meaning":"有…性质的；充满…的","source":"后缀"}
+    ],
+    "reason": "按规则 §10 判定表：vic 为字根表'缺陷；罪恶'词元（表第725行，viti|vic 变体见表），-ious 为 -ous 的正式变体后缀（表第1171行）。vic+ious 拼回 vicious 吻合。"
+  },
+  {
+    "word": "exaggerate",
+    "gloss_zh": "夸大；夸张",
+    "status": "ANALYZED",
+    "split": "ex-(完全) + agger(堆积) + -ate(使…)",
+    "morphemes": [
+      {"form":"ex","type":"prefix","table_form":"ex-","meaning":"出；向外；完全","source":"前缀"},
+      {"form":"agger","type":"stem","table_form":"agger","meaning":"堆积；土堆（heap）","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"exaggerate","note":"1530s 'to pile up,' from Latin exaggeratus, pp. of exaggerare 'heap up' = ex 'thoroughly' + aggerare ← agger 'heap'"}},
+      {"form":"ate","type":"suffix","table_form":"-ate","meaning":"使…","source":"后缀"}
+    ],
+    "reason": "按规则 §12 规格：ex- 为表内前缀（词典义 thoroughly '完全'），agger 为词典明确给出的词干（heap/堆积，走通道②，严禁拆成 ag+ger 字母碎片；ad-→ag- 属拉丁层不作现代前缀），-ate 为表内后缀。ex+agger+ate 拼回吻合。"
+  },
+  {
+    "word": "upgrade",
+    "gloss_zh": "升级；提升；上坡",
+    "status": "ANALYZED",
+    "split": "up-(向上) + grade(走；等级)",
+    "morphemes": [
+      {"form":"up","type":"prefix","table_form":"up-","meaning":"向上；在上","source":"前缀"},
+      {"form":"grade","type":"root","table_form":"grad","meaning":"走","source":"字根-中文含义"}
+    ],
+    "reason": "按规则 §10 判定表：up- 为表内前缀（向上），grade 对应字根表 grad '走'（grad|gress 变体见表）。Etymonline：upgrade 源自 up + grade。up+grade 拼回吻合。"
+  },
+  {
+    "word": "postwar",
+    "gloss_zh": "战后的",
+    "status": "ANALYZED",
+    "split": "post-(在后；之后) + war(战争)",
+    "morphemes": [
+      {"form":"post","type":"prefix","table_form":"post-","meaning":"在后；之后","source":"前缀"},
+      {"form":"war","type":"stem","table_form":"war","meaning":"战争","source":"权威词典词源","evidence":{"dictionary":"Etymonline","entry":"postwar","note":"postwar (adj.) 1906, hybrid from post- 'after' + war (n.)"}}
+    ],
+    "reason": "按规则 §10/§11 判定表：Etymonline postwar（1906）= post- + war。post- 为表内前缀，war 为英语自由词干（战争，源古北法语 werre），走通道②附 evidence。post+war 拼回吻合。"
+  }
+]

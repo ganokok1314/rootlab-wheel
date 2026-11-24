@@ -1,0 +1,399 @@
+[
+ {
+  "word": "housewife",
+  "gloss_zh": "主妇；家庭妇女",
+  "status": "ANALYZED",
+  "split": "house(房屋；家) + wife(女人；妻子)",
+  "morphemes": [
+   {
+    "form": "house",
+    "type": "stem",
+    "table_form": "house",
+    "meaning": "房屋；家",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "housewife",
+     "note": "early 13c., husewif, from huse 'house' + wif 'woman'"
+    }
+   },
+   {
+    "form": "wife",
+    "type": "stem",
+    "table_form": "wife",
+    "meaning": "女人；妻子",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "housewife",
+     "note": "from wif 'woman' (see wife n.)"
+    }
+   }
+  ],
+  "reason": "Etymonline: housewife, early 13c., from huse 'house' + wif 'woman'（分见 house/wife 词条）。两个英语自由词干复合，拼写 house+wife 与原词完全吻合，按第 0 条铁律与 §5.1 判 ANALYZED。"
+ },
+ {
+  "word": "monarch",
+  "gloss_zh": "帝王；统治者；元首",
+  "status": "ANALYZED",
+  "split": "mon(单一；独) + arch(统治)",
+  "morphemes": [
+   {
+    "form": "mon",
+    "type": "prefix",
+    "table_form": "mon",
+    "meaning": "单一；独（希腊 monos 'alone'）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "monarchy",
+     "note": "Greek monarkhia 'ruling of one' = monos 'alone' + arkhein 'to rule'; monarch ← Greek monarkhes; mon- 为 monos 在复合中的缩合形"
+    }
+   },
+   {
+    "form": "arch",
+    "type": "root",
+    "table_form": "arch",
+    "meaning": "开始；统治；主要的",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "Etymonline monarchy 词条：希腊 monarkhia 'ruling of one' = monos 'alone' + arkhein 'to rule'，monarch 源自希腊 monarkhes（mid-15c.）。mon 取词典词干 monos（单一）的复合缩合形并标 evidence，arch 用表内词元（统治，与 arkhein 义合），mon+arch 拼写与原词吻合，判 ANALYZED。"
+ },
+ {
+  "word": "nearest",
+  "gloss_zh": "最近的（near 的最高级）",
+  "status": "ANALYZED",
+  "split": "near(近的；附近的) + -est(最高级：最…的)",
+  "morphemes": [
+   {
+    "form": "near",
+    "type": "stem",
+    "table_form": "near",
+    "meaning": "近的；附近的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "near",
+     "note": "Old English near, originally comparative of neah 'nigh'; used as positive from mid-13c., 作词干参与最高级构词"
+    }
+   },
+   {
+    "form": "est",
+    "type": "suffix",
+    "table_form": "-est",
+    "meaning": "最高级后缀：最…的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "-est",
+     "note": "adjective/adverb suffix forming the superlative degree; Middle English, from Old English -st, -est, -ost"
+    }
+   }
+  ],
+  "reason": "near 为词典词干（古英语 neah 的比较级，后作原级用），-est 为屈折派生最高级后缀（Merriam-Webster -est，源自古英语 -st/-est/-ost）。按 v3.3 屈折与派生后缀必须拆出计入 morphemes，near+est 拼回 nearest，判 ANALYZED。"
+ },
+ {
+  "word": "manipulation",
+  "gloss_zh": "操作；处理；操纵",
+  "status": "ANALYZED",
+  "split": "manipulat(操作；用手处理) + -ion(…的行为或结果)",
+  "morphemes": [
+   {
+    "form": "manipulat",
+    "type": "stem",
+    "table_form": "manipulate",
+    "meaning": "操作；用手处理",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "manipulation",
+     "note": "by 1730, from French manipulation ← Latin manipulus 'handful' = manus 'hand' + plere 'to fill'; manipulate 1827 back-formation from manipulation"
+    }
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: manipulation ← 法语 manipulation ← 拉丁 manipulus 'handful'（= manus 'hand' + plere 'to fill'），manipulate 为其逆构词。manipulate 加 -ion 时词尾不发音 -e 脱落作 manipulat，拼写 manipulat+ion 与原词完全吻合。manipulus 内部的 manus+plere 属拉丁语形音变缩合，按 §5.6 不再逐段硬拆。"
+ },
+ {
+  "word": "proponent",
+  "gloss_zh": "建议者；支持者；辩护者",
+  "status": "ANALYZED",
+  "split": "pro-(向前；在前) + pon(放) + -ent(…的人)",
+  "morphemes": [
+   {
+    "form": "pro",
+    "type": "prefix",
+    "table_form": "pro-",
+    "meaning": "向前；在前；为了",
+    "source": "前缀"
+   },
+   {
+    "form": "pon",
+    "type": "root",
+    "table_form": "pon",
+    "meaning": "放",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ent",
+    "type": "suffix",
+    "table_form": "-ent",
+    "meaning": "…的人；处于…状态的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: proponent 1580s, from Latin proponentem, present participle of proponere 'put forward' = pro 'before' + ponere 'to put'。表内前缀 pro-、词根 pon、后缀 -ent 分别对应词典三个构词成分，pro+pon+ent 拼回 proponent，判 ANALYZED。"
+ },
+ {
+  "word": "vietnamese",
+  "gloss_zh": "越南人；越南语；越南的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: Vietnamese 1947, from Vietnam + -ese；Vietnam 为专有地名（Viet 民族名 + nam 'south'）。词干为专名，按 §5.2 与 §5.6 专名一律维持整词判定，暂不拆分。"
+ },
+ {
+  "word": "antique",
+  "gloss_zh": "古董；古物；古老的；旧式的",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: antique 1530s ← 法语 antique ← 拉丁 antiquus，源自 PIE *anti 'before' + *okw- 'to see'。词典成分为希腊/拉丁语形，经法语拼写音变（antiquus→antique，-icus→-que）无法按现代英语实际拼写逐段拼回；且此处 anti- 为 '在前' 义、与表内 anti-（反对）同形异源，不得套用。按 §5.6 维持整词判定。"
+ },
+ {
+  "word": "pasture",
+  "gloss_zh": "牧场；草地；放牧；吃草",
+  "status": "ANALYZED",
+  "split": "past(喂养；放牧) + -ure(…的行为或结果)",
+  "morphemes": [
+   {
+    "form": "past",
+    "type": "stem",
+    "table_form": "past",
+    "meaning": "喂养；放牧（拉丁 pastus）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "pasture",
+     "note": "c.1300 ← Old French pasture ← Late Latin pastura 'a feeding, grazing' ← pastus, past participle of pascere 'to feed'"
+    }
+   },
+   {
+    "form": "ure",
+    "type": "suffix",
+    "table_form": "-ure",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: pasture c.1300 ← 古法语 pasture ← 晚期拉丁 pastura 'feeding/grazing' ← pastus（pascere 'to feed' 的过去分词）。past 在此取词典义 '喂养/放牧'，与现代英语 '过去' 同形异源已区分；past+ure 拼回 pasture，判 ANALYZED。"
+ },
+ {
+  "word": "bulletin",
+  "gloss_zh": "公告；布告；公报；电子布告栏",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: bulletin 1765 ← 法语 bulletin，仿意大利 bulletino（bulletta '单据' 的指小）← 拉丁 bulla '圆形物' + 指小后缀。词典成分为拉丁/意大利语形，经多层指小与法语借入后无法按实际英语拼写逐段拼回，整体借词按 §5.6 维持整词判定。"
+ },
+ {
+  "word": "richmond",
+  "gloss_zh": "里士满（美国弗吉尼亚州首府）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有地名（里士满）。虽字面近似 rich、mond，但属专名，按 §5.2 与 §5.6 专名一律维持整词判定，暂不拆分。"
+ },
+ {
+  "word": "sweeping",
+  "gloss_zh": "扫除；垃圾；彻底的；广泛的",
+  "status": "ANALYZED",
+  "split": "sweep(扫；扫除) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "sweep",
+    "type": "stem",
+    "table_form": "sweep",
+    "meaning": "扫；扫除",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sweep",
+     "note": "early 14c., swepen, perhaps from past tense of swope ← Old English swapan 'to sweep'"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: sweep（early 14c., swepen）为词典词干，-ing 为表内后缀。按 v3.3 屈折后缀必须拆出并计入 morphemes，sweep+ing 拼回 sweeping，判 ANALYZED。"
+ },
+ {
+  "word": "mitchell",
+  "gloss_zh": "米切尔（男子名，等于 Michael）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（男子名，Michael 的异体）。专名按 §5.2 与 §5.6 一律维持整词判定，暂不拆分。"
+ },
+ {
+  "word": "saudi",
+  "gloss_zh": "沙特阿拉伯的；沙特人（的）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词派生词，来自沙特王室名 Al-Saud（专有名）+ 关系形容词后缀 -i。词干为专名，按 §5.2 与 §5.6 维持整词判定，暂不拆分。"
+ },
+ {
+  "word": "toast",
+  "gloss_zh": "吐司；烤面包；干杯；烤；烘",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: toast v. late 14c. ← 古法语 toster ← 俗拉丁 *tostare（拉丁 torrere 的反复形，过去分词 tostus '烤焦的'）；n. early 15c.。词典只给拉丁来源，英语词形经元音音变（拉丁 to- → 英语 toa-）无法按实际拼写逐段拼回，整体借词按 §5.6 维持整词判定。"
+ },
+ {
+  "word": "courtyard",
+  "gloss_zh": "庭院；天井",
+  "status": "ANALYZED",
+  "split": "court(庭院；宫廷) + yard(院子；场地)",
+  "morphemes": [
+   {
+    "form": "court",
+    "type": "stem",
+    "table_form": "court",
+    "meaning": "庭院；宫廷；法院",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "courtyard",
+     "note": "1550s, from court (n.) + yard (n.1)"
+    }
+   },
+   {
+    "form": "yard",
+    "type": "stem",
+    "table_form": "yard",
+    "meaning": "院子；场地",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "courtyard",
+     "note": "from yard (n.1) 'patch of ground around a dwelling'"
+    }
+   }
+  ],
+  "reason": "Etymonline: courtyard 1550s, from court + yard。两个英语自由词干复合，拼写 court+yard 与原词完全吻合，按 §5.1 判 ANALYZED。"
+ },
+ {
+  "word": "skate",
+  "gloss_zh": "溜冰；冰鞋；滑冰；滑过",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: skate（冰鞋，1660s）借自荷兰 schaats（← 中古荷兰 schaetse，词源或为古北法语 escache '高跷'，存疑）；skate（鱼，mid-14c.）来自古诺斯 skata，词源不明。均为单纯借词、无英语可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "cough",
+  "gloss_zh": "咳嗽；咳出",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline: cough early 14c.，源自原始日耳曼 *kokh-，拟声词（onomatopoeic），无可拆词元，单纯词按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "fabulous",
+  "gloss_zh": "传说的；寓言般的；难以置信的",
+  "status": "ANALYZED",
+  "split": "fabul(寓言；故事) + -ous(充满…的)",
+  "morphemes": [
+   {
+    "form": "fabul",
+    "type": "stem",
+    "table_form": "fabul",
+    "meaning": "寓言；故事（拉丁 fabula）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fabulous",
+     "note": "early 15c., from Latin fabulosus 'celebrated in fable' ← fabula 'story, tale' + -osus"
+    }
+   },
+   {
+    "form": "ous",
+    "type": "suffix",
+    "table_form": "-ous",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: fabulous early 15c. ← 拉丁 fabulosus = fabula 'story/tale' + -osus；fabul 取词典词干义 '寓言/故事'（其上源 fari 'speak' 对应表内 fa '说' 词根链），-ous 为表内后缀，fabul+ous 拼回 fabulous，判 ANALYZED。"
+ },
+ {
+  "word": "communism",
+  "gloss_zh": "共产主义",
+  "status": "ANALYZED",
+  "split": "commun(共同的；公共的) + -ism(…主义)",
+  "morphemes": [
+   {
+    "form": "commun",
+    "type": "stem",
+    "table_form": "commun",
+    "meaning": "共同的；公共的（法语 commun ← 拉丁 communis）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "communism",
+     "note": "1843 ← French communisme = commun 'common' + -isme; commun ← Latin communis"
+    }
+   },
+   {
+    "form": "ism",
+    "type": "suffix",
+    "table_form": "-ism",
+    "meaning": "…主义、学说或行为",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline: communism 1843 ← 法语 communisme = commun 'common' + -isme；commun 为词典词干（共同的，上源拉丁 communis），-ism 为表内后缀，commun+ism 拼回 communism，判 ANALYZED。"
+ },
+ {
+  "word": "legitimacy",
+  "gloss_zh": "合法；正统；正当",
+  "status": "ANALYZED",
+  "split": "legitim(合法的；法律) + -acy(…的状态)",
+  "morphemes": [
+   {
+    "form": "legitim",
+    "type": "stem",
+    "table_form": "legit",
+    "meaning": "合法的；法律",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "legitimate",
+     "note": "Latin legitimatus <- legitimus 'lawful' <- lex/legis 'law'"
+    }
+   },
+   {
+    "form": "acy",
+    "type": "suffix",
+    "table_form": "-acy",
+    "meaning": "…的状态或性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：legitimacy ← 拉丁 legitimus 'lawful' + -acy；legitimus ← lex/legis 'law'。词干 legitim（合法）走通道②附 evidence，-acy 已补入字根表；legitim+-acy 拼回 legitimacy 吻合（避免 im 段误挂否定前缀）。三重门槛全过，改判 ANALYZED。"
+ }
+]

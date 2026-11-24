@@ -1,0 +1,890 @@
+[
+ {
+  "word": "scrap",
+  "gloss_zh": "碎片，残余物；废料；吵架",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster：scrap(n.1) 14世纪，来自中古英语 scrap，源自古诺尔斯语 skrap『碎片』，与 skrapa『刮擦』同源；单纯日耳曼词，无可辨认的前缀/词根/后缀，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "vivid",
+  "gloss_zh": "生动的；鲜明的；鲜艳的",
+  "status": "ANALYZED",
+  "split": "viv(活着；生命) + -id(…的)",
+  "morphemes": [
+   {
+    "form": "viv",
+    "type": "root",
+    "table_form": "viv",
+    "meaning": "活着；生命",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "id",
+    "type": "suffix",
+    "table_form": "-id",
+    "meaning": "处于…状态的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline vivid ← 拉丁 vividus 'full of life' ← vivus 'alive'（PIE *gwei-）。词干 viv 已补入字根表，-id 为表内后缀；viv+-id 拼回 vivid 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "warden",
+  "gloss_zh": "看守人，监护人；典狱官",
+  "status": "ANALYZED",
+  "split": "ward(看守；守卫) + -en(…的人)",
+  "morphemes": [
+   {
+    "form": "ward",
+    "type": "stem",
+    "table_form": "ward",
+    "meaning": "看守；守卫；保护",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "warden",
+     "note": "Word History：Middle English wardein < Anglo-French wardein, gardein < warder 'to guard'；ward 为自由词干『守卫/看守』"
+    }
+   },
+   {
+    "form": "-en",
+    "type": "suffix",
+    "table_form": "-en",
+    "meaning": "…的人（施事名词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster warden 词条词源：中古英语 wardein <- 盎格鲁-法语 wardein/gardein <- warder『守卫』，即 ward(看守) + 施事后缀 -en(…的人)，13世纪已有；-en 为表内后缀。ward+en 按实际拼写拼回 warden。"
+ },
+ {
+  "word": "frightening",
+  "gloss_zh": "令人恐惧的，引起突然惊恐的",
+  "status": "ANALYZED",
+  "split": "fright(恐惧；惊吓) + -en(使…) + -ing(…的；现在分词)",
+  "morphemes": [
+   {
+    "form": "fright",
+    "type": "stem",
+    "table_form": "fright",
+    "meaning": "恐惧；惊吓",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "frighten",
+     "note": "frighten 源自 fright（恐惧）+ 动词后缀 -en 'make, become'；fright 为英语自由词干"
+    }
+   },
+   {
+    "form": "-en",
+    "type": "suffix",
+    "table_form": "-en",
+    "meaning": "使…；变成…",
+    "source": "后缀"
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "…的（现在分词/形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster frighten：fright(恐惧)+-en(使…)构成动词 frighten『使惊恐』，再加表内现在分词/形容词后缀 -ing；按 §3.5 -ing 必须拆出。fright+en+ing 拼回 frightening。"
+ },
+ {
+  "word": "promptly",
+  "gloss_zh": "敏捷地，迅速地；准时地",
+  "status": "ANALYZED",
+  "split": "prompt(敏捷的；迅速的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "prompt",
+    "type": "stem",
+    "table_form": "prompt",
+    "meaning": "敏捷的；迅速的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "prompt",
+     "note": "prompt (adj.) late 14c., from Latin promptus 'brought forth, ready, quick,' pp of promptere 'to bring forth' (pro- + emere 'take')"
+    }
+   },
+   {
+    "form": "-ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：prompt 源自拉丁 promptus『ready, quick』(promptere 的过去分词)，为英语自由词干；-ly 为表内副词后缀。prompt+ly 拼回 promptly，符合 v3.3 派生后缀必拆。"
+ },
+ {
+  "word": "poison",
+  "gloss_zh": "毒药，毒物；毒害，毒杀",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：poison c.1200 < 古法语 poison/puison < 拉丁 potio/potionem『a drink, medical drink, poisonous drink』< potare『to drink』(PIE *po(i)-)；与 potion 同源双式。拉丁 -tio 经法语演变为 -son，现代拼写 poison 无法按 pot+ion 或 pois+on 干净拼回，按 §5.6 固化整词判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "indulge",
+  "gloss_zh": "纵情于；放任；迁就；使高兴",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：indulge 1630s，为 indulgence 的逆构或源自拉丁 indulgere『be kind; yield』，该词『of uncertain origin』；词典称显然是复合词，第二成分似来自 PIE *dlegh-『to engage oneself』，第一成分可能是 in-『in』或 in-『not』（存疑）。可设想 in-+dulge，但词干 dulge 未在表中且来源存疑，按 §5.5 词源存疑 + §5.6 补词元口径暂不拆分，待补录后复核。 ｜v3.4：indulgere 词典明确标 'of uncertain origin'（第二成分 PIE *dlegh- 重构），成分义不可靠，按 §0.2/§5.5 固化整词。"
+ },
+ {
+  "word": "disguise",
+  "gloss_zh": "假面目，伪装；假装，隐瞒",
+  "status": "ANALYZED",
+  "split": "dis-(去除；相反) + guise(外观；伪装)",
+  "morphemes": [
+   {
+    "form": "dis-",
+    "type": "prefix",
+    "table_form": "dis-",
+    "meaning": "不；分开；相反（此处表去除/改变）",
+    "source": "前缀"
+   },
+   {
+    "form": "guise",
+    "type": "stem",
+    "table_form": "guise",
+    "meaning": "外观；样子；伪装",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "disguise",
+     "note": "disguise (v.) early 14c., from Old French desguiser 'to disguise, mask,' from des- 'away, off' (dis-) + guise 'manner, appearance'"
+    }
+   }
+  ],
+  "reason": "Etymonline：disguise 14世纪初 < 古法语 desguiser = des-(dis-『away/off』) + guise『manner, appearance』；dis- 为表内前缀，guise 为词典自由词干。dis-+guise 拼回 disguise。"
+ },
+ {
+  "word": "repeated",
+  "gloss_zh": "重复的，再三的",
+  "status": "ANALYZED",
+  "split": "repeat(重复) + -ed(…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "repeat",
+    "type": "stem",
+    "table_form": "repeat",
+    "meaning": "重复；再做；再说",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "repeat",
+     "note": "repeat (v.) late 14c., from Old French repeter, from Latin repetere 'to seek again, do again' = re- 'again' + petere 'to seek'"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "…的；过去式/过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：repeat < 拉丁 repetere (re-+petere『寻求』，对应表内词根 pet)，为英语自由词干；-ed 为表内后缀，按 §3.5 必须拆出。repeat+ed 拼回 repeated。"
+ },
+ {
+  "word": "privileged",
+  "gloss_zh": "有特权的，享有特别恩典的",
+  "status": "ANALYZED",
+  "split": "privileg(特权) + -ed(有…的)",
+  "morphemes": [
+   {
+    "form": "privileg",
+    "type": "stem",
+    "table_form": "privilege",
+    "meaning": "特权；特别权利",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "privilege",
+     "note": "privilege (n.) early 13c., from Old French privilege, from Latin privilegium 'a private law' = privus 'private, single' + lex, legis 'law'"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "有…的；过去分词形容词后缀",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：privilege < 拉丁 privilegium = privus(私人的，对应表内词根 priv) + lex/legis(法律，对应表内词根 leg)；privilege 为英语自由词干，加 -ed 构成形容词。词尾不发音 -e 脱落，实际 form 写 privileg + -ed（§3.5），拼回 privileged。"
+ },
+ {
+  "word": "flourish",
+  "gloss_zh": "繁荣，茂盛；挥舞，炫耀",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：flourish c.1300 florishen < 古法语 floriss-(florir) < 拉丁 florere『to bloom』< flos『flower』，词根 flor(花)与后缀 -ish 均在表内；但现代拼写中的 -our- 系受 flour 一词影响而插入，按实际拼写 flor+ish 只能拼回 florish 而非 flourish，三重门槛第①条拼写门槛不满足。按 §5.6 固化整词判 NEEDS_REVIEW，不标 rule_gap。"
+ },
+ {
+  "word": "rocky",
+  "gloss_zh": "岩石的，多石的；像岩石的；无情的",
+  "status": "ANALYZED",
+  "split": "rock(岩石) + -y(多…的；有…特征的)",
+  "morphemes": [
+   {
+    "form": "rock",
+    "type": "stem",
+    "table_form": "rock",
+    "meaning": "岩石；石头",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "rock",
+     "note": "rock (n.) 'a large mass of stone,' Middle English rokke, from Old French roche, of Celtic origin; English free stem"
+    }
+   },
+   {
+    "form": "-y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "有…特征的；多…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "rock 为英语自由词干（Merriam-Webster rock：中古英语 rokke < 古法语 roche『大石块』），-y 为表内形容词后缀『有…特征的』。rock+y 拼回 rocky。"
+ },
+ {
+  "word": "umbrella",
+  "gloss_zh": "伞，雨伞；保护伞",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：umbrella c.1600 < 意大利 ombrello < 晚期拉丁 umbrella（受 umbra 影响，自拉丁 umbella『sunshade』变化而来），umbella 为 umbra『shade, shadow』的指小词。拉丁/意大利词形经音变进入英语，表内无 umbr/-ella 对应词元，无法按实际拼写干净拼回，按 §5.6 固化整词判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "smoothly",
+  "gloss_zh": "平滑地，流畅地，流利地",
+  "status": "ANALYZED",
+  "split": "smooth(平滑的；光滑的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "smooth",
+    "type": "stem",
+    "table_form": "smooth",
+    "meaning": "平滑的；光滑的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "smooth",
+     "note": "smooth (adj.) Old English smoth 'smooth, polished,' free adjective stem"
+    }
+   },
+   {
+    "form": "-ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "smooth 为英语自由形容词词干（古英语 smōþ），-ly 为表内副词后缀；smooth+ly 拼回 smoothly，按 §3.5 派生后缀拆出。"
+ },
+ {
+  "word": "enjoyment",
+  "gloss_zh": "享乐，快乐，享受",
+  "status": "ANALYZED",
+  "split": "enjoy(享受；享有) + -ment(…的行为/结果)",
+  "morphemes": [
+   {
+    "form": "enjoy",
+    "type": "stem",
+    "table_form": "enjoy",
+    "meaning": "享受；享有；从…获得乐趣",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "enjoy",
+     "note": "enjoy (v.) late 14c., from Anglo-French enjoier 'to rejoice,' from en- 'make, put in' + joie 'joy'；英语自由动词词干"
+    }
+   },
+   {
+    "form": "-ment",
+    "type": "suffix",
+    "table_form": "-ment",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：enjoy < 盎格鲁-法语 enjoier = en- + joie(joy)，为英语自由动词词干（其内部可再分析为 en-+joy，此处按实际词干整体计入）；-ment 为表内名词后缀。enjoy+ment 拼回 enjoyment。"
+ },
+ {
+  "word": "attachment",
+  "gloss_zh": "连接；附属物；附件；爱慕",
+  "status": "ANALYZED",
+  "split": "attach(系上；附上) + -ment(…的行为/结果)",
+  "morphemes": [
+   {
+    "form": "attach",
+    "type": "stem",
+    "table_form": "attach",
+    "meaning": "系上；附加；使依附",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "attach",
+     "note": "attach (v.) late 14c., from Old French atachier 'to fasten, fix,' from a- 'to' + tachier 'to fasten'; English free verb stem"
+    }
+   },
+   {
+    "form": "-ment",
+    "type": "suffix",
+    "table_form": "-ment",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：attach < 古法语 atachier『to fasten』，为英语自由动词词干；-ment 为表内名词后缀。attach+ment 拼回 attachment。"
+ },
+ {
+  "word": "underneath",
+  "gloss_zh": "在下面；在…的下面",
+  "status": "ANALYZED",
+  "split": "under-(在下) + neath(在下面；下方)",
+  "morphemes": [
+   {
+    "form": "under-",
+    "type": "prefix",
+    "table_form": "under-",
+    "meaning": "在下；不足",
+    "source": "前缀"
+   },
+   {
+    "form": "neath",
+    "type": "stem",
+    "table_form": "neath",
+    "meaning": "在下面；下方（古英语 neoðan）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "underneath",
+     "note": "underneath (adv., prep.) Middle English undernethe < Old English underneoðan, from under + neoðan 'below' (see beneath); 'neath is the reduced free form meaning below"
+    }
+   }
+  ],
+  "reason": "Etymonline：underneath < 中古英语 undernethe < 古英语 underneoðan = under + neoðan『below』；under- 为表内前缀，neath 为词典记载的自由词干（用于 beneath、'neath，义『在下面』）。under+neath 拼回 underneath。"
+ },
+ {
+  "word": "batch",
+  "gloss_zh": "一批，一组；一次烘焙/制作的量",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：batch late 15c., probably from unrecorded Old English *bæcce 'something baked' < bacan 'bake'（词典标 probably，且源词未见于文献）；现代英语 batch 无法按 bake 加后缀干净拼回，词源存疑且无可辨认的现代构词成分，按 §5.5/§5.6 判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "spider",
+  "gloss_zh": "蜘蛛；设圈套者",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：spider < 古英语 spiðra < 原始日耳曼语 *spin-thron-『spinner』< PIE *(s)pen-『to draw, stretch, spin』+ 施事成分 *-thro；古英语中 -n- 在擦音前失落、-th- 后转为 -d-，现代拼写 spider 无法按 spin+ 后缀干净拼回，按 §5.6 音变类固化整词判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "labourer",
+  "gloss_zh": "劳动者，劳工；干体力活的人",
+  "status": "ANALYZED",
+  "split": "labour(劳动；工作) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "labour",
+    "type": "root",
+    "table_form": "labor",
+    "meaning": "工作；劳动",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "词根 labor（工作）在 roots_table_v2.txt 字根-中文含义段登记；labour 为其英式拼写变体，-er 为表内施事名词后缀。labour+er 按英式实际拼写拼回 labourer（table_form 记 labor）。"
+ },
+ {
+  "word": "obsession",
+  "gloss_zh": "困扰；强迫观念（医）",
+  "status": "ANALYZED",
+  "split": "ob-(朝向；加强) + sess(坐) + -ion(…的状态/行为)",
+  "morphemes": [
+   {
+    "form": "ob-",
+    "type": "prefix",
+    "table_form": "ob-",
+    "meaning": "朝向；反对；挡住；在…前",
+    "source": "前缀"
+   },
+   {
+    "form": "sess",
+    "type": "root",
+    "table_form": "sess",
+    "meaning": "坐",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "词源：拉丁 obsidere『围攻，占据』= ob- + sedere『to sit』，过去分词词干 obsess-；ob-、sess(sed 的登记变体，坐)、-ion 三词元均在表内。ob+sess+ion 拼回 obsession。"
+ },
+ {
+  "word": "problematic",
+  "gloss_zh": "成问题的，疑难的；有疑问的",
+  "status": "ANALYZED",
+  "split": "problemat(问题；难题) + -ic(…的)",
+  "morphemes": [
+   {
+    "form": "problemat",
+    "type": "stem",
+    "table_form": "problemat",
+    "meaning": "问题；难题（希腊语 problema 的词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "problem",
+     "note": "problem (n.) late 14c., from Old French probleme, from Latin problema, from Greek problema 'a thing thrown before, question, problem,' from pro- 'before' + ballein 'to throw'; stem problemat-"
+    }
+   },
+   {
+    "form": "-ic",
+    "type": "suffix",
+    "table_form": "-ic",
+    "meaning": "…的；具有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline problem 词条：希腊语 problema（pro-+ballein『投掷』），其屈折词干为 problemat-；英语 problematic 由 problemat- + -ic 构成，-ic 为表内后缀。problemat+ic 拼回 problematic；词典常写作 problem+-atic，-atic 即 problemat+-ic 的合写。"
+ },
+ {
+  "word": "vigorous",
+  "gloss_zh": "精力充沛的，有力的；茁壮的",
+  "status": "ANALYZED",
+  "split": "vigor(精力；活力) + -ous(充满…的)",
+  "morphemes": [
+   {
+    "form": "vigor",
+    "type": "stem",
+    "table_form": "vigor",
+    "meaning": "精力；活力；力量",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "vigor",
+     "note": "vigor (n.) late 14c., from Old French vigor, from Latin vigor 'liveliness, activity, strength,' from vigere 'to be lively, strong'"
+    }
+   },
+   {
+    "form": "-ous",
+    "type": "suffix",
+    "table_form": "-ous",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：vigor < 拉丁 vigor『strength, liveliness』(vigere『to be strong』)，为英语自由名词词干；-ous 为表内形容词后缀。vigor+ous 拼回 vigorous。"
+ },
+ {
+  "word": "nutrition",
+  "gloss_zh": "营养；营养学",
+  "status": "ANALYZED",
+  "split": "nutrit(滋养；营养) + -ion(…的行为/结果)",
+  "morphemes": [
+   {
+    "form": "nutrit",
+    "type": "stem",
+    "table_form": "nutrit",
+    "meaning": "滋养；营养（拉丁 nutrire 的过去分词词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "nutrition",
+     "note": "nutrition (n.) early 15c., from Old French nutrition or directly from Latin nutritio 'a feeding, nourishment,' from nutrire 'to nourish,' pp. nutritus"
+    }
+   },
+   {
+    "form": "-ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：nutrition < 拉丁 nutritio < nutrire『to nourish』的过去分词词干 nutrit-；表内词根 nutri(滋养)即出于此，加 -ion 构成名词。nutrit+ion 拼回 nutrition。"
+ },
+ {
+  "word": "pillar",
+  "gloss_zh": "柱子；栋梁；台柱",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：pillar c.1200 < 古法语 piler / 中世纪拉丁 pilare < 拉丁 pila『pillar, stone barrier』，而 pila 本身『of unknown etymology』；词典未给出可辨认的英语构词成分，且 modern pillar 无法由表内词元拼回，按 §4 HISTORICAL 定义（整体借词、成分不可辨认）判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "obscure",
+  "gloss_zh": "模糊的，昏暗的；晦涩的；使变暗",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：obscure c.1400 < 古法语 obscur / 拉丁 obscurus『dark』= ob『over』+ -scurus『covered』(PIE *(s)keu-『to cover』)。ob- 为表内前缀，按实际拼写 ob+scure 可拼回 obscure；但第二成分 scur/scure(遮盖；暗)未在 roots_table_v2.txt 登记，通道①不成立，按 §5.6 补词元口径暂不拆分，待补录后复核。 ｜v3.4：ob-+拉丁 -scurus'covered'经音变为 obscure，词尾 e 非独立词元、拼回牵强，按 §5.6 固化整词。"
+ },
+ {
+  "word": "accepted",
+  "gloss_zh": "公认的，一般承认的；已承兑的",
+  "status": "ANALYZED",
+  "split": "accept(接受；认可) + -ed(…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "accept",
+    "type": "stem",
+    "table_form": "accept",
+    "meaning": "接受；认可；承兑",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "accept",
+     "note": "accept (v.) late 14c., from Old French accepter, from Latin acceptare, frequentative of accipere 'to take, receive' = ad- 'to' + capere 'to take' (see cap/cept)"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "…的；过去式/过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：accept < 拉丁 accipere (ad-+capere『拿取』，对应表内词根 cept)，为英语自由动词词干；-ed 为表内后缀，按 §3.5 必拆。accept+ed 拼回 accepted。"
+ },
+ {
+  "word": "melody",
+  "gloss_zh": "曲子；曲调；美妙音乐",
+  "status": "ANALYZED",
+  "split": "mel(歌曲) + -ody(歌；颂)",
+  "morphemes": [
+   {
+    "form": "mel",
+    "type": "root",
+    "table_form": "mel",
+    "meaning": "歌曲",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ody",
+    "type": "suffix",
+    "table_form": "-ody",
+    "meaning": "歌；颂",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline melody ← 希腊 meloidia = melos 'song'+ōidē 'song'。mel（歌曲，源 melos，词源存疑如实注明）与 -ody（源 ōidē）已补入字根表；mel+-ody 拼回 melody 吻合。按 §0.2 词典写出成分、存疑如实注明即可拆，改判 ANALYZED。"
+ },
+ {
+  "word": "restrain",
+  "gloss_zh": "抑制，阻止；束缚",
+  "status": "ANALYZED",
+  "split": "re-(回；再) + strain(拉紧；束缚)",
+  "morphemes": [
+   {
+    "form": "re-",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；向后",
+    "source": "前缀"
+   },
+   {
+    "form": "strain",
+    "type": "stem",
+    "table_form": "strain",
+    "meaning": "拉紧；绷紧；束缚",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "restrain",
+     "note": "restrain (v.) late 14c., from Old French restraindre or directly from Latin restringere 'to bind back, restrain' = re- 'back' + stringere 'to draw tight'; strain is the English free stem 'to draw tight'"
+    }
+   }
+  ],
+  "reason": "Etymonline：restrain < 拉丁 restringere = re-『back』+ stringere『to draw tight』；re- 为表内前缀，strain 为英语自由词干『拉紧/束缚』。re+strain 拼回 restrain。"
+ },
+ {
+  "word": "paradise",
+  "gloss_zh": "天堂，乐园；伊甸园",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster：paradise < 中古英语 paradis < 盎格鲁-法语 paradis < 晚期拉丁 paradīsus < 希腊 parádeisos『enclosed park』< 伊朗语（或许 Median *paridaiza-，与 Avestan pairidaēza-『enclosure』同源）= pairi-『around』+ -daēza-『heap up, build』。多层借词，英语词形经音变无法按 para-+dise 干净拼回（且表中 para-『旁边/辅助』与伊朗 pairi『周围』同形异源，§3.4 禁混用），按 §5.6 固化整词判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "eventual",
+  "gloss_zh": "最后的；终于的；最终发生的",
+  "status": "ANALYZED",
+  "split": "event(事件；发生) + -ual(…的)",
+  "morphemes": [
+   {
+    "form": "event",
+    "type": "stem",
+    "table_form": "event",
+    "meaning": "事件；发生",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "event/eventual",
+     "note": "eventual 1610s from French éventuel, from Latin event-, stem of evenire 'to come out, happen'"
+    }
+   },
+   {
+    "form": "ual",
+    "type": "suffix",
+    "table_form": "-ual",
+    "meaning": "…的；与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline eventual ← 拉丁 event-（evenire 'happen' 词干）+ -ualis。event 为词典自由词干走通道②附 evidence，-ual（-al 变体）已补入字根表；event+-ual 拼回 eventual 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "physicist",
+  "gloss_zh": "物理学家；自然科学家",
+  "status": "ANALYZED",
+  "split": "phys(自然) + -ic(…的) + -ist(…的人)",
+  "morphemes": [
+   {
+    "form": "phys",
+    "type": "root",
+    "table_form": "phys",
+    "meaning": "自然",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ic",
+    "type": "suffix",
+    "table_form": "-ic",
+    "meaning": "…的；具有…性质的",
+    "source": "后缀"
+   },
+   {
+    "form": "-ist",
+    "type": "suffix",
+    "table_form": "-ist",
+    "meaning": "…的人（从事／信奉）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "词根 phys(自然)与后缀 -ic、-ist 均在表内；phys+ic 构成 physic(自然的；物理学)，再加 -ist 表『从事…的人』。phys+ic+ist 拼回 physicist。"
+ },
+ {
+  "word": "duly",
+  "gloss_zh": "恰当地；适当地；及时地",
+  "status": "ANALYZED",
+  "split": "du(应得的；恰当的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "du",
+    "type": "stem",
+    "table_form": "due",
+    "meaning": "应得的；恰当的；到期的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "due",
+     "note": "due (adj.) late 14c., from Old French deu 'owed,' past participle of devoir 'to owe,' from Latin debere 'to owe' = de- + habere 'to have'; English free adjective stem"
+    }
+   },
+   {
+    "form": "-ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "due 为英语自由形容词词干（古法语 deu < 拉丁 debere），加表内副词后缀 -ly 构成 duly；词尾不发音 -e 脱落，实际 form 写 du + -ly（§3.5），拼回 duly。"
+ },
+ {
+  "word": "maple",
+  "gloss_zh": "枫，枫木；淡棕色",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：maple c.1300 mapel < 古英语 mapultreow，与古诺尔斯语 möpurr、古撒克逊语 mapulder 同源，源自原始日耳曼语 *maplo-，词典称『connection and origins are mysterious』；单纯词、词源不明，无可拆词元，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "controlled",
+  "gloss_zh": "受约束的，克制的；受管制的",
+  "status": "ANALYZED",
+  "split": "controll(控制；管制) + -ed(…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "controll",
+    "type": "stem",
+    "table_form": "control",
+    "meaning": "控制；管制；约束",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "control",
+     "note": "control (v.) late 14c., from Old French controler 'to check, verify' (contreroller), from contre 'against' + rolle 'roll, record'; English free verb stem"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "…的；过去式/过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "control 为英语自由动词词干（古法语 controler），加表内后缀 -ed 构成形容词；辅音双写，实际 form 写 controll + -ed（§3.5），拼回 controlled。"
+ },
+ {
+  "word": "memoir",
+  "gloss_zh": "回忆录，自传；实录",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline：memoir 15世纪初 < 盎格鲁-法语 memorie / 古法语 memoire < 拉丁 memoria『memory』(memor『mindful』+ -ia；PIE *(s)mer-『to remember』)。虽然词根 memor(记得)在表内，但拉丁 -ia 经法语 -ie 到英语 -ir，词尾发生音变/换位；且表中 -oir(源 -orium，场所/集合)与 memoir 的 -ir(源 -ia)同形异源，不得套用(§3.4)。按 §5.6 固化整词判 HISTORICAL，不标 rule_gap。"
+ },
+ {
+  "word": "salesman",
+  "gloss_zh": "售货员，推销员，店员",
+  "status": "ANALYZED",
+  "split": "sale(销售) + -s(复数) + man(人)",
+  "morphemes": [
+   {
+    "form": "sale",
+    "type": "stem",
+    "table_form": "sale",
+    "meaning": "销售；出售",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "sale",
+     "note": "sale (n.) Middle English, from Old English sala 'a selling,' from Old Norse sala; English free noun stem"
+    }
+   },
+   {
+    "form": "-s",
+    "type": "suffix",
+    "table_form": "-s",
+    "meaning": "复数（名词复数标记）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "-s",
+     "note": "plural suffix -s, from Old English -as; here marks plural in the sales- combining form of salesman"
+    }
+   },
+   {
+    "form": "man",
+    "type": "stem",
+    "table_form": "man",
+    "meaning": "人；男人",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "man",
+     "note": "man (n.) Old English mann 'human being, person'; free noun stem used as second element in compounds (e.g. salesman)"
+    }
+   }
+  ],
+  "reason": "salesman = sale(销售) + 复数 -s + man(人)，即『从事销售的人』；sale 与 man 均为英语自由词干，-s 为词典记载的名词复数后缀（表中 -s 为副词后缀，功能不同，故走通道②并附 evidence）。sale+s+man 拼回 salesman。"
+ },
+ {
+  "word": "cultivate",
+  "gloss_zh": "培养；耕作；陶冶",
+  "status": "ANALYZED",
+  "split": "cultiv(耕种；培养) + -ate(使…化)",
+  "morphemes": [
+   {
+    "form": "cultiv",
+    "type": "stem",
+    "table_form": "cultiv",
+    "meaning": "耕种；培养（拉丁 cultus + -ivus 的英语词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cultivate",
+     "note": "cultivate (v.) 1650s, from Medieval Latin cultivatus, past participle of cultivare 'to cultivate,' from Latin cultus (past participle of colere 'to till, cultivate') + -ivus; English -ate verb suffix"
+    }
+   },
+   {
+    "form": "-ate",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "使…化",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline：cultivate 1650s < 中世纪拉丁 cultivatus < cultivare = 拉丁 cultus(colere 的过去分词『耕种』) + -ivus；英语词干 cultiv(表内词根 cult『耕种』即出于此) + 表内使役后缀 -ate。cultiv+ate 拼回 cultivate。"
+ },
+ {
+  "word": "agony",
+  "gloss_zh": "极大的痛苦；挣扎；剧痛",
+  "status": "ANALYZED",
+  "split": "agon(挣扎；奋斗) + -y(…的状态)",
+  "morphemes": [
+   {
+    "form": "agon",
+    "type": "root",
+    "table_form": "agon",
+    "meaning": "挣扎；奋斗",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "词根 agon(挣扎；奋斗)与后缀 -y(…的状态)均在表内；希腊语 agōn『竞赛/挣扎』经拉丁 agonia、古法语 agonie 进入英语，agon+y 拼回 agony，三重门槛全过。"
+ },
+ {
+  "word": "waiting",
+  "gloss_zh": "等候；服侍（的）",
+  "status": "ANALYZED",
+  "split": "wait(等候) + -ing(…的；现在分词)",
+  "morphemes": [
+   {
+    "form": "wait",
+    "type": "stem",
+    "table_form": "wait",
+    "meaning": "等候；等待",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "wait",
+     "note": "wait (v.) c. 1200, from Old North French waitier 'to guard, watch' (Old French gaitier), from Frankish *wahton; English free verb stem"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "…的（现在分词/形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "wait 为英语自由动词词干（中古英语 waiten < 古北法语 waitier『to watch/guard』），-ing 为表内现在分词/形容词后缀，按 §3.5 必拆。wait+ing 拼回 waiting。"
+ }
+]

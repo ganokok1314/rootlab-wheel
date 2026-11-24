@@ -1,0 +1,41 @@
+# 第3组 40词
+1. microwave | W005930 | 现切分:micro- + wave | 词义:微波 | [计] 微波
+2. sheila | W005931 | 现切分:sheila | 词义:姑娘, 小姐
+3. bourgeois | W005932 | 现切分:bourgeois | 词义:中产阶级分子, 商人, 资产阶级 | 中产阶级的, 平庸的 | 九点活字
+4. corrupt | W005933 | 现切分:cor- + -rupt- | 词义:腐败的, 贪污的, 讹误充斥的 | 使腐烂, 腐蚀, 使恶化 | 腐烂, 堕落
+5. distributor | W005934 | 现切分:distribute + -or | 词义:分发者, 分布者, 散布者, 分配者, 销售者, 分配器, 配电盘, 自动拆版机 | [计] 分配器
+6. hemisphere | W005935 | 现切分:hemi- + sphere | 词义:半球, 地球的半面, 大脑半球 | [医] 半球
+7. bobby | W005936 | 现切分:bobby | 词义:警察
+8. nucleus | W005937 | 现切分:nucleus | 词义:核心, 核子, 原子核, 起点 | [计] 核心程序
+9. wan | W005938 | 现切分:wan | 词义:苍白的, 无血色的, 病态的, 暗淡的 | (使)变苍白 | [计] 广域网
+10. dawson | W005939 | 现切分:dawson | 词义:道森（加拿大西北部城市）
+11. thrill | W005940 | 现切分:thrill | 词义:震颤, 激动, 刺激性, 一阵激动 | 震颤, 颤抖, 激动 | 使激动, 使颤动
+12. heroin | W005941 | 现切分:heroin | 词义:海洛因, 吗啡 | [化] 海洛因; 二醋吗啡; 二乙酰吗啡
+13. keynes | W005942 | 现切分:keynes | 词义:凯恩斯（英国经济学家）
+14. knitting | W005943 | 现切分:knit + -ing | 词义:编结, 针织法, 针织, 编结法, 编结物, 针织品 | [医] 骨愈合
+15. sri | W005944 | 现切分:sri | 词义:斯里兰卡（Sri Lanka）；（拉）神圣罗马帝国（Sacrum Romanum Imperium）
+16. wembley | W005945 | 现切分:wembley | 词义:文布利
+17. reproductive | W005946 | 现切分:re- + product + -ive | 词义:生殖的, 再生的, 复制的 | [医] 生殖的, 复现的
+18. bout | W005947 | 现切分:bout | 词义:一回, 回合, 较量 | [医] 发作
+19. stirling | W005948 | 现切分:stir + -ling | 词义:斯特灵（英国苏格兰中部城市, 中央区首府）
+20. holly | W005949 | 现切分:holly | 词义:冬青树
+21. laptop | W005950 | 现切分:laptop | 词义:[计] 膝上型的
+22. setup | W005951 | 现切分:setup | 词义:装备, 组织, 计划, 机构, 调整, 设置 | [计] 设置
+23. kite | W005952 | 现切分:kite | 词义:风筝, 筝帆, 空头支票, 骗子 | 象风筝一样飞, 轻快地移动, 使用空头支票 | 使上升, 骗钱
+24. behavioural | W005953 | 现切分:behaviour + -al | 词义:行为的
+25. cleanup | W005954 | 现切分:cleanup | 词义:清除, 暴利 | [经] 清扫工作, 扫除
+26. organisational | W005955 | 现切分:organisation + -al | 词义:organise的变形
+27. vocational | W005956 | 现切分:vocational | 词义:职业的 | [法] 职业上的, 天职的
+28. geological | W005957 | 现切分:geologic + -al | 词义:地质学的, 地质的
+29. runway | W005958 | 现切分:runway | 词义:跑道, 河床, 过道 | [化] 单轨架空道; 吊车道
+30. cone | W005959 | 现切分:cone | 词义:圆锥体, 球果 | 使成锥形
+31. restructuring | W005960 | 现切分:re- + structure + -ing | 词义:[计] 重构的
+32. stroll | W005961 | 现切分:stroll | 词义:闲逛, 漫步
+33. nationalist | W005962 | 现切分:national + -ist | 词义:国家主义者, 民族主义者
+34. nitrogen | W005963 | 现切分:nitrogen | 词义:氮 | [化] 氮N-2
+35. theorist | W005964 | 现切分:theorist | 词义:理论家, 理论工作者
+36. jockey | W005965 | 现切分:jockey | 词义:赛马骑师, 驾驶员, 操作工 | 骗, 瞒, 驾驶, 移动 | 当赛马的骑师
+37. transparent | W005966 | 现切分:trans- + parent | 词义:透明的, 显然的, 清晰的 | [计] 透明
+38. forestry | W005967 | 现切分:forestry | 词义:林学, 森林地 | [法] 林地, 林学, 林业
+39. rebound | W005968 | 现切分:re- + bound | 词义:弹回, 返回, 产生事与愿违的结果 | 使弹回, 使返回 | 反弹, 返回, 篮板球, 振作 | rebind的过去式和过去分词
+40. lineup | W005969 | 现切分:lineup | 词义:阵容, 阵形, 布阵, 一组人

@@ -1,0 +1,41 @@
+# 第7组 40词
+1. decay | W006090 | 现切分:decay | 词义:衰退, 腐败 | (使)衰退, (使)腐败
+2. embed | W006091 | 现切分:embed | 词义:使插入, 使嵌入, 使深留脑中 | [计] 嵌入
+3. paid | W006092 | 现切分:paid | 词义:受雇的, 付清的 | pay的过去式和过去分词
+4. hostel | W006093 | 现切分:hostel | 词义:青年招待所, 宿舍, 旅店
+5. cereal | W006094 | 现切分:cereal | 词义:谷类食品, 谷类植物 | 谷类的
+6. robbery | W006095 | 现切分:robbery | 词义:抢掠, 抢夺 | [法] 强盗, 抢劫, 劫掠
+7. gallon | W006096 | 现切分:gallon | 词义:加仑 | [医] 加仑
+8. memorable | W006097 | 现切分:memorable | 词义:值得纪念的, 难忘的
+9. wording | W006098 | 现切分:word + -ing | 词义:用词, 措词
+10. floating | W006099 | 现切分:float + -ing | 词义:漂浮的, 浮动的, 移动的 | [医] 浮动的
+11. congratulate | W006100 | 现切分:congratulate | 词义:祝贺, 庆贺
+12. prostitute | W006101 | 现切分:prostitute | 词义:妓女, 男娼 | 使沦为妓女 | 卖淫的, 堕落的
+13. drip | W006102 | 现切分:drip | 词义:水滴 | (使)滴下
+14. urgently | W006103 | 现切分:urge + -ent + -ly | 词义:急切地；迫切地；紧急地
+15. clove | W006104 | 现切分:clove | 词义:丁香 | cleave的过去式
+16. notorious | W006105 | 现切分:notorious | 词义:声名狼藉的, 臭名昭著的, 众人皆知的
+17. shocking | W006106 | 现切分:shock + -ing | 词义:令人震惊的, 极坏的, 不正当的
+18. doubtless | W006107 | 现切分:doubt + -less | 词义:无疑的, 确定的 | 无疑地, 确定地
+19. elevate | W006108 | 现切分:e- + -lev- + -ate | 词义:举起, 提拔, 鼓舞
+20. loosen | W006109 | 现切分:loosen | 词义:放松, 松开, 解除 | 变松, 松弛
+21. forced | W006110 | 现切分:force + -ed | 词义:被迫的, 强迫的, 用力的 | [法] 强制的, 法定的, 强迫的
+22. predictor | W006111 | 现切分:predict + -or | 词义:预言者 | [计] 预示变量; 预测程序
+23. conflicting | W006112 | 现切分:conflict + -ing | 词义:冲突的, 不一致的, 相矛盾的
+24. lottery | W006113 | 现切分:lottery | 词义:奖券, 彩票, 运气 | [经] 抽彩给奖法
+25. chore | W006114 | 现切分:chore | 词义:零工, 家务 | [经] 零工
+26. cellar | W006115 | 现切分:cellar | 词义:地窖, 地下室, 藏酒
+27. shopper | W006116 | 现切分:shop + -er | 词义:购物者 | [经] 顾客, 购物的人
+28. monastery | W006117 | 现切分:monastery | 词义:修道院, 僧侣
+29. fiercely | W006118 | 现切分:fierce + -ly | 词义:猛烈地, 厉害地
+30. tattoo | W006119 | 现切分:tattoo | 词义:归营号, 连续有节奏的敲击, 文身, 矮种马 | 连续有节奏地敲, 刺花纹于 | 作连续有节奏的敲击
+31. procession | W006120 | 现切分:process + -ion | 词义:队伍, 连续, 列队行进, 涌出
+32. ageing | W006121 | 现切分:age + -ing | 词义:变老, 成熟 | [化] 老化; 陈化; 老成; 熟化; 时效
+33. royalty | W006122 | 现切分:royal + -ty | 词义:皇室, 王族成员, 王权, 特权阶层, 庄严 | [经] 特许权, 使用费, 使用税
+34. marks | W006123 | 现切分:mark + -s | 词义:标记, 记号；唛头, 分数；台面标志
+35. telecommunications | W006124 | 现切分:telecommunication + -s | 词义:电信, 通讯, 电信学 | [电] 电通信
+36. honourable | W006125 | 现切分:honourable | 词义:值得尊敬的, 荣耀的, 高贵的 | [法] 荣誉的, 正直的, 体面的
+37. sticky | W006126 | 现切分:sticky | 词义:粘的, 有粘性的, 顽固的
+38. appliance | W006127 | 现切分:apply + -ance | 词义:器械, 用具, 应用 | [医] 矫正器; 器
+39. non | W006128 | 现切分:non | 词义:非, 不
+40. circus | W006129 | 现切分:circus | 词义:马戏团, 马戏, 竞技场

@@ -1,0 +1,222 @@
+[
+  {
+    "word": "infinite",
+    "gloss_zh": "无限的；极大的；神（无穷的）",
+    "status": "ANALYZED",
+    "split": "in-(不；非) + fin(结束；限制) + -ite(…的)",
+    "morphemes": [
+      {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "不；非；相反", "source": "前缀"},
+      {"form": "fin", "type": "root", "table_form": "fin", "meaning": "结束；限制", "source": "字根-中文含义"},
+      {"form": "ite", "type": "suffix", "table_form": "-ite", "meaning": "…的", "source": "后缀"}
+    ],
+    "reason": "Etymonline「infinite」：from Latin infinitus = in- \"not\" + finitus \"limited\"（finire 的过去分词，源 finis 边界/结束）。表内 in-(前缀，不/非) + fin(字根，结束/限制) + -ite(后缀，…的) 与词典构词链一致；拼写 in+fin+ite 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "gauge",
+    "gloss_zh": "标准度量；计量器；精确计量；[计]线规",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Etymonline「gauge」：c.1300, from Old North French gauge, of Germanic origin；Merriam-Webster 亦标 Anglo-French, of Germanic origin。词典仅给来源语言/语系，未写出可辨认构词成分，属整体借词，无合法词元可拆，判 HISTORICAL；整词暂不拆分。"
+  },
+  {
+    "word": "plaster",
+    "gloss_zh": "石膏；灰泥；膏药；涂以灰泥；敷以膏药",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Etymonline「plaster」：from Greek emplastron \"plaster for wounds\" ← emplassein \"to daub on\" = en- \"in\" + plassein \"to form/mold\"，经 Latin plastrum、Old French plastre。词典给出希腊语构词成分，但英语词形经拉丁/法语缩合音变，en- 脱落、-ein→-re/-er，无法按现代英语词元干净拼回，且尾部 -er 非独立英语词元；按 §5.6 维持整体借词整词，判 HISTORICAL，不硬拆字母碎片。",
+    "rule_gap": {
+      "why_cannot_split": "希腊语 emplastron=en-+plassein(形成) 经拉丁/法语音变缩合为 plaster：en- 脱落、-ein→-re/-er，无法按现代英语词元逐段拼回",
+      "suggestion": "维持整体借词整词口径；若字根表补入希腊 plass/plast 词干并明确跨语音变映射，可再复核"
+    }
+  },
+  {
+    "word": "gossip",
+    "gloss_zh": "闲聊；流言；爱讲闲话的人；说闲话",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Etymonline「gossip」：from Old English godsibb = God \"上帝\" + sibb \"kinship\"（cf. sibling），原指洗礼教父/教母，16c. 引申为「闲聊」。词典明确给出 god+sib 构词成分，但经历史音变缩合 godsibb→gossip（d+s→ss、元音变化），现代拼写无法干净拼回 god+sib，按 §5.6 维持整词，判 HISTORICAL，不硬拆。",
+    "rule_gap": {
+      "why_cannot_split": "古英语 godsibb(god+sib) 经音变缩合为 gossip：d+s→ss、元音变化，现代拼写无法干净拼回 god+sib",
+      "suggestion": "维持整词；god/sib 仅为历史构词成分，不作现代英语同形拼接"
+    }
+  },
+  {
+    "word": "rationale",
+    "gloss_zh": "基本原理；[医]原理、理论",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Merriam-Webster / Etymonline「rationale」：from Latin rationale, neuter of rationalis \"rational\" ← ratio \"reason/reckoning\"（gen. rationis）。词典构词为 ratio(理性/推理) + -ale(中性形容词后缀)，但英语词形末尾 -e 为拉丁中性词尾、非英语词元，rat+ion+al 可拼成 rational 而末尾 -e 无合法词元，无法完整拼回 rationale；按 §5.6 维持整体借词整词，判 HISTORICAL。",
+    "rule_gap": {
+      "why_cannot_split": "拉丁 ratio+-ale 的中性词尾 -e 非英语词元，rat+ion+al 可成 rational 但末尾 -e 无合法词元，无法完整拼回 rationale",
+      "suggestion": "维持整体借词整词口径；若字根表补入拉丁中性词尾 -ale 词元可再复核"
+    }
+  },
+  {
+    "word": "apprentice",
+    "gloss_zh": "学徒；生手；使做学徒",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Etymonline「apprentice」：from Old French aprentiz \"one learning\" ← aprendre \"to learn\" ← Latin apprendere = ad- \"to\" + prendere \"to take\"（与 apprehend 同源）。词典给出拉丁构词，但经古法语缩合 apprendere→aprendre→aprentiz，英语整体借入，拼写无法按现代英语词元干净拼回，按 §5.6 维持整词，判 HISTORICAL，不硬拆字母碎片。",
+    "rule_gap": {
+      "why_cannot_split": "拉丁 ad-+prehendere 经古法语缩合为 aprentiz→apprentice：prehend→prent 形变、-iz→-ice，无法逐段拼回",
+      "suggestion": "维持整体借词整词口径；不硬拆 ap/pren/tice 字母碎片"
+    }
+  },
+  {
+    "word": "proprietor",
+    "gloss_zh": "所有者；[经]业主、资本主",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Merriam-Webster / Etymonline「proprietor」：from Latin proprietarius \"owner\" ← proprietas \"property\" ← proprius \"one's own\"，后缀 -arius/-or。词典给出拉丁构词成分，但英语词形中 propr 之后的 -iet- 无对应合法英语词元，propriet 亦非自由英语词干，通道①②均无法满足、拼写无法干净拼回，按 §5.6 维持整体借词整词，判 HISTORICAL。",
+    "rule_gap": {
+      "why_cannot_split": "拉丁 proprietas+-arius 中 propr 之后的 -iet- 无对应英语词元、propriet 非自由词干，通道①②均不满足，拼写无法干净拼回",
+      "suggestion": "维持整体借词整词口径；若补入词典词干 propriet 并明确 -or 施事后缀对应，可再复核"
+    }
+  },
+  {
+    "word": "inhabit",
+    "gloss_zh": "居住于；占据；栖息",
+    "status": "ANALYZED",
+    "split": "in-(进入；在内) + habit(居住；停留)",
+    "morphemes": [
+      {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "进入；在内", "source": "前缀"},
+      {"form": "habit", "type": "stem", "table_form": "habit", "meaning": "居住；停留（源 Latin habitare，from hab \"have/hold\"）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "inhabit", "note": "late 14c., from Latin inhabitare 'to dwell in' = in- 'in' + habitare 'to dwell'; cf. habitat"}}
+    ],
+    "reason": "Etymonline「inhabit」：from Latin inhabitare \"to dwell in\" = in- \"in\" + habitare \"to dwell\"（from hab \"have/hold\"）。in- 为表内前缀(进入/在内)，habit 为词典明确词干（居住/停留，源 habitare；非现代词「习惯」义）走通道②带 evidence；拼写 in+habit 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "pigeon",
+    "gloss_zh": "鸽子；易上当受骗的人；年轻女子",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Merriam-Webster / Etymonline「pigeon」：from Middle French pigeon ← Late Latin pipio \"young chirping bird\" ← pipire \"to chirp\"（拟声）。词源为拟声起源的单纯借词，英语内部无内部构词结构可拆，无合法词元，判 NOT_ANALYZABLE；整词暂不拆分。"
+  },
+  {
+    "word": "hospitality",
+    "gloss_zh": "款待；亲切；殷勤",
+    "status": "ANALYZED",
+    "split": "hospital(好客；款待) + -ity(…的状态／性质)",
+    "morphemes": [
+      {"form": "hospital", "type": "stem", "table_form": "hospital", "meaning": "好客的；款待（源 Latin hospitalis \"of a guest/host\"，from hospes 客人/主人）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "hospitality", "note": "from Latin hospitalitas, from hospitalis 'of a guest or host' ← hospes 'guest, host'; 词干取词典义'款待'非现代义'医院'"}},
+      {"form": "ity", "type": "suffix", "table_form": "-ity", "meaning": "…的状态／性质", "source": "后缀"}
+    ],
+    "reason": "Etymonline「hospitality」：from Latin hospitalitas, from hospitalis \"of a guest/host\" ← hospes \"guest/host\"。hospital 作词典词干取「好客/款待」义（通道②带 evidence，不套用现代义「医院」），-ity 为表内后缀(…的状态/性质，源 -itas)；拼写 hospital+ity 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "injustice",
+    "gloss_zh": "不公平；非正义的行为；[法]不公正、权利侵害",
+    "status": "ANALYZED",
+    "split": "in-(不；非) + just(法律；正当的) + -ice(…的行为／状态)",
+    "morphemes": [
+      {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "不；非；相反", "source": "前缀"},
+      {"form": "just", "type": "root", "table_form": "just", "meaning": "法律；正当的", "source": "字根-中文含义"},
+      {"form": "ice", "type": "suffix", "table_form": "-ice", "meaning": "…的行为／状态", "source": "后缀"}
+    ],
+    "reason": "Etymonline「injustice」：from Latin injustitia = in- \"not\" + justitia \"justice\" ← justus \"just\" ← jus \"law\"。表内 in-(前缀，不/非) + just(字根，法律/正当的) + -ice(后缀，…的行为/状态) 与词典构词链一致；拼写 in+just+ice 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "dentist",
+    "gloss_zh": "牙科医生；[医]牙医师",
+    "status": "ANALYZED",
+    "split": "dent(牙齿) + -ist(…的人)",
+    "morphemes": [
+      {"form": "dent", "type": "root", "table_form": "dent", "meaning": "牙齿", "source": "字根-中文含义"},
+      {"form": "ist", "type": "suffix", "table_form": "-ist", "meaning": "…的人（从事／信奉）", "source": "后缀"}
+    ],
+    "reason": "Etymonline「dentist」：from French dentiste ← Latin dens, dent- \"tooth\" + -iste (agent suffix)。表内 dent(字根，牙齿) + -ist(后缀，…的人)，拼写 dent+ist 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "deprivation",
+    "gloss_zh": "剥夺；剥夺官职、免职；[医]丧失、缺乏",
+    "status": "ANALYZED",
+    "split": "de-(去除；分开) + priv(剥夺；个人的) + -ation(…的动作／结果)",
+    "morphemes": [
+      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "去除；分开；完全", "source": "前缀"},
+      {"form": "priv", "type": "root", "table_form": "priv", "meaning": "个人的；剥夺", "source": "字根-中文含义"},
+      {"form": "ation", "type": "suffix", "table_form": "-ation", "meaning": "…的动作／结果／状态", "source": "后缀"}
+    ],
+    "reason": "Etymonline「deprive」：from Latin deprivari = de- + privare \"to rob/deprive\" ← privus \"one's own\"。表内 de-(前缀，去除/分开) + priv(字根，剥夺/个人的) + -ation(后缀，…的动作/结果)；deprive 词尾不发音 -e 在接 -ation 时脱落，实际拼写 de+priv+ation 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "attempted",
+    "gloss_zh": "企图的；未遂的",
+    "status": "ANALYZED",
+    "split": "attempt(尝试；企图) + -ed(过去式／过去分词)",
+    "morphemes": [
+      {"form": "attempt", "type": "stem", "table_form": "attempt", "meaning": "尝试；企图（源 Latin attemptare \"to try\"）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "attempt", "note": "from Old French attenter/attempter ← Latin attemptare 'to try' = at- (ad-) + temptare 'to try'; attempt 作自由词典词干"}},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+    ],
+    "reason": "Etymonline「attempt」：from Latin attemptare \"to try\" = at-(ad-) + temptare \"to try\"；attempt 为词典自由词干（通道②带 evidence），-ed 为表内后缀（过去式/过去分词，v3.3 必须拆出），拼写 attempt+ed 与原词吻合。at- 为拉丁层 ad- 同化、tempt 为拉丁黏着词干，不作现代词元硬切字母碎片。"
+  },
+  {
+    "word": "excerpt",
+    "gloss_zh": "摘录；引用",
+    "status": "ANALYZED",
+    "split": "ex-(出；向外) + cerpt(采摘；挑选)",
+    "morphemes": [
+      {"form": "ex", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "前缀"},
+      {"form": "cerpt", "type": "root", "table_form": "cerpt", "meaning": "采摘；挑选（源 Latin carpere \"to pluck/gather\"，PIE *kerp-）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "excerpt", "note": "from Latin excerptus, pp. of excerpere 'to pick out' = ex- 'out' + carpere 'to pluck/gather'; cerpt 为过去分词词干"}}
+    ],
+    "reason": "Etymonline「excerpt」：from Latin excerptus, pp. of excerpere \"to pick out\" = ex- \"out\" + carpere \"to pluck/gather\"。ex- 为表内前缀(出/向外)，cerpt 为词典明确词干(采摘/挑选，源 carpere)走通道②带 evidence；拼写 ex+cerpt 与原词吻合。不用表中 carp(果实) 词元，避免同形异源混用。"
+  },
+  {
+    "word": "detain",
+    "gloss_zh": "扣留；扣押；耽搁；[法]拘留、留住",
+    "status": "ANALYZED",
+    "split": "de-(分开；离开；阻止) + tain(持有；保持)",
+    "morphemes": [
+      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "分开；离开；去除（此处义为往回/阻止）", "source": "前缀"},
+      {"form": "tain", "type": "root", "table_form": "tain", "meaning": "持有；保持", "source": "字根-中文含义"}
+    ],
+    "reason": "Etymonline「detain」：from Latin detinere \"to hold back\" = de- \"away\" + tenere \"to hold\"。表内 de-(前缀，分开/离开/阻止，此处义为往回扣住) + tain(字根，持有/保持，为 ten 的登记变体)，拼写 de+tain 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "motorcycle",
+    "gloss_zh": "摩托车；[机]机动车、机踏车",
+    "status": "ANALYZED",
+    "split": "motor(发动机；马达) + cycle(车轮；循环)",
+    "morphemes": [
+      {"form": "motor", "type": "stem", "table_form": "motor", "meaning": "发动机；马达（源 Latin motor \"mover\" ← movere 移动）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "motorcycle", "note": "1890s, from motor + cycle; motor from Latin motor 'mover' (movere 'to move')"}},
+      {"form": "cycle", "type": "stem", "table_form": "cycle", "meaning": "车轮；循环（源 Greek kyklos \"circle/wheel\"）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "motorcycle", "note": "from motor + cycle; cycle from Greek kyklos 'circle/wheel', 表内 cycl=圆/环"}}
+    ],
+    "reason": "Etymonline「motorcycle」：1890s, from motor + cycle。motor(发动机，源 Latin motor ← movere 移动) 与 cycle(车轮/循环，源 Greek kyklos 圆/环) 均为词典明确列出的自由复合词干（通道②带 evidence），拼写 motor+cycle 与原词吻合，三重门槛全过。"
+  },
+  {
+    "word": "soy",
+    "gloss_zh": "酱油；大豆",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Merriam-Webster / Etymonline「soy」：from Japanese shōyu ← Chinese chiang-yu \"soy sauce\"（经 Dutch soja）。soy 为日语/汉语借词（音译名），英语中无内部构词结构，无合法词元可拆，判 NOT_ANALYZABLE；整词暂不拆分。"
+  },
+  {
+    "word": "armour",
+    "gloss_zh": "甲胄；装甲；潜水服",
+    "status": "ANALYZED",
+    "split": "arm(武器) + -our(…的人或物；…的行为或结果)",
+    "morphemes": [
+      {"form": "arm", "type": "root", "table_form": "arm", "meaning": "武器", "source": "字根-中文含义"},
+      {"form": "our", "type": "suffix", "table_form": "-our", "meaning": "…的人或物；…的行为或结果", "source": "后缀"}
+    ],
+    "reason": "Etymonline「armor/armour」：from Old French armure ← Latin armatura \"armor/equipment\" ← armare \"to arm\" ← arma \"weapons\"。表内 arm(字根，武器) + -our(后缀，…的人或物/行为结果，对应 Latin -tura 经 Old French -ure)，拼写 arm+our 与 armour 吻合，三重门槛全过。"
+  },
+  {
+    "word": "miniature",
+    "gloss_zh": "缩图；小画像；小规模的；纤小的",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "查证 Etymonline「miniature」：from French miniature ← Italian miniatura ← Latin miniare \"to paint with vermilion\" ← minium \"vermilion/朱砂\"；真实构词为 minium(朱砂) + -atura(结果名词后缀)，「小」义系后起民间词源联想（与 mini 关联）。现代词形虽可字母切成 mini+-ate+-ure，但 mini 在此非「小」义，语义门槛不满足，按 §5.5/§5.6 维持整体借词整词，判 HISTORICAL，不硬拆。",
+    "rule_gap": {
+      "why_cannot_split": "真实词源为 Latin minium(朱砂)+-atura，非 mini(小)+-ate+-ure；'mini=小' 为后起民间词源联想，语义门槛不满足",
+      "suggestion": "维持整体借词整词口径；不可套用表中 min(小的) 词元硬拆"
+    }
+  }
+]

@@ -763,7 +763,7 @@
   "word": "evolutionary",
   "gloss_zh": "进化的；进化论的；发展的",
   "status": "ANALYZED",
-  "split": "e-(向外) + volut(滚动；展开) + -ary(…的)",
+  "split": "e-(向外) + volut(滚动；展开) + -ion(…的动作) + -ary(…的)",
   "morphemes": [
    {
     "form": "e",
@@ -780,6 +780,13 @@
     "source": "字根-中文含义"
    },
    {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   },
+   {
     "form": "ary",
     "type": "suffix",
     "table_form": "-ary",
@@ -787,7 +794,7 @@
     "source": "后缀"
    }
   ],
-  "reason": "v3.4 补词元改判：Etymonline evolution ← 拉丁 evolutio ← evolvere = ex-+volvere 'to roll'。e-（ex-辅音前同化）与 volut（滚动）已补入字根表，-ary 为表内后缀；e+volut+-ary 拼回 evolutionary 吻合。三重门槛全过，改判 ANALYZED。"
+  "reason": "v3.4 补词元改判：Etymonline evolution ← 拉丁 evolutio ← evolvere = ex-+volvere 'to roll'。e-（ex-辅音前同化）与 volut（滚动）已补入字根表，-ary 为表内后缀；e+volut+-ion+-ary 拼回 evolutionary 吻合。三重门槛全过，改判 ANALYZED。"
  },
  {
   "word": "analogy",

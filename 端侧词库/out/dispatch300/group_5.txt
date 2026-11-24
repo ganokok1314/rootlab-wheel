@@ -1,0 +1,41 @@
+# 第5组 40词
+1. travelling | W006010 | 现切分:travel + -ing | 词义:旅行的, 旅行用的, 移动的
+2. continuously | W006011 | 现切分:continue + -ous + -ly | 词义:不断地, 连续地 | [电] 连续地
+3. manifest | W006012 | 现切分:manifest | 词义:载货单, 运货单, 旅客名单 | 显然的, 明白的 | 显示, 出现 | 表明, 表现, 证明
+4. overtake | W006013 | 现切分:over- + take | 词义:赶上, 突然降临于, 压倒, 代替
+5. distort | W006014 | 现切分:dis- + -tort- | 词义:扭曲, 歪曲 | [法] 歪区, 曲解, 纂改
+6. sophomore | W006015 | 现切分:sophomore | 词义:(大学)二年级生 | 二年级学生的, 二年级的
+7. recreational | W006016 | 现切分:recreational | 词义:消遣的, 娱乐的
+8. ruine | W006017 | 现切分:ruine | 词义:[医]路因碱
+9. entertaining | W006018 | 现切分:entertain + -ing | 词义:使人愉快的, 有趣的
+10. lick | W006019 | 现切分:lick | 词义:舔, 少许, 打 | 舔, 卷过, 鞭打 | 轻轻拍打
+11. educated | W006020 | 现切分:educate + -ed | 词义:受过教育的, 有教养的
+12. revert | W006021 | 现切分:re- + -vert- | 词义:恢复, 复归, 回复, 还原 | 使回复原状, 使回转 | 恢复原信仰的人 | [计] 还原
+13. align | W006022 | 现切分:align | 词义:排列, 排成一行, 结盟 | 使结盟, 使成一行, 校正
+14. doing | W006023 | 现切分:doing | 词义:行为, 活动
+15. trivial | W006024 | 现切分:trivial | 词义:琐碎的, 不重要的, 轻微的, 平常的
+16. idiot | W006025 | 现切分:idiot | 词义:白痴, 极蠢之人 | [医] 白痴者, 痴子
+17. resent | W006026 | 现切分:re- + -sent- | 词义:愤恨, 憎恶, 怨恨
+18. courthouse | W006027 | 现切分:court + house | 词义:法院, 郡政府所在地
+19. precaution | W006028 | 现切分:pre- + caution | 词义:预防, 留心, 警戒 | 预先警告
+20. additionally | W006029 | 现切分:additional + -ly | 词义:另外, 此外
+21. freezing | W006030 | 现切分:freez + -ing | 词义:冰冻的, 冷冻用的, 严寒的 | [化] 冻结; 冻结作用; 凝固; 凝固作用
+22. sitting | W006031 | 现切分:sitt + -ing | 词义:入席, 就坐, 开庭, 孵卵 | 坐着的, 就座的, 在职的, 在孵卵中的, 易被击中的
+23. vulnerability | W006032 | 现切分:vulnerability | 词义:易受伤, 易受责难, 易受伤部位 | [医] 易损性
+24. fairness | W006033 | 现切分:fair + -ness | 词义:晴朗, 光明正大, 美丽 | [经] 公正, 适当
+25. skeleton | W006034 | 现切分:skeleton | 词义:骨骼, 骨瘦如柴的人, 梗概, 骨干, 残骸 | 骨骼的, 概略的, 基层的, 骨干的 | [计] 骨架
+26. slash | W006035 | 现切分:slash | 词义:猛砍, 乱砍 | 猛砍, 乱砍, 删减 | [计] 斜线
+27. swap | W006036 | 现切分:swap | 词义:以货易货 | 交换, 替换, 交易 | [计] 交换
+28. diner | W006037 | 现切分:dine + -er | 词义:用餐者
+29. exceptionally | W006038 | 现切分:except + -ion + -ally | 词义:特殊地；异常地；例外地
+30. urgency | W006039 | 现切分:urgency | 词义:紧急, 催促 | [法] 紧急, 迫切, 紧急之事
+31. finely | W006040 | 现切分:fine + -ly | 词义:雅致地, 仔细地, 敏锐地, 微细地
+32. comfortably | W006041 | 现切分:comfortably | 词义:安乐地, 舒服地, 宽裕地
+33. bleak | W006042 | 现切分:bleak | 词义:萧瑟的, 荒凉的, 阴冷的
+34. amazed | W006043 | 现切分:amaze + -ed | 词义:吃惊的, 惊奇的
+35. artery | W006044 | 现切分:artery | 词义:动脉, 干道, 要道 | [医] 动脉
+36. tense | W006045 | 现切分:tense | 词义:紧张的, 拉紧的 | (使)紧张, (使)拉紧 | 时态
+37. curator | W006046 | 现切分:curator | 词义:管理者, 经理, 主管人, 掌管者, 馆长, 大学学监, 监护人, 保护人 | [经] 临时监护人
+38. postcard | W006047 | 现切分:post- + card | 词义:明信片
+39. correction | W006048 | 现切分:correct + -ion | 词义:订正, 改正, 改正的地方 | [化] 校正
+40. inferior | W006049 | 现切分:inferior | 词义:次等的, 较差的, 下方的, 下级的 | 部下, 次品, 下标(符号)
