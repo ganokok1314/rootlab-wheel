@@ -1,0 +1,400 @@
+[
+  {
+    "word": "microwave",
+    "gloss_zh": "微波",
+    "status": "ANALYZED",
+    "split": "micro-(微小) + wave(波)",
+    "morphemes": [
+      {"form": "micro", "type": "prefix", "table_form": "micro-", "meaning": "微小", "source": "前缀"},
+      {"form": "wave", "type": "stem", "table_form": "wave", "meaning": "波；波浪", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "microwave", "note": "1920s-30s, from micro- + wave, referring to very short wavelength electromagnetic waves; wave from Old English wagian 'to move to and fro'"}}
+    ],
+    "reason": "micro-（表内前缀「微小」）＋ wave（英语自由词干「波」）；拼写 micro+wave 拼回 microwave。Etymonline『microwave』：from micro- + wave（指极短波长电磁波）；wave ← 古英语 wagian『来回摆动』，走通道②并附 evidence。"
+  },
+  {
+    "word": "sheila",
+    "gloss_zh": "姑娘；小姐",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专名来源的普通名词。Sheila 为爱尔兰语女性名（Cecilia 的爱尔兰形式），20 世纪起在英澳俚语中指「姑娘」；属专名/音译来源，无英语构词成分可拆。"
+  },
+  {
+    "word": "bourgeois",
+    "gloss_zh": "中产阶级分子；商人；资产阶级；中产阶级的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词。Etymonline『bourgeois』：← 法语 bourgeois『城镇居民、中产阶级』← 古法语 borjois ← bourg『城镇』（← 日耳曼语 *burgz『堡垒、城镇』）；-ois 为法语形容词/名词后缀，英语中不构成可拼回的词元，按整体借词固化。",
+    "rule_gap": {"why_cannot_split": "法语 bourg+-ois 构成的借词，法语词尾 -ois 非英语词元，现代英语拼写无法逐段拼回", "suggestion": "按整体借词固化整词，不强行拆 bourg+ois"}
+  },
+  {
+    "word": "corrupt",
+    "gloss_zh": "腐败的；贪污的；使腐烂；腐烂",
+    "status": "ANALYZED",
+    "split": "cor-(com- 在 r 前同化，一起／完全) + rupt(破裂)",
+    "morphemes": [
+      {"form": "cor", "type": "prefix", "table_form": "cor-", "meaning": "（com- 在 r 前的同化变体）一起；共同；完全", "source": "前缀"},
+      {"form": "rupt", "type": "root", "table_form": "rupt", "meaning": "破裂", "source": "字根-中文含义"}
+    ],
+    "reason": "cor-（表内前缀 com- 在 r 前的同化变体「一起；共同；完全」）＋ rupt（表内字根「破裂」）；拼写 cor+rupt 拼回 corrupt。Etymonline『corrupt』：late 14c. ← 拉丁 corruptus（corrumpere 的过去分词，com- + rumpere『打破』）；词元均表内，同化形态按 §3.3 注明。"
+  },
+  {
+    "word": "distributor",
+    "gloss_zh": "分发者；分布者；分配者；销售者；分配器",
+    "status": "ANALYZED",
+    "split": "distribut(分配) + -or(…的人或物)",
+    "morphemes": [
+      {"form": "distribut", "type": "stem", "table_form": "distribute", "meaning": "分配；分发", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "distribute", "note": "1530s, from Latin distributus, pp. of distribuere 'to divide, distribute,' from dis- 'apart' + tribuere 'to allot'; silent -e of distribute drops before -or"}},
+      {"form": "or", "type": "suffix", "table_form": "-or", "meaning": "…的人或物；…的行为或结果", "source": "后缀"}
+    ],
+    "reason": "distribute（英语自由词干）＋ -or（表内后缀「…的人或物」）；词尾不发音 -e 脱落，实际拼写 distribut+or 拼回 distributor。Etymonline『distribute』：1530s ← 拉丁 distributus（distribuere：dis-『分开』+ tribuere『分配』）；distribut 走通道②。"
+  },
+  {
+    "word": "hemisphere",
+    "gloss_zh": "半球；地球的半面；大脑半球",
+    "status": "ANALYZED",
+    "split": "hemi-(半) + sphere(球)",
+    "morphemes": [
+      {"form": "hemi", "type": "prefix", "table_form": "hemi-", "meaning": "半", "source": "前缀"},
+      {"form": "sphere", "type": "stem", "table_form": "sphere", "meaning": "球；球体", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "hemisphere", "note": "late 14c., from Greek hēmisphairion, from hēmi- 'half' + sphaira 'ball'; sphere from Greek sphaira 'ball'"}}
+    ],
+    "reason": "hemi-（表内前缀「半」）＋ sphere（英语自由词干「球、球体」，与表内 spher 字根同源）；拼写 hemi+sphere 拼回 hemisphere。Etymonline『hemisphere』：late 14c. ← 拉丁 hemisphaerium ← 希腊 hēmisphairion（hēmi-『半』+ sphaira『球』）；sphere 走通道②。"
+  },
+  {
+    "word": "bobby",
+    "gloss_zh": "警察",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专名来源的俚语词。Bobby 为 Robert 的苏格兰/英语爱称，因 19 世纪 Robert Peel 爵士建立警察队伍而有 bobby『警察』之称；属专名来源，无英语构词成分可拆。"
+  },
+  {
+    "word": "nucleus",
+    "gloss_zh": "核心；核子；原子核；起点",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词。Etymonline『nucleus』：1700s ← 拉丁 nucleus『果核、核心』（nux『坚果』的指小词）；主格词尾 -us 为拉丁屈折形式，非英语后缀，不能作词元拆出。表内虽有 nucle『核果』，但 -us 无英语词元身份，拼写无法按英语词元拼回，按 §5.6 固化整词。",
+    "rule_gap": {"why_cannot_split": "拉丁主格词尾 -us 非英语词元，nucle+us 无法以英语构词成分拼回", "suggestion": "按 §5.6 固化整词口径，视作整体借词不拆"}
+  },
+  {
+    "word": "wan",
+    "gloss_zh": "苍白的；无血色的；暗淡的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词。Etymonline『wan』：古英语 wann『暗的、苍白的』，单语素无构词成分；另「广域网」义为 Wide Area Network 首字母缩写，属专有缩写，均不拆。"
+  },
+  {
+    "word": "dawson",
+    "gloss_zh": "道森（加拿大西北部城市）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专有名词（加拿大西北部城市 Dawson，源于人名），无英语构词成分可拆，按专名固化整词。"
+  },
+  {
+    "word": "thrill",
+    "gloss_zh": "震颤；激动；一阵激动；使激动",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词。Etymonline『thrill』：中古英语 thirl『刺穿』← 古英语 þyrl『孔、穿孔』，经音变词义转为「震颤、激动」；现代英语为单语素，无法逐段拼回构词成分。"
+  },
+  {
+    "word": "heroin",
+    "gloss_zh": "海洛因；二乙酰吗啡",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "音译／商标来源词。Etymonline『heroin』：1897 年由德国拜耳公司以 Heroin 命名，为商标名（一般认为是 hero + 化学后缀 -in 构成）；英语中作为整体商标借词，-in 非表内词元且商标属专名性质，按音译/商标名固化整词。",
+    "rule_gap": {"why_cannot_split": "德语商标 Heroin 虽可溯至 hero+-in，但 -in 非表内后缀且作为商标专名不按英语词元拆分", "suggestion": "按商标/音译名固化整词"}
+  },
+  {
+    "word": "keynes",
+    "gloss_zh": "凯恩斯（英国经济学家）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专有名词（英国经济学家 John Maynard Keynes），无英语构词成分可拆，按专名固化整词。"
+  },
+  {
+    "word": "knitting",
+    "gloss_zh": "编结；针织法；针织品",
+    "status": "ANALYZED",
+    "split": "knitt(编织) + -ing(现在分词／动名词／形容词尾)",
+    "morphemes": [
+      {"form": "knitt", "type": "stem", "table_form": "knit", "meaning": "打结；编织", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "knit", "note": "Old English cnyttan 'to tie, knit,' from Proto-Germanic *knutjan, from *knut- 'knot'"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+    ],
+    "reason": "knit（英语自由词干）＋ -ing（表内后缀，v3.3 必须拆出）；辅音双写，实际拼写 knitt+ing 拼回 knitting。Etymonline『knit』：古英语 cnyttan『打结、编织』← 原始日耳曼语 *knutjan（← *knut-『结』）。"
+  },
+  {
+    "word": "sri",
+    "gloss_zh": "斯里兰卡（Sri Lanka）；神圣罗马帝国（SRI）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专名/缩写词。「Sri」为梵语尊称（意为「光辉、神圣」，用于 Sri Lanka 斯里兰卡）；「SRI」为拉丁 Sacrum Romanum Imperium（神圣罗马帝国）首字母缩写；均无英语构词成分可拆。"
+  },
+  {
+    "word": "wembley",
+    "gloss_zh": "文布利（伦敦地名）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专有名词（伦敦温布利 Wembley，地名），无英语构词成分可拆，按专名固化整词。"
+  },
+  {
+    "word": "reproductive",
+    "gloss_zh": "生殖的；再生的；复制的",
+    "status": "ANALYZED",
+    "split": "re-(再) + pro-(向前) + duct(引导) + -ive(…的)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "pro", "type": "prefix", "table_form": "pro-", "meaning": "向前；在前；为了", "source": "前缀"},
+      {"form": "duct", "type": "root", "table_form": "duct", "meaning": "引导", "source": "字根-中文含义"},
+      {"form": "ive", "type": "suffix", "table_form": "-ive", "meaning": "有…性质的；…的", "source": "后缀"}
+    ],
+    "reason": "re-（表内前缀「再；回」）＋ pro-（表内前缀「向前；在前」）＋ duct（表内字根「引导」）＋ -ive（表内后缀）；拼写 re+pro+duct+ive 拼回 reproductive。Etymonline『reproduce』：← 拉丁 reproducere（re- + producere：pro- + ducere『引导』），与构词链一致；各词元均表内。"
+  },
+  {
+    "word": "bout",
+    "gloss_zh": "一回；回合；较量；发作",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词／借词。Etymonline『bout』：1540s ← 中古法语 bout『末端、一回』（← 古法语 boter『击打』）；借入英语后为单语素，无英语构词成分可拆。"
+  },
+  {
+    "word": "stirling",
+    "gloss_zh": "斯特灵（英国苏格兰中部城市，中央区首府）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专有地名。该词为苏格兰城市 Stirling 之名，虽形似 stir+-ling，但词典未给出此构词关系，属字母相似硬拆；专名按口径不拆。",
+    "rule_gap": {"why_cannot_split": "stir+ling 仅为字母相似，词典无此复合词源，且为专有地名", "suggestion": "按专名固化整词，不拆字母碎片"}
+  },
+  {
+    "word": "holly",
+    "gloss_zh": "冬青树",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词。Etymonline『holly』：古英语 holegn（← 原始凯尔特语）『冬青』，单语素无构词成分可拆。"
+  },
+  {
+    "word": "laptop",
+    "gloss_zh": "膝上型的；笔记本电脑",
+    "status": "ANALYZED",
+    "split": "lap(膝部) + top(顶部)",
+    "morphemes": [
+      {"form": "lap", "type": "stem", "table_form": "lap", "meaning": "大腿；膝部", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "laptop", "note": "1981, from lap (n.) + top (n.), a computer small enough to rest on one's lap"}},
+      {"form": "top", "type": "stem", "table_form": "top", "meaning": "顶部；上面", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "laptop", "note": "1981, from lap (n.) + top (n.), a computer small enough to rest on one's lap"}}
+    ],
+    "reason": "lap（英语自由词干「大腿/膝部」）＋ top（英语自由词干「顶部」）→ 可放在膝上的（电脑）；拼写 lap+top 拼回 laptop。Etymonline『laptop』：1981，from lap (n.) + top (n.)；两成分均走通道②并附 evidence。"
+  },
+  {
+    "word": "setup",
+    "gloss_zh": "装备；组织；计划；设置",
+    "status": "ANALYZED",
+    "split": "set(放置／设置) + up(向上／起来)",
+    "morphemes": [
+      {"form": "set", "type": "stem", "table_form": "set", "meaning": "放置；设置", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "setup", "note": "1857 'an arrangement,' from set (v.) + up (adv.)"}},
+      {"form": "up", "type": "stem", "table_form": "up", "meaning": "向上；起来；完成", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "setup", "note": "1857 'an arrangement,' from set (v.) + up (adv.)"}}
+    ],
+    "reason": "set（英语自由词干「放置、设置」）＋ up（英语自由词干/副词「向上、起来」）；拼写 set+up 拼回 setup。Etymonline『setup』：1857『安排、布置』← set (v.) + up (adv.)；两成分走通道②。"
+  },
+  {
+    "word": "kite",
+    "gloss_zh": "风筝；筝帆；空头支票",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词。Etymonline『kite』：古英语 cyta『鸢』（一种猛禽，风筝因其形似得名），单语素无构词成分可拆。"
+  },
+  {
+    "word": "behavioural",
+    "gloss_zh": "行为的",
+    "status": "ANALYZED",
+    "split": "behaviour(行为) + -al(…的)",
+    "morphemes": [
+      {"form": "behaviour", "type": "stem", "table_form": "behaviour", "meaning": "行为；举止", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "behaviour", "note": "late 14c., from Old French behaver, from be- 'thoroughly' + have 'to have, hold'"}},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
+    ],
+    "reason": "behaviour（英语自由词干）＋ -al（表内后缀「与…有关的」）；拼写 behaviour+al 拼回 behavioural。Etymonline『behaviour』：late 14c. ← 古法语 behaver ← be-『彻底』+ have『持有』（见 behave）；behaviour 走通道②。"
+  },
+  {
+    "word": "cleanup",
+    "gloss_zh": "清除；清扫工作",
+    "status": "ANALYZED",
+    "split": "clean(清洁) + up(向上／彻底)",
+    "morphemes": [
+      {"form": "clean", "type": "stem", "table_form": "clean", "meaning": "清洁的；清洁", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "cleanup", "note": "1854 'a thorough cleaning,' from clean + up"}},
+      {"form": "up", "type": "stem", "table_form": "up", "meaning": "向上；起来；彻底", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "cleanup", "note": "1854 'a thorough cleaning,' from clean + up"}}
+    ],
+    "reason": "clean（英语自由词干「清洁的/清洁」）＋ up（英语自由词干「向上、起来」，此处表「彻底」）；拼写 clean+up 拼回 cleanup。Etymonline『cleanup』：1854『彻底清理』← clean + up；两成分走通道②。"
+  },
+  {
+    "word": "organisational",
+    "gloss_zh": "组织的；organise 的变形",
+    "status": "ANALYZED",
+    "split": "organisation(组织) + -al(…的)",
+    "morphemes": [
+      {"form": "organisation", "type": "stem", "table_form": "organisation", "meaning": "组织；机构", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "organization", "note": "late 14c., from Latin organizatio, from organizare 'to organize,' from organum 'instrument, organ'"}},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
+    ],
+    "reason": "organisation（英语自由词干，英式拼写）＋ -al（表内后缀）；拼写 organisation+al 拼回 organisational。Etymonline『organization』：late 14c. ← 拉丁 organizatio ← organizare ← organum『器具、器官』（希腊 organon，与表内 erg『工作』同源）；organisation 走通道②。"
+  },
+  {
+    "word": "vocational",
+    "gloss_zh": "职业的；天职的",
+    "status": "ANALYZED",
+    "split": "voc(呼喊／召唤) + -ation(…的动作／结果) + -al(…的)",
+    "morphemes": [
+      {"form": "voc", "type": "root", "table_form": "voc", "meaning": "呼喊；声音（引申为召唤）", "source": "字根-中文含义"},
+      {"form": "ation", "type": "suffix", "table_form": "-ation", "meaning": "…的动作／结果／状态", "source": "后缀"},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
+    ],
+    "reason": "voc（表内 v3.4 补录字根「呼喊；声音」，源 vocare『呼叫』）＋ -ation（表内 v3.4 补录后缀）＋ -al（表内后缀）；拼写 voc+ation+al 拼回 vocational。Etymonline『vocation』：late 14c. ← 拉丁 vocatio『召唤、职业』← vocare『呼叫』；各词元均表内。"
+  },
+  {
+    "word": "geological",
+    "gloss_zh": "地质学的；地质的",
+    "status": "ANALYZED",
+    "split": "geologic(地质的) + -al(…的)",
+    "morphemes": [
+      {"form": "geologic", "type": "stem", "table_form": "geologic", "meaning": "地质的；地质学的", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "geology", "note": "1795, from geo- 'earth' + -logy 'study of'; geological from geologic + -al"}},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
+    ],
+    "reason": "geologic（英语形容词词干「地质的」）＋ -al（表内后缀）；拼写 geologic+al 拼回 geological。Etymonline『geology』：1795 ← geo-『地球』（表内 ge 字根）+ -logy『…学』（表内 logy 后缀）；连接元音 o 非词元，故取词典可确认的 geologic 作词干走通道②，-al 为表内后缀。"
+  },
+  {
+    "word": "runway",
+    "gloss_zh": "跑道；河床；过道",
+    "status": "ANALYZED",
+    "split": "run(跑) + way(道路)",
+    "morphemes": [
+      {"form": "run", "type": "stem", "table_form": "run", "meaning": "跑；运行", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "runway", "note": "1850 'a track,' from run (v.) + way (n.)"}},
+      {"form": "way", "type": "stem", "table_form": "way", "meaning": "道路；通道", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "runway", "note": "1850 'a track,' from run (v.) + way (n.)"}}
+    ],
+    "reason": "run（英语自由词干「跑」）＋ way（英语自由词干「道路」）；拼写 run+way 拼回 runway。Etymonline『runway』：1850『跑道、通道』← run (v.) + way (n.)；两成分走通道②。"
+  },
+  {
+    "word": "cone",
+    "gloss_zh": "圆锥体；球果；使成锥形",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词／整体借词。Etymonline『cone』：1550s ← 拉丁 conus ← 希腊 kōnos『圆锥、松果』；英语中为单语素，词尾 -e 不发音非词元，无构词成分可拆。"
+  },
+  {
+    "word": "restructuring",
+    "gloss_zh": "重构的；重组",
+    "status": "ANALYZED",
+    "split": "re-(再／重新) + structur(结构／构造) + -ing(现在分词／动名词)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "structur", "type": "stem", "table_form": "structure", "meaning": "结构；构造", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "restructure", "note": "1960s, from re- + structure (v.); structure from Latin structura, from struere 'to build'"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+    ],
+    "reason": "re-（表内前缀「再；回」）＋ structure（英语自由词干「结构；构造」）＋ -ing（表内后缀，v3.3 必须拆出）；词尾不发音 -e 脱落，实际拼写 re+structur+ing 拼回 restructuring。Etymonline『restructure』：1960s ← re- + structure；structur 走通道②。"
+  },
+  {
+    "word": "stroll",
+    "gloss_zh": "闲逛；漫步",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词。Etymonline『stroll』：1700s，词源未定（可能与 stride 大步走相关），单语素无可靠构词成分可拆。"
+  },
+  {
+    "word": "nationalist",
+    "gloss_zh": "国家主义者；民族主义者",
+    "status": "ANALYZED",
+    "split": "nat(出生／天生→民族／国家) + -ion(…的动作／结果) + -al(…的) + -ist(…的人)",
+    "morphemes": [
+      {"form": "nat", "type": "root", "table_form": "nat", "meaning": "出生；天生（引申为民族／国家）", "source": "字根-中文含义"},
+      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"},
+      {"form": "ist", "type": "suffix", "table_form": "-ist", "meaning": "…的人（从事／信奉）", "source": "后缀"}
+    ],
+    "reason": "nat（表内字根「出生；天生」，语义引申为「民族/国家」）＋ -ion＋-al＋-ist（均为表内后缀）；拼写 nat+ion+al+ist 拼回 nationalist。Etymonline『nation』：late 14c. ← 拉丁 natio『出生、种族、民族』← natus『出生』；各词元均表内，语义引申在此注明。"
+  },
+  {
+    "word": "nitrogen",
+    "gloss_zh": "氮",
+    "status": "ANALYZED",
+    "split": "nitro(硝石／硝基) + gen(生产→产生)",
+    "morphemes": [
+      {"form": "nitro", "type": "stem", "table_form": "nitro", "meaning": "硝石；硝基", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "nitrogen", "note": "1790, coined by Lavoisier as French nitrogène, from nitre + -gène 'producing'"}},
+      {"form": "gen", "type": "root", "table_form": "gen", "meaning": "生产；种族（此处取产生义）", "source": "字根-中文含义"}
+    ],
+    "reason": "nitro（希腊 nitron『硝石』的结合词干，连接元音 o 化入词干）＋ gen（表内字根「生产；种族」，对应希腊 -genēs『产生』）；拼写 nitro+gen 拼回 nitrogen。Etymonline『nitrogen』：1790 年由拉瓦锡造词（法语 nitrogène），from nitre + -gène『producing』；gen 为表内词元，nitro 走通道②。"
+  },
+  {
+    "word": "theorist",
+    "gloss_zh": "理论家；理论工作者",
+    "status": "ANALYZED",
+    "split": "theor(理论／沉思) + -ist(…的人)",
+    "morphemes": [
+      {"form": "theor", "type": "stem", "table_form": "theor", "meaning": "理论；沉思；观看", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "theory", "note": "late 14c., from Latin theoria, from Greek theōria 'a viewing, contemplation,' from theōros 'spectator'"}},
+      {"form": "ist", "type": "suffix", "table_form": "-ist", "meaning": "…的人（从事／信奉）", "source": "后缀"}
+    ],
+    "reason": "theor（英语/希腊词干「理论、沉思」）＋ -ist（表内后缀「…的人」）；拼写 theor+ist 拼回 theorist。Etymonline『theory』：late 14c. ← 拉丁 theoria ← 希腊 theōria『观看、沉思、理论』← theōros『观看者』；theor 走通道②。"
+  },
+  {
+    "word": "jockey",
+    "gloss_zh": "赛马骑师；驾驶员；操作工",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专名来源的普通名词。Etymonline『jockey』：17c. ← Jockey（Jock，John 的苏格兰爱称）『小伙子、仆人』，后指「马夫、骑师」；词尾 -ey 为昵称/指小后缀而非表内词元，专名来源按口径固化整词。",
+    "rule_gap": {"why_cannot_split": "源自专名昵称 Jockey，词尾 -ey 虽为昵称后缀但非表内词元，英语拼写无表内词元可拼回", "suggestion": "按专名来源固化整词"}
+  },
+  {
+    "word": "transparent",
+    "gloss_zh": "透明的；显然的；清晰的",
+    "status": "ANALYZED",
+    "split": "trans-(穿过) + par(出现／显现) + -ent(…的／处于…状态的)",
+    "morphemes": [
+      {"form": "trans", "type": "prefix", "table_form": "trans-", "meaning": "穿过；越过；转变", "source": "前缀"},
+      {"form": "par", "type": "root", "table_form": "par", "meaning": "出现；显现", "source": "字根-中文含义"},
+      {"form": "ent", "type": "suffix", "table_form": "-ent", "meaning": "…的人；处于…状态的", "source": "后缀"}
+    ],
+    "reason": "trans-（表内前缀「穿过；越过」）＋ par（表内字根「出现」，对应拉丁 parēre『显现』）＋ -ent（表内后缀）；拼写 trans+par+ent 拼回 transparent。Etymonline『transparent』：1550s ← 拉丁 transparēre『透过显现』（trans- + parēre『出现』）；par 取「出现」义，与英语 parent「父母」同形异源，已排除。"
+  },
+  {
+    "word": "forestry",
+    "gloss_zh": "林学；森林地；林业",
+    "status": "ANALYZED",
+    "split": "forest(森林) + -ry(…的场所／行业／集合)",
+    "morphemes": [
+      {"form": "forest", "type": "stem", "table_form": "forest", "meaning": "森林；林地", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "forest", "note": "early 14c., from Old French forest, from Late Latin forestis (silva) 'outside woodland,' from foris 'outside'"}},
+      {"form": "ry", "type": "suffix", "table_form": "-ry", "meaning": "…的场所、行业或集合", "source": "后缀"}
+    ],
+    "reason": "forest（英语自由词干「森林」）＋ -ry（表内后缀「…的场所、行业或集合」）；拼写 forest+ry 拼回 forestry。Etymonline『forest』：early 14c. ← 古法语 forest ← 晚期拉丁 forestis (silva)『外面的林地』（foris『外面』）；forest 走通道②。"
+  },
+  {
+    "word": "rebound",
+    "gloss_zh": "弹回；返回；反弹；篮板球",
+    "status": "ANALYZED",
+    "split": "re-(回／再) + bound(跳跃／弹跳)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "bound", "type": "stem", "table_form": "bound", "meaning": "跳跃；弹跳", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "rebound", "note": "late 14c., from Old French rebondir 'to bounce back,' from re- 'back' + bondir 'to bound, leap'"}}
+    ],
+    "reason": "re-（表内前缀「再；回；向后」）＋ bound（英语自由词干「跳跃、弹跳」，取自 bondir 义，非 bind 的过去分词）；拼写 re+bound 拼回 rebound。Etymonline『rebound』：late 14c. ← 古法语 rebondir『弹回』（re- + bondir『跳、跃』）；bound 走通道②。"
+  },
+  {
+    "word": "lineup",
+    "gloss_zh": "阵容；阵形；布阵；一组人",
+    "status": "ANALYZED",
+    "split": "line(线／排列) + up(向上／起来)",
+    "morphemes": [
+      {"form": "line", "type": "stem", "table_form": "line", "meaning": "线；一排；排列", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "lineup", "note": "1940s 'an arrangement of people in a line,' from line (n.) + up (adv.)"}},
+      {"form": "up", "type": "stem", "table_form": "up", "meaning": "向上；起来；聚集", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "lineup", "note": "1940s 'an arrangement of people in a line,' from line (n.) + up (adv.)"}}
+    ],
+    "reason": "line（英语自由词干「线、排成一行」）＋ up（英语自由词干「向上、起来」）；拼写 line+up 拼回 lineup。Etymonline『lineup』：1940s『排成一列的人』← line (n.) + up (adv.)；两成分走通道②。"
+  }
+]

@@ -1,0 +1,421 @@
+[
+  {
+    "word": "acquaintance",
+    "gloss_zh": "认识, 相识者",
+    "status": "ANALYZED",
+    "split": "ac-(朝向；使) + quaint(知道；认识) + -ance(…的状态)",
+    "morphemes": [
+      {"form": "ac", "type": "prefix", "table_form": "ac-", "meaning": "朝向；使一致（ad- 在 c 前同化形）", "source": "前缀"},
+      {"form": "quaint", "type": "stem", "table_form": "quaint", "meaning": "知道；认识（源 Latin cognitus 'known'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "acquaint", "note": "c. 1300, from Old French acointer 'to make known' = a- (ad-) + cognitus, pp. of cognoscere 'to know'（cogn-）；现代 quaint「古雅的」为异义"}},
+      {"form": "ance", "type": "suffix", "table_form": "-ance", "meaning": "…的状态或行为", "source": "后缀"}
+    ],
+    "reason": "ac-（v3.4 补录，ad- 在 c 前同化形）与 -ance 为表内词元；quaint 为词典词干，源 Latin cognitus（与表内 cogn「知道」同源），走通道②。拼写 ac+quaint+ance = acquaintance 吻合。"
+  },
+  {
+    "word": "grower",
+    "gloss_zh": "栽培者, 生长物",
+    "status": "ANALYZED",
+    "split": "grow(生长) + -er(…的人或物)",
+    "morphemes": [
+      {"form": "grow", "type": "stem", "table_form": "grow", "meaning": "生长；种植", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "grow", "note": "Old English growan 'to grow, flourish'（PIE *ghre- 'to grow'）"}},
+      {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "…的人或物", "source": "后缀"}
+    ],
+    "reason": "grow 为词典词干（Old English growan），走通道②；-er 为表内后缀。拼写 grow+er = grower 吻合。"
+  },
+  {
+    "word": "humble",
+    "gloss_zh": "低下的, 谦逊的；使卑下",
+    "status": "ANALYZED",
+    "split": "hum(地面；低下) + -ble(…的)",
+    "morphemes": [
+      {"form": "hum", "type": "root", "table_form": "hum", "meaning": "地面", "source": "字根-中文含义"},
+      {"form": "ble", "type": "suffix", "table_form": "-ble", "meaning": "…的（源 Latin -ilis，形容词后缀）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "humble", "note": "late 13c., from Latin humilis 'lowly', literally 'on the ground', from humus 'earth' + -ilis 形容词后缀"}}
+    ],
+    "reason": "hum 为表内字根「地面」（源 Latin humus，PIE *dhghem- 'earth'，Etymonline humble 词条可复核）；-ble 为词典词干后缀（源 Latin -ilis），走通道②。拼写 hum+ble = humble 吻合。"
+  },
+  {
+    "word": "broadway",
+    "gloss_zh": "百老汇大街",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "专有名词（纽约百老汇大街／剧院区地名），虽可看出 broad + way 的字面组合，但作为专有地名已固化，按 §4／§5.2 专名口径整词，判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "gum",
+    "gloss_zh": "树胶, 橡皮, 牙床",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词：源自 Latin gummi < Greek kommi（源埃及语 kemai），单一借词词干，无英语自由词干可拆，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "baseline",
+    "gloss_zh": "基线, 基准",
+    "status": "ANALYZED",
+    "split": "base(基础) + line(线)",
+    "morphemes": [
+      {"form": "base", "type": "stem", "table_form": "base", "meaning": "基础；基底", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "baseline", "note": "compound of base + line；base < Greek basis 'step, base'"}},
+      {"form": "line", "type": "stem", "table_form": "line", "meaning": "线", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "baseline", "note": "line < Latin linea 'linen thread, line'"}}
+    ],
+    "reason": "baseline 为 base + line 的复合词，权威词典（Merriam-Webster）按两自由词干处理；按 §5.1 有明确词源的复合词必须拆，拼写 base+line 吻合。"
+  },
+  {
+    "word": "fishery",
+    "gloss_zh": "渔业；捕鱼权",
+    "status": "ANALYZED",
+    "split": "fish(鱼) + -ery(…的行业／场所)",
+    "morphemes": [
+      {"form": "fish", "type": "stem", "table_form": "fish", "meaning": "鱼；捕鱼", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "fishery", "note": "fish + -ery；fish < Old English fisc 'fish'"}},
+      {"form": "ery", "type": "suffix", "table_form": "-ery", "meaning": "…的行为、场所或集合", "source": "后缀"}
+    ],
+    "reason": "fish 为词典自由词干（Old English fisc），走通道②；-ery 为表内后缀。拼写 fish+ery = fishery 吻合。"
+  },
+  {
+    "word": "audio",
+    "gloss_zh": "音频的, 声音的；声频",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "源自 Latin audire 'to hear' 的 combining form（表内 audi「听」为其词根），modern audio 由单一词干加词尾 -o 构成，-o 为连接性词尾非词元，无可拆前后缀，按 §5.2 单纯词判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "deter",
+    "gloss_zh": "制止, 吓住, 威慑",
+    "status": "ANALYZED",
+    "split": "de-(去除；彻底) + ter(使惊吓)",
+    "morphemes": [
+      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "①向下 ②分开；离开 ③去除；完全", "source": "前缀"},
+      {"form": "ter", "type": "stem", "table_form": "ter", "meaning": "使惊吓（源 Latin terrere 'to frighten'；与「土地」义同形异源）", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "deter", "note": "Latin deterrēre, from de- + terrēre 'to frighten' — more at terror"}}
+    ],
+    "reason": "de- 为表内前缀；ter「使惊吓」为词典词干（Latin terrere），走通道②。注意与同形异源 terr「土地」（terra）区分（§3.4），本词义为「威慑」。拼写 de+ter = deter 吻合。"
+  },
+  {
+    "word": "coefficient",
+    "gloss_zh": "系数",
+    "status": "ANALYZED",
+    "split": "co-(一起；共同) + ef-(出；向外) + fic(做；制造) + -ient(…的)",
+    "morphemes": [
+      {"form": "co", "type": "prefix", "table_form": "co-", "meaning": "（com- 在元音／h 前的变体）一起；共同；完全", "source": "前缀"},
+      {"form": "ef", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全（ex- 在 f 前同化为 ef-）", "source": "前缀"},
+      {"form": "fic", "type": "root", "table_form": "fic", "meaning": "制造；做", "source": "字根-中文含义"},
+      {"form": "ient", "type": "suffix", "table_form": "-ent", "meaning": "…的人；处于…状态的", "source": "后缀"}
+    ],
+    "reason": "co-／fic／-ent 为表内词元，ef- 为 ex- 在 f 前的同化形（按 §3.3 写明原形＋实际形态＋同化说明），-ient 取 -ent 变体义「…的」。Etymonline efficient = Latin efficiens < efficere = ex- + facere（fic）。拼写 co+ef+fic+ient = coefficient 吻合。"
+  },
+  {
+    "word": "tick",
+    "gloss_zh": "滴答声, 一瞬间, 标记",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "词源存疑：Etymonline 记为 late 14c. 'light touch, tap'，origin uncertain（可能拟声或源自中世纪低地德语），无可辨认构词成分，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "cosmic",
+    "gloss_zh": "宇宙的, 有秩序的",
+    "status": "ANALYZED",
+    "split": "cosm(宇宙；秩序) + -ic(…的)",
+    "morphemes": [
+      {"form": "cosm", "type": "root", "table_form": "cosmos", "meaning": "宇宙；秩序", "source": "字根-中文含义"},
+      {"form": "ic", "type": "suffix", "table_form": "-ic", "meaning": "…的；具有…性质的", "source": "后缀"}
+    ],
+    "reason": "cosmos 与 -ic 均为表内词元；Etymonline cosmic = Greek kosmos 'world, universe, order' + -ikos。拼写 cosm（结合式脱落词尾 o）+ic = cosmic 吻合。"
+  },
+  {
+    "word": "swift",
+    "gloss_zh": "迅速的, 敏捷的；褐雨燕",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "源自 Old English swift 'fleet, rapid'（PIE *sweip- 'to swing, sweep'，与 sweep 同源），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "handy",
+    "gloss_zh": "便利的, 容易取得的；手巧的",
+    "status": "ANALYZED",
+    "split": "hand(手) + -y(有…特征的)",
+    "morphemes": [
+      {"form": "hand", "type": "stem", "table_form": "hand", "meaning": "手", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "handy", "note": "c. 1400 'manageable, docile', from hand (n.) + -y；hand < Old English hand"}},
+      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "有…特征的", "source": "后缀"}
+    ],
+    "reason": "hand 为词典自由词干（Old English hand），走通道②；-y 为表内后缀。拼写 hand+y = handy 吻合。"
+  },
+  {
+    "word": "disperse",
+    "gloss_zh": "分散, 散开, 传播",
+    "status": "ANALYZED",
+    "split": "dis-(分开) + spers(散布)",
+    "morphemes": [
+      {"form": "dis", "type": "prefix", "table_form": "dis-", "meaning": "不；分开；相反", "source": "前缀"},
+      {"form": "spers", "type": "root", "table_form": "spers", "meaning": "散布", "source": "字根-中文含义"}
+    ],
+    "reason": "dis- 与 spers 均为表内词元；Etymonline disperse = Latin dispergere 'to scatter' = dis- + spargere 'to scatter'（spars-/spers-）。词尾不发音 -e 非词元，拼写 dis+spers = dispers（+不发音 -e）= disperse 吻合。"
+  },
+  {
+    "word": "ponder",
+    "gloss_zh": "沉思, 考虑",
+    "status": "ANALYZED",
+    "split": "pond(衡量；权衡) + -er(动词后缀，表反复/持续)",
+    "morphemes": [
+      {"form": "pond", "type": "root", "table_form": "pond", "meaning": "悬挂；衡量；付钱（此处取「衡量、权衡」）", "source": "字根-中文含义"},
+      {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "动词后缀，表示动作的反复／持续（源 Latin -are）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "ponder", "note": "late 14c., from Latin ponderare 'to weigh, consider', from pondus 'weight' (see pend) + -are 动词后缀"}}
+    ],
+    "reason": "pond 为表内字根「悬挂；衡量」（源 Latin pondus 'weight'，与 pend/pens 登记变体系同源）；-er 此处为拉丁动词后缀 -are 的英语化形式（非施事名词 -er），走通道②并附 evidence。拼写 pond+er = ponder 吻合；词义由「称量」引申为「权衡、沉思」。"
+  },
+  {
+    "word": "complicate",
+    "gloss_zh": "弄复杂, 使错综；变复杂",
+    "status": "ANALYZED",
+    "split": "com-(一起；共同) + plic(折叠) + -ate(使…)",
+    "morphemes": [
+      {"form": "com", "type": "prefix", "table_form": "com-", "meaning": "一起；共同；完全", "source": "前缀"},
+      {"form": "plic", "type": "root", "table_form": "plic", "meaning": "折叠", "source": "字根-中文含义"},
+      {"form": "ate", "type": "suffix", "table_form": "-ate", "meaning": "使…", "source": "后缀"}
+    ],
+    "reason": "com-／plic／-ate 均为表内词元；Etymonline complicate = Latin complicatus, pp. of complicare 'to fold together' = com- + plicare 'to fold'。拼写 com+plic+ate = complicate 吻合。"
+  },
+  {
+    "word": "rag",
+    "gloss_zh": "碎布, 抹布, 破旧衣服",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "源自 Old Norse rögg 'tuft, strip'（中古英语 ragge），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "sanctuary",
+    "gloss_zh": "圣所, 避难所",
+    "status": "ANALYZED",
+    "split": "sanct(神圣的) + -ary(…的场所)",
+    "morphemes": [
+      {"form": "sanct", "type": "root", "table_form": "sanct", "meaning": "神圣的", "source": "字根-中文含义"},
+      {"form": "ary", "type": "suffix", "table_form": "-ary", "meaning": "…的场所／集合", "source": "后缀"}
+    ],
+    "reason": "sanct 与 -ary 均为表内词元；Etymonline sanctuary = Latin sanctuarium 'holy place' < sanctus 'holy' + -arium 'place for'。连接元音 u 非词元，拼写 sanct+(u)+ary = sanctuary 吻合。"
+  },
+  {
+    "word": "denounce",
+    "gloss_zh": "告发, 抨击, 谴责",
+    "status": "ANALYZED",
+    "split": "de-(彻底；向下) + nounce(报告；宣告)",
+    "morphemes": [
+      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "①向下 ②分开；离开 ③去除；完全", "source": "前缀"},
+      {"form": "nounce", "type": "root", "table_form": "nounce", "meaning": "报告；宣告", "source": "字根-中文含义"}
+    ],
+    "reason": "de- 与 nounce 均为表内词元；Etymonline denounce = Latin denuntiare 'to point out, proclaim' = de- 'down, away' + nuntiare 'to announce'（nounce/nunci 登记变体）。词尾不发音 -e 非词元，拼写 de+nounce = denounc(e) = denounce 吻合。"
+  },
+  {
+    "word": "beating",
+    "gloss_zh": "打, 挫败, 搏动",
+    "status": "ANALYZED",
+    "split": "beat(打) + -ing(现在分词/动名词)",
+    "morphemes": [
+      {"form": "beat", "type": "stem", "table_form": "beat", "meaning": "打；敲击", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "beat", "note": "Old English bēatan 'to beat, strike'（可能拟声起源）"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+    ],
+    "reason": "v3.3：beat（Old English bēatan，词典词干）+ -ing（表内后缀），屈折后缀必须拆出；拼写 beat+ing = beating 吻合。"
+  },
+  {
+    "word": "chalk",
+    "gloss_zh": "粉笔, 白垩",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词＋音变：源自 Latin calx（gen. calcis）'lime'（对应表内 calc「石灰」），经 Old English cealc 语音演变，现代拼写 chalk 与词根 calc 无法按 §3.5 拼回吻合，三重门槛第①条未过，按 §5.6 固化整词口径，判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "ascertain",
+    "gloss_zh": "确定, 查明, 弄清",
+    "status": "ANALYZED",
+    "split": "as-(朝向；使，ad- 在 s 前同化) + cert(确定的) + -ain(…的)",
+    "morphemes": [
+      {"form": "as", "type": "prefix", "table_form": "ad-", "meaning": "朝向；至；为（ad- 在 s 前同化为 as-）", "source": "前缀"},
+      {"form": "cert", "type": "root", "table_form": "cert", "meaning": "确定的", "source": "字根-中文含义"},
+      {"form": "ain", "type": "suffix", "table_form": "-ain", "meaning": "…的人；…的", "source": "后缀"}
+    ],
+    "reason": "as- 为 ad- 在 s 前同化形（按 §3.3 写明原形＋实际形态＋同化说明），cert 与 -ain 为表内词元；Etymonline ascertain = Old French ascertener = ad- + certain（certain < Latin certus 'sure'）。拼写 as+cert+ain = ascertain 吻合。"
+  },
+  {
+    "word": "expel",
+    "gloss_zh": "驱逐, 逐出, 排出",
+    "status": "ANALYZED",
+    "split": "ex-(出；向外) + pel(驱动；驱使)",
+    "morphemes": [
+      {"form": "ex", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "前缀"},
+      {"form": "pel", "type": "root", "table_form": "pel", "meaning": "驱动；驱使", "source": "字根-中文含义"}
+    ],
+    "reason": "ex- 与 pel 均为表内词元；Etymonline expel = Latin expellere = ex- 'out' + pellere 'to drive, push'（pel/puls 登记变体）。拼写 ex+pel = expel 吻合。"
+  },
+  {
+    "word": "clerical",
+    "gloss_zh": "牧师的；文书的, 事务上的",
+    "status": "ANALYZED",
+    "split": "cleric(牧师；文书) + -al(…的)",
+    "morphemes": [
+      {"form": "cleric", "type": "stem", "table_form": "cleric", "meaning": "牧师；教士；文书", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "clerical", "note": "1530s, from Latin clericus 'clerk, priest' < Greek klērikos 'priest', from klēros 'lot, inheritance'"}},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
+    ],
+    "reason": "cleric 为词典词干（Greek klērikos），走通道②；-al 为表内后缀。拼写 cleric+al = clerical 吻合。"
+  },
+  {
+    "word": "credible",
+    "gloss_zh": "可信的, 可靠的",
+    "status": "ANALYZED",
+    "split": "cred(相信) + -ible(能…的)",
+    "morphemes": [
+      {"form": "cred", "type": "root", "table_form": "cred", "meaning": "相信", "source": "字根-中文含义"},
+      {"form": "ible", "type": "suffix", "table_form": "-ible", "meaning": "能…的；可…的", "source": "后缀"}
+    ],
+    "reason": "cred 与 -ible 均为表内词元；Etymonline credible = Latin credibilis 'believable' < credere 'to believe'。拼写 cred+ible = credible 吻合。"
+  },
+  {
+    "word": "pedestrian",
+    "gloss_zh": "行人, 步行者；徒步的",
+    "status": "ANALYZED",
+    "split": "ped(脚) + -estr(…的，拉丁形容词后缀) + -ian(…的人)",
+    "morphemes": [
+      {"form": "ped", "type": "root", "table_form": "ped", "meaning": "脚", "source": "字根-中文含义"},
+      {"form": "estr", "type": "suffix", "table_form": "-estr", "meaning": "…的（源 Latin -ester，形容词后缀）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "pedestrian", "note": "from Latin pedester (gen. pedestrem) 'going on foot' = pes, pedis 'foot' + -ester 形容词后缀"}},
+      {"form": "ian", "type": "suffix", "table_form": "-ian", "meaning": "…的人；…的", "source": "后缀"}
+    ],
+    "reason": "ped 为表内字根「脚」，-ian 为表内后缀；-estr 为拉丁形容词后缀（源 Latin -ester），走通道②并附 evidence。拼写 ped+estr+ian = pedestrian 吻合。"
+  },
+  {
+    "word": "tuna",
+    "gloss_zh": "金枪鱼, 金枪鱼肉",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词：源自 Spanish atún < Latin thunnus < Greek thynnos 'tuna fish'，单一借词词干，无英语自由词干可拆，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "astonishing",
+    "gloss_zh": "令人惊讶的",
+    "status": "ANALYZED",
+    "split": "astonish(使惊讶) + -ing(…的/现在分词尾)",
+    "morphemes": [
+      {"form": "astonish", "type": "stem", "table_form": "astonish", "meaning": "使惊讶；使惊愕", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "astonish", "note": "from Old French estonir 'to thunder, stun, astound' = ex- 'out' + tonare 'to thunder'；a- 来自 ad-"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+    ],
+    "reason": "astonish 为词典动词词干（Old French estonir < ex- + tonare '打雷'），走通道②；-ing 为表内后缀，v3.3 必须拆出。词典深层成分为拉丁语形、与现行拼写拼回牵强，故词干取 astonish 整体（§5.6 不硬拆字母碎片）。拼写 astonish+ing = astonishing 吻合。"
+  },
+  {
+    "word": "recycling",
+    "gloss_zh": "再循环, 回收利用",
+    "status": "ANALYZED",
+    "split": "re-(再；回) + cycl(圆；环→循环) + -ing(现在分词/动名词)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "cycl", "type": "root", "table_form": "cycl", "meaning": "圆；环", "source": "字根-中文含义"},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+    ],
+    "reason": "re-／cycl／-ing 均为表内词元；Etymonline recycle = re- 'again' + cycle（< Greek kyklos 'circle, wheel'）。-ing 为屈折后缀必须拆出，拼写 re+cycl+ing = recycling 吻合。"
+  },
+  {
+    "word": "unexpectedly",
+    "gloss_zh": "意外地, 突然地, 想不到的",
+    "status": "ANALYZED",
+    "split": "un-(不；非) + ex-(出；向外) + spect(看) + -ed(…的) + -ly(…地)",
+    "morphemes": [
+      {"form": "un", "type": "prefix", "table_form": "un-", "meaning": "①不；非 ②相反动作", "source": "前缀"},
+      {"form": "ex", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "前缀"},
+      {"form": "spect", "type": "root", "table_form": "spect", "meaning": "看", "source": "字根-中文含义"},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"},
+      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
+    ],
+    "reason": "un-／ex-／spect／-ed／-ly 均为表内词元（spect 为 spec 的登记变体）；Etymonline expect = Latin expectare/exspectare = ex- + spectare 'to look at'。-ed 与 -ly 为屈折/派生后缀必须拆出，拼写 un+ex+spect+ed+ly = unexpectedly 吻合。"
+  },
+  {
+    "word": "simmer",
+    "gloss_zh": "煨, 炖；即将发作",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "词源存疑：Etymonline 记为 late 15c.，probably frequentative of 'sim'、拟声或源自中世纪拉丁语，无可辨认构词成分，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "kindly",
+    "gloss_zh": "和蔼地, 温和地；和蔼的",
+    "status": "ANALYZED",
+    "split": "kind(和蔼的；种类) + -ly(…地)",
+    "morphemes": [
+      {"form": "kind", "type": "stem", "table_form": "kind", "meaning": "和蔼的；仁慈的（源 Old English cynd 'nature, race'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "kindly", "note": "kind (adj.) 'benevolent' < Old English cynd 'nature, race'；kindly = kind + -ly"}},
+      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）；有…特征的", "source": "后缀"}
+    ],
+    "reason": "kind 为词典词干（Old English cynd），走通道②；-ly 为表内后缀。拼写 kind+ly = kindly 吻合。"
+  },
+  {
+    "word": "hobby",
+    "gloss_zh": "嗜好, 癖好, 爱好",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "词源存疑：Etymonline 记为 c. 1200 'small horse, pony'，为 hobby horse 的缩略，来源不确定（或与昵称 Hob < Robert 相关），无可辨认英语构词成分，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "enjoyable",
+    "gloss_zh": "可从中得到乐趣的, 令人愉快的",
+    "status": "ANALYZED",
+    "split": "en-(使…进入状态) + joy(快乐) + -able(能…的)",
+    "morphemes": [
+      {"form": "en", "type": "prefix", "table_form": "en-", "meaning": "①在…；进入 ②使…进入状态", "source": "前缀"},
+      {"form": "joy", "type": "stem", "table_form": "joy", "meaning": "快乐；喜悦", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "enjoy", "note": "Old French enjoir = en- 'in' + joir 'to rejoice' < joie 'joy'（< Latin gaudere）"}},
+      {"form": "able", "type": "suffix", "table_form": "-able", "meaning": "能…的；可…的", "source": "后缀"}
+    ],
+    "reason": "en- 与 -able 为表内词元；joy 为词典自由词干（Old French joie），走通道②。拼写 en+joy+able = enjoyable 吻合。"
+  },
+  {
+    "word": "mattress",
+    "gloss_zh": "床垫, 褥子",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "整体借词：源自 Old French materas < Arabic matrah 'cushion, pillow'（或 Latin matta 'mat'），单一借词词干，无英语自由词干可拆，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "battlefield",
+    "gloss_zh": "战场, 沙场",
+    "status": "ANALYZED",
+    "split": "battle(战斗) + field(场地；田野)",
+    "morphemes": [
+      {"form": "battle", "type": "stem", "table_form": "battle", "meaning": "战斗", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "battlefield", "note": "compound of battle + field；battle < Old French batailler < Late Latin battuere 'to beat'"}},
+      {"form": "field", "type": "stem", "table_form": "field", "meaning": "场地；田野", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "battlefield", "note": "field < Old English feld 'open country, field'"}}
+    ],
+    "reason": "battlefield 为 battle + field 的复合词，权威词典（Merriam-Webster）按两自由词干处理；按 §5.1 有明确词源的复合词必须拆，拼写 battle+field 吻合。"
+  },
+  {
+    "word": "wary",
+    "gloss_zh": "谨慎的, 小心的, 机警的",
+    "status": "ANALYZED",
+    "split": "ware(谨慎的；警惕的) + -y(有…特征的)",
+    "morphemes": [
+      {"form": "war", "type": "stem", "table_form": "ware", "meaning": "谨慎的；警惕的", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "wary", "note": "1580s, from ware 'aware, cautious, watchful' + -y；ware < Old English wær 'aware, cautious'"}},
+      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "有…特征的", "source": "后缀"}
+    ],
+    "reason": "ware 为词典词干（Old English wær 'aware, cautious'），走通道②；-y 为表内后缀。词尾不发音 -e 在 -y 前脱落，实际 form 写 war+y，拼回 wary 吻合。"
+  },
+  {
+    "word": "signify",
+    "gloss_zh": "象征, 预示；要紧",
+    "status": "ANALYZED",
+    "split": "sign(记号；标示) + -ify(使…化)",
+    "morphemes": [
+      {"form": "sign", "type": "root", "table_form": "sign", "meaning": "记号；标示", "source": "字根-中文含义"},
+      {"form": "ify", "type": "suffix", "table_form": "-ify", "meaning": "使…化", "source": "后缀"}
+    ],
+    "reason": "sign 与 -ify 均为表内词元；Etymonline signify = Latin significare 'to make known, indicate' = signum 'sign' + -ficare (< facere 'to make')。拼写 sign+ify = signify 吻合。"
+  },
+  {
+    "word": "saturated",
+    "gloss_zh": "饱和的, 渗透的",
+    "status": "ANALYZED",
+    "split": "satur(足够的→使饱和) + -ate(使…) + -ed(…的/过去分词)",
+    "morphemes": [
+      {"form": "satur", "type": "root", "table_form": "sat", "meaning": "足够的（源 Latin satur 'full, sated'）", "source": "字根-中文含义"},
+      {"form": "at", "type": "suffix", "table_form": "-ate", "meaning": "使…", "source": "后缀"},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+    ],
+    "reason": "sat 为表内字根「足够的」（源 Latin satur 'full'）；Etymonline saturate = Latin saturatus, pp. of saturare 'to fill full' < satur。-ate 词尾不发音 -e 在 -ed 前脱落，实际 form 写 at，拼回 satur+at+ed = saturated 吻合。"
+  }
+]
