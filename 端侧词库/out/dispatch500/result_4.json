@@ -1,0 +1,906 @@
+[
+ {
+  "word": "formidable",
+  "gloss_zh": "可怕的；令人敬畏的；艰巨的",
+  "status": "ANALYZED",
+  "split": "formid(恐惧) + -able(能…的)",
+  "morphemes": [
+   {
+    "form": "formid",
+    "type": "root",
+    "table_form": "formid",
+    "meaning": "恐惧；畏惧",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "able",
+    "type": "suffix",
+    "table_form": "-able",
+    "meaning": "能…的；可…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline formidable ← 拉丁 formidabilis ← formidare 'to fear' ← formido 'fear'。词干 formid（恐惧）已补入字根表，formid+-able 拼回 formidable 吻合；-able 为表内后缀。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "hazardous",
+  "gloss_zh": "危险的；冒险的；碰运气的",
+  "status": "ANALYZED",
+  "split": "hazard(危险；冒险) + -ous(充满…的；有…性质的)",
+  "morphemes": [
+   {
+    "form": "hazard",
+    "type": "stem",
+    "table_form": "hazard",
+    "meaning": "危险；冒险；运气（古法语 hasard，词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "hazard",
+     "note": "hazard (n.) early 14c., 'chance, fortune,' from Old French hasard 'game of dice'; 英语自由词干，取「危险/冒险」义"
+    }
+   },
+   {
+    "form": "-ous",
+    "type": "suffix",
+    "table_form": "-ous",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "复合/派生词：词典词干 hazard（Etymonline `hazard`，early 14c.，古法语 hasard「机遇、骰子游戏」，英语自由词干走通道②）+ 表内后缀 -ous。拼写 hazard+-ous 与 hazardous 完全吻合，三重门槛全过。"
+ },
+ {
+  "word": "clarity",
+  "gloss_zh": "清楚；明晰；透明度",
+  "status": "ANALYZED",
+  "split": "clar(清楚的) + -ity(…的状态)",
+  "morphemes": [
+   {
+    "form": "clar",
+    "type": "root",
+    "table_form": "clar",
+    "meaning": "清楚的；清澈的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ity",
+    "type": "suffix",
+    "table_form": "-ity",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline clarity ← 拉丁 claritas ← clarus 'clear'。clar 为表内字根，-ity（抽象名词后缀，源 -itas）已补入字根表；clar+-ity 拼回 clarity 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "unchanged",
+  "gloss_zh": "无变化的；持稳的",
+  "status": "ANALYZED",
+  "split": "un-(不；非) + chang(改变；词尾不发音 -e 脱落) + -ed(已…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "un-",
+    "type": "prefix",
+    "table_form": "un-",
+    "meaning": "不；非；相反动作",
+    "source": "前缀"
+   },
+   {
+    "form": "chang",
+    "type": "stem",
+    "table_form": "change",
+    "meaning": "改变；交换（词典自由词干；词尾不发音 -e 脱落，实际形态 chang）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "change",
+     "note": "change (v.) c. 1300, from Old French changier 'to change, exchange,' from Latin cambiare 'to exchange'"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：un-（表内前缀，表否定）+ chang（Etymonline `change`，c. 1300，古法语 changier ← 拉丁 cambiare「交换」，自由词干走通道②；按 §3.5 词尾不发音 -e 脱落，实际 form 写 chang，table_form 为 change）+ -ed（表内过去分词后缀，v3.3 必须拆出）。un+chang+ed 拼回 unchanged。"
+ },
+ {
+  "word": "believer",
+  "gloss_zh": "信徒；相信的人",
+  "status": "ANALYZED",
+  "split": "believ(相信；词尾不发音 -e 脱落) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "believ",
+    "type": "stem",
+    "table_form": "believe",
+    "meaning": "相信；信仰（词典自由词干；词尾不发音 -e 脱落，实际形态 believ）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "believe",
+     "note": "believe (v.) c. 1200, from Old English bilefan 'to believe, have faith in'"
+    }
+   },
+   {
+    "form": "-er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物（施事名词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：believ（Etymonline `believe`，c. 1200，古英语 bilefan「相信」，自由词干走通道②；按 §3.5 词尾不发音 -e 脱落，实际 form 写 believ，table_form 为 believe）+ -er（表内施事名词后缀，v3.3 必须拆出）。believ+-er 拼回 believer。"
+ },
+ {
+  "word": "dressing",
+  "gloss_zh": "穿衣；调味品；化妆",
+  "status": "ANALYZED",
+  "split": "dress(纠正；弄直→穿衣；整理) + -ing(现在分词／动名词)",
+  "morphemes": [
+   {
+    "form": "dress",
+    "type": "root",
+    "table_form": "dress",
+    "meaning": "纠正；弄直（表内义，引申为穿衣、调制）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：dress（roots_table_v2.txt 字根表已登记「纠正；弄直」，现代义穿衣/调味由此引申）+ -ing（表内后缀，v3.3 必须拆出）。dress+-ing 拼回 dressing。"
+ },
+ {
+  "word": "wireless",
+  "gloss_zh": "无线电；无线的",
+  "status": "ANALYZED",
+  "split": "wire(金属线；电线) + -less(没有…的)",
+  "morphemes": [
+   {
+    "form": "wire",
+    "type": "stem",
+    "table_form": "wire",
+    "meaning": "金属线；电线（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "wire",
+     "note": "wire (n.) Old English wir 'metal wire, thread of metal'"
+    }
+   },
+   {
+    "form": "-less",
+    "type": "suffix",
+    "table_form": "-less",
+    "meaning": "没有…的；无…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：wire（Etymonline `wire`，古英语 wir「金属丝」，自由词干走通道②）+ -less（表内后缀，表「无」）。wire+-less 拼回 wireless，语义「无线的→无线电」。"
+ },
+ {
+  "word": "proceedings",
+  "gloss_zh": "诉讼；事项；会议录；活动记录",
+  "status": "ANALYZED",
+  "split": "pro-(向前) + ceed(走) + -ing(动名词) + -s(复数)",
+  "morphemes": [
+   {
+    "form": "pro-",
+    "type": "prefix",
+    "table_form": "pro-",
+    "meaning": "向前；在前",
+    "source": "前缀"
+   },
+   {
+    "form": "ceed",
+    "type": "root",
+    "table_form": "ceed",
+    "meaning": "走；让步（= cede 登记变体）",
+    "source": "字根-变体"
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词",
+    "source": "后缀"
+   },
+   {
+    "form": "-s",
+    "type": "suffix",
+    "table_form": "-s",
+    "meaning": "名词复数标记（表内 -s；v3.3 屈折后缀必须拆出）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：pro-（表内前缀）+ ceed（表内 cede 的登记变体「走」，对应词典拉丁 cedere）+ -ing + -s。Etymonline `proceed`：late 14c., from Old French proceder ← Latin procedere 'go forward' = pro- 'forward' + cedere 'to go'。拼写 pro+ceed+ing+s 与 proceedings 完全吻合；表内 -s 原注为副词后缀，此处按 v3.3 取名词复数语法标记义。"
+ },
+ {
+  "word": "renewal",
+  "gloss_zh": "更新；革新；恢复；续借",
+  "status": "ANALYZED",
+  "split": "re-(再；回) + new(新的) + -al(…的动作／过程)",
+  "morphemes": [
+   {
+    "form": "re-",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；向后",
+    "source": "前缀"
+   },
+   {
+    "form": "new",
+    "type": "stem",
+    "table_form": "new",
+    "meaning": "新的；新近的（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "new",
+     "note": "new (adj.) Old English niwe 'new, recent, fresh'"
+    }
+   },
+   {
+    "form": "-al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "…的动作／过程；与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：re-（表内前缀「再」）+ new（Etymonline `new`，古英语 niwe，自由词干走通道②）+ -al（表内名词后缀）。re+new+al 拼回 renewal，义为「使再新→更新、恢复」。"
+ },
+ {
+  "word": "rebellion",
+  "gloss_zh": "谋反；叛乱；反抗",
+  "status": "ANALYZED",
+  "split": "re-(反；再) + bell(战争) + -ion(…的行为或结果)",
+  "morphemes": [
+   {
+    "form": "re-",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "bell",
+    "type": "root",
+    "table_form": "bell",
+    "meaning": "战争",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "复合/派生词：Etymonline `rebellion`（mid-14c.，古法语 rebellion / 拉丁 rebellio，来自 rebellis「叛乱者」← re- 'against/again' + bellare 'wage war' ← bellum 'war'）。re-（表内前缀）+ bell（表内字根「战争」）+ -ion（表内后缀）拼回 rebellion。注：现切分 rebel+-ion 不确——双写 l 来自 re-+bell 的自然拼接，而非 rebel 加后缀后双写。"
+ },
+ {
+  "word": "bin",
+  "gloss_zh": "（贮存谷物等的）容器；箱子",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline `bin`：Old English binn 'manger, basket, bin'（古英语本族词，词源单一不可再切）。词义中的「二进制」为 abbreviation 用法，非构词成分。无可辨认的前缀／词根／后缀，三重门槛不满足，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "frog",
+  "gloss_zh": "青蛙",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline `frog`：Old English frogga 'frog'（古英语本族词，可能与 frolic 远亲但无可确认的现代构词成分）。字母不可切分为有效词元，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "grind",
+  "gloss_zh": "磨；碾；苦差；用功的学生",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline `grind`：Old English grindan 'to grind'（古英语本族强变化动词，词源单一）。无可辨认构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "elected",
+  "gloss_zh": "选举的；推选出的",
+  "status": "ANALYZED",
+  "split": "elect(选举；推选) + -ed(已…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "elect",
+    "type": "stem",
+    "table_form": "elect",
+    "meaning": "选举；推选（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "elect",
+     "note": "elect (adj./v.) late 14c., from Latin electus, past participle of eligere 'to choose' (= ex- + legere); 英语自由词干"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：elect（Etymonline `elect`，late 14c. ← 拉丁 electus「被选出的」，自由词干走通道②）+ -ed（表内过去分词后缀，v3.3 必须拆出）。elect+-ed 拼回 elected。"
+ },
+ {
+  "word": "parker",
+  "gloss_zh": "停放车辆的人",
+  "status": "ANALYZED",
+  "split": "park(停放；公园) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "park",
+    "type": "stem",
+    "table_form": "park",
+    "meaning": "停放；停车；公园（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "park",
+     "note": "park (n.) early 14c., 'enclosed place,' from Old French parc 'enclosure'; 用作动词「停放车辆」，自由词干"
+    }
+   },
+   {
+    "form": "-er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物（施事名词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：park（Etymonline `park`，early 14c.，古法语 parc「围地」，英语自由词干走通道②，动词义「停放」）+ -er（表内施事名词后缀）。park+-er 拼回 parker。"
+ },
+ {
+  "word": "keyboard",
+  "gloss_zh": "键盘",
+  "status": "ANALYZED",
+  "split": "key(键；钥匙) + board(板)",
+  "morphemes": [
+   {
+    "form": "key",
+    "type": "stem",
+    "table_form": "key",
+    "meaning": "键；钥匙（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "key",
+     "note": "key (n.) Old English cæg 'key'; 现代义「琴键、按键」，自由词干"
+    }
+   },
+   {
+    "form": "board",
+    "type": "stem",
+    "table_form": "board",
+    "meaning": "板；木板（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "board",
+     "note": "board (n.) Old English bord 'board, plank, table'; 自由词干"
+    }
+   }
+  ],
+  "reason": "复合词：key（Etymonline `key`，古英语 cæg「钥匙/键」）+ board（Etymonline `board`，古英语 bord「板」），两个自由词干走通道②，key+board 拼回 keyboard。词典复合构词，拼回吻合。"
+ },
+ {
+  "word": "vanilla",
+  "gloss_zh": "香草；香子兰；香草味的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词＋音变，按 §5.6 固化整词。Etymonline/Merriam-Webster `vanilla`：17c.，borrowed from New Latin ← Spanish vainilla 'the vanilla plant, small pod' ← vaina 'sheath' ← Latin vagina 'sheath'。词典成分 vaina+-illa 为西班牙语/拉丁语形，进入英语后经音变写作 vanilla，无法按实际拼写干净拼回（vainilla≠vanilla），三重门槛第①条不满足，不标 rule_gap，判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "wounded",
+  "gloss_zh": "受伤的；受伤者",
+  "status": "ANALYZED",
+  "split": "wound(伤害；伤口) + -ed(已…的；过去分词)",
+  "morphemes": [
+   {
+    "form": "wound",
+    "type": "stem",
+    "table_form": "wound",
+    "meaning": "伤害；伤口（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "wound",
+     "note": "wound (n.) Old English wund 'wound, injury'; 自由词干"
+    }
+   },
+   {
+    "form": "-ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：wound（Etymonline `wound`，古英语 wund「伤口」，自由词干走通道②）+ -ed（表内过去分词后缀，v3.3 必须拆出）。wound+-ed 拼回 wounded。"
+ },
+ {
+  "word": "lone",
+  "gloss_zh": "孤单的；孤立的；单身的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "截短词，按 §5.6 固化整词。Etymonline `lone`：late 14c., shortening of alone (q.v.) by weakening of stress or else by misdivision of what is properly all one。词典给出来源 alone/all one，但 lone 系截短而成，无法按实际拼写分段拼回 alone 的成分，三重门槛第①条不满足，不标 rule_gap，判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "insure",
+  "gloss_zh": "保险；确保；投保",
+  "status": "ANALYZED",
+  "split": "in-(使…进入状态) + sure(确定的；安全的)",
+  "morphemes": [
+   {
+    "form": "in-",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "使…进入状态；在内",
+    "source": "前缀"
+   },
+   {
+    "form": "sure",
+    "type": "stem",
+    "table_form": "sure",
+    "meaning": "确定的；安全的（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sure",
+     "note": "sure (adj.) c. 1300, from Old French seur 'secure, safe,' from Latin securus 'free from care'; 自由词干"
+    }
+   }
+  ],
+  "reason": "派生词：in-（表内前缀，此处取「使进入…状态」义）+ sure（Etymonline `sure`，c. 1300，古法语 seur ← 拉丁 securus「安全」，自由词干走通道②）。in+sure 拼回 insure，义为「使确定→确保、保险」。"
+ },
+ {
+  "word": "shotgun",
+  "gloss_zh": "散弹猎枪",
+  "status": "ANALYZED",
+  "split": "shot(射击；弹丸) + gun(枪)",
+  "morphemes": [
+   {
+    "form": "shot",
+    "type": "stem",
+    "table_form": "shot",
+    "meaning": "射击；弹丸（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "shot",
+     "note": "shot (n.) Old English sceot 'a shot, missile'; 自由词干"
+    }
+   },
+   {
+    "form": "gun",
+    "type": "stem",
+    "table_form": "gun",
+    "meaning": "枪；炮（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "gun",
+     "note": "gun (n.) mid-14c., 'large projectile weapon'; 自由词干"
+    }
+   }
+  ],
+  "reason": "复合词：shot（Etymonline `shot`，古英语 sceot「射击/弹丸」）+ gun（Etymonline `gun`，mid-14c.「枪炮」），两个自由词干走通道②，shot+gun 拼回 shotgun。"
+ },
+ {
+  "word": "graphic",
+  "gloss_zh": "图解的；生动的；绘画的",
+  "status": "ANALYZED",
+  "split": "graph(写；绘画) + -ic(…的；具有…性质的)",
+  "morphemes": [
+   {
+    "form": "graph",
+    "type": "root",
+    "table_form": "graph",
+    "meaning": "写；绘画（表内「写」，希腊 graphe 引申为绘画/图解）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ic",
+    "type": "suffix",
+    "table_form": "-ic",
+    "meaning": "…的；具有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：graph（roots_table_v2.txt 字根表已登记「写」，对应希腊 graphe「书写/描绘」）+ -ic（表内形容词后缀）。Etymonline `graphic`：1680s 'relating to writing or painting,' from Latin graphicus ← Greek graphikos ← graphe 'writing'。graph+-ic 拼回 graphic。"
+ },
+ {
+  "word": "mainland",
+  "gloss_zh": "大陆；本土",
+  "status": "ANALYZED",
+  "split": "main(主要的；本土的) + land(陆地)",
+  "morphemes": [
+   {
+    "form": "main",
+    "type": "stem",
+    "table_form": "main",
+    "meaning": "主要的；大陆的（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "main",
+     "note": "main (adj.) Old English mægen 'strength, force,' 后引申「主要的」; 自由词干"
+    }
+   },
+   {
+    "form": "land",
+    "type": "stem",
+    "table_form": "land",
+    "meaning": "陆地；土地（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "land",
+     "note": "land (n.) Old English land 'ground, soil, territory'; 自由词干"
+    }
+   }
+  ],
+  "reason": "复合词：main（Etymonline `main`，古英语 mægen「力量→主要的」）+ land（Etymonline `land`，古英语 land「土地」），两个自由词干走通道②，main+land 拼回 mainland。"
+ },
+ {
+  "word": "subway",
+  "gloss_zh": "地铁；地道",
+  "status": "ANALYZED",
+  "split": "sub-(在下) + way(道路)",
+  "morphemes": [
+   {
+    "form": "sub-",
+    "type": "prefix",
+    "table_form": "sub-",
+    "meaning": "在下；次；接近",
+    "source": "前缀"
+   },
+   {
+    "form": "way",
+    "type": "stem",
+    "table_form": "way",
+    "meaning": "道路；通道（词典自由词干）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "way",
+     "note": "way (n.) Old English weg 'path, road, way'; 自由词干"
+    }
+   }
+  ],
+  "reason": "复合词：sub-（表内前缀「在下」）+ way（Etymonline `way`，古英语 weg「道路」，自由词干走通道②）。sub+way 拼回 subway，义为「地下的通道→地铁、地道」。"
+ },
+ {
+  "word": "descent",
+  "gloss_zh": "降落；下降；血统；家系；侵袭",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline `descent`：c. 1300 'genealogical extraction,' from Old French descente 'descent, lineage,' formed from descendre 'to come down' on analogy of French nouns (such as attente from attendre); 词条明言 'the etymological English word from Latin would be *descence'。descendre ← Latin descendere = de- 'down' + scandere 'to climb'（表内有 de- 与 scend「爬；攀登」）。但按实际拼写 de+scend+-t 得 *descendt，无法拼回 descent；若借 scent 段则与英语 scent（气味）同形异源（§3.4 禁止）。现代英语形经古法语缩合音变，三重门槛第①条不满足，按 §5.6 固化整词，暂不拆分。"
+ },
+ {
+  "word": "deficiency",
+  "gloss_zh": "缺乏；不足",
+  "status": "ANALYZED",
+  "split": "de-(向下；去除) + fic(做；制造) + -iency(…的状态)",
+  "morphemes": [
+   {
+    "form": "de",
+    "type": "prefix",
+    "table_form": "de-",
+    "meaning": "向下；去除；否定",
+    "source": "前缀"
+   },
+   {
+    "form": "fic",
+    "type": "root",
+    "table_form": "fic",
+    "meaning": "制造；做",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "iency",
+    "type": "suffix",
+    "table_form": "-iency",
+    "meaning": "…的状态／缺乏",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline deficiency ← Late Latin deficientia ← deficere = de-+facere。de-/fic 为表内词元，-iency（源 -entia）已补入字根表；de+fic+-iency 拼回 deficiency 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "transplant",
+  "gloss_zh": "移植；使移居；移居者",
+  "status": "ANALYZED",
+  "split": "trans-(穿过；转变) + plant(植物；种植)",
+  "morphemes": [
+   {
+    "form": "trans-",
+    "type": "prefix",
+    "table_form": "trans-",
+    "meaning": "穿过；越过；转变",
+    "source": "前缀"
+   },
+   {
+    "form": "plant",
+    "type": "root",
+    "table_form": "plant",
+    "meaning": "植物；种植",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "复合词：trans-（表内前缀）+ plant（表内字根「植物；种植」，与词典 plant 同源）。Etymonline `transplant`：1550s 'to plant or set in another place,' from trans- 'across' + plant。trans+plant 拼回 transplant。"
+ },
+ {
+  "word": "explosive",
+  "gloss_zh": "炸药；爆炸的；易爆发的",
+  "status": "ANALYZED",
+  "split": "explos(爆发；驱出) + -ive(…的)",
+  "morphemes": [
+   {
+    "form": "explos",
+    "type": "root",
+    "table_form": "explos",
+    "meaning": "爆发；驱出",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ive",
+    "type": "suffix",
+    "table_form": "-ive",
+    "meaning": "…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline explosive ← 拉丁 explos-（explodere 过去分词词干）+ -ive。词干 explos 已补入字根表（内部 ex-+plaudere 不再细分），explos+-ive 拼回 explosive 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "pudding",
+  "gloss_zh": "布丁",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词／词源存疑。Etymonline `pudding`：c. 1300 'a kind of sausage,' perhaps from a West Germanic stem *pud- 'to swell'（另一说 Old French boudin ← Vulgar Latin *botellinus ← Latin botellus 'sausage'，词条谓 'the proposed change of French b- to English p- presents difficulties'）。词典未给出可确认的英语构词成分，无从分段，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "illuminate",
+  "gloss_zh": "照明；阐明；用灯装饰；使灿烂",
+  "status": "ANALYZED",
+  "split": "il-(进入；使… [in- 在 l 前的同化形]) + lumin(光) + -ate(使…)",
+  "morphemes": [
+   {
+    "form": "il-",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "进入；在内（in- 在 l 前的同化变体）",
+    "source": "前缀"
+   },
+   {
+    "form": "lumin",
+    "type": "root",
+    "table_form": "lumin",
+    "meaning": "光",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ate",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "使…；有…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：il-（表内登记 in- 在 l 前的同化变体，写明原形 in-＋实际形态 il-＋同化说明）+ lumin（表内字根「光」，对应词典 lumen）+ -ate（表内使役后缀）。Etymonline `illuminate`：late 14c., from Latin illuminatus, pp. of illuminare 'to light up' = il- (assimilated in-) + luminare ← lumen 'light'。il+lumin+ate 拼回 illuminate。"
+ },
+ {
+  "word": "congressman",
+  "gloss_zh": "国会议员；众议院议员",
+  "status": "ANALYZED",
+  "split": "con-(一起；共同) + gress(走) + -man(…的人)",
+  "morphemes": [
+   {
+    "form": "con-",
+    "type": "prefix",
+    "table_form": "con-",
+    "meaning": "一起；共同（com- 的最常用同化形式）",
+    "source": "前缀"
+   },
+   {
+    "form": "gress",
+    "type": "root",
+    "table_form": "gress",
+    "meaning": "走（= grad 登记变体）",
+    "source": "字根-变体"
+   },
+   {
+    "form": "-man",
+    "type": "suffix",
+    "table_form": "-man",
+    "meaning": "…的人",
+    "source": "后缀"
+   }
+  ],
+  "reason": "复合/派生词：con-（表内前缀 com- 同化形）+ gress（表内 grad 的登记变体「走」）+ -man（表内后缀「…的人」）。Etymonline `congress`：late 14c., from Latin congressus 'a coming together,' pp. of congredi = con- 'together' + gradi 'to step, walk'。con+gress+man 拼回 congressman。"
+ },
+ {
+  "word": "adjacent",
+  "gloss_zh": "毗连的；邻近的；连接的",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline `adjacent`：late 14c. 'lying near, bordering upon,' from Latin adjacentem (nominative adjacens), present participle of adjacere 'to lie near' = ad- 'to, near' + jacere 'to lie'。词典构词 ad-（表内前缀）+ jac（此处义为「躺；位于」）+ -ent（表内后缀）可按实际拼写干净拼回 adjacent；但 roots_table_v2.txt 中 jac=「投掷」（源自 jacere 'to throw'），与本词 jacere 'to lie' 同形异源（§3.4 明令分开，不得套用），字根表缺「躺；位于」义 jac 词元，三重门槛第②条不满足，按规则判整词并标 rule_gap。 ｜v3.4：jacere'躺/位于'与表内 jac'投掷'同形异源，需单独登记 jac(躺) 词元后再复核；暂维持 NEEDS_REVIEW。"
+ },
+ {
+  "word": "collins",
+  "gloss_zh": "柯林斯酒",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专名（音译酒名）。`collins`（如 Tom Collins）源于人名/专名（19 世纪以人名命名的鸡尾酒），属专有名词，按 §5.2 专名不拆、判 NOT_ANALYZABLE。字母组合不构成英语词元，三重门槛不满足。"
+ },
+ {
+  "word": "evolutionary",
+  "gloss_zh": "进化的；进化论的；发展的",
+  "status": "ANALYZED",
+  "split": "e-(向外) + volut(滚动；展开) + -ary(…的)",
+  "morphemes": [
+   {
+    "form": "e",
+    "type": "prefix",
+    "table_form": "e-",
+    "meaning": "出；向外",
+    "source": "前缀"
+   },
+   {
+    "form": "volut",
+    "type": "root",
+    "table_form": "volut",
+    "meaning": "滚动；展开",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ary",
+    "type": "suffix",
+    "table_form": "-ary",
+    "meaning": "…的；与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline evolution ← 拉丁 evolutio ← evolvere = ex-+volvere 'to roll'。e-（ex-辅音前同化）与 volut（滚动）已补入字根表，-ary 为表内后缀；e+volut+-ary 拼回 evolutionary 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "analogy",
+  "gloss_zh": "相似；类似；模拟",
+  "status": "ANALYZED",
+  "split": "ana-(依据；相应 [希腊语 ana-]) + log(说；理性〔logos〕) + -y(…的状态／性质)",
+  "morphemes": [
+   {
+    "form": "ana-",
+    "type": "prefix",
+    "table_form": "ana-",
+    "meaning": "依据；相应（希腊语 ana-；表内义「向上；向后；再」）",
+    "source": "前缀"
+   },
+   {
+    "form": "log",
+    "type": "root",
+    "table_form": "log",
+    "meaning": "说；言语／理性（希腊 logos）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "派生词：ana-（表内前缀）+ log（表内字根「说」，对应希腊 logos「言语/理性」）+ -y（表内抽象名词后缀）。Etymonline `analogy`：1530s 'similarity,' from Latin analogia, from Greek analogos 'proportionate' = ana- 'according to' + logos 'word, reason'。ana+log+y 拼回 analogy；希腊 ana- 在此为「按照/相应」义，与表中「向上；向后；再」为同一前缀的不同义项，已在 meaning 注明，不套用异源词元义。"
+ },
+ {
+  "word": "grill",
+  "gloss_zh": "烤架；铁格子；烤肉；严加盘问",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词＋音变，按 §5.6 固化整词。Etymonline `grill`：1680s 'gridiron,' from French gril ← Old French greil, alteration of graille ← Latin craticula 'small gridiron,' diminutive of cratis 'wickerwork'。词典成分 crat-/-cula 为拉丁语形，进入法语、英语后经音变写作 grill，无法按实际拼写干净拼回（grail/greil→grill），三重门槛第①条不满足，不标 rule_gap，判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "innocence",
+  "gloss_zh": "无罪；天真；清白",
+  "status": "ANALYZED",
+  "split": "in-(不) + noc(伤害) + -ence(…的状态)",
+  "morphemes": [
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "不；非",
+    "source": "前缀"
+   },
+   {
+    "form": "noc",
+    "type": "root",
+    "table_form": "noc",
+    "meaning": "伤害",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ence",
+    "type": "suffix",
+    "table_form": "-ence",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline innocence ← 拉丁 innocentia = in-'not'+nocere 'to harm'。in-/noc 为表内词元，-ence（源 -entia，ance 变体）已补入字根表；in+noc+-ence 拼回 innocence 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "flaw",
+  "gloss_zh": "缺点；裂纹；瑕疵；一阵狂风",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词／词源存疑。Etymonline `flaw`：c. 1300 'a defect,' perhaps from a West Germanic stem *pud-type 或 Old Norse fla 'flake, slab'，词条本身列出多种推测且不确定（'perhaps'）。无可确认的英语构词成分，不可字母相似硬拆，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "locality",
+  "gloss_zh": "地方；所在；位置；地区",
+  "status": "ANALYZED",
+  "split": "loc(地方) + -al(…的) + -ity(…的状态)",
+  "morphemes": [
+   {
+    "form": "loc",
+    "type": "root",
+    "table_form": "loc",
+    "meaning": "地方",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "…的；与…有关的",
+    "source": "后缀"
+   },
+   {
+    "form": "ity",
+    "type": "suffix",
+    "table_form": "-ity",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.4 补词元改判：Etymonline locality ← 拉丁 localitas ← localis ← locus 'place'。loc 为表内字根，-al 为表内后缀，-ity 已补入字根表；loc+al+-ity 拼回 locality 吻合。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "pony",
+  "gloss_zh": "矮种马；小型的；每日摘要的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词／词源不确定。Etymonline `pony`：1650s, probably from French poney (16c.), of uncertain origin（可能与 Latin pullus「幼畜」远亲但词条标 probably、不确定）。无可确认的英语构词成分，按 §5.2 判 NOT_ANALYZABLE。"
+ }
+]

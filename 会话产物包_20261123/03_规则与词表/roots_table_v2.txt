@@ -725,6 +725,14 @@ viti | 缺陷；罪恶
 vic | 缺陷；罪恶
 pag | 捆绑；固定（源 pangere；propaganda 词干，v3.4 补录）
 
+formid | 恐惧；畏惧 | v3.4补录：源 formido/formidare；formidable
+explos | 爆发；驱出 | v3.4补录：源 explodere 过去分词词干；explosive/explosion
+volut | 滚动；展开 | v3.4补录：源 volvere；evolve/evolution/evolutionary
+voc | 呼喊；声音 | v3.4补录：源 vocare/vox；invoke/vocal
+vok | 呼喊；声音 | v3.4补录：voc 变体；invoke
+und | 波浪 | v3.4补录：源 unda/undare；abundance/undulate
+iatr | 治疗；医生 | v3.4补录：源 iatros/iatreia；psychiatric/psychiatry
+
 # 字根-变体
 字根 | 变体
 ac | acr
@@ -1026,6 +1034,8 @@ im- | （in- 在 b／m／p 前的同化变体）①进入；在内 ②不；非�
 il- | （in- 在 l 前的同化变体）①进入；在内 ②不；非；相反 | 据权威补充
 ir- | （in- 在 r 前的同化变体）①进入；在内 ②不；非；相反 | 据权威补充
 
+e- | 出；向外（ex- 在辅音前同化形） | v3.4补录：源 ex-；evolve/evade
+
 # 后缀
 词元 | 含义 | 来源
 -ain | …的人 | 据权威补充
@@ -1147,3 +1157,9 @@ ir- | （in- 在 r 前的同化变体）①进入；在内 ②不；非；相反
 -ious | 有…性质的；充满…的（-ous 的变体） | 据权威补充
 -anda | 拉丁动形容词后缀：可被…的；应被…的（propaganda，v3.4 补录） | 词典词源
 -llion | 大数后缀：百万量级（million/trillion/billion，v3.4 补录） | 词典词源
+
+-ity | …的状态／性质（抽象名词后缀） | v3.4补录：源 Latin -itas；clarity/locality/solidarity/ethnicity
+-iency | …的状态／缺乏（抽象名词后缀） | v3.4补录：源 Latin -entia；deficiency/efficiency
+-ence | …的状态／性质（抽象名词后缀） | v3.4补录：源 Latin -entia，-ance 变体；innocence/difference
+-oir | …的场所／集合（名词后缀） | v3.4补录：源 Latin -orium（-ory 同源）；reservoir
+-iatric | …治疗的；…医学的 | v3.4补录：源 Greek iatreia；psychiatric/geriatric
