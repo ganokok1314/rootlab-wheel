@@ -1,0 +1,6600 @@
+{
+ "meta": {
+  "source": "stage0_results.csv 同词族差分 + latin_stems 种子表",
+  "samples": 2000,
+  "mappings": 716,
+  "from_data": 639,
+  "from_seed": 77,
+  "conf_ge_0.8": 627,
+  "conf_0.5_0.8": 10,
+  "conf_lt_0.5": 2
+ },
+ "variants": {
+  "it": {
+   "main": "it",
+   "conf": 1.0,
+   "votes": {
+    "it": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "one": {
+   "main": "an",
+   "conf": 1.0,
+   "votes": {
+    "an": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "come": {
+   "main": "come",
+   "conf": 1.0,
+   "votes": {
+    "come": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "how": {
+   "main": "how",
+   "conf": 1.0,
+   "votes": {
+    "how": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "hap": {
+   "main": "happ",
+   "conf": 1.0,
+   "votes": {
+    "happ": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "import": {
+   "main": "import",
+   "conf": 1.0,
+   "votes": {
+    "import": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sum": {
+   "main": "est",
+   "conf": 1.0,
+   "votes": {
+    "est": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "lout": {
+   "main": "litt",
+   "conf": 1.0,
+   "votes": {
+    "litt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "facio": {
+   "main": "fac",
+   "conf": 0.25,
+   "votes": {
+    "fac": 1,
+    "ficient": 1,
+    "fetti": 1,
+    "fectuate": 1,
+    "fact": 0.5,
+    "fect": 0.5,
+    "fic": 0.5
+   },
+   "n": 6,
+   "informative": true
+  },
+  "stand": {
+   "main": "stand",
+   "conf": 1.0,
+   "votes": {
+    "stand": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "teach": {
+   "main": "teach",
+   "conf": 1.0,
+   "votes": {
+    "teach": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "capio": {
+   "main": "ceive",
+   "conf": 0.5,
+   "votes": {
+    "ceive": 1,
+    "cupy": 1,
+    "capt": 0.5,
+    "cept": 0.5,
+    "ceiv": 0.5,
+    "cip": 0.5
+   },
+   "n": 3,
+   "informative": true
+  },
+  "muse": {
+   "main": "mus",
+   "conf": 1.0,
+   "votes": {
+    "mus": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "scribo": {
+   "main": "scribe",
+   "conf": 0.333,
+   "votes": {
+    "scribe": 1,
+    "cribe": 1,
+    "script": 1,
+    "scrib": 0.5
+   },
+   "n": 3,
+   "informative": true
+  },
+  "volvo": {
+   "main": "volve",
+   "conf": 1.0,
+   "votes": {
+    "volve": 1,
+    "volut": 0.5,
+    "volv": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "turn": {
+   "main": "turn",
+   "conf": 1.0,
+   "votes": {
+    "turn": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "especial": {
+   "main": "especi",
+   "conf": 1.0,
+   "votes": {
+    "especi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "centre": {
+   "main": "centr",
+   "conf": 1.0,
+   "votes": {
+    "centr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "universe": {
+   "main": "univer",
+   "conf": 1.0,
+   "votes": {
+    "univer": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "struo": {
+   "main": "struct",
+   "conf": 1.0,
+   "votes": {
+    "struct": 1,
+    "stru": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "duco": {
+   "main": "duce",
+   "conf": 1.0,
+   "votes": {
+    "duce": 2,
+    "duct": 0.5,
+    "duc": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "near": {
+   "main": "near",
+   "conf": 1.0,
+   "votes": {
+    "near": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "real": {
+   "main": "real",
+   "conf": 1.0,
+   "votes": {
+    "real": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "gradior": {
+   "main": "gres",
+   "conf": 1.0,
+   "votes": {
+    "gres": 1,
+    "gress": 0.5,
+    "grad": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "vary": {
+   "main": "var",
+   "conf": 1.0,
+   "votes": {
+    "var": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sto": {
+   "main": "tant",
+   "conf": 0.667,
+   "votes": {
+    "tant": 2,
+    "stance": 1,
+    "stat": 0.5,
+    "stant": 0.5,
+    "stit": 0.5,
+    "sist": 0.5
+   },
+   "n": 4,
+   "informative": true
+  },
+  "exact": {
+   "main": "exact",
+   "conf": 1.0,
+   "votes": {
+    "exact": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ease": {
+   "main": "ease",
+   "conf": 1.0,
+   "votes": {
+    "ease": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "invest": {
+   "main": "inv",
+   "conf": 1.0,
+   "votes": {
+    "inv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sudden": {
+   "main": "sudden",
+   "conf": 1.0,
+   "votes": {
+    "sudden": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "tango": {
+   "main": "tire",
+   "conf": 0.5,
+   "votes": {
+    "tire": 1,
+    "teg": 1,
+    "tact": 0.5,
+    "tang": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "place": {
+   "main": "place",
+   "conf": 1.0,
+   "votes": {
+    "place": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "your": {
+   "main": "your",
+   "conf": 1.0,
+   "votes": {
+    "your": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "spondeo": {
+   "main": "spond",
+   "conf": 1.0,
+   "votes": {
+    "spond": 1,
+    "spons": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "velo": {
+   "main": "veal",
+   "conf": 1.0,
+   "votes": {
+    "veal": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "culture": {
+   "main": "cultur",
+   "conf": 1.0,
+   "votes": {
+    "cultur": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "candid": {
+   "main": "candid",
+   "conf": 1.0,
+   "votes": {
+    "candid": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "face": {
+   "main": "face",
+   "conf": 1.0,
+   "votes": {
+    "face": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "write": {
+   "main": "writ",
+   "conf": 1.0,
+   "votes": {
+    "writ": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "pendeo": {
+   "main": "pend",
+   "conf": 1.0,
+   "votes": {
+    "pend": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tendo": {
+   "main": "tend",
+   "conf": 1.0,
+   "votes": {
+    "tend": 1,
+    "tens": 0.5,
+    "tent": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "commerce": {
+   "main": "commerc",
+   "conf": 1.0,
+   "votes": {
+    "commerc": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "involve": {
+   "main": "involv",
+   "conf": 1.0,
+   "votes": {
+    "involv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "interest": {
+   "main": "inter",
+   "conf": 1.0,
+   "votes": {
+    "inter": 2
+   },
+   "n": 2,
+   "informative": true
+  },
+  "consider": {
+   "main": "consid",
+   "conf": 1.0,
+   "votes": {
+    "consid": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "change": {
+   "main": "change",
+   "conf": 1.0,
+   "votes": {
+    "change": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "south": {
+   "main": "south",
+   "conf": 1.0,
+   "votes": {
+    "south": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "research": {
+   "main": "research",
+   "conf": 1.0,
+   "votes": {
+    "research": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "contribute": {
+   "main": "contribut",
+   "conf": 1.0,
+   "votes": {
+    "contribut": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "report": {
+   "main": "report",
+   "conf": 1.0,
+   "votes": {
+    "report": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "rengier": {
+   "main": "rrange",
+   "conf": 1.0,
+   "votes": {
+    "rrange": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "live": {
+   "main": "liv",
+   "conf": 1.0,
+   "votes": {
+    "liv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "previous": {
+   "main": "previou",
+   "conf": 1.0,
+   "votes": {
+    "previou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "extreme": {
+   "main": "extreme",
+   "conf": 1.0,
+   "votes": {
+    "extreme": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "fame": {
+   "main": "fam",
+   "conf": 1.0,
+   "votes": {
+    "fam": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "iacio": {
+   "main": "ject",
+   "conf": 1.0,
+   "votes": {
+    "ject": 2,
+    "iect": 0.5
+   },
+   "n": 4,
+   "informative": true
+  },
+  "sisto": {
+   "main": "sist",
+   "conf": 1.0,
+   "votes": {
+    "sist": 3
+   },
+   "n": 3,
+   "informative": true
+  },
+  "east": {
+   "main": "east",
+   "conf": 1.0,
+   "votes": {
+    "east": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "reason": {
+   "main": "reason",
+   "conf": 1.0,
+   "votes": {
+    "reason": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "pando": {
+   "main": "pand",
+   "conf": 1.0,
+   "votes": {
+    "pand": 1,
+    "pans": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ploro": {
+   "main": "plore",
+   "conf": 1.0,
+   "votes": {
+    "plore": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "knowen": {
+   "main": "cknowledge",
+   "conf": 1.0,
+   "votes": {
+    "cknowledge": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "organ": {
+   "main": "organ",
+   "conf": 1.0,
+   "votes": {
+    "organ": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "venire": {
+   "main": "venue",
+   "conf": 1.0,
+   "votes": {
+    "venue": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "basic": {
+   "main": "basic",
+   "conf": 1.0,
+   "votes": {
+    "basic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vestigate": {
+   "main": "vestigate",
+   "conf": 1.0,
+   "votes": {
+    "vestigate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ligo": {
+   "main": "ly",
+   "conf": 1.0,
+   "votes": {
+    "ly": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cedo": {
+   "main": "ceed",
+   "conf": 0.5,
+   "votes": {
+    "ceed": 1,
+    "cessive": 1,
+    "cess": 0.5,
+    "ced": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "cado": {
+   "main": "cident",
+   "conf": 1.0,
+   "votes": {
+    "cident": 1,
+    "cas": 0.5,
+    "cad": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "fun": {
+   "main": "funn",
+   "conf": 1.0,
+   "votes": {
+    "funn": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "significant": {
+   "main": "significant",
+   "conf": 1.0,
+   "votes": {
+    "significant": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "character": {
+   "main": "charact",
+   "conf": 1.0,
+   "votes": {
+    "charact": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "idea": {
+   "main": "ide",
+   "conf": 1.0,
+   "votes": {
+    "ide": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "inflate": {
+   "main": "inflat",
+   "conf": 1.0,
+   "votes": {
+    "inflat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "perfect": {
+   "main": "perfect",
+   "conf": 1.0,
+   "votes": {
+    "perfect": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "quaero": {
+   "main": "quiry",
+   "conf": 1.0,
+   "votes": {
+    "quiry": 1,
+    "quisit": 0.5,
+    "quaesit": 0.5,
+    "quer": 0.5,
+    "quir": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "current": {
+   "main": "curren",
+   "conf": 0.5,
+   "votes": {
+    "curren": 1,
+    "current": 1
+   },
+   "n": 2,
+   "informative": true
+  },
+  "drama": {
+   "main": "drama",
+   "conf": 1.0,
+   "votes": {
+    "drama": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "luck": {
+   "main": "luck",
+   "conf": 1.0,
+   "votes": {
+    "luck": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mitto": {
+   "main": "mitt",
+   "conf": 1.0,
+   "votes": {
+    "mitt": 1,
+    "miss": 0.5,
+    "mit": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "pollute": {
+   "main": "pollut",
+   "conf": 1.0,
+   "votes": {
+    "pollut": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "remain": {
+   "main": "remain",
+   "conf": 1.0,
+   "votes": {
+    "remain": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "visus": {
+   "main": "vis",
+   "conf": 1.0,
+   "votes": {
+    "vis": 1
+   },
+   "n": 2,
+   "informative": true
+  },
+  "mando": {
+   "main": "mand",
+   "conf": 1.0,
+   "votes": {
+    "mand": 1,
+    "mans": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "maintain": {
+   "main": "mainten",
+   "conf": 1.0,
+   "votes": {
+    "mainten": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "restrict": {
+   "main": "restrict",
+   "conf": 1.0,
+   "votes": {
+    "restrict": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "alesco": {
+   "main": "alition",
+   "conf": 1.0,
+   "votes": {
+    "alition": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "country": {
+   "main": "country",
+   "conf": 1.0,
+   "votes": {
+    "country": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "relate": {
+   "main": "rel",
+   "conf": 1.0,
+   "votes": {
+    "rel": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "spend": {
+   "main": "spend",
+   "conf": 1.0,
+   "votes": {
+    "spend": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "depend": {
+   "main": "depend",
+   "conf": 1.0,
+   "votes": {
+    "depend": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "digit": {
+   "main": "digit",
+   "conf": 1.0,
+   "votes": {
+    "digit": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "statute": {
+   "main": "statut",
+   "conf": 1.0,
+   "votes": {
+    "statut": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "do": {
+   "main": "nt",
+   "conf": 1.0,
+   "votes": {
+    "nt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "educate": {
+   "main": "educat",
+   "conf": 1.0,
+   "votes": {
+    "educat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "teenage": {
+   "main": "teenag",
+   "conf": 1.0,
+   "votes": {
+    "teenag": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "deal": {
+   "main": "deal",
+   "conf": 1.0,
+   "votes": {
+    "deal": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "police": {
+   "main": "police",
+   "conf": 1.0,
+   "votes": {
+    "police": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "critic": {
+   "main": "critic",
+   "conf": 1.0,
+   "votes": {
+    "critic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vincio": {
+   "main": "vince",
+   "conf": 1.0,
+   "votes": {
+    "vince": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "social": {
+   "main": "social",
+   "conf": 1.0,
+   "votes": {
+    "social": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "mark": {
+   "main": "mark",
+   "conf": 1.0,
+   "votes": {
+    "mark": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "guide": {
+   "main": "guid",
+   "conf": 1.0,
+   "votes": {
+    "guid": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "personal": {
+   "main": "person",
+   "conf": 1.0,
+   "votes": {
+    "person": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "traho": {
+   "main": "tract",
+   "conf": 1.0,
+   "votes": {
+    "tract": 2
+   },
+   "n": 4,
+   "informative": true
+  },
+  "operate": {
+   "main": "operat",
+   "conf": 1.0,
+   "votes": {
+    "operat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rue": {
+   "main": "ru",
+   "conf": 1.0,
+   "votes": {
+    "ru": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "terreo": {
+   "main": "terr",
+   "conf": 1.0,
+   "votes": {
+    "terr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "apto": {
+   "main": "apt",
+   "conf": 1.0,
+   "votes": {
+    "apt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "conserve": {
+   "main": "conserv",
+   "conf": 1.0,
+   "votes": {
+    "conserv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "grate": {
+   "main": "grate",
+   "conf": 1.0,
+   "votes": {
+    "grate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "constituent": {
+   "main": "constitu",
+   "conf": 1.0,
+   "votes": {
+    "constitu": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "music": {
+   "main": "mus",
+   "conf": 1.0,
+   "votes": {
+    "mus": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "horreo": {
+   "main": "horr",
+   "conf": 1.0,
+   "votes": {
+    "horr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "oversea": {
+   "main": "oversea",
+   "conf": 1.0,
+   "votes": {
+    "oversea": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "scholar": {
+   "main": "scholar",
+   "conf": 1.0,
+   "votes": {
+    "scholar": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "plaudo": {
+   "main": "plode",
+   "conf": 0.5,
+   "votes": {
+    "plode": 1,
+    "plaud": 1
+   },
+   "n": 2,
+   "informative": true
+  },
+  "innovate": {
+   "main": "innovat",
+   "conf": 1.0,
+   "votes": {
+    "innovat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "according": {
+   "main": "accord",
+   "conf": 1.0,
+   "votes": {
+    "accord": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "remove": {
+   "main": "remov",
+   "conf": 1.0,
+   "votes": {
+    "remov": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "set": {
+   "main": "set",
+   "conf": 1.0,
+   "votes": {
+    "set": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "effective": {
+   "main": "effective",
+   "conf": 1.0,
+   "votes": {
+    "effective": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "certain": {
+   "main": "certain",
+   "conf": 1.0,
+   "votes": {
+    "certain": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "eighteen": {
+   "main": "eighteen",
+   "conf": 1.0,
+   "votes": {
+    "eighteen": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "pension": {
+   "main": "pension",
+   "conf": 1.0,
+   "votes": {
+    "pension": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "fly": {
+   "main": "fly",
+   "conf": 1.0,
+   "votes": {
+    "fly": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sad": {
+   "main": "sad",
+   "conf": 1.0,
+   "votes": {
+    "sad": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "defend": {
+   "main": "defend",
+   "conf": 1.0,
+   "votes": {
+    "defend": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "travel": {
+   "main": "travel",
+   "conf": 1.0,
+   "votes": {
+    "travel": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "trade": {
+   "main": "trad",
+   "conf": 1.0,
+   "votes": {
+    "trad": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tueor": {
+   "main": "tu",
+   "conf": 1.0,
+   "votes": {
+    "tu": 1,
+    "tuit": 0.5,
+    "tut": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "fateor": {
+   "main": "fes",
+   "conf": 1.0,
+   "votes": {
+    "fes": 1,
+    "fass": 0.5,
+    "fat": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "start": {
+   "main": "start",
+   "conf": 1.0,
+   "votes": {
+    "start": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "hoste": {
+   "main": "host",
+   "conf": 1.0,
+   "votes": {
+    "host": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "exclusive": {
+   "main": "exclusive",
+   "conf": 1.0,
+   "votes": {
+    "exclusive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sexual": {
+   "main": "sexu",
+   "conf": 1.0,
+   "votes": {
+    "sexu": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "nominate": {
+   "main": "nomin",
+   "conf": 1.0,
+   "votes": {
+    "nomin": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "correspond": {
+   "main": "correspond",
+   "conf": 1.0,
+   "votes": {
+    "correspond": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "broad": {
+   "main": "broad",
+   "conf": 1.0,
+   "votes": {
+    "broad": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "stringo": {
+   "main": "tres",
+   "conf": 1.0,
+   "votes": {
+    "tres": 1,
+    "strict": 0.5,
+    "string": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "remarkable": {
+   "main": "remarkab",
+   "conf": 1.0,
+   "votes": {
+    "remarkab": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "coca": {
+   "main": "coca",
+   "conf": 1.0,
+   "votes": {
+    "coca": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "column": {
+   "main": "column",
+   "conf": 1.0,
+   "votes": {
+    "column": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "bureau": {
+   "main": "bureau",
+   "conf": 1.0,
+   "votes": {
+    "bureau": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ball": {
+   "main": "ball",
+   "conf": 1.0,
+   "votes": {
+    "ball": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vado": {
+   "main": "vade",
+   "conf": 1.0,
+   "votes": {
+    "vade": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "feminine": {
+   "main": "femin",
+   "conf": 1.0,
+   "votes": {
+    "femin": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "libero": {
+   "main": "liberate",
+   "conf": 1.0,
+   "votes": {
+    "liberate": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "utter": {
+   "main": "utt",
+   "conf": 1.0,
+   "votes": {
+    "utt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "graduate": {
+   "main": "graduate",
+   "conf": 1.0,
+   "votes": {
+    "graduate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "project": {
+   "main": "project",
+   "conf": 1.0,
+   "votes": {
+    "project": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "gain": {
+   "main": "gain",
+   "conf": 1.0,
+   "votes": {
+    "gain": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "molecule": {
+   "main": "molecul",
+   "conf": 1.0,
+   "votes": {
+    "molecul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "react": {
+   "main": "react",
+   "conf": 1.0,
+   "votes": {
+    "react": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "challenge": {
+   "main": "challeng",
+   "conf": 1.0,
+   "votes": {
+    "challeng": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cumulo": {
+   "main": "cumulate",
+   "conf": 1.0,
+   "votes": {
+    "cumulate": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "literate": {
+   "main": "lit",
+   "conf": 1.0,
+   "votes": {
+    "lit": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "love": {
+   "main": "lov",
+   "conf": 1.0,
+   "votes": {
+    "lov": 2
+   },
+   "n": 2,
+   "informative": true
+  },
+  "emerge": {
+   "main": "emerg",
+   "conf": 1.0,
+   "votes": {
+    "emerg": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "bake": {
+   "main": "bak",
+   "conf": 1.0,
+   "votes": {
+    "bak": 2
+   },
+   "n": 2,
+   "informative": true
+  },
+  "subject": {
+   "main": "subject",
+   "conf": 1.0,
+   "votes": {
+    "subject": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "embarrass": {
+   "main": "embarras",
+   "conf": 1.0,
+   "votes": {
+    "embarras": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "appall": {
+   "main": "appall",
+   "conf": 1.0,
+   "votes": {
+    "appall": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "court": {
+   "main": "court",
+   "conf": 1.0,
+   "votes": {
+    "court": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "comer": {
+   "main": "com",
+   "conf": 1.0,
+   "votes": {
+    "com": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "assert": {
+   "main": "assert",
+   "conf": 1.0,
+   "votes": {
+    "assert": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sport": {
+   "main": "sport",
+   "conf": 1.0,
+   "votes": {
+    "sport": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "hazard": {
+   "main": "hazard",
+   "conf": 1.0,
+   "votes": {
+    "hazard": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "optimus": {
+   "main": "optim",
+   "conf": 1.0,
+   "votes": {
+    "optim": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "joint": {
+   "main": "joint",
+   "conf": 1.0,
+   "votes": {
+    "joint": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "optic": {
+   "main": "optic",
+   "conf": 1.0,
+   "votes": {
+    "optic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "concilio": {
+   "main": "concile",
+   "conf": 1.0,
+   "votes": {
+    "concile": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "nice": {
+   "main": "nice",
+   "conf": 1.0,
+   "votes": {
+    "nice": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "national": {
+   "main": "national",
+   "conf": 1.0,
+   "votes": {
+    "national": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "dey": {
+   "main": "dai",
+   "conf": 1.0,
+   "votes": {
+    "dai": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "manipulate": {
+   "main": "manipulat",
+   "conf": 1.0,
+   "votes": {
+    "manipulat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sweep": {
+   "main": "sweep",
+   "conf": 1.0,
+   "votes": {
+    "sweep": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "plico": {
+   "main": "plicate",
+   "conf": 1.0,
+   "votes": {
+    "plicate": 1,
+    "plic": 0.5,
+    "plex": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "unexpected": {
+   "main": "unexpect",
+   "conf": 1.0,
+   "votes": {
+    "unexpect": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "insure": {
+   "main": "insur",
+   "conf": 1.0,
+   "votes": {
+    "insur": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "hero": {
+   "main": "hero",
+   "conf": 1.0,
+   "votes": {
+    "hero": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "differentiate": {
+   "main": "differentiat",
+   "conf": 1.0,
+   "votes": {
+    "differentiat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "climb": {
+   "main": "climb",
+   "conf": 1.0,
+   "votes": {
+    "climb": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "porto": {
+   "main": "port",
+   "conf": 1.0,
+   "votes": {
+    "port": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cynic": {
+   "main": "cynic",
+   "conf": 1.0,
+   "votes": {
+    "cynic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "trick": {
+   "main": "trick",
+   "conf": 1.0,
+   "votes": {
+    "trick": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "satisfactory": {
+   "main": "satisfactory",
+   "conf": 1.0,
+   "votes": {
+    "satisfactory": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "prison": {
+   "main": "prison",
+   "conf": 1.0,
+   "votes": {
+    "prison": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "globalize": {
+   "main": "globaliz",
+   "conf": 1.0,
+   "votes": {
+    "globaliz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "violent": {
+   "main": "violent",
+   "conf": 1.0,
+   "votes": {
+    "violent": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "criminate": {
+   "main": "criminate",
+   "conf": 1.0,
+   "votes": {
+    "criminate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "spiro": {
+   "main": "pire",
+   "conf": 1.0,
+   "votes": {
+    "pire": 2
+   },
+   "n": 2,
+   "informative": true
+  },
+  "heat": {
+   "main": "heat",
+   "conf": 1.0,
+   "votes": {
+    "heat": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "environmental": {
+   "main": "environment",
+   "conf": 1.0,
+   "votes": {
+    "environment": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "million": {
+   "main": "million",
+   "conf": 1.0,
+   "votes": {
+    "million": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "down": {
+   "main": "down",
+   "conf": 1.0,
+   "votes": {
+    "down": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "bleed": {
+   "main": "ble",
+   "conf": 1.0,
+   "votes": {
+    "ble": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "accident": {
+   "main": "accident",
+   "conf": 1.0,
+   "votes": {
+    "accident": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "stability": {
+   "main": "stability",
+   "conf": 1.0,
+   "votes": {
+    "stability": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "labor": {
+   "main": "labor",
+   "conf": 0.5,
+   "votes": {
+    "labor": 1,
+    "laps": 1
+   },
+   "n": 2,
+   "informative": false
+  },
+  "verto": {
+   "main": "version",
+   "conf": 1.0,
+   "votes": {
+    "version": 1,
+    "vers": 0.5,
+    "vert": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "systematic": {
+   "main": "systematic",
+   "conf": 1.0,
+   "votes": {
+    "systematic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "space": {
+   "main": "spac",
+   "conf": 1.0,
+   "votes": {
+    "spac": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "stress": {
+   "main": "stres",
+   "conf": 1.0,
+   "votes": {
+    "stres": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "subscribe": {
+   "main": "subscrib",
+   "conf": 1.0,
+   "votes": {
+    "subscrib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "retire": {
+   "main": "retir",
+   "conf": 1.0,
+   "votes": {
+    "retir": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "fuzz": {
+   "main": "fuzz",
+   "conf": 1.0,
+   "votes": {
+    "fuzz": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "youth": {
+   "main": "youth",
+   "conf": 1.0,
+   "votes": {
+    "youth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "catch": {
+   "main": "catch",
+   "conf": 1.0,
+   "votes": {
+    "catch": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "respire": {
+   "main": "respir",
+   "conf": 1.0,
+   "votes": {
+    "respir": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "identify": {
+   "main": "identifi",
+   "conf": 1.0,
+   "votes": {
+    "identifi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "need": {
+   "main": "need",
+   "conf": 1.0,
+   "votes": {
+    "need": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mild": {
+   "main": "mild",
+   "conf": 1.0,
+   "votes": {
+    "mild": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "short": {
+   "main": "short",
+   "conf": 1.0,
+   "votes": {
+    "short": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "laedo": {
+   "main": "lide",
+   "conf": 1.0,
+   "votes": {
+    "lide": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "expectant": {
+   "main": "expectan",
+   "conf": 1.0,
+   "votes": {
+    "expectan": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "itero": {
+   "main": "iterate",
+   "conf": 1.0,
+   "votes": {
+    "iterate": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mutual": {
+   "main": "mutu",
+   "conf": 1.0,
+   "votes": {
+    "mutu": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cumbo": {
+   "main": "cumbent",
+   "conf": 1.0,
+   "votes": {
+    "cumbent": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rego": {
+   "main": "regi",
+   "conf": 1.0,
+   "votes": {
+    "regi": 1,
+    "rect": 0.5,
+    "reg": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "lego": {
+   "main": "il",
+   "conf": 1.0,
+   "votes": {
+    "il": 1,
+    "lect": 0.5,
+    "leg": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rectangle": {
+   "main": "rectangul",
+   "conf": 1.0,
+   "votes": {
+    "rectangul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "competitive": {
+   "main": "competitive",
+   "conf": 1.0,
+   "votes": {
+    "competitive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "compress": {
+   "main": "compres",
+   "conf": 1.0,
+   "votes": {
+    "compres": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "geometer": {
+   "main": "geometr",
+   "conf": 1.0,
+   "votes": {
+    "geometr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rationalis": {
+   "main": "rational",
+   "conf": 1.0,
+   "votes": {
+    "rational": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "valuation": {
+   "main": "valuation",
+   "conf": 1.0,
+   "votes": {
+    "valuation": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "review": {
+   "main": "review",
+   "conf": 1.0,
+   "votes": {
+    "review": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "module": {
+   "main": "modul",
+   "conf": 1.0,
+   "votes": {
+    "modul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "characterize": {
+   "main": "characteriz",
+   "conf": 1.0,
+   "votes": {
+    "characteriz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "awful": {
+   "main": "awful",
+   "conf": 1.0,
+   "votes": {
+    "awful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "humid": {
+   "main": "humid",
+   "conf": 1.0,
+   "votes": {
+    "humid": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "willing": {
+   "main": "will",
+   "conf": 1.0,
+   "votes": {
+    "will": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "esjoir": {
+   "main": "joice",
+   "conf": 1.0,
+   "votes": {
+    "joice": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "welcome": {
+   "main": "welcom",
+   "conf": 1.0,
+   "votes": {
+    "welcom": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "size": {
+   "main": "siz",
+   "conf": 1.0,
+   "votes": {
+    "siz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "useful": {
+   "main": "useful",
+   "conf": 1.0,
+   "votes": {
+    "useful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "peto": {
+   "main": "petitive",
+   "conf": 1.0,
+   "votes": {
+    "petitive": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "visual": {
+   "main": "visual",
+   "conf": 1.0,
+   "votes": {
+    "visual": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "admire": {
+   "main": "admir",
+   "conf": 1.0,
+   "votes": {
+    "admir": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "refresh": {
+   "main": "refresh",
+   "conf": 1.0,
+   "votes": {
+    "refresh": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "presbyter": {
+   "main": "presbyt",
+   "conf": 1.0,
+   "votes": {
+    "presbyt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "wreck": {
+   "main": "wreck",
+   "conf": 1.0,
+   "votes": {
+    "wreck": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "avoid": {
+   "main": "avoid",
+   "conf": 1.0,
+   "votes": {
+    "avoid": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vision": {
+   "main": "vision",
+   "conf": 1.0,
+   "votes": {
+    "vision": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "cerno": {
+   "main": "crete",
+   "conf": 1.0,
+   "votes": {
+    "crete": 1,
+    "cret": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "touch": {
+   "main": "touch",
+   "conf": 1.0,
+   "votes": {
+    "touch": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sauce": {
+   "main": "sauc",
+   "conf": 1.0,
+   "votes": {
+    "sauc": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "weave": {
+   "main": "weav",
+   "conf": 1.0,
+   "votes": {
+    "weav": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "back": {
+   "main": "back",
+   "conf": 1.0,
+   "votes": {
+    "back": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "motivation": {
+   "main": "motivation",
+   "conf": 1.0,
+   "votes": {
+    "motivation": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "aesthetic": {
+   "main": "aesthetic",
+   "conf": 1.0,
+   "votes": {
+    "aesthetic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "racial": {
+   "main": "raci",
+   "conf": 1.0,
+   "votes": {
+    "raci": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sensible": {
+   "main": "sensib",
+   "conf": 1.0,
+   "votes": {
+    "sensib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dealer": {
+   "main": "deal",
+   "conf": 1.0,
+   "votes": {
+    "deal": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "exceeding": {
+   "main": "exceed",
+   "conf": 1.0,
+   "votes": {
+    "exceed": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "realistic": {
+   "main": "realistic",
+   "conf": 1.0,
+   "votes": {
+    "realistic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "lingual": {
+   "main": "lingual",
+   "conf": 1.0,
+   "votes": {
+    "lingual": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "defy": {
+   "main": "defi",
+   "conf": 1.0,
+   "votes": {
+    "defi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "browse": {
+   "main": "brow",
+   "conf": 1.0,
+   "votes": {
+    "brow": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "just": {
+   "main": "just",
+   "conf": 1.0,
+   "votes": {
+    "just": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "geology": {
+   "main": "geolog",
+   "conf": 1.0,
+   "votes": {
+    "geolog": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "servo": {
+   "main": "serv",
+   "conf": 1.0,
+   "votes": {
+    "serv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "square": {
+   "main": "square",
+   "conf": 1.0,
+   "votes": {
+    "square": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "pediatric": {
+   "main": "pediatric",
+   "conf": 1.0,
+   "votes": {
+    "pediatric": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "metre": {
+   "main": "metre",
+   "conf": 1.0,
+   "votes": {
+    "metre": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "paradoxical": {
+   "main": "paradoxic",
+   "conf": 1.0,
+   "votes": {
+    "paradoxic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ballista": {
+   "main": "ballist",
+   "conf": 1.0,
+   "votes": {
+    "ballist": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "suck": {
+   "main": "suck",
+   "conf": 1.0,
+   "votes": {
+    "suck": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "treacher": {
+   "main": "treach",
+   "conf": 1.0,
+   "votes": {
+    "treach": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dominate": {
+   "main": "dominate",
+   "conf": 1.0,
+   "votes": {
+    "dominate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "adjust": {
+   "main": "adjust",
+   "conf": 1.0,
+   "votes": {
+    "adjust": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "grant": {
+   "main": "grande",
+   "conf": 1.0,
+   "votes": {
+    "grande": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "orthodox": {
+   "main": "orthodox",
+   "conf": 1.0,
+   "votes": {
+    "orthodox": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "strategic": {
+   "main": "strategic",
+   "conf": 1.0,
+   "votes": {
+    "strategic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "requisite": {
+   "main": "requisite",
+   "conf": 1.0,
+   "votes": {
+    "requisite": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "curriculum": {
+   "main": "curricul",
+   "conf": 1.0,
+   "votes": {
+    "curricul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "development": {
+   "main": "development",
+   "conf": 1.0,
+   "votes": {
+    "development": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "fledge": {
+   "main": "fledg",
+   "conf": 1.0,
+   "votes": {
+    "fledg": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "symptom": {
+   "main": "symptom",
+   "conf": 1.0,
+   "votes": {
+    "symptom": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "surrect": {
+   "main": "surrect",
+   "conf": 1.0,
+   "votes": {
+    "surrect": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "still": {
+   "main": "still",
+   "conf": 1.0,
+   "votes": {
+    "still": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "design": {
+   "main": "design",
+   "conf": 1.0,
+   "votes": {
+    "design": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "chlorine": {
+   "main": "chlor",
+   "conf": 1.0,
+   "votes": {
+    "chlor": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "earth": {
+   "main": "earth",
+   "conf": 1.0,
+   "votes": {
+    "earth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "elastic": {
+   "main": "elastic",
+   "conf": 1.0,
+   "votes": {
+    "elastic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "abstain": {
+   "main": "abstin",
+   "conf": 1.0,
+   "votes": {
+    "abstin": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "bag": {
+   "main": "bagg",
+   "conf": 1.0,
+   "votes": {
+    "bagg": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "solid": {
+   "main": "solid",
+   "conf": 1.0,
+   "votes": {
+    "solid": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "knit": {
+   "main": "knitt",
+   "conf": 0.5,
+   "votes": {
+    "knitt": 1,
+    "knit": 1
+   },
+   "n": 2,
+   "informative": true
+  },
+  "offer": {
+   "main": "off",
+   "conf": 1.0,
+   "votes": {
+    "off": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "true": {
+   "main": "true",
+   "conf": 0.5,
+   "votes": {
+    "true": 1,
+    "tru": 1
+   },
+   "n": 2,
+   "informative": false
+  },
+  "partial": {
+   "main": "partial",
+   "conf": 1.0,
+   "votes": {
+    "partial": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "specio": {
+   "main": "spite",
+   "conf": 1.0,
+   "votes": {
+    "spite": 1,
+    "spect": 0.5,
+    "spec": 0.5,
+    "spic": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mysterious": {
+   "main": "mysteriou",
+   "conf": 1.0,
+   "votes": {
+    "mysteriou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "decisive": {
+   "main": "decisive",
+   "conf": 1.0,
+   "votes": {
+    "decisive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "style": {
+   "main": "styl",
+   "conf": 1.0,
+   "votes": {
+    "styl": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "oil": {
+   "main": "oil",
+   "conf": 1.0,
+   "votes": {
+    "oil": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "skeleton": {
+   "main": "skelet",
+   "conf": 1.0,
+   "votes": {
+    "skelet": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "totality": {
+   "main": "totalit",
+   "conf": 1.0,
+   "votes": {
+    "totalit": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "looker": {
+   "main": "look",
+   "conf": 1.0,
+   "votes": {
+    "look": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "unification": {
+   "main": "unification",
+   "conf": 1.0,
+   "votes": {
+    "unification": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mischief": {
+   "main": "mischiev",
+   "conf": 1.0,
+   "votes": {
+    "mischiev": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "introduce": {
+   "main": "introduce",
+   "conf": 1.0,
+   "votes": {
+    "introduce": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "instruct": {
+   "main": "instruct",
+   "conf": 1.0,
+   "votes": {
+    "instruct": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "companion": {
+   "main": "companion",
+   "conf": 1.0,
+   "votes": {
+    "companion": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "north": {
+   "main": "north",
+   "conf": 1.0,
+   "votes": {
+    "north": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "horrible": {
+   "main": "horrib",
+   "conf": 1.0,
+   "votes": {
+    "horrib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mood": {
+   "main": "mood",
+   "conf": 1.0,
+   "votes": {
+    "mood": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "gifted": {
+   "main": "gift",
+   "conf": 1.0,
+   "votes": {
+    "gift": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "patro": {
+   "main": "petrate",
+   "conf": 1.0,
+   "votes": {
+    "petrate": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "apt": {
+   "main": "apt",
+   "conf": 1.0,
+   "votes": {
+    "apt": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "horizontal": {
+   "main": "horizont",
+   "conf": 1.0,
+   "votes": {
+    "horizont": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "chill": {
+   "main": "chill",
+   "conf": 1.0,
+   "votes": {
+    "chill": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "definite": {
+   "main": "definite",
+   "conf": 1.0,
+   "votes": {
+    "definite": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "operative": {
+   "main": "operative",
+   "conf": 1.0,
+   "votes": {
+    "operative": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mount": {
+   "main": "mount",
+   "conf": 1.0,
+   "votes": {
+    "mount": 2
+   },
+   "n": 2,
+   "informative": false
+  },
+  "penal": {
+   "main": "penal",
+   "conf": 1.0,
+   "votes": {
+    "penal": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "gild": {
+   "main": "gild",
+   "conf": 1.0,
+   "votes": {
+    "gild": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "lap": {
+   "main": "lap",
+   "conf": 1.0,
+   "votes": {
+    "lap": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "content": {
+   "main": "content",
+   "conf": 1.0,
+   "votes": {
+    "content": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "camoufler": {
+   "main": "camoufl",
+   "conf": 1.0,
+   "votes": {
+    "camoufl": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "migrate": {
+   "main": "migrat",
+   "conf": 1.0,
+   "votes": {
+    "migrat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "castus": {
+   "main": "cest",
+   "conf": 1.0,
+   "votes": {
+    "cest": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "crave": {
+   "main": "crav",
+   "conf": 1.0,
+   "votes": {
+    "crav": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "virtue": {
+   "main": "virtu",
+   "conf": 1.0,
+   "votes": {
+    "virtu": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "moderate": {
+   "main": "moderat",
+   "conf": 1.0,
+   "votes": {
+    "moderat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "metaphoric": {
+   "main": "metaphoric",
+   "conf": 1.0,
+   "votes": {
+    "metaphoric": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "know": {
+   "main": "know",
+   "conf": 1.0,
+   "votes": {
+    "know": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mulgeo": {
+   "main": "mulgate",
+   "conf": 0.5,
+   "votes": {
+    "mulgate": 1,
+    "mulsion": 1
+   },
+   "n": 2,
+   "informative": true
+  },
+  "solo": {
+   "main": "solo",
+   "conf": 1.0,
+   "votes": {
+    "solo": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "dad": {
+   "main": "ad",
+   "conf": 1.0,
+   "votes": {
+    "ad": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cartoon": {
+   "main": "cartoon",
+   "conf": 1.0,
+   "votes": {
+    "cartoon": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "element": {
+   "main": "element",
+   "conf": 1.0,
+   "votes": {
+    "element": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "curricular": {
+   "main": "curricular",
+   "conf": 1.0,
+   "votes": {
+    "curricular": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "candeo": {
+   "main": "cand",
+   "conf": 1.0,
+   "votes": {
+    "cand": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "liquidate": {
+   "main": "liquidat",
+   "conf": 1.0,
+   "votes": {
+    "liquidat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dermatology": {
+   "main": "dermatolog",
+   "conf": 1.0,
+   "votes": {
+    "dermatolog": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "harmonic": {
+   "main": "harmonic",
+   "conf": 1.0,
+   "votes": {
+    "harmonic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "refer": {
+   "main": "ref",
+   "conf": 1.0,
+   "votes": {
+    "ref": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "denso": {
+   "main": "dense",
+   "conf": 1.0,
+   "votes": {
+    "dense": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rigorous": {
+   "main": "rigorou",
+   "conf": 1.0,
+   "votes": {
+    "rigorou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "comprehensive": {
+   "main": "comprehensive",
+   "conf": 1.0,
+   "votes": {
+    "comprehensive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "logical": {
+   "main": "logical",
+   "conf": 1.0,
+   "votes": {
+    "logical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "rational": {
+   "main": "rational",
+   "conf": 1.0,
+   "votes": {
+    "rational": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "drift": {
+   "main": "drift",
+   "conf": 1.0,
+   "votes": {
+    "drift": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "intricate": {
+   "main": "intric",
+   "conf": 1.0,
+   "votes": {
+    "intric": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "lustro": {
+   "main": "lustriou",
+   "conf": 1.0,
+   "votes": {
+    "lustriou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "paralleled": {
+   "main": "parallel",
+   "conf": 1.0,
+   "votes": {
+    "parallel": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "assess": {
+   "main": "asses",
+   "conf": 1.0,
+   "votes": {
+    "asses": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "astonishing": {
+   "main": "astonish",
+   "conf": 1.0,
+   "votes": {
+    "astonish": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "inadequate": {
+   "main": "inadequate",
+   "conf": 1.0,
+   "votes": {
+    "inadequate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "frail": {
+   "main": "frail",
+   "conf": 1.0,
+   "votes": {
+    "frail": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "canon": {
+   "main": "canon",
+   "conf": 1.0,
+   "votes": {
+    "canon": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "profitable": {
+   "main": "profitab",
+   "conf": 1.0,
+   "votes": {
+    "profitab": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tight": {
+   "main": "tight",
+   "conf": 1.0,
+   "votes": {
+    "tight": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "elaborate": {
+   "main": "elaborate",
+   "conf": 1.0,
+   "votes": {
+    "elaborate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mayor": {
+   "main": "mayor",
+   "conf": 1.0,
+   "votes": {
+    "mayor": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "use": {
+   "main": "use",
+   "conf": 1.0,
+   "votes": {
+    "use": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "absent": {
+   "main": "absent",
+   "conf": 1.0,
+   "votes": {
+    "absent": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "trust": {
+   "main": "trust",
+   "conf": 1.0,
+   "votes": {
+    "trust": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "typical": {
+   "main": "typical",
+   "conf": 1.0,
+   "votes": {
+    "typical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "function": {
+   "main": "function",
+   "conf": 1.0,
+   "votes": {
+    "function": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "rightful": {
+   "main": "rightful",
+   "conf": 1.0,
+   "votes": {
+    "rightful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "interchange": {
+   "main": "interchange",
+   "conf": 1.0,
+   "votes": {
+    "interchange": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "black": {
+   "main": "black",
+   "conf": 1.0,
+   "votes": {
+    "black": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "air": {
+   "main": "air",
+   "conf": 1.0,
+   "votes": {
+    "air": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "disciplinary": {
+   "main": "disciplinary",
+   "conf": 1.0,
+   "votes": {
+    "disciplinary": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "harmony": {
+   "main": "harmon",
+   "conf": 1.0,
+   "votes": {
+    "harmon": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "philosophical": {
+   "main": "philosophic",
+   "conf": 1.0,
+   "votes": {
+    "philosophic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "popular": {
+   "main": "popular",
+   "conf": 1.0,
+   "votes": {
+    "popular": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "zip": {
+   "main": "zip",
+   "conf": 1.0,
+   "votes": {
+    "zip": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "scindo": {
+   "main": "scind",
+   "conf": 1.0,
+   "votes": {
+    "scind": 1,
+    "sciss": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "exponential": {
+   "main": "exponenti",
+   "conf": 1.0,
+   "votes": {
+    "exponenti": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "liberal": {
+   "main": "liberal",
+   "conf": 1.0,
+   "votes": {
+    "liberal": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "wicked": {
+   "main": "wick",
+   "conf": 1.0,
+   "votes": {
+    "wick": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "configure": {
+   "main": "configure",
+   "conf": 1.0,
+   "votes": {
+    "configure": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "violate": {
+   "main": "violat",
+   "conf": 1.0,
+   "votes": {
+    "violat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ventilate": {
+   "main": "ventilat",
+   "conf": 1.0,
+   "votes": {
+    "ventilat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "magnet": {
+   "main": "magnet",
+   "conf": 1.0,
+   "votes": {
+    "magnet": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "assuming": {
+   "main": "assum",
+   "conf": 1.0,
+   "votes": {
+    "assum": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "zeal": {
+   "main": "zeal",
+   "conf": 1.0,
+   "votes": {
+    "zeal": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "deceptive": {
+   "main": "deceptive",
+   "conf": 1.0,
+   "votes": {
+    "deceptive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "allow": {
+   "main": "allow",
+   "conf": 1.0,
+   "votes": {
+    "allow": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ingenuous": {
+   "main": "ingenuou",
+   "conf": 1.0,
+   "votes": {
+    "ingenuou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "urine": {
+   "main": "urin",
+   "conf": 1.0,
+   "votes": {
+    "urin": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "abate": {
+   "main": "abate",
+   "conf": 1.0,
+   "votes": {
+    "abate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "collegiate": {
+   "main": "collegiate",
+   "conf": 1.0,
+   "votes": {
+    "collegiate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "load": {
+   "main": "load",
+   "conf": 1.0,
+   "votes": {
+    "load": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "bridled": {
+   "main": "bridl",
+   "conf": 1.0,
+   "votes": {
+    "bridl": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "gruo": {
+   "main": "gruent",
+   "conf": 1.0,
+   "votes": {
+    "gruent": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "passive": {
+   "main": "passive",
+   "conf": 1.0,
+   "votes": {
+    "passive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "attack": {
+   "main": "attack",
+   "conf": 1.0,
+   "votes": {
+    "attack": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "classical": {
+   "main": "classic",
+   "conf": 1.0,
+   "votes": {
+    "classic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "capitalize": {
+   "main": "capitaliz",
+   "conf": 1.0,
+   "votes": {
+    "capitaliz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "stream": {
+   "main": "stream",
+   "conf": 1.0,
+   "votes": {
+    "stream": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "enforce": {
+   "main": "enforc",
+   "conf": 1.0,
+   "votes": {
+    "enforc": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "boat": {
+   "main": "boat",
+   "conf": 1.0,
+   "votes": {
+    "boat": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "surreptitious": {
+   "main": "surreptitiou",
+   "conf": 1.0,
+   "votes": {
+    "surreptitiou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "supremacy": {
+   "main": "supremac",
+   "conf": 1.0,
+   "votes": {
+    "supremac": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "wade": {
+   "main": "wad",
+   "conf": 1.0,
+   "votes": {
+    "wad": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "discovered": {
+   "main": "discover",
+   "conf": 1.0,
+   "votes": {
+    "discover": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "parage": {
+   "main": "parage",
+   "conf": 1.0,
+   "votes": {
+    "parage": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "city": {
+   "main": "city",
+   "conf": 1.0,
+   "votes": {
+    "city": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vertebrate": {
+   "main": "vertebrate",
+   "conf": 1.0,
+   "votes": {
+    "vertebrate": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "transport": {
+   "main": "transport",
+   "conf": 1.0,
+   "votes": {
+    "transport": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "exclusion": {
+   "main": "exclusion",
+   "conf": 1.0,
+   "votes": {
+    "exclusion": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "active": {
+   "main": "active",
+   "conf": 1.0,
+   "votes": {
+    "active": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "panic": {
+   "main": "panick",
+   "conf": 1.0,
+   "votes": {
+    "panick": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ethylene": {
+   "main": "ethylene",
+   "conf": 1.0,
+   "votes": {
+    "ethylene": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "dry": {
+   "main": "dry",
+   "conf": 1.0,
+   "votes": {
+    "dry": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "registered": {
+   "main": "register",
+   "conf": 1.0,
+   "votes": {
+    "register": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "pudge": {
+   "main": "pudg",
+   "conf": 1.0,
+   "votes": {
+    "pudg": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "conform": {
+   "main": "conform",
+   "conf": 1.0,
+   "votes": {
+    "conform": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "bawmen": {
+   "main": "balm",
+   "conf": 1.0,
+   "votes": {
+    "balm": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "river": {
+   "main": "riv",
+   "conf": 1.0,
+   "votes": {
+    "riv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "replaceable": {
+   "main": "replaceable",
+   "conf": 1.0,
+   "votes": {
+    "replaceable": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "vestire": {
+   "main": "vesty",
+   "conf": 1.0,
+   "votes": {
+    "vesty": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "screw": {
+   "main": "screw",
+   "conf": 1.0,
+   "votes": {
+    "screw": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "location": {
+   "main": "location",
+   "conf": 1.0,
+   "votes": {
+    "location": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ventricle": {
+   "main": "ventricul",
+   "conf": 1.0,
+   "votes": {
+    "ventricul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "capacity": {
+   "main": "capacit",
+   "conf": 1.0,
+   "votes": {
+    "capacit": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "harmed": {
+   "main": "harm",
+   "conf": 1.0,
+   "votes": {
+    "harm": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cooperative": {
+   "main": "cooperative",
+   "conf": 1.0,
+   "votes": {
+    "cooperative": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "compromise": {
+   "main": "compromi",
+   "conf": 1.0,
+   "votes": {
+    "compromi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "other": {
+   "main": "oth",
+   "conf": 1.0,
+   "votes": {
+    "oth": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "restore": {
+   "main": "restor",
+   "conf": 1.0,
+   "votes": {
+    "restor": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "jealous": {
+   "main": "jealou",
+   "conf": 1.0,
+   "votes": {
+    "jealou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rhythmical": {
+   "main": "rhythmic",
+   "conf": 1.0,
+   "votes": {
+    "rhythmic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "intelligible": {
+   "main": "intelligible",
+   "conf": 1.0,
+   "votes": {
+    "intelligible": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "conscientious": {
+   "main": "conscientiou",
+   "conf": 1.0,
+   "votes": {
+    "conscientiou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "decent": {
+   "main": "decent",
+   "conf": 1.0,
+   "votes": {
+    "decent": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "frank": {
+   "main": "frank",
+   "conf": 1.0,
+   "votes": {
+    "frank": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "digestion": {
+   "main": "digestion",
+   "conf": 1.0,
+   "votes": {
+    "digestion": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "irregular": {
+   "main": "irregular",
+   "conf": 1.0,
+   "votes": {
+    "irregular": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "usable": {
+   "main": "usable",
+   "conf": 1.0,
+   "votes": {
+    "usable": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "cease": {
+   "main": "cease",
+   "conf": 1.0,
+   "votes": {
+    "cease": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "irritable": {
+   "main": "irritabil",
+   "conf": 1.0,
+   "votes": {
+    "irritabil": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "auspice": {
+   "main": "auspic",
+   "conf": 1.0,
+   "votes": {
+    "auspic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "athletic": {
+   "main": "athletic",
+   "conf": 1.0,
+   "votes": {
+    "athletic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "workable": {
+   "main": "workable",
+   "conf": 1.0,
+   "votes": {
+    "workable": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "jurisdiction": {
+   "main": "jurisdiction",
+   "conf": 1.0,
+   "votes": {
+    "jurisdiction": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "calculable": {
+   "main": "calculable",
+   "conf": 1.0,
+   "votes": {
+    "calculable": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "crown": {
+   "main": "crown",
+   "conf": 1.0,
+   "votes": {
+    "crown": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "dignified": {
+   "main": "dignify",
+   "conf": 1.0,
+   "votes": {
+    "dignify": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "pass": {
+   "main": "pas",
+   "conf": 1.0,
+   "votes": {
+    "pas": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "crystal": {
+   "main": "crystall",
+   "conf": 1.0,
+   "votes": {
+    "crystall": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "pejorate": {
+   "main": "pejor",
+   "conf": 1.0,
+   "votes": {
+    "pejor": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ruin": {
+   "main": "ruin",
+   "conf": 1.0,
+   "votes": {
+    "ruin": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "reconcilable": {
+   "main": "reconcilable",
+   "conf": 1.0,
+   "votes": {
+    "reconcilable": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "connected": {
+   "main": "connect",
+   "conf": 1.0,
+   "votes": {
+    "connect": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "corde": {
+   "main": "cord",
+   "conf": 1.0,
+   "votes": {
+    "cord": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "flattering": {
+   "main": "flatter",
+   "conf": 1.0,
+   "votes": {
+    "flatter": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mesh": {
+   "main": "mesh",
+   "conf": 1.0,
+   "votes": {
+    "mesh": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "tourism": {
+   "main": "tourism",
+   "conf": 1.0,
+   "votes": {
+    "tourism": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "irresistible": {
+   "main": "irresistib",
+   "conf": 1.0,
+   "votes": {
+    "irresistib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "word": {
+   "main": "word",
+   "conf": 1.0,
+   "votes": {
+    "word": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "construct": {
+   "main": "construct",
+   "conf": 1.0,
+   "votes": {
+    "construct": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mould": {
+   "main": "mould",
+   "conf": 1.0,
+   "votes": {
+    "mould": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "invitation": {
+   "main": "invitation",
+   "conf": 1.0,
+   "votes": {
+    "invitation": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sequential": {
+   "main": "sequenti",
+   "conf": 1.0,
+   "votes": {
+    "sequenti": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "asthma": {
+   "main": "asthmat",
+   "conf": 1.0,
+   "votes": {
+    "asthmat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "puto": {
+   "main": "pute",
+   "conf": 1.0,
+   "votes": {
+    "pute": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "wrongful": {
+   "main": "wrongful",
+   "conf": 1.0,
+   "votes": {
+    "wrongful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "weird": {
+   "main": "weird",
+   "conf": 1.0,
+   "votes": {
+    "weird": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "effabilis": {
+   "main": "effable",
+   "conf": 1.0,
+   "votes": {
+    "effable": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "impartial": {
+   "main": "imparti",
+   "conf": 1.0,
+   "votes": {
+    "imparti": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "commercial": {
+   "main": "commercial",
+   "conf": 1.0,
+   "votes": {
+    "commercial": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "pello": {
+   "main": "pell",
+   "conf": 1.0,
+   "votes": {
+    "pell": 1,
+    "puls": 0.5
+   },
+   "n": 2,
+   "informative": true
+  },
+  "level": {
+   "main": "levell",
+   "conf": 1.0,
+   "votes": {
+    "levell": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "close": {
+   "main": "clos",
+   "conf": 1.0,
+   "votes": {
+    "clos": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "comprehending": {
+   "main": "comprehend",
+   "conf": 1.0,
+   "votes": {
+    "comprehend": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "declared": {
+   "main": "declar",
+   "conf": 1.0,
+   "votes": {
+    "declar": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dismember": {
+   "main": "dismemb",
+   "conf": 1.0,
+   "votes": {
+    "dismemb": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "purus": {
+   "main": "pure",
+   "conf": 1.0,
+   "votes": {
+    "pure": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "galactic": {
+   "main": "galactic",
+   "conf": 1.0,
+   "votes": {
+    "galactic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "indelible": {
+   "main": "indelib",
+   "conf": 1.0,
+   "votes": {
+    "indelib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "indecent": {
+   "main": "indecent",
+   "conf": 1.0,
+   "votes": {
+    "indecent": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "priority": {
+   "main": "priorit",
+   "conf": 1.0,
+   "votes": {
+    "priorit": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "soundless": {
+   "main": "soundles",
+   "conf": 1.0,
+   "votes": {
+    "soundles": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "gram": {
+   "main": "gram",
+   "conf": 1.0,
+   "votes": {
+    "gram": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "heed": {
+   "main": "heed",
+   "conf": 1.0,
+   "votes": {
+    "heed": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "male": {
+   "main": "male",
+   "conf": 1.0,
+   "votes": {
+    "male": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "showman": {
+   "main": "showman",
+   "conf": 1.0,
+   "votes": {
+    "showman": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "hydraulic": {
+   "main": "hydraul",
+   "conf": 1.0,
+   "votes": {
+    "hydraul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "anatomy": {
+   "main": "anatom",
+   "conf": 1.0,
+   "votes": {
+    "anatom": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "form": {
+   "main": "form",
+   "conf": 1.0,
+   "votes": {
+    "form": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "spread": {
+   "main": "spread",
+   "conf": 1.0,
+   "votes": {
+    "spread": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "womanize": {
+   "main": "womaniz",
+   "conf": 1.0,
+   "votes": {
+    "womaniz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "epoch": {
+   "main": "epoch",
+   "conf": 1.0,
+   "votes": {
+    "epoch": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "despairing": {
+   "main": "despair",
+   "conf": 1.0,
+   "votes": {
+    "despair": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "choke": {
+   "main": "chok",
+   "conf": 1.0,
+   "votes": {
+    "chok": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "isoprene": {
+   "main": "prene",
+   "conf": 1.0,
+   "votes": {
+    "prene": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "selfless": {
+   "main": "selfles",
+   "conf": 1.0,
+   "votes": {
+    "selfles": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tooth": {
+   "main": "tooth",
+   "conf": 1.0,
+   "votes": {
+    "tooth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "miss": {
+   "main": "mis",
+   "conf": 1.0,
+   "votes": {
+    "mis": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "bitch": {
+   "main": "bitch",
+   "conf": 1.0,
+   "votes": {
+    "bitch": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "smooth": {
+   "main": "smooth",
+   "conf": 1.0,
+   "votes": {
+    "smooth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "freelance": {
+   "main": "freelanc",
+   "conf": 1.0,
+   "votes": {
+    "freelanc": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "proteus": {
+   "main": "prote",
+   "conf": 1.0,
+   "votes": {
+    "prote": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "monarchy": {
+   "main": "monarch",
+   "conf": 1.0,
+   "votes": {
+    "monarch": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "comforting": {
+   "main": "comfort",
+   "conf": 1.0,
+   "votes": {
+    "comfort": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "angel": {
+   "main": "angel",
+   "conf": 1.0,
+   "votes": {
+    "angel": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "invert": {
+   "main": "invert",
+   "conf": 1.0,
+   "votes": {
+    "invert": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "cumulative": {
+   "main": "cumulative",
+   "conf": 1.0,
+   "votes": {
+    "cumulative": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "growth": {
+   "main": "growth",
+   "conf": 1.0,
+   "votes": {
+    "growth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "lateral": {
+   "main": "lateral",
+   "conf": 1.0,
+   "votes": {
+    "lateral": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "shameful": {
+   "main": "shameful",
+   "conf": 1.0,
+   "votes": {
+    "shameful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "shrill": {
+   "main": "shril",
+   "conf": 1.0,
+   "votes": {
+    "shril": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cheerlead": {
+   "main": "cheerlead",
+   "conf": 1.0,
+   "votes": {
+    "cheerlead": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "poetical": {
+   "main": "poetic",
+   "conf": 1.0,
+   "votes": {
+    "poetic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "flagrant": {
+   "main": "flagrant",
+   "conf": 1.0,
+   "votes": {
+    "flagrant": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ash": {
+   "main": "ash",
+   "conf": 1.0,
+   "votes": {
+    "ash": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "maximal": {
+   "main": "maxim",
+   "conf": 1.0,
+   "votes": {
+    "maxim": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "flatulent": {
+   "main": "flatul",
+   "conf": 1.0,
+   "votes": {
+    "flatul": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "eaten": {
+   "main": "eaten",
+   "conf": 1.0,
+   "votes": {
+    "eaten": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "handle": {
+   "main": "handl",
+   "conf": 1.0,
+   "votes": {
+    "handl": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sister": {
+   "main": "sist",
+   "conf": 1.0,
+   "votes": {
+    "sist": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "coalesce": {
+   "main": "coalesc",
+   "conf": 1.0,
+   "votes": {
+    "coalesc": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "rim": {
+   "main": "rim",
+   "conf": 1.0,
+   "votes": {
+    "rim": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "surgical": {
+   "main": "surgical",
+   "conf": 1.0,
+   "votes": {
+    "surgical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "pope": {
+   "main": "pop",
+   "conf": 1.0,
+   "votes": {
+    "pop": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "talented": {
+   "main": "talent",
+   "conf": 1.0,
+   "votes": {
+    "talent": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "print": {
+   "main": "print",
+   "conf": 1.0,
+   "votes": {
+    "print": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "electric": {
+   "main": "electric",
+   "conf": 1.0,
+   "votes": {
+    "electric": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "disgusting": {
+   "main": "disgust",
+   "conf": 1.0,
+   "votes": {
+    "disgust": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "serum": {
+   "main": "serum",
+   "conf": 1.0,
+   "votes": {
+    "serum": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "fact": {
+   "main": "fact",
+   "conf": 1.0,
+   "votes": {
+    "fact": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "side": {
+   "main": "side",
+   "conf": 1.0,
+   "votes": {
+    "side": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "trombone": {
+   "main": "trombon",
+   "conf": 1.0,
+   "votes": {
+    "trombon": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "gastric": {
+   "main": "gastric",
+   "conf": 1.0,
+   "votes": {
+    "gastric": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "franchise": {
+   "main": "franchi",
+   "conf": 1.0,
+   "votes": {
+    "franchi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "intellectual": {
+   "main": "intellectual",
+   "conf": 1.0,
+   "votes": {
+    "intellectual": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sedeo": {
+   "main": "cede",
+   "conf": 1.0,
+   "votes": {
+    "cede": 1,
+    "sess": 0.5,
+    "sed": 0.5
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sorrowful": {
+   "main": "sorrowful",
+   "conf": 1.0,
+   "votes": {
+    "sorrowful": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "gerontology": {
+   "main": "gerontolog",
+   "conf": 1.0,
+   "votes": {
+    "gerontolog": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "quel": {
+   "main": "quel",
+   "conf": 1.0,
+   "votes": {
+    "quel": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "calligraphy": {
+   "main": "calligraph",
+   "conf": 1.0,
+   "votes": {
+    "calligraph": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "communicative": {
+   "main": "communicative",
+   "conf": 1.0,
+   "votes": {
+    "communicative": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "physical": {
+   "main": "physical",
+   "conf": 1.0,
+   "votes": {
+    "physical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "ludo": {
+   "main": "lusive",
+   "conf": 1.0,
+   "votes": {
+    "lusive": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "presumptive": {
+   "main": "presumptive",
+   "conf": 1.0,
+   "votes": {
+    "presumptive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "behavior": {
+   "main": "behavior",
+   "conf": 1.0,
+   "votes": {
+    "behavior": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "adoring": {
+   "main": "ador",
+   "conf": 1.0,
+   "votes": {
+    "ador": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "encyclopedia": {
+   "main": "encyclopa",
+   "conf": 1.0,
+   "votes": {
+    "encyclopa": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "oxygener": {
+   "main": "oxygen",
+   "conf": 1.0,
+   "votes": {
+    "oxygen": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mute": {
+   "main": "mute",
+   "conf": 1.0,
+   "votes": {
+    "mute": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "subsidize": {
+   "main": "subsidiz",
+   "conf": 1.0,
+   "votes": {
+    "subsidiz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "compromised": {
+   "main": "compromis",
+   "conf": 1.0,
+   "votes": {
+    "compromis": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "circumcised": {
+   "main": "circumcis",
+   "conf": 1.0,
+   "votes": {
+    "circumcis": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "end": {
+   "main": "end",
+   "conf": 1.0,
+   "votes": {
+    "end": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "improved": {
+   "main": "improv",
+   "conf": 1.0,
+   "votes": {
+    "improv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "sonic": {
+   "main": "sonic",
+   "conf": 1.0,
+   "votes": {
+    "sonic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "locution": {
+   "main": "locution",
+   "conf": 1.0,
+   "votes": {
+    "locution": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "treason": {
+   "main": "treason",
+   "conf": 1.0,
+   "votes": {
+    "treason": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "analogy": {
+   "main": "analog",
+   "conf": 1.0,
+   "votes": {
+    "analog": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "flippant": {
+   "main": "flippan",
+   "conf": 1.0,
+   "votes": {
+    "flippan": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "industrious": {
+   "main": "industriou",
+   "conf": 1.0,
+   "votes": {
+    "industriou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "morality": {
+   "main": "morality",
+   "conf": 1.0,
+   "votes": {
+    "morality": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "body": {
+   "main": "bodi",
+   "conf": 1.0,
+   "votes": {
+    "bodi": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "irony": {
+   "main": "iron",
+   "conf": 1.0,
+   "votes": {
+    "iron": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "brazen": {
+   "main": "brazen",
+   "conf": 1.0,
+   "votes": {
+    "brazen": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "louver": {
+   "main": "louv",
+   "conf": 1.0,
+   "votes": {
+    "louv": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "ethical": {
+   "main": "ethical",
+   "conf": 1.0,
+   "votes": {
+    "ethical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "voluntary": {
+   "main": "voluntar",
+   "conf": 1.0,
+   "votes": {
+    "voluntar": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "audacious": {
+   "main": "audaciou",
+   "conf": 1.0,
+   "votes": {
+    "audaciou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "desirability": {
+   "main": "desirability",
+   "conf": 1.0,
+   "votes": {
+    "desirability": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "podiatry": {
+   "main": "podiatr",
+   "conf": 1.0,
+   "votes": {
+    "podiatr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "chart": {
+   "main": "chart",
+   "conf": 1.0,
+   "votes": {
+    "chart": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "scribe": {
+   "main": "scrib",
+   "conf": 1.0,
+   "votes": {
+    "scrib": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tailgate": {
+   "main": "tailgat",
+   "conf": 1.0,
+   "votes": {
+    "tailgat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "blocked": {
+   "main": "block",
+   "conf": 1.0,
+   "votes": {
+    "block": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "acideacetique": {
+   "main": "ket",
+   "conf": 1.0,
+   "votes": {
+    "ket": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "monde": {
+   "main": "monde",
+   "conf": 1.0,
+   "votes": {
+    "monde": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "clinical": {
+   "main": "clinical",
+   "conf": 1.0,
+   "votes": {
+    "clinical": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "tuber": {
+   "main": "tub",
+   "conf": 1.0,
+   "votes": {
+    "tub": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mile": {
+   "main": "mil",
+   "conf": 1.0,
+   "votes": {
+    "mil": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "extrinsic": {
+   "main": "extrinsic",
+   "conf": 1.0,
+   "votes": {
+    "extrinsic": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "opposite": {
+   "main": "opposite",
+   "conf": 1.0,
+   "votes": {
+    "opposite": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "permit": {
+   "main": "permitt",
+   "conf": 1.0,
+   "votes": {
+    "permitt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "treat": {
+   "main": "treat",
+   "conf": 1.0,
+   "votes": {
+    "treat": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "maternal": {
+   "main": "matern",
+   "conf": 1.0,
+   "votes": {
+    "matern": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "perform": {
+   "main": "perform",
+   "conf": 1.0,
+   "votes": {
+    "perform": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "sixth": {
+   "main": "sixth",
+   "conf": 1.0,
+   "votes": {
+    "sixth": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "deus": {
+   "main": "de",
+   "conf": 1.0,
+   "votes": {
+    "de": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "imploring": {
+   "main": "implor",
+   "conf": 1.0,
+   "votes": {
+    "implor": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "anomalous": {
+   "main": "anomalou",
+   "conf": 1.0,
+   "votes": {
+    "anomalou": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "groomed": {
+   "main": "groom",
+   "conf": 1.0,
+   "votes": {
+    "groom": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "glop": {
+   "main": "glopp",
+   "conf": 1.0,
+   "votes": {
+    "glopp": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "insignificant": {
+   "main": "insignificant",
+   "conf": 1.0,
+   "votes": {
+    "insignificant": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "market": {
+   "main": "market",
+   "conf": 1.0,
+   "votes": {
+    "market": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "electrolyte": {
+   "main": "electrolyt",
+   "conf": 1.0,
+   "votes": {
+    "electrolyt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "stock": {
+   "main": "stock",
+   "conf": 1.0,
+   "votes": {
+    "stock": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "inexcusable": {
+   "main": "inexcusab",
+   "conf": 1.0,
+   "votes": {
+    "inexcusab": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "hagiography": {
+   "main": "hagiograph",
+   "conf": 1.0,
+   "votes": {
+    "hagiograph": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "think": {
+   "main": "think",
+   "conf": 1.0,
+   "votes": {
+    "think": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "tenderize": {
+   "main": "tenderiz",
+   "conf": 1.0,
+   "votes": {
+    "tenderiz": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "edgy": {
+   "main": "edg",
+   "conf": 1.0,
+   "votes": {
+    "edg": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "immodest": {
+   "main": "immod",
+   "conf": 1.0,
+   "votes": {
+    "immod": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "abusive": {
+   "main": "abusive",
+   "conf": 1.0,
+   "votes": {
+    "abusive": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "prank": {
+   "main": "prank",
+   "conf": 1.0,
+   "votes": {
+    "prank": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "dermal": {
+   "main": "dermal",
+   "conf": 1.0,
+   "votes": {
+    "dermal": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "mirthless": {
+   "main": "mirthles",
+   "conf": 1.0,
+   "votes": {
+    "mirthles": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "mar": {
+   "main": "marr",
+   "conf": 1.0,
+   "votes": {
+    "marr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "accented": {
+   "main": "accent",
+   "conf": 1.0,
+   "votes": {
+    "accent": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "vital": {
+   "main": "vital",
+   "conf": 1.0,
+   "votes": {
+    "vital": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "faltering": {
+   "main": "falter",
+   "conf": 1.0,
+   "votes": {
+    "falter": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dampen": {
+   "main": "dampen",
+   "conf": 1.0,
+   "votes": {
+    "dampen": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "bundle": {
+   "main": "bundl",
+   "conf": 1.0,
+   "votes": {
+    "bundl": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "cremate": {
+   "main": "cremat",
+   "conf": 1.0,
+   "votes": {
+    "cremat": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dirty": {
+   "main": "dirti",
+   "conf": 1.0,
+   "votes": {
+    "dirti": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "pango": {
+   "main": "paction",
+   "conf": 1.0,
+   "votes": {
+    "paction": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "diagnose": {
+   "main": "diagnos",
+   "conf": 1.0,
+   "votes": {
+    "diagnos": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "innovative": {
+   "main": "innovative",
+   "conf": 1.0,
+   "votes": {
+    "innovative": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "meager": {
+   "main": "meag",
+   "conf": 1.0,
+   "votes": {
+    "meag": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "class": {
+   "main": "class",
+   "conf": 1.0,
+   "votes": {
+    "class": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "trouser": {
+   "main": "trous",
+   "conf": 1.0,
+   "votes": {
+    "trous": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "addict": {
+   "main": "addict",
+   "conf": 1.0,
+   "votes": {
+    "addict": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "copy": {
+   "main": "copy",
+   "conf": 1.0,
+   "votes": {
+    "copy": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "scary": {
+   "main": "scari",
+   "conf": 1.0,
+   "votes": {
+    "scari": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "tsar": {
+   "main": "tsar",
+   "conf": 1.0,
+   "votes": {
+    "tsar": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "steely": {
+   "main": "steeli",
+   "conf": 1.0,
+   "votes": {
+    "steeli": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "typecast": {
+   "main": "typecast",
+   "conf": 1.0,
+   "votes": {
+    "typecast": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "condemn": {
+   "main": "condemn",
+   "conf": 1.0,
+   "votes": {
+    "condemn": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "owlish": {
+   "main": "owlish",
+   "conf": 1.0,
+   "votes": {
+    "owlish": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "inequitable": {
+   "main": "inequitab",
+   "conf": 1.0,
+   "votes": {
+    "inequitab": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "dreamt": {
+   "main": "dreamt",
+   "conf": 1.0,
+   "votes": {
+    "dreamt": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "epidemiological": {
+   "main": "epidemiologic",
+   "conf": 1.0,
+   "votes": {
+    "epidemiologic": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "intermittent": {
+   "main": "intermitt",
+   "conf": 1.0,
+   "votes": {
+    "intermitt": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "albino": {
+   "main": "albin",
+   "conf": 1.0,
+   "votes": {
+    "albin": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "thorax": {
+   "main": "thorax",
+   "conf": 1.0,
+   "votes": {
+    "thorax": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "epigraph": {
+   "main": "epigraph",
+   "conf": 1.0,
+   "votes": {
+    "epigraph": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "epigastrium": {
+   "main": "epigastr",
+   "conf": 1.0,
+   "votes": {
+    "epigastr": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "palm": {
+   "main": "palm",
+   "conf": 1.0,
+   "votes": {
+    "palm": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "parabola": {
+   "main": "parabol",
+   "conf": 1.0,
+   "votes": {
+    "parabol": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "hydrogen": {
+   "main": "hydrogen",
+   "conf": 1.0,
+   "votes": {
+    "hydrogen": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "practised": {
+   "main": "practis",
+   "conf": 1.0,
+   "votes": {
+    "practis": 1
+   },
+   "n": 1,
+   "informative": true
+  },
+  "deposit": {
+   "main": "deposit",
+   "conf": 1.0,
+   "votes": {
+    "deposit": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "land": {
+   "main": "land",
+   "conf": 1.0,
+   "votes": {
+    "land": 1
+   },
+   "n": 1,
+   "informative": false
+  },
+  "rumpo": {
+   "main": "rupt",
+   "conf": 0.6,
+   "votes": {
+    "rupt": 0.5,
+    "rump": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "frango": {
+   "main": "fract",
+   "conf": 0.6,
+   "votes": {
+    "fract": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "solvo": {
+   "main": "solut",
+   "conf": 0.6,
+   "votes": {
+    "solut": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sequor": {
+   "main": "secut",
+   "conf": 0.6,
+   "votes": {
+    "secut": 0.5,
+    "sequ": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "claudo": {
+   "main": "clus",
+   "conf": 0.6,
+   "votes": {
+    "clus": 0.5,
+    "clos": 0.5,
+    "claud": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "teneo": {
+   "main": "tent",
+   "conf": 0.6,
+   "votes": {
+    "tent": 0.5,
+    "ten": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "video": {
+   "main": "vis",
+   "conf": 0.6,
+   "votes": {
+    "vis": 0.5,
+    "vid": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "venio": {
+   "main": "vent",
+   "conf": 0.6,
+   "votes": {
+    "vent": 0.5,
+    "ven": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "flecto": {
+   "main": "flex",
+   "conf": 0.6,
+   "votes": {
+    "flex": 0.5,
+    "flect": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "plecto": {
+   "main": "plex",
+   "conf": 0.6,
+   "votes": {
+    "plex": 0.5,
+    "plect": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "pungo": {
+   "main": "punct",
+   "conf": 0.6,
+   "votes": {
+    "punct": 0.5,
+    "pung": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "rapio": {
+   "main": "rapt",
+   "conf": 0.6,
+   "votes": {
+    "rapt": 0.5,
+    "rap": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "emo": {
+   "main": "empt",
+   "conf": 0.6,
+   "votes": {
+    "empt": 0.5,
+    "em": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sumo": {
+   "main": "sumpt",
+   "conf": 0.6,
+   "votes": {
+    "sumpt": 0.5,
+    "sum": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "torqueo": {
+   "main": "tort",
+   "conf": 0.6,
+   "votes": {
+    "tort": 0.5,
+    "torqu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "nosco": {
+   "main": "not",
+   "conf": 0.6,
+   "votes": {
+    "not": 0.5,
+    "nosc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "cresco": {
+   "main": "cret",
+   "conf": 0.6,
+   "votes": {
+    "cret": 0.5,
+    "cresc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "suadeo": {
+   "main": "suas",
+   "conf": 0.6,
+   "votes": {
+    "suas": 0.5,
+    "suad": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "gero": {
+   "main": "gest",
+   "conf": 0.6,
+   "votes": {
+    "gest": 0.5,
+    "ger": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "uro": {
+   "main": "ust",
+   "conf": 0.6,
+   "votes": {
+    "ust": 0.5,
+    "ur": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "tego": {
+   "main": "tect",
+   "conf": 0.6,
+   "votes": {
+    "tect": 0.5,
+    "teg": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "ago": {
+   "main": "act",
+   "conf": 0.6,
+   "votes": {
+    "act": 0.5,
+    "ag": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "premo": {
+   "main": "press",
+   "conf": 0.6,
+   "votes": {
+    "press": 0.5,
+    "prem": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "pendo": {
+   "main": "pens",
+   "conf": 0.6,
+   "votes": {
+    "pens": 0.5,
+    "pend": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "censeo": {
+   "main": "cens",
+   "conf": 0.6,
+   "votes": {
+    "cens": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sentio": {
+   "main": "sens",
+   "conf": 0.6,
+   "votes": {
+    "sens": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "salio": {
+   "main": "salt",
+   "conf": 0.6,
+   "votes": {
+    "salt": 0.5,
+    "sult": 0.5,
+    "sali": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "haereo": {
+   "main": "hes",
+   "conf": 0.6,
+   "votes": {
+    "hes": 0.5,
+    "haer": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "coquo": {
+   "main": "coct",
+   "conf": 0.6,
+   "votes": {
+    "coct": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "statuo": {
+   "main": "stitut",
+   "conf": 0.6,
+   "votes": {
+    "stitut": 0.5,
+    "statu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sterno": {
+   "main": "strat",
+   "conf": 0.6,
+   "votes": {
+    "strat": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "spargo": {
+   "main": "spers",
+   "conf": 0.6,
+   "votes": {
+    "spers": 0.5,
+    "sparg": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "tergeo": {
+   "main": "ters",
+   "conf": 0.6,
+   "votes": {
+    "ters": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "augeo": {
+   "main": "auct",
+   "conf": 0.6,
+   "votes": {
+    "auct": 0.5,
+    "aug": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "fingo": {
+   "main": "fict",
+   "conf": 0.6,
+   "votes": {
+    "fict": 0.5,
+    "fing": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "pingo": {
+   "main": "pict",
+   "conf": 0.6,
+   "votes": {
+    "pict": 0.5,
+    "ping": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "vivo": {
+   "main": "vict",
+   "conf": 0.6,
+   "votes": {
+    "vict": 0.5,
+    "viv": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "vinco": {
+   "main": "vict",
+   "conf": 0.6,
+   "votes": {
+    "vict": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "figo": {
+   "main": "fix",
+   "conf": 0.6,
+   "votes": {
+    "fix": 0.5,
+    "fig": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "necto": {
+   "main": "nex",
+   "conf": 0.6,
+   "votes": {
+    "nex": 0.5,
+    "nect": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "pecto": {
+   "main": "pex",
+   "conf": 0.6,
+   "votes": {
+    "pex": 0.5,
+    "pect": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "fluo": {
+   "main": "flux",
+   "conf": 0.6,
+   "votes": {
+    "flux": 0.5,
+    "flu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "loquor": {
+   "main": "locut",
+   "conf": 0.6,
+   "votes": {
+    "locut": 0.5,
+    "loqu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "maneo": {
+   "main": "mans",
+   "conf": 0.6,
+   "votes": {
+    "mans": 0.5,
+    "man": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "mereo": {
+   "main": "merit",
+   "conf": 0.6,
+   "votes": {
+    "merit": 0.5,
+    "mer": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "placeo": {
+   "main": "placit",
+   "conf": 0.6,
+   "votes": {
+    "placit": 0.5,
+    "plac": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "noceo": {
+   "main": "nox",
+   "conf": 0.6,
+   "votes": {
+    "nox": 0.5,
+    "noc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "doceo": {
+   "main": "doct",
+   "conf": 0.6,
+   "votes": {
+    "doct": 0.5,
+    "doc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "cognosco": {
+   "main": "cognit",
+   "conf": 0.6,
+   "votes": {
+    "cognit": 0.5,
+    "cognosc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "intellego": {
+   "main": "intellect",
+   "conf": 0.6,
+   "votes": {
+    "intellect": 0.5,
+    "intelleg": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "proficiscor": {
+   "main": "profect",
+   "conf": 0.6,
+   "votes": {
+    "profect": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "nascor": {
+   "main": "nat",
+   "conf": 0.6,
+   "votes": {
+    "nat": 0.5,
+    "nasc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "morior": {
+   "main": "mort",
+   "conf": 0.6,
+   "votes": {
+    "mort": 0.5,
+    "mor": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "patior": {
+   "main": "pass",
+   "conf": 0.6,
+   "votes": {
+    "pass": 0.5,
+    "pat": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "vereor": {
+   "main": "verit",
+   "conf": 0.6,
+   "votes": {
+    "verit": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "utor": {
+   "main": "us",
+   "conf": 0.6,
+   "votes": {
+    "us": 0.5,
+    "ut": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "linquo": {
+   "main": "lict",
+   "conf": 0.6,
+   "votes": {
+    "lict": 0.5,
+    "linqu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "relinquo": {
+   "main": "relict",
+   "conf": 0.6,
+   "votes": {
+    "relict": 0.5,
+    "relinqu": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "parco": {
+   "main": "pars",
+   "conf": 0.6,
+   "votes": {
+    "pars": 0.5,
+    "parc": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "carpo": {
+   "main": "carpt",
+   "conf": 0.6,
+   "votes": {
+    "carpt": 0.5,
+    "carp": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "scando": {
+   "main": "scans",
+   "conf": 0.6,
+   "votes": {
+    "scans": 0.5,
+    "scand": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "fundo": {
+   "main": "fus",
+   "conf": 0.6,
+   "votes": {
+    "fus": 0.5,
+    "fund": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "vello": {
+   "main": "vuls",
+   "conf": 0.6,
+   "votes": {
+    "vuls": 0.5,
+    "vell": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "haurio": {
+   "main": "haust",
+   "conf": 0.6,
+   "votes": {
+    "haust": 0.5,
+    "haur": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "aperio": {
+   "main": "apert",
+   "conf": 0.6,
+   "votes": {
+    "apert": 0.5,
+    "aper": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "operio": {
+   "main": "opert",
+   "conf": 0.6,
+   "votes": {
+    "opert": 0.5,
+    "oper": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "consulo": {
+   "main": "consult",
+   "conf": 0.6,
+   "votes": {
+    "consult": 0.5,
+    "consul": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sperno": {
+   "main": "spret",
+   "conf": 0.6,
+   "votes": {
+    "spret": 0.5,
+    "spern": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sero": {
+   "main": "sit",
+   "conf": 0.6,
+   "votes": {
+    "sit": 0.5,
+    "ser": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "texo": {
+   "main": "text",
+   "conf": 0.6,
+   "votes": {
+    "text": 0.5,
+    "tex": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "veho": {
+   "main": "vect",
+   "conf": 0.6,
+   "votes": {
+    "vect": 0.5,
+    "veh": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "nubo": {
+   "main": "nupt",
+   "conf": 0.6,
+   "votes": {
+    "nupt": 0.5,
+    "nub": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "repo": {
+   "main": "rept",
+   "conf": 0.6,
+   "votes": {
+    "rept": 0.5,
+    "rep": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "sculpo": {
+   "main": "sculpt",
+   "conf": 0.6,
+   "votes": {
+    "sculpt": 0.5,
+    "sculp": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "findo": {
+   "main": "fiss",
+   "conf": 0.6,
+   "votes": {
+    "fiss": 0.5,
+    "find": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "pario": {
+   "main": "part",
+   "conf": 0.6,
+   "votes": {
+    "part": 0.5,
+    "par": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  },
+  "satio": {
+   "main": "sat",
+   "conf": 0.6,
+   "votes": {
+    "sat": 0.5
+   },
+   "n": 0,
+   "src": "seed"
+  }
+ }
+}

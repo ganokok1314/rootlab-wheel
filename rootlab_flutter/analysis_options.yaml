@@ -1,0 +1,21 @@
+analyzer:
+  errors:
+    dead_code: warning
+    unused_import: warning
+    unused_local_variable: warning
+    # Flutter 3.50 起把整个 package:flutter/material.dart 标记为 deprecated，
+    # 推荐迁移到 package:material_ui/material_ui.dart。本项目为兼容
+    # Flutter 3.27~3.49 仍使用 material.dart，因此统一忽略这条 SDK 级提示。
+    deprecated_member_use: ignore
+  exclude:
+    - "**/*.g.dart"
+    - "build/**"
+    - android/**
+    - ios/**
+
+linter:
+  rules:
+    - always_declare_return_types
+    - avoid_empty_else
+    - camel_case_types
+    - prefer_final_fields

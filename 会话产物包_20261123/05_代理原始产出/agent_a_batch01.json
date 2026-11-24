@@ -1,0 +1,107 @@
+[
+  {
+    "word": "intensify",
+    "gloss_zh": "加强；强化",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这词本身就一个意思，想着把劲儿加大，就是加强",
+    "reason": "intensify 由形容词 intense 加后缀 -ify（后缀表「使…化」）派生，现代构词是整体词干加后缀；intense 是拉丁 intendere（in- + tendere「拉伸」）经法语的整体借词。tens/tend「拉伸」词干在字根表全文检索无匹配，属表外成分；表中 in-、-ify 虽在，但无法按表内词元把整词按拼写顺序完整切分，in- 与 tens 只属历史词源关联、非可靠现代构词（任务规则7），故标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "melissa",
+    "gloss_zh": "蜜蜂花，蜜里萨香草",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "蜜蜂花是种香草，也拿来当女孩名，闻着花香就记住了",
+    "reason": "Melissa 是希腊语 melissa「蜜蜂」的整体借词，作蜜蜂花属名／女子名，属专有名词（主理人口径3 → NOT_ANALYZABLE）。表中 mell「蜂蜜；甜蜜」（字根-中文含义表第416行）源出拉丁 mel，与希腊词仅印欧语历史同源，无可靠现代构词关系，按任务规则7标为「历史关联」；词尾 -issa 亦非表中词元。主理人已明确不得拿 mell 硬套，故暂不拆分。"
+  },
+  {
+    "word": "biopsy",
+    "gloss_zh": "活组织检查",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是个整体的医学词，说白了就是活检，取块活组织看看",
+    "reason": "biopsy 为现代医学组合词 bio-「活体」+ -opsy「检视」（希腊 opsis，参 autopsy），bio 在字根-中文含义表（第66行「生命」）。但 -opsy／-opsis 及其组合形式在字根表全文检索无匹配，属表外成分；表中 opt「眼睛；视力」、scop「看」虽在，变体表并未登记其与 opsy 的变体关系（无 scop|ops 等条目），不得硬套；也不能拆成 bi-「二」+opsy，语义不符。含表外词元、无法完整切分，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "arc",
+    "gloss_zh": "弧，弧形，弓形，弧光",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "一个词自带弓和弧的意思，画条弧线就明白了",
+    "reason": "arc 是拉丁 arcus「弓、弧」的整体单纯词，字根表无 arc 词条（Grep 词元行首无匹配），按主理人口径3单纯词 → NOT_ANALYZABLE。表中 arch「开始；统治；主要的」（第38行）来自希腊 arkhe，与 arc 只是字母相似、来源不同，按规则不得把不同来源的同形字根混为一谈，也不得字母相似硬拆；主理人已明确 arc 不得拿 arch 硬套，故暂不拆分。"
+  },
+  {
+    "word": "colitis",
+    "gloss_zh": "结肠炎",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "结肠发炎就叫这词，是个整体，想到闹肚子就懂了",
+    "reason": "colitis = col + -itis，col 在字根-中文含义表第147行「大肠」（另有第148行「耕种」，此处取大肠义）；-itis 是医学「炎」后缀，但后缀表全文检索无 -itis/-e/-ious 等条目，-itis 属表外成分。按主理人口径1「每个词元都须在表中查到、能完整切分才 ANALYZED」及口径2「表外成分不得当作词元」，虽 col 在表内，整词仍含表外词缀，不得 ANALYZED，标 NEEDS_REVIEW，暂不拆分（若后续补录 -itis 方可拆为 col + -itis）。"
+  },
+  {
+    "word": "sway",
+    "gloss_zh": "摇摆，影响力，支配",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "左右摇是它的本义，能左右别人才叫支配，一词两用",
+    "reason": "sway 是整体单纯词（中古英语 swayen，源出古诺斯语「弯曲、摇动」一系），字根表无 sway 词条，按主理人口径3单纯词 → NOT_ANALYZABLE。表中 -way「以…方式」（后缀表第1112行）与 sway 仅词尾字母偶合，sway 并非 s + way 的构词，按规则不得字母相似硬拆、不得把后缀倒装当词干；主理人已明确 sway 不得拿 s+way 硬套，故暂不拆分。"
+  },
+  {
+    "word": "whichever",
+    "gloss_zh": "无论哪一个，任何一个",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是现成的复合词，随便哪一个都行，挑东西时最常用",
+    "reason": "whichever 是复合代词 which + ever（任指强调，由 whatsoever 一类缩略），两个自由词干 which、ever 在字根表全文检索均无匹配，属表外自由词干；后缀表也无 -ever 条目，虽有 -er（第1023行），但 ever 并非 e + ver + -er 的构词（ver 表外），不得字母硬拆。按主理人口径3「复合词中的自由词干若在表中查不到，不得当作表内字根；可标 NEEDS_REVIEW 并在 reason 说明」，无法按表内词元完整切分，故标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "vicious",
+    "gloss_zh": "邪恶的，恶毒的，有错误的",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "来自拉丁语的老词，骨子里带坏，说人恶毒、说理有错都能用",
+    "reason": "vicious 源自拉丁 vitiosus（vitium「缺陷、罪恶」）经古法语，现代可作 vice + -ious 理解。但词干 vic-/vitium 在字根表全文检索无匹配，属表外词根；后缀表仅登记 -ous「充满…的」（第1105行），并无 -ious 词条，且「字根-变体」表只管词根、后缀无变体登记，按主理人口径5不得自行把 -ious 类推为 -ous 的变体。含表外词根与未登记后缀，无法完整切分，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "exaggerate",
+    "gloss_zh": "夸大，夸张",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "说话爱往大了说、说过头，这词整个就管这个，越讲越夸张",
+    "reason": "exaggerate 源自拉丁 exaggerare（ex-「完全」+ agger「堆积」+ -are），现代英语是整体借词。agger（由 ad- + gerere 累积而成）在字根表全文检索无匹配，属表外词干。表中虽有 ex-（前缀表915）、ag「行动；驱使」（7）、ger「携带；运送」（285）、-ate（1018），但 ex+ag+ger+ate 是按字母相似硬拆：此处 ag 并非「行动」词根、ger 也不是独立词元；ad-→ag- 的同化只属历史词源（aggerare），证据不足以认定为现代构词中的表内前缀变体（主理人口径6）。主理人已明确不得拆成 ex+ag+ger+ate，故标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "upgrade",
+    "gloss_zh": "升级，提升；上坡，上升",
+    "status": "ANALYZED",
+    "split": "up-(向上；在上) + grad(走)（词尾 -e 不发音，非词元）",
+    "morphemes": [
+      {
+        "form": "up",
+        "type": "prefix",
+        "table_form": "up-",
+        "meaning": "向上；在上",
+        "source": "前缀"
+      },
+      {
+        "form": "grad",
+        "type": "root",
+        "table_form": "grad",
+        "meaning": "走",
+        "source": "字根-中文含义"
+      }
+    ],
+    "teacher_explanation": "up是向上，grad是走，往上迈一级，就是升级",
+    "reason": "按实际拼写 u-p-g-r-a-d-e 可切为 up- + grad + 词尾不发音 -e：up- 在前缀表第1001行「向上；在上」，grad 在字根-中文含义表第291行「走」，两个词元均能在表中查到且顺序吻合。词源证据：grade 出自拉丁 gradus「步、等级」← gradi「走」，即表中 grad；「字根-变体」表第777行已登记 grad|gress，19世纪美式英语由 up + grade 复合出「上坡」，再引申「升级、提升」，现代构词关系可靠。词尾 -e 不发音、不是表中词元（后缀表无 -e），按主理人口径7不计入词元、故 split 不列，仅在 reason 说明；也不把 grade 当作变体表新登记项（口径5），而是按「表中词根 grad + 非词元词尾 e」处理。全词可完整按表内词元切分，故 ANALYZED。"
+  }
+]

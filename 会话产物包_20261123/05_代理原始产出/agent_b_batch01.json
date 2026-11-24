@@ -1,0 +1,92 @@
+[
+  {
+    "word": "postwar",
+    "gloss_zh": "战后的",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "仗打完以后那段，'之后'配'战争'俩整词，一下就记住",
+    "reason": "复合词，按实际拼写可切 post- + war。post- 见前缀表『在后；之后』(第970行)，为表内词元；但 war（战争，日耳曼语自由词干）经 Grep 核验不在字根-中文含义表、字根-变体表。表中表『战争』义的词元是 bell(第63行)，且字根-变体表未登记 bell→war 关系，war 与 bell 不同来源，不得混同。按主理人口径『复合词中表外自由词干不得当作表内字根，可标 NEEDS_REVIEW』，存在表外成分，故标 NEEDS_REVIEW，split 暂不拆分。"
+  },
+  {
+    "word": "travelling",
+    "gloss_zh": "旅行的，旅行用的，移动的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "旅行的，travel 加个 -ing 变形容词，旅行途中用的都算",
+    "reason": "travelling = travel + -ing。词干 travel 经 Grep 核验不在字根-中文含义表、字根-变体表，为表外自由词干；-ing 见后缀表(第1067行)，是现在分词/动名词及形容词的屈折/派生变化，不是新词根。主理人口径明确 travelling 的 -ing 是屈折/派生变化、travel 不在字根表内，且纯屈折变化不得当作新词根。整体无法按字根表切分，标 NOT_ANALYZABLE，暂不拆分，不把 -ing 硬套成词根。"
+  },
+  {
+    "word": "continuously",
+    "gloss_zh": "不断地，连续地",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "不断地，就是一直连着没断过，-ly 只把它变副词",
+    "reason": "continuously = continuous + -ly。continuous 词源为拉丁 continuus < continere（con- + tenere『持有』）。经 Grep 核验，字根表无『持有』义词根（无 ten/tin/tain 词元），前缀表只登记 com-/in- 等、未把 con- 登记为独立词元（同化为 com- 变体需可靠词源且此处词根本体表外）；-ous(第1105行)、-ly(第1102行) 虽在后缀表，但只是派生后缀，不得硬凑成词根。主理人口径明确 continuously 不得把 -ly、-ing 之类硬套成词根。核心词干表外、词源存疑，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "manifest",
+    "gloss_zh": "载货单，旅客名单；显然的；表明，显示",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这词从拉丁语来，本来是'明摆着'，船上一列货就成了载货单",
+    "reason": "词源为拉丁 manifestus（明显的、可触知的），含 manus『手』与 -festus（与『击/触』相关）。字根表虽有 man(第401/402行：停留/手) 与 fest(第244行：节日)，但表中 fest=节日 与 manifestus 的 -festus 非同一来源，属不同来源同形字根混淆；且『手』+『节日』无法合成现代义『显示/载货单/旅客名单』。主理人口径明确 manifest 不得拆成 man+fest（表中 man=手/停留、fest=节日，与该词显示/载货单义无关）。历史词源有关联但现代构词关系不成立，属字母相似硬拆，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "overtake",
+    "gloss_zh": "赶上，突然降临于，压倒",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "复合词，两个整词拼的，追上超过是它，厄运突然压来也是它",
+    "reason": "复合词，切 over- + take。over- 见前缀表『在上；越过；过度』(第961行)，为表内词元；但 take（古诺斯语 taka 日耳曼语自由词干）经 Grep 核验不在字根表、字根-变体表。表中『拿；捉住』义为 cap/cip/cept/ceive(第84-87行，变体表第732-734行)，属拉丁词根，与 take 不同来源，变体表未登记 take 关系。按主理人口径『复合词中表外自由词干不得当作表内字根』，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "distort",
+    "gloss_zh": "扭曲，歪曲",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "从拉丁语整词借来的，本义是'拧歪'，形状、事实、话被拧了都叫它",
+    "reason": "切 dis- + tort。dis- 见前缀表『不；分开；相反』(第902行)，为表内词元；但 tort（扭，拉丁 torquere 分词 tortus）经 Grep 核验不在字根-中文含义表、字根-变体表，字根表无『扭』义词元（亦无 tort/vers/vert 登记）。主理人口径明确『distort 的 tort（扭）不在字根表内，不得凭 dis-+tort 自行补一个表外字根』。含表外词根，标 NEEDS_REVIEW，暂不拆分，不自行补表外字根凑数。"
+  },
+  {
+    "word": "sophomore",
+    "gloss_zh": "(大学)二年级生",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "大二生，老说法是'半懂装懂的聪明傻瓜'，记这个笑话就忘不了",
+    "reason": "词源存疑，通行说法为希腊 sophos『聪明』+ moros『愚蠢』（wise fool，指一知半解的二年级生），属民间词源/历史关联，现代构词关系不成立。字根表虽有 soph(第689行：智慧) 与 mor(第440行：习俗)，但 mor=习俗 与 moros=愚蠢 非同一来源，属不同来源同形字根混淆，且两含义无法合成『二年级生』义。主理人口径明确『sophomore 不得拆成 soph+mor（民间词源，现代构词关系不成立）』。标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "recreational",
+    "gloss_zh": "消遣的，娱乐的",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "娱乐消遣，重点是'歇下来养回精神'，跟工作对着记",
+    "reason": "词源为拉丁 re- + creare(cre-『制造』) + -atio + -al，re-(第980行)、-ion(第1068行)、-al(第1057行) 在表内，cre(第161行：制造；生长) 在字根表。但现代实际拼写词干为 creat-，字根-变体表仅登记 cre|cresc(第752行)，未登记 cre→creat；-ate(第1018行) 与 -ion 合并为 -ation 时 e 脱落，按实际拼写 recreat|ion|al 中的 creat 无法干净切出表内词元，不满足『按实际拼写顺序完整切分、每个词元表内可查、不得为匹配字根表改变拼写、变体只认登记表』的 ANALYZED 硬条件。词源上有关联但字根表无法确认现代构词切分，标 NEEDS_REVIEW，暂不拆分，待复核。"
+  },
+  {
+    "word": "ruine",
+    "gloss_zh": "路因碱",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是个音译的药名，'路因'是照着外文读音翻的，整个儿记",
+    "reason": "ruine 为医学化学名『路因碱』的音译名（音译化学名），并非按字根表构词，经 Grep 核验字根表无对应词元（-ine 虽见后缀表第1095行，但音译名不得据此硬拆）。按主理人口径『音译化学名 → NOT_ANALYZABLE』，暂不拆分，整体记。"
+  },
+  {
+    "word": "entertaining",
+    "gloss_zh": "使人愉快的，有趣的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "有趣逗人的，本义是'把客人招待好'，想着请客就记住了",
+    "reason": "entertaining = entertain + -ing。经 Grep 核验词干 entertain 不在字根表：enter 在字根表为『肠』(第221行)，与法语 entre-（inter『之间』）不同来源；tain（持有，拉丁 tenere）不在字根表，二者与本词『使人愉快/娱乐』义无关，属字母相似及不同来源同形字根。-ing 为屈折/派生变化，非新词根，主理人口径明确 entertaining 的 -ing 为屈折/派生、entertain 不在字根表内。整体词干表外，无法按字根表切分，标 NOT_ANALYZABLE，暂不拆分，不把 -ing 套成词根。"
+  }
+]

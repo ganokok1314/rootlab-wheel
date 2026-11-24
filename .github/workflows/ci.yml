@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  flutter-check:
+    name: Flutter analyze + test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.1'
+          channel: stable
+          cache: true
+
+      - name: Flutter version
+        run: flutter --version
+
+      - name: Get dependencies
+        working-directory: rootlab_flutter
+        run: flutter pub get
+
+      - name: Analyze
+        working-directory: rootlab_flutter
+        run: flutter analyze
+
+      - name: Test
+        working-directory: rootlab_flutter
+        run: flutter test --reporter expanded
+
+  lexicon-integrity:
+    name: 词库完整性自检
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 校验 100 词库结构
+        run: |
+          python - <<'PY'
+          import sqlite3
+          c = sqlite3.connect('rootlab_flutter/assets/db/lexicon100.db')
+          n = c.execute('select count(*) from words').fetchone()[0]
+          lo, hi = c.execute('select min(seq), max(seq) from words').fetchone()
+          parts = c.execute('select count(*) from word_parts').fetchone()[0]
+          assert n == 100, f'词条数应为100，实际 {n}'
+          assert (lo, hi) == (1, 100), f'序号应为1..100，实际 {lo}..{hi}'
+          assert parts > 0, '词元分段为空'
+          print(f'OK: words={n} seq={lo}..{hi} parts={parts}')
+          PY

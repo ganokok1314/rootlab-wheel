@@ -1,0 +1,41 @@
+# 第1组 40词
+1. constance | W005350 | 现切分:con- + stance | 词义:康士坦茨湖（位于瑞士、德国和奥地利交界处）
+2. polymer | W005351 | 现切分:polymer | 词义:聚合物, 聚合体 | [化] 多聚体; 高分子; 大分子; 聚合物
+3. preservation | W005352 | 现切分:pre- + -serv- + -ation | 词义:保存, 保藏, 保护 | [医] 保藏, 保存, 防腐
+4. rotation | W005353 | 现切分:rotate + -ion | 词义:旋转, 循环, 轮流 | [计] 旋转
+5. carrie | W005354 | 现切分:carrie | 词义:卡丽（女名, Caroline的昵称）
+6. cautious | W005355 | 现切分:cautious | 词义:谨慎的, 小心的
+7. intel | W005356 | 现切分:intel | 词义:美国英特尔公司（财富500强公司之一, 以生产CPU芯片著称）
+8. affordable | W005357 | 现切分:afford + -able | 词义:[计] 普及型
+9. rising | W005358 | 现切分:rise + -ing | 词义:上升, 造反, 叛乱 | 上升的, 高涨的, 新兴的
+10. luxury | W005359 | 现切分:luxury | 词义:奢侈, 豪华 | 奢侈的, 豪华的
+11. tenth | W005360 | 现切分:tenth | 词义:第十, 十分之一
+12. designate | W005361 | 现切分:design + -ate | 词义:指定, 指明, 称呼 | 已选出而未上任的
+13. visiting | W005362 | 现切分:visit + -ing | 词义:参观, 拜访, 访问
+14. embarrassing | W005363 | 现切分:embarrass + -ing | 词义:令人为难的, 麻烦的
+15. robe | W005364 | 现切分:robe | 词义:宽松长袍, 礼服, 披肩, 覆盖物 | (给)穿长袍
+16. noisy | W005365 | 现切分:noisy | 词义:嘈杂的, 喧闹的 | [机] 噪声的, 嘈杂的
+17. cult | W005366 | 现切分:cult | 词义:膜拜, 礼拜式, 祭仪, 一群信徒 | [医] 迷信, 巫术
+18. incidentally | W005367 | 现切分:incident + -ally | 词义:伴随地, 偶然, 顺便
+19. classmate | W005368 | 现切分:classmate | 词义:同班同学
+20. appalling | W005369 | 现切分:ap- + pal + -ing | 词义:骇人的, 令人震惊的
+21. cassette | W005370 | 现切分:cassette | 词义:盒式磁带, 珠宝箱, 暗盒 | [计] 字盒
+22. motel | W005371 | 现切分:motel | 词义:汽车旅馆
+23. hatred | W005372 | 现切分:hatred | 词义:憎恨, 仇恨, 憎恶 | [法] 敌意, 憎恨, 憎恶
+24. furnish | W005373 | 现切分:furnish | 词义:供给, 提供, 装设 | [化] 供应; 供给; 配料
+25. confidential | W005374 | 现切分:confident + -ial | 词义:机密的, 获他人信赖的, 易于信任他人的 | [经] 秘密件
+26. enlist | W005375 | 现切分:enlist | 词义:征募, 参与, 谋取 | 从军, 应募, 赞助
+27. bearing | W005376 | 现切分:bear + -ing | 词义:举止, 轴承, 忍受, 关系, 意义, 方向, 生育 | [化] 轴承
+28. worrying | W005377 | 现切分:worry + -ing | 词义:使人烦恼的, 忧虑重重的
+29. thorough | W005378 | 现切分:thorough | 词义:十分的, 彻底的
+30. ignorance | W005379 | 现切分:ignore + -ance | 词义:无知, 愚味 | [法] 无知, 不知情, 愚昧
+31. rookie | W005380 | 现切分:rookie | 词义:新手
+32. disastrous | W005381 | 现切分:disastrous | 词义:损失惨重的, 悲伤的
+33. juvenile | W005382 | 现切分:juvenile | 词义:少年, 少年读物 | 少年的, 不成熟的, 适于少年的
+34. gown | W005383 | 现切分:gown | 词义:睡衣, 法衣, 大学全体师生 | 使穿睡衣
+35. individually | W005384 | 现切分:individual + -ly | 词义:以个人身分, 各个地, 独特地
+36. courtesy | W005385 | 现切分:courtesy | 词义:礼貌, 谦恭, 好意 | [法] 优待, 礼貌, 恩惠
+37. chosen | W005386 | 现切分:chosen | 词义:choose的过去分词
+38. correlate | W005387 | 现切分:cor- + relate | 词义:有相互关系的东西, 相关物 | 使有相互关系 | 相关
+39. lodge | W005388 | 现切分:lodge | 词义:小屋, 门房, 支部, 旅舍, 分会 | 临时住宿, 倒伏, 寄宿, 投宿 | 安顿, 容纳, 提出, 把...射入, 存放
+40. daylight | W005389 | 现切分:daylight | 词义:白昼, 日光 | 使沐浴于日光 | 享有日光

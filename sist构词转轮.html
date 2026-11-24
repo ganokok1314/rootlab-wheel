@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>sist 构词转轮 · 所有以 sist 为词根的单词</title>
+<style>
+  :root{
+    --ink:#1d1d1f;
+    --ink2:#5f5e5a;
+    --ink3:#9a9992;
+    --line:#e7e5de;
+    --bg:#f7f6f2;
+    --card:#ffffff;
+    --blue:#185FA5;
+    --blue-deep:#0C447C;
+    --blue-50:#EAF2FB;
+    --blue-200:#A9C9E8;
+    --amber:#9A5B12;
+    --amber-50:#FAEEDA;
+    --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,"Songti SC","SimSun",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    padding:36px 20px 64px;
+  }
+  .wrap{max-width:1000px;margin:0 auto;}
+
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px;}
+  .head h1{
+    font-family:var(--serif);
+    font-size:30px;font-weight:400;letter-spacing:.01em;margin:0 0 8px;
+  }
+  .head h1 em{font-style:normal;color:var(--blue);}
+  .head p{margin:0;font-size:13.5px;line-height:1.7;color:var(--ink2);}
+  .head p b{font-weight:500;color:var(--ink);}
+  .btn{
+    flex:0 0 auto;font-family:var(--sans);font-size:13px;color:var(--ink2);
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px;cursor:pointer;transition:border-color .2s,color .2s,background .2s;
+    white-space:nowrap;
+  }
+  .btn:hover{border-color:var(--blue-200);color:var(--blue);background:var(--blue-50);}
+  .btn:active{transform:translateY(1px);}
+
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:26px 26px 16px;
+  }
+
+  .result{text-align:center;padding:2px 0 22px;border-bottom:1px solid var(--line);}
+  .rword{
+    font-family:var(--serif);
+    font-size:46px;
+    line-height:1.25;
+    letter-spacing:.005em;
+    min-height:58px;
+    word-break:break-word;
+  }
+  .rword .seg{transition:color .25s;}
+  .rword .seg.p{color:var(--blue);}
+  .rword .seg.r{color:var(--ink);}
+  .rword .seg.s{color:var(--amber);}
+  .rmeta{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    margin-top:8px;font-size:13.5px;color:var(--ink2);flex-wrap:wrap;
+  }
+  .rmeta .pos{
+    font-family:var(--serif);font-style:italic;font-size:13px;color:var(--blue);
+    border:1px solid var(--blue-200);border-radius:5px;padding:1px 7px;line-height:1.5;
+  }
+  .rmeta .tag{
+    font-size:11.5px;color:var(--amber);background:var(--amber-50);
+    border-radius:4px;padding:2px 7px;line-height:1.4;
+  }
+  .rbreak{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    margin-top:14px;flex-wrap:wrap;
+  }
+  .pill{
+    font-family:var(--serif);font-size:13.5px;line-height:1.5;
+    padding:2px 9px;border-radius:6px;white-space:nowrap;
+  }
+  .pill.p{background:var(--blue-50);color:var(--blue-deep);}
+  .pill.r{background:#f1f0ec;color:var(--ink);}
+  .pill.s{background:var(--amber-50);color:var(--amber);}
+  .plus{color:var(--ink3);font-size:12px;}
+  .rtip{
+    margin-top:10px;font-size:12px;color:var(--ink3);
+    min-height:17px;
+  }
+
+  .board{
+    display:grid;
+    grid-template-columns:1fr 1fr 1.25fr 1fr 1fr;
+    margin-top:22px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    background-color:var(--card);
+    background-image:repeating-linear-gradient(to bottom, var(--line) 0 1px, transparent 1px 54px);
+    background-position:0 54px;
+  }
+  .col{position:relative;border-right:1px solid var(--line);min-width:0;}
+  .col:last-child{border-right:0;}
+
+  .wheel{
+    height:162px;
+    overflow-y:auto;
+    scroll-snap-type:y mandatory;
+    overscroll-behavior:contain;
+    scrollbar-width:none;
+    touch-action:pan-y;
+  }
+  .wheel::-webkit-scrollbar{width:0;height:0;}
+  .track{padding:54px 0;}
+
+  .cell{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;height:54px;
+    font-family:var(--serif);font-size:22px;color:var(--ink3);
+    background:transparent;border:0;
+    padding:0;cursor:pointer;user-select:none;
+    scroll-snap-align:center;
+    transition:color .2s;
+  }
+  .cell span{display:block;transition:opacity .18s,transform .18s;transform-origin:center;}
+  .cell[data-d="1"] span{opacity:.52;transform:scale(.9);}
+  .cell[data-d="2"] span{opacity:.24;transform:scale(.82);}
+  .cell[data-d="0"]{color:var(--ink);}
+  .cell[hidden]{display:none;}
+  .wheel:hover .cell[data-d="0"]{color:var(--blue);}
+
+  .wheel.locked{overflow:hidden;}
+  .wheel.locked .cell{cursor:default;}
+  .wheel.locked:hover .cell[data-d="0"]{color:var(--ink);}
+
+  .center .cell{cursor:default;}
+  .center .cell.sist{
+    background:var(--blue-50);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .center .cell.sist span{
+    font-size:26px;color:var(--blue-deep);letter-spacing:.01em;
+  }
+
+  .labels{
+    display:grid;grid-template-columns:1fr 1fr 1.25fr 1fr 1fr;
+    margin-top:12px;
+  }
+  .labels span{
+    text-align:center;font-size:11.5px;letter-spacing:.14em;color:var(--ink3);
+  }
+  .labels span.root{color:var(--ink2);letter-spacing:.06em;font-family:var(--serif);}
+
+  .hint{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin-top:16px;font-size:12px;color:var(--ink3);
+  }
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--blue-200);}
+  .dot.a{background:#e3c08a;}
+
+  .list{margin-top:38px;}
+  .lhead{
+    display:flex;align-items:baseline;gap:12px;
+    padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:6px;
+  }
+  .lhead h2{
+    font-family:var(--serif);font-size:19px;font-weight:400;margin:0;letter-spacing:.02em;
+  }
+  .lhead .count{font-size:12px;color:var(--ink3);letter-spacing:.04em;}
+
+  .group{
+    display:grid;grid-template-columns:112px 1fr;gap:14px;
+    padding:13px 0;border-bottom:1px solid #f0eee8;align-items:start;
+  }
+  .group:last-child{border-bottom:0;}
+  .gname{
+    font-family:var(--serif);font-size:14.5px;color:var(--ink2);
+    padding-top:4px;letter-spacing:.01em;
+  }
+  .gname i{font-style:normal;font-size:11px;color:var(--ink3);display:block;margin-top:1px;letter-spacing:0;}
+  .gwords{display:flex;flex-wrap:wrap;gap:6px;}
+  .chip{
+    font-family:var(--serif);font-size:14.5px;line-height:1.4;
+    color:var(--ink2);background:transparent;
+    border:1px solid var(--line);border-radius:7px;
+    padding:4px 10px;cursor:pointer;
+    transition:all .16s;
+  }
+  .chip:hover{border-color:var(--blue-200);color:var(--blue);background:var(--blue-50);}
+  .chip.on{
+    background:var(--blue);border-color:var(--blue);color:#fff;
+  }
+  .chip.on:hover{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff;}
+  .chip small{font-family:var(--sans);font-size:10.5px;opacity:.6;margin-left:4px;}
+
+  footer{
+    margin-top:34px;font-size:12px;line-height:1.9;color:var(--ink3);
+  }
+  footer b{font-weight:500;color:var(--ink2);}
+
+  @media (max-width:720px){
+    body{padding:22px 14px 44px;}
+    .head{flex-direction:column;align-items:flex-start;gap:14px;}
+    .head h1{font-size:24px;}
+    .card{padding:18px 14px 12px;border-radius:14px;}
+    .rword{font-size:31px;min-height:42px;}
+    .cell{height:54px;font-size:17px;}
+    .center .cell.sist span{font-size:20px;}
+    .labels span{font-size:10px;letter-spacing:.06em;}
+    .group{grid-template-columns:78px 1fr;gap:10px;}
+    .gname{font-size:13px;}
+    .chip{font-size:13px;padding:3px 8px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <div>
+      <h1><em>sist</em> 构词转轮</h1>
+      <p>上下划动任意一列，其他列自动跟着变；<b>拼不出单词的词缀不会出现在转轮里</b>，某列只剩一种可能时不可划动。</p>
+    </div>
+    <button class="btn" id="random" type="button">随机转一个</button>
+  </header>
+
+  <section class="card">
+    <div class="result">
+      <div class="rword" id="rword" aria-live="polite"></div>
+      <div class="rmeta">
+        <span class="pos" id="rpos"></span>
+        <span id="rzh"></span>
+        <span class="tag" id="rtag" hidden>较少用</span>
+      </div>
+      <div class="rbreak" id="rbreak"></div>
+      <div class="rtip" id="rtip"></div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="labels">
+      <span>前缀 2</span>
+      <span>前缀 1</span>
+      <span class="root">词根</span>
+      <span>后缀 1</span>
+      <span>后缀 2</span>
+    </div>
+
+    <div class="hint">
+      <span class="dot"></span> 蓝 = 前缀
+      <span class="dot a"></span> 琥珀 = 后缀
+      <span style="margin-left:4px">点单词可直接跳转</span>
+    </div>
+  </section>
+
+  <section class="list">
+    <div class="lhead">
+      <h2>全部单词</h2>
+      <span class="count" id="lcount"></span>
+    </div>
+    <div id="groups"></div>
+  </section>
+
+  <footer>
+    <b>sist</b> ← 拉丁语 <b>sistere</b>（站立、使站立）。前缀决定“站在哪儿、往哪站”，后缀决定词性。<br>
+    表中含 8 个基础前缀与 5 个外层前缀（in- / un- / non- / co- / pre-），共 53 个词；带“较少用”标记的为书面/边缘词形。
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var ITEM_H = 54;
+  var EMPTY = "—";
+
+  var WORDS = [
+    {w:"assist",        p2:"",    p1:"as",  s1:"",       s2:"",   pos:"v.",      zh:"帮助；协助",                 tip:"ad- 在 s 前同化为 as-"},
+    {w:"assistance",    p2:"",    p1:"as",  s1:"ance",   s2:"",   pos:"n.",      zh:"援助；协助"},
+    {w:"assistant",     p2:"",    p1:"as",  s1:"ant",    s2:"",   pos:"n.",      zh:"助手；助理"},
+    {w:"assistive",     p2:"",    p1:"as",  s1:"ive",    s2:"",   pos:"adj.",    zh:"辅助的"},
+
+    {w:"consist",       p2:"",    p1:"con", s1:"",       s2:"",   pos:"v.",      zh:"由……组成；一致"},
+    {w:"consistence",   p2:"",    p1:"con", s1:"ence",   s2:"",   pos:"n.",      zh:"一致性；连贯性",             rare:true},
+    {w:"consistent",    p2:"",    p1:"con", s1:"ent",    s2:"",   pos:"adj.",    zh:"一致的；始终如一的"},
+    {w:"consistently",  p2:"",    p1:"con", s1:"ent",    s2:"ly", pos:"adv.",    zh:"一贯地；始终如一地"},
+    {w:"consistency",   p2:"",    p1:"con", s1:"ency",   s2:"",   pos:"n.",      zh:"一致性；连贯性"},
+
+    {w:"desist",        p2:"",    p1:"de",  s1:"",       s2:"",   pos:"v.",      zh:"停止；不再做"},
+    {w:"desisted",      p2:"",    p1:"de",  s1:"ed",     s2:"",   pos:"v.",      zh:"停止（过去式／过去分词）"},
+    {w:"desisting",     p2:"",    p1:"de",  s1:"ing",    s2:"",   pos:"v.",      zh:"停止（现在分词）"},
+    {w:"desistance",    p2:"",    p1:"de",  s1:"ance",   s2:"",   pos:"n.",      zh:"停止；中止",                 rare:true},
+
+    {w:"exist",         p2:"",    p1:"ex",  s1:"",       s2:"",   pos:"v.",      zh:"存在"},
+    {w:"existence",     p2:"",    p1:"ex",  s1:"ence",   s2:"",   pos:"n.",      zh:"存在；生存"},
+    {w:"existent",      p2:"",    p1:"ex",  s1:"ent",    s2:"",   pos:"adj.",    zh:"存在的；现存的"},
+    {w:"existential",   p2:"",    p1:"ex",  s1:"ential", s2:"",   pos:"adj.",    zh:"存在主义的；与存在有关的"},
+    {w:"existentialism",p2:"",    p1:"ex",  s1:"ential", s2:"ism",pos:"n.",      zh:"存在主义"},
+    {w:"existentialist",p2:"",    p1:"ex",  s1:"ential", s2:"ist",pos:"n.",      zh:"存在主义者"},
+    {w:"existentially", p2:"",    p1:"ex",  s1:"ential", s2:"ly", pos:"adv.",    zh:"从存在主义角度"},
+
+    {w:"insist",        p2:"",    p1:"in",  s1:"",       s2:"",   pos:"v.",      zh:"坚持；坚决要求"},
+    {w:"insistence",    p2:"",    p1:"in",  s1:"ence",   s2:"",   pos:"n.",      zh:"坚持；坚决要求"},
+    {w:"insistent",     p2:"",    p1:"in",  s1:"ent",    s2:"",   pos:"adj.",    zh:"坚持的；一再要求的"},
+    {w:"insistently",   p2:"",    p1:"in",  s1:"ent",    s2:"ly", pos:"adv.",    zh:"坚持地；一再地"},
+
+    {w:"persist",       p2:"",    p1:"per", s1:"",       s2:"",   pos:"v.",      zh:"坚持；持续"},
+    {w:"persistence",   p2:"",    p1:"per", s1:"ence",   s2:"",   pos:"n.",      zh:"坚持；持续"},
+    {w:"persistent",    p2:"",    p1:"per", s1:"ent",    s2:"",   pos:"adj.",    zh:"坚持不懈的；持续的"},
+    {w:"persistently",  p2:"",    p1:"per", s1:"ent",    s2:"ly", pos:"adv.",    zh:"坚持不懈地；持续地"},
+
+    {w:"resist",        p2:"",    p1:"re",  s1:"",       s2:"",   pos:"v.",      zh:"抵抗；抵制"},
+    {w:"resistance",    p2:"",    p1:"re",  s1:"ance",   s2:"",   pos:"n.",      zh:"抵抗；抵抗力"},
+    {w:"resistant",     p2:"",    p1:"re",  s1:"ant",    s2:"",   pos:"adj.",    zh:"有抵抗力的；抵制的"},
+    {w:"resistive",     p2:"",    p1:"re",  s1:"ive",    s2:"",   pos:"adj.",    zh:"电阻的；有抵抗性的"},
+    {w:"resistor",      p2:"",    p1:"re",  s1:"or",     s2:"",   pos:"n.",      zh:"电阻器"},
+    {w:"resistible",    p2:"",    p1:"re",  s1:"ible",   s2:"",   pos:"adj.",    zh:"可抵抗的"},
+
+    {w:"subsist",       p2:"",    p1:"sub", s1:"",       s2:"",   pos:"v.",      zh:"生存；维持生活"},
+    {w:"subsistence",   p2:"",    p1:"sub", s1:"ence",   s2:"",   pos:"n.",      zh:"生存；生计"},
+    {w:"subsistent",    p2:"",    p1:"sub", s1:"ent",    s2:"",   pos:"adj.",    zh:"生存的；继续存在的"},
+
+    {w:"inconsistent",  p2:"in",  p1:"con", s1:"ent",    s2:"",   pos:"adj.",    zh:"不一致的；矛盾的",           tip:"in- 加在 consistent 前"},
+    {w:"inconsistency", p2:"in",  p1:"con", s1:"ency",   s2:"",   pos:"n.",      zh:"不一致；前后矛盾"},
+    {w:"inconsistently",p2:"in",  p1:"con", s1:"ent",    s2:"ly", pos:"adv.",    zh:"不一致地"},
+    {w:"inconsistence", p2:"in",  p1:"con", s1:"ence",   s2:"",   pos:"n.",      zh:"不一致",                     rare:true},
+
+    {w:"unresisting",   p2:"un",  p1:"re",  s1:"ing",    s2:"",   pos:"adj.",    zh:"不反抗的；顺从的"},
+    {w:"unresisted",    p2:"un",  p1:"re",  s1:"ed",     s2:"",   pos:"adj.",    zh:"未遭抵抗的",                 rare:true},
+
+    {w:"nonresistant",  p2:"non", p1:"re",  s1:"ant",    s2:"",   pos:"adj.",    zh:"不抵抗的；不抵抗者"},
+    {w:"nonresistance", p2:"non", p1:"re",  s1:"ance",   s2:"",   pos:"n.",      zh:"不抵抗；非暴力"},
+
+    {w:"coexist",       p2:"co",  p1:"ex",  s1:"",       s2:"",   pos:"v.",      zh:"共存；同时存在",             tip:"co- + exist"},
+    {w:"coexistence",   p2:"co",  p1:"ex",  s1:"ence",   s2:"",   pos:"n.",      zh:"共存；共处"},
+    {w:"coexistent",    p2:"co",  p1:"ex",  s1:"ent",    s2:"",   pos:"adj.",    zh:"共存的"},
+    {w:"coexisting",    p2:"co",  p1:"ex",  s1:"ing",    s2:"",   pos:"adj.",    zh:"同时存在的"},
+
+    {w:"preexist",      p2:"pre", p1:"ex",  s1:"",       s2:"",   pos:"v.",      zh:"先存在；先于……存在",         tip:"pre- + exist"},
+    {w:"preexistence",  p2:"pre", p1:"ex",  s1:"ence",   s2:"",   pos:"n.",      zh:"先在；灵魂先在说"},
+    {w:"preexistent",   p2:"pre", p1:"ex",  s1:"ent",    s2:"",   pos:"adj.",    zh:"先存在的"},
+    {w:"preexisting",   p2:"pre", p1:"ex",  s1:"ing",    s2:"",   pos:"adj.",    zh:"先前存在的；既有的"}
+  ];
+
+  var ORDER = {
+    p2: ["", "in", "un", "non", "co", "pre"],
+    p1: ["as", "con", "ex", "de", "in", "per", "re", "sub"],
+    s1: ["", "ance", "ant", "ed", "ence", "ency", "ent", "ential", "ible", "ing", "ive", "or"],
+    s2: ["", "ly", "ism", "ist"]
+  };
+  var COLS = ["p2", "p1", "s1", "s2"];
+  var WEIGHT = {p2:2, p1:4, s1:4, s2:2};
+  var GNAME = {
+    as:"as-", con:"con-", ex:"ex-", de:"de-",
+    in:"in-", per:"per-", re:"re-", sub:"sub-"
+  };
+
+  var state = {p2:"", p1:"con", s1:"ent", s2:""};
+  var wheels = {};
+
+  function $(id){ return document.getElementById(id); }
+  function clamp(n, a, b){ return n < a ? a : (n > b ? b : n); }
+
+  // 词素拼接后可能发生拼写合并（如 ex + sist → exist），这里统一还原真实写法
+  function surfaceParts(w){
+    var parts = [];
+    if (w.p2) parts.push(["p", w.p2]);
+    if (w.p1) parts.push(["p", w.p1]);
+    parts.push(["r", "sist"]);
+    if (w.s1) parts.push(["s", w.s1]);
+    if (w.s2) parts.push(["s", w.s2]);
+
+    if (parts.map(function(p){ return p[1]; }).join("") === w.w){
+      return {parts:parts, merged:false};
+    }
+    // 仅 sist 首字母 s 与前缀末尾 s 重合的情况
+    for (var i = 0; i < parts.length; i++){
+      if (parts[i][1] === "sist"){
+        var alt = parts.slice();
+        alt[i] = ["r", "ist"];
+        if (alt.map(function(p){ return p[1]; }).join("") === w.w){
+          return {parts:alt, merged:true};
+        }
+      }
+    }
+    return {parts:parts, merged:false};
+  }
+
+  WORDS.forEach(function(w){
+    var r = surfaceParts(w);
+    if (r.parts.map(function(p){ return p[1]; }).join("") !== w.w && window.console){
+      console.warn("拼写未对齐:", w.w);
+    }
+  });
+
+  function findWord(s){
+    for (var i = 0; i < WORDS.length; i++){
+      var w = WORDS[i];
+      if (w.p2 === s.p2 && w.p1 === s.p1 && w.s1 === s.s1 && w.s2 === s.s2) return w;
+    }
+    return null;
+  }
+
+  function buildBoard(){
+    var board = $("board");
+    var cols = [["wheel","p2"], ["wheel","p1"], ["center",null], ["wheel","s1"], ["wheel","s2"]];
+
+    cols.forEach(function(pair){
+      var type = pair[0], col = pair[1];
+      var div = document.createElement("div");
+      div.className = "col " + (type === "center" ? "center" : "wheel");
+
+      if (type === "center"){
+        for (var i = 0; i < 3; i++){
+          var c = document.createElement("div");
+          c.className = "cell" + (i === 1 ? " sist" : "");
+          if (i === 1) c.innerHTML = "<span>sist</span>";
+          div.appendChild(c);
+        }
+      } else {
+        var track = document.createElement("div");
+        track.className = "track";
+        ORDER[col].forEach(function(v){
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "cell";
+          b.dataset.val = v;
+          b.innerHTML = "<span>" + (v === "" ? EMPTY : v) + "</span>";
+          b.addEventListener("click", function(){
+            apply(col, v);
+          });
+          track.appendChild(b);
+        });
+        div.appendChild(track);
+        wheels[col] = {el:div, target:null, timer:null};
+      }
+      board.appendChild(div);
+    });
+  }
+
+  var visible = {p2:[], p1:[], s1:[], s2:[]};
+
+  // 只保留“能和其余三列拼出真实单词”的词缀，避免划到死点
+  function computeVisible(){
+    COLS.forEach(function(col){
+      var list = ORDER[col].filter(function(v){
+        for (var i = 0; i < WORDS.length; i++){
+          var w = WORDS[i];
+          if (w[col] !== v) continue;
+          var ok = true;
+          for (var j = 0; j < COLS.length; j++){
+            var c = COLS[j];
+            if (c !== col && w[c] !== state[c]){ ok = false; break; }
+          }
+          if (ok) return true;
+        }
+        return false;
+      });
+      visible[col] = list.length ? list : ORDER[col].slice();
+    });
+  }
+
+  function syncVisibility(){
+    COLS.forEach(function(col){
+      var w = wheels[col];
+      var set = {};
+      visible[col].forEach(function(v){ set[v] = 1; });
+      var cells = w.el.querySelectorAll(".cell");
+      for (var i = 0; i < cells.length; i++){
+        cells[i].hidden = !set[cells[i].dataset.val];
+      }
+      // 只剩一种可能时该列不可划动
+      w.el.classList.toggle("locked", visible[col].length <= 1);
+    });
+  }
+
+  function visIndex(col, val){
+    var i = visible[col].indexOf(val);
+    return i < 0 ? 0 : i;
+  }
+
+  function paintWheel(col){
+    var w = wheels[col];
+    var n = visible[col].length;
+    var idx = clamp(Math.round(w.el.scrollTop / ITEM_H), 0, Math.max(0, n - 1));
+    var cells = w.el.querySelectorAll(".cell");
+    var vi = 0;
+    for (var i = 0; i < cells.length; i++){
+      if (cells[i].hidden) continue;
+      cells[i].dataset.d = Math.min(2, Math.abs(vi - idx));
+      vi++;
+    }
+    return idx;
+  }
+
+  function bindScroll(col){
+    var w = wheels[col];
+    w.el.addEventListener("scroll", function(){
+      paintWheel(col);
+      if (w.target !== null){
+        if (Math.abs(w.el.scrollTop - w.target) < 1.5) w.target = null;
+        return;
+      }
+      clearTimeout(w.timer);
+      w.timer = setTimeout(function(){ settle(col); }, 150);
+    }, {passive:true});
+  }
+
+  function settle(col){
+    var idx = paintWheel(col);
+    var val = visible[col][idx];
+    if (val === undefined || val === state[col]) return;
+    apply(col, val);
+  }
+
+  function moveWheel(col, top, smooth){
+    var w = wheels[col];
+    if (Math.abs(w.el.scrollTop - top) < 1) return;
+    w.target = top;
+    if (smooth){
+      w.el.scrollTo({top:top, behavior:"smooth"});
+      clearTimeout(w.guard);
+      w.guard = setTimeout(function(){ w.target = null; }, 900);
+    } else {
+      w.el.scrollTop = top;
+      w.target = null;
+    }
+  }
+
+  function apply(col, val){
+    var best = null, bestScore = -1;
+    for (var i = 0; i < WORDS.length; i++){
+      var w = WORDS[i];
+      if (w[col] !== val) continue;
+      var score = 0;
+      for (var j = 0; j < COLS.length; j++){
+        var c = COLS[j];
+        if (c !== col && w[c] === state[c]) score += WEIGHT[c];
+      }
+      if (score > bestScore){ bestScore = score; best = w; }
+    }
+    if (!best) return;
+
+    state.p2 = best.p2; state.p1 = best.p1; state.s1 = best.s1; state.s2 = best.s2;
+
+    computeVisible();
+    syncVisibility();
+
+    COLS.forEach(function(c){
+      moveWheel(c, visIndex(c, state[c]) * ITEM_H, c !== col);
+    });
+    COLS.forEach(paintWheel);
+    renderResult();
+    highlight();
+  }
+
+  function segments(w){
+    return surfaceParts(w).parts.map(function(p){
+      return '<span class="seg ' + p[0] + '">' + p[1] + "</span>";
+    }).join("");
+  }
+
+  function pills(w){
+    var out = [];
+    if (w.p2) out.push(["p", w.p2 + "-"]);
+    if (w.p1) out.push(["p", w.p1 + "-"]);
+    out.push(["r", "sist"]);
+    if (w.s1) out.push(["s", "-" + w.s1]);
+    if (w.s2) out.push(["s", "-" + w.s2]);
+    return out.map(function(p){
+      return '<span class="pill ' + p[0] + '">' + p[1] + "</span>";
+    }).join('<span class="plus">+</span>');
+  }
+
+  function renderResult(){
+    var w = findWord(state);
+    if (!w) return;
+    var surf = surfaceParts(w);
+    $("rword").innerHTML = segments(w);
+    $("rpos").textContent = w.pos;
+    $("rzh").textContent = w.zh;
+    $("rtag").hidden = !w.rare;
+    $("rbreak").innerHTML = pills(w);
+    var tips = [];
+    if (w.tip) tips.push(w.tip);
+    if (surf.merged) tips.push("拼写合并：sist 的首个 s 与前缀末尾的 s 重合，只写一个");
+    $("rtip").textContent = tips.join(" · ");
+  }
+
+  function buildList(){
+    var host = $("groups");
+    ORDER.p1.forEach(function(p1){
+      var ws = WORDS.filter(function(w){ return w.p1 === p1; });
+      if (!ws.length) return;
+      var g = document.createElement("div");
+      g.className = "group";
+      var name = GNAME[p1] || (p1 + "-");
+      var sub = p1 === "as" ? "<i>ad- 同化</i>" : "";
+      g.innerHTML = '<div class="gname">' + name + sub + '</div><div class="gwords">' +
+        ws.map(function(w){
+          return '<button type="button" class="chip" data-w="' + w.w + '">' + w.w + "</button>";
+        }).join("") + "</div>";
+      host.appendChild(g);
+    });
+
+    host.addEventListener("click", function(e){
+      var b = e.target.closest(".chip");
+      if (!b) return;
+      selectWord(b.dataset.w);
+    });
+
+    var extra = WORDS.filter(function(w){ return w.p2; }).length;
+    $("lcount").textContent = "共 " + WORDS.length + " 个 · 其中 " + extra + " 个带外层前缀";
+  }
+
+  function selectWord(name){
+    var w = null;
+    for (var i = 0; i < WORDS.length; i++){ if (WORDS[i].w === name){ w = WORDS[i]; break; } }
+    if (!w) return;
+    state.p2 = w.p2; state.p1 = w.p1; state.s1 = w.s1; state.s2 = w.s2;
+
+    computeVisible();
+    syncVisibility();
+    COLS.forEach(function(c){ moveWheel(c, visIndex(c, state[c]) * ITEM_H, true); });
+    COLS.forEach(paintWheel);
+    renderResult();
+    highlight();
+  }
+
+  function highlight(){
+    var cur = findWord(state);
+    if (!cur) return;
+    var chips = document.querySelectorAll(".chip");
+    for (var i = 0; i < chips.length; i++){
+      chips[i].classList.toggle("on", chips[i].dataset.w === cur.w);
+    }
+  }
+
+  buildBoard();
+  COLS.forEach(bindScroll);
+  buildList();
+
+  computeVisible();
+  syncVisibility();
+  COLS.forEach(function(c){
+    wheels[c].el.scrollTop = visIndex(c, state[c]) * ITEM_H;
+    paintWheel(c);
+  });
+  renderResult();
+  highlight();
+
+  $("random").addEventListener("click", function(){
+    var w = WORDS[Math.floor(Math.random() * WORDS.length)];
+    selectWord(w.w);
+  });
+})();
+</script>
+</body>
+</html>

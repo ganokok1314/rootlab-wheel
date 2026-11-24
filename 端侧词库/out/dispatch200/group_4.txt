@@ -1,0 +1,41 @@
+# 第4组 40词
+1. canterbury | W005270 | 现切分:canterbury | 词义:坎特伯雷(中世纪时宗教朝圣地)
+2. predominantly | W005271 | 现切分:pre- + dominant + -ly | 词义:主要地, 显著地, 大多数地, 突出地
+3. torch | W005272 | 现切分:torch | 词义:火把, 启发之物 | [化] 火炬
+4. kidney | W005273 | 现切分:kidney | 词义:肾, 个性 | [医] 肾
+5. knight | W005274 | 现切分:knight | 词义:骑士, 爵士 | 授以爵位
+6. documentation | W005275 | 现切分:document + -ation | 词义:(总称)文件 | [计] 文件编制, 文档
+7. inclusion | W005276 | 现切分:inclusion | 词义:包含, 内含物 | [计] 蕴含
+8. booklet | W005277 | 现切分:book + -let | 词义:小册子
+9. healing | W005278 | 现切分:heal + -ing | 词义:治愈的, 恢复健康的 | [计] 修复, 恢复
+10. abolition | W005279 | 现切分:abolition | 词义:废除, 废奴运动 | [医] 禁止, 消失
+11. literacy | W005280 | 现切分:literacy | 词义:读写能力, 识字, 精通文学
+12. destiny | W005281 | 现切分:destiny | 词义:命运, 定数
+13. disclosure | W005282 | 现切分:dis- + closure | 词义:揭发, 泄露, 揭发(或暴露)的事实 | [经] 揭示, 披露
+14. binding | W005283 | 现切分:bind + -ing | 词义:装订 | [计] 联编; 汇集; 绑定, 捆绑
+15. bargaining | W005284 | 现切分:bargain + -ing | 词义:讨价还价, 谈判, 交涉 | [经] 议价, 讨价还价, 交易
+16. solo | W005285 | 现切分:solo | 词义:独奏, 独唱, 单独表演 | 单独的, 独奏的, 独唱的 | 放单飞
+17. fusion | W005286 | 现切分:fusion | 词义:熔合物, 结合, 熔合 | [化] 熔融; 熔化; 聚变
+18. leak | W005287 | 现切分:leak | 词义:漏洞, 漏处, 漏出, 泄漏 | 漏, 泄漏 | 使渗漏
+19. greenhouse | W005288 | 现切分:green + house | 词义:温室
+20. maid | W005289 | 现切分:maid | 词义:少女, 未婚女子, 女仆
+21. trillion | W005290 | 现切分:trillion | 词义:大量 | [经] 兆
+22. corps | W005291 | 现切分:corp + -s | 词义:军, 队, 部队, 兵种 | [医] 对, 团; 体, 物体
+23. loving | W005292 | 现切分:love + -ing | 词义:亲爱的, 钟情的, 忠诚的
+24. fertility | W005293 | 现切分:fertile + -ity | 词义:肥沃, 丰饶, 生产力 | [医] 生育力
+25. emergence | W005294 | 现切分:emerge + -ence | 词义:出现, 浮现, 发生
+26. grouping | W005295 | 现切分:group + -ing | 词义:分组 | [计] 组
+27. homicide | W005296 | 现切分:homicide | 词义:杀人, 杀人者 | [医] 杀人, 杀人者
+28. herd | W005297 | 现切分:herd | 词义:兽群, 人群, 牧人 | 群集, 使成群, 放牧 | 聚在一起
+29. passionate | W005298 | 现切分:passion + -ate | 词义:热情的, 热烈的, 易怒的, 热恋的
+30. biblical | W005299 | 现切分:-bibl- + -ical | 词义:圣经的
+31. brow | W005300 | 现切分:brow | 词义:眉毛, 额 | [医] 额, 眉, 睫毛
+32. addiction | W005301 | 现切分:addict + -ion | 词义:入迷, 瘾 | [医] 瘾, 癖嗜
+33. wee | W005302 | 现切分:wee | 词义:很小的, 微小的 | 一点点
+34. psychiatrist | W005303 | 现切分:psychiatrist | 词义:精神病医生, 精神病学家 | [医] 精神病学家
+35. pipeline | W005304 | 现切分:pipe + line | 词义:管道, 传递途径 | [化] 管路; 管线
+36. hood | W005305 | 现切分:hood | 词义:头巾, 兜帽, 覆盖, 强盗 | 罩上, 覆盖
+37. specified | W005306 | 现切分:specify + -ed | 词义:规定的；详细说明的
+38. summarise | W005307 | 现切分:summarise | 词义:概括, 总结, 摘要, 概述
+39. baking | W005308 | 现切分:bake + -ing | 词义:烘焙, 一次烘焙的量 | [机] 烘, 焙, 烤干
+40. tariff | W005309 | 现切分:tariff | 词义:关税, 关税表, 价格表, 收费表 | 课以关税 | [计] 价目表

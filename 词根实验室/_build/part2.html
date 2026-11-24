@@ -1,0 +1,616 @@
+/* 动画时间轴：gap = 与上一阶段的间隔(毫秒)。
+   gapSilent = 关闭语音时使用的间隔（节奏更快）。
+   waitSpeech = 该阶段前先等上一段语音说完，保证解说与画面同步、不被打断。
+   语音开启时整条链路以「语音说完」为锚点推进；关闭语音则纯按时间推进。 */
+const TIMELINE = [
+  {phase:'drop',         gap:0,   when:'switch'},
+  {phase:'retreat',      gap:240, when:'switch'},
+  {phase:'enter',        gap:220},                                  // 新前缀字母从左侧飞入
+  {phase:'recenter',     gap:70},
+  {phase:'merge',        gap:820, gapSilent:700},                   // 克制的整词合成回弹
+  {phase:'rootMeanings', gap:720, gapSilent:240, speech:'roots'},   // 合词完成后再显示放大的词根原义
+  {phase:'surface',      gap:900, gapSilent:850, speech:'surface'}, // 两个原义收束为组合义
+  {phase:'scene',        gap:850, gapSilent:420},                   // 组合义完成后播放语义短片
+  {phase:'deriveLabel',  gap:100, gapSilent:100, waitSpeech:true, waitMedia:true},
+  {phase:'derived',      gap:180, gapSilent:180, speech:'derived'},
+];
+const CLASSIC_TIMELINE = [{phase:'classicShow', gap:60}];
+
+/* 女声解说词模板：{占位符} 由词数据填充；集中放置便于改文案 / 换语言 */
+const NARRATION = {
+  roots:   '{preEn}，{preCn}；{mainEn}，{mainCn}',
+  surface: '合在一起，{surface}',
+  derived: '由此推生，{d1}；{d2}',
+  full:    '{preEn}，{preCn}；{mainEn}，{mainCn}。合在一起，{surface}。由此推生，{d1}；{d2}。',
+  classic: '{word}，意思是{meaning}',
+};
+
+/*__DATA_B__*/
+/*__AUDIO__*/
+
+const RootLabConfig = {roots:ROOTS, words:WORDS, timeline:TIMELINE,
+  classicTimeline:CLASSIC_TIMELINE, narration:NARRATION, scenes:SCENES, audio:AUDIO,
+  classic:{home:HOME_WORDS, roots:ROOT_WORDS, brief:BRIEF}};
+
+/* ============ 2. PLATFORM：平台适配层（移植时替换这里） ============ */
+const Platform = {
+  name:'web',
+  applyPhase(phase, ctx){ View.applyPhase(phase, ctx); },
+  /* 播放一段解说，返回 Promise（播完 / 被打断 / 被拦截时 resolve），
+     时间轴据此推进，从根本上避免多段语音互相打断造成「跳读」 */
+  speak(text){ return Speech.speak(text); },
+  cancelSpeech(){ Speech.cancel(); },
+  canSpeak(text){ return Speech.enabled && (!!Speech.srcFor(text) ||
+    !!(window.speechSynthesis && window.SpeechSynthesisUtterance)); },
+  storage:{
+    get(k){ try{return localStorage.getItem(k);}catch(e){return null;} },
+    set(k,v){ try{localStorage.setItem(k,v);}catch(e){} }
+  }
+};
+
+/* 女声语音适配器
+   1) 播放预生成的真实中文女声 MP3（不依赖设备 TTS 语音包）
+   2) 单通道播放器 + Promise 化：同一时刻只有一段，前一段说完才播下一段
+   3) 无预置音频时降级到浏览器 SpeechSynthesis
+   4) 自动播放被拦截时显示低调提示，点击页面 / 语音图标即解锁并从当前词重播
+   移植到小程序 / App：只需替换 speak 为原生播放器，接口不变 */
+const Speech = {
+  enabled:true, unlocked:false, blocked:false, el:null, voice:null,
+  _timer:0, _resolve:null,
+  init(){
+    try{
+      this.el=document.createElement('audio');
+      this.el.preload='auto'; this.el.style.display='none'; this.el.volume=.96;
+      this.el.playbackRate=1.08;              // 略快，去掉 TTS 的拖沓感
+      document.body.appendChild(this.el);
+    }catch(e){ this.el=null; }
+    const sy=window.speechSynthesis;
+    if(sy && window.SpeechSynthesisUtterance){
+      const pick=()=>{
+        const all=sy.getVoices()||[];
+        const zh=all.filter(v=>/zh|cmn|Chinese/i.test((v.lang||'')+' '+(v.name||'')));
+        this.voice=zh.find(v=>/female|女|Ting|Huihui|Yaoyao|Xiaoxiao|Mei|Sinji|Google/i.test(v.name||''))||zh[0]||null;
+      };
+      pick(); sy.onvoiceschanged=pick;
+    }
+    const saved=Platform.storage.get('rootlab.voice');
+    if(saved!==null) this.enabled=saved==='1';
+  },
+  /* 与 tools/gen_voice.py 完全一致的 FNV-1a（对 UTF-8 bytes） */
+  key(t){
+    const b=new TextEncoder().encode(t);
+    let h=0x811c9dc5;
+    for(const c of b){ h^=c; h=Math.imul(h,0x01000193); }
+    return (h>>>0).toString(16).padStart(8,'0');
+  },
+  srcFor(text){
+    if(!text || typeof AUDIO==='undefined' || !AUDIO) return null;
+    return AUDIO[this.key(text)]||null;
+  },
+  speak(text){
+    this._stop();
+    if(!this.enabled || !text) return Promise.resolve();
+    const src=this.srcFor(text);
+    if(!src || !this.el) return this._tts(text);
+    return new Promise(resolve=>{
+      let settled=false;
+      const finish=()=>{
+        if(settled) return;
+        settled=true;
+        if(this._timer){ clearTimeout(this._timer); this._timer=0; }
+        if(this._resolve===finish) this._resolve=null;
+        this._mark(false);
+        resolve();
+      };
+      this._resolve=finish;
+      const el=this.el;
+      el.onended=finish; el.onerror=finish;
+      el.src=src;
+      try{ el.currentTime=0; }catch(e){}
+      try{ el.playbackRate=1.08; el.defaultPlaybackRate=1.08; }catch(e){}
+      let p;
+      try{ p=el.play(); }catch(e){ finish(); return; }
+      if(p && p.then){
+        p.then(()=>{ if(!settled) this._mark(true); }).catch(err=>{
+          if(err && err.name==='NotAllowedError'){ this.blocked=true; this.needUnlock(); }
+          finish();
+        });
+      } else { this._mark(true); }
+      this._timer=setTimeout(finish, 16000);   // 保险阀：异常时不让时间轴永久卡住
+    });
+  },
+  _tts(text){
+    const sy=window.speechSynthesis;
+    if(!sy || !window.SpeechSynthesisUtterance) return Promise.resolve();
+    return new Promise(resolve=>{
+      let settled=false;
+      const finish=()=>{
+        if(settled) return;
+        settled=true;
+        if(this._timer){ clearTimeout(this._timer); this._timer=0; }
+        if(this._resolve===finish) this._resolve=null;
+        this._mark(false);
+        resolve();
+      };
+      this._resolve=finish;
+      try{
+        const u=new SpeechSynthesisUtterance(text);
+        u.lang='zh-CN'; u.rate=.98; u.pitch=1.12; u.volume=1;
+        if(this.voice) u.voice=this.voice;
+        u.onend=finish; u.onerror=finish;
+        sy.speak(u);
+        this._mark(true);
+        this._timer=setTimeout(finish,16000);
+      }catch(e){ finish(); }
+    });
+  },
+  _mark(on){
+    const b=document.getElementById('voiceBtn');
+    if(b) b.classList.toggle('playing',!!on);
+  },
+  _stop(){
+    if(this._timer){ clearTimeout(this._timer); this._timer=0; }
+    const r=this._resolve; this._resolve=null;
+    if(r) r();
+    try{
+      if(this.el){ this.el.onended=null; this.el.onerror=null; this.el.pause(); }
+    }catch(e){}
+    try{ if(window.speechSynthesis) window.speechSynthesis.cancel(); }catch(e){}
+    this._mark(false);
+  },
+  cancel(){ this._stop(); },
+  needUnlock(){
+    const hint=document.getElementById('voiceHint');
+    if(hint) hint.classList.add('show');
+  },
+  hideHint(){
+    const hint=document.getElementById('voiceHint');
+    if(hint) hint.classList.remove('show');
+  },
+  unlock(evt){
+    if(this.unlocked) return;
+    this.unlocked=true;
+    this.hideHint();
+    const t=evt && evt.target;
+    const onControl = !evt || evt.type==='keydown' ||
+      (t && t.closest && t.closest('button,.cn,.scene,[data-root]'));
+    // 首次解锁：从当前词重播一遍，让解说与动画重新对齐（点控件则交给控件自身逻辑）
+    if(!onControl && this.enabled && runner.current) runner.replay();
+  },
+  setEnabled(v){
+    this.enabled=v;
+    Platform.storage.set('rootlab.voice',v?'1':'0');
+    if(!v) this.cancel();
+    document.querySelectorAll('.voice-btn').forEach(b=>b.classList.toggle('off',!v));
+  }
+};
+
+/* ============ 3. ENGINE：时间轴引擎（平台无关） ============ */
+function fillNarration(key, w){
+  const p=ROOTS[w.pre]||{en:'',cn:''}, m=ROOTS[w.main||'sist']||{en:'',cn:''};
+  const map={preEn:p.en,preCn:p.cn,mainEn:m.en,mainCn:m.cn,word:w.word,
+    surface:w.surface||'',d1:(w.derived||[])[0]||'',d2:(w.derived||[])[1]||'',meaning:w.meaning||''};
+  return (NARRATION[key]||'').replace(/\{(\w+)\}/g,(_,k)=>map[k]!==undefined?map[k]:'');
+}
+
+class Runner{
+  constructor(){ this.token=0; this.timers=[]; this.current=null; this.mode='merge'; this.pending=null; this.mediaFinish=null; }
+  stop(){
+    this.token++;                       // 令所有在途的异步链路失效
+    this.timers.forEach(clearTimeout); this.timers=[];
+    this.pending=null;
+    if(this.mediaFinish) this.mediaFinish();
+    const media=document.querySelector('#sceneBox video');
+    if(media){ try{media.pause();}catch(e){} }
+    Platform.cancelSpeech();
+    View.clearBurst();
+  }
+  play(word, {isSwitch=false, mode='merge'}={}){
+    this.stop();
+    const token=this.token;
+    this.current=word; this.mode=mode;
+    View.prepare(word, {isSwitch, mode});
+    if(mode==='classic') this.runClassic(word, token);
+    else this.runMerge(word, token, isSwitch);
+  }
+  replay(){ if(this.current) this.play(this.current,{isSwitch:false, mode:this.mode}); }
+  sleep(ms, token){
+    if(!(ms>0)) return Promise.resolve(token===this.token);
+    return new Promise(res=>{
+      const t=setTimeout(()=>res(token===this.token), ms);
+      this.timers.push(t);
+    });
+  }
+  waitForMedia(w, token){
+    if(w.id!=='assist') return Promise.resolve(token===this.token);
+    const video=document.querySelector('#sceneBox video');
+    if(!video || video.ended) return Promise.resolve(token===this.token);
+    return new Promise(resolve=>{
+      let done=false, timer=0;
+      const finish=()=>{
+        if(done) return;
+        done=true; clearTimeout(timer);
+        video.removeEventListener('ended',finish);
+        video.removeEventListener('error',finish);
+        if(this.mediaFinish===finish) this.mediaFinish=null;
+        resolve(token===this.token);
+      };
+      timer=setTimeout(finish,7000); // 无法播放时的兜底，避免阻塞后续内容
+      this.mediaFinish=finish;
+      video.addEventListener('ended',finish,{once:true});
+      video.addEventListener('error',finish,{once:true});
+      const p=video.play();
+      if(p && p.catch) p.catch(()=>{ video.controls=true; });
+    });
+  }
+  async runClassic(w, token){
+    if(!await this.sleep(60, token)) return;
+    View.applyPhase('classicShow', {word:w});
+    this.pending=Platform.speak(fillNarration('classic', w));
+  }
+  async runMerge(w, token, isSwitch){
+    const voiced = Platform.canSpeak(fillNarration('roots', w));
+    /* 语音串成一条链：每段都等上一段真正播完再开口。
+       这是「跳读」的根治点——旧实现按固定时刻强行换 src，会把上一段拦腰截断。 */
+    const say=text=>{
+      if(!voiced) return;
+      const prev=this.pending||Promise.resolve();
+      this.pending=prev.then(()=> token===this.token ? Platform.speak(text) : null);
+    };
+    for(const step of TIMELINE){
+      if(token!==this.token) return;
+      if(step.when==='switch' && !isSwitch) continue;
+      if(step.phase==='scene' && !w.scene) continue;
+      // 后续含义必须等语音与语义短片都完成，确保完整呈现词义过程
+      const barriers=[];
+      if(step.waitSpeech && voiced && this.pending) barriers.push(this.pending);
+      if(step.waitMedia) barriers.push(this.waitForMedia(w,token));
+      if(barriers.length){
+        await Promise.all(barriers);
+        if(token!==this.token) return;
+      }
+      const gap = voiced ? step.gap : (step.gapSilent===undefined ? step.gap : step.gapSilent);
+      if(!await this.sleep(gap, token)) return;
+      View.applyPhase(step.phase, {word:w});
+      if(step.speech && voiced) say(fillNarration(step.speech, w));
+    }
+  }
+}
+const runner=new Runner();
+
+/* ============ 4. VIEW：Web 视图层 ============ */
+const app=document.getElementById('app');
+let stageEl=null, currentMode=null;
+
+function lettersHTML(text){
+  return [...text].map((ch,i)=>`<span class="lt" style="--i:${i}">${ch}</span>`).join('');
+}
+function figure(cls, style){
+  return `<div class="fig ${cls}" style="${style}">
+    <svg viewBox="0 0 34 58" aria-hidden="true">
+      <circle class="head" cx="17" cy="9" r="6.4"/>
+      <path class="stroke" d="M17 16 V33"/><path class="stroke" d="M17 21 L7 28"/>
+      <path class="stroke" d="M17 21 L27 28"/><path class="stroke" d="M17 33 L9 52"/>
+      <path class="stroke" d="M17 33 L25 52"/>
+    </svg></div>`;
+}
+function sceneInner(kind){
+  const d=x=>x.toFixed(2)+'s';   // 相对「画面出现」时刻，重播即从 0 开始
+  if(kind==='approach'){
+    return `
+      <div class="scene-top"><span class="rtag light">${SCENES.approach.tags[0]}</span><span class="rtag deep">${SCENES.approach.tags[1]}</span></div>
+      <div class="ground"></div>
+      ${figure('', `left:56%; animation:standIn .5s ${d(.05)} ease both;`)}
+      ${figure('light', `left:38%; animation:walkIn 1.05s ${d(.35)} cubic-bezier(.35,.8,.3,1) both;`)}
+      <div class="dir-arrow" style="left:9%; width:25%; animation:arrowShow .95s ${d(.40)} ease both;"></div>
+      <div class="hug" style="left:50%; width:40%; animation:hugIn .5s ${d(1.45)} ease both;"></div>`;
+  }
+  if(kind==='gather'){
+    return `
+      <div class="scene-top"><span class="rtag light">${SCENES.gather.tags[0]}</span><span class="rtag deep">${SCENES.gather.tags[1]}</span></div>
+      <div class="ground"></div>
+      ${figure('light', `left:34%; animation:joinL 1.0s ${d(.35)} cubic-bezier(.3,.8,.3,1) both;`)}
+      ${figure('', `left:49%; animation:standIn .5s ${d(.20)} ease both;`)}
+      ${figure('light', `left:64%; animation:joinR 1.0s ${d(.50)} cubic-bezier(.3,.8,.3,1) both;`)}
+      <div class="hug" style="left:53%; width:48%; animation:hugIn .5s ${d(1.55)} ease both;"></div>`;
+  }
+  return '';
+}
+
+function buildMergeDOM(){
+  return `
+    <div class="lab" id="lab">
+      <div class="pair" id="pair">
+        <div class="fx"><div class="fx-flash"></div><div class="fx-sweep"></div></div>
+        <div class="group pre" id="preGroup">
+          <div class="word-line"><span class="letters" id="preLetters"></span></div>
+          <div class="cn" id="preCn"></div>
+        </div>
+        <div class="group main" id="mainGroup">
+          <div class="word-line"><span class="letters" id="mainLetters"></span></div>
+          <div class="cn" data-root="sist" title="查看 sist 的关联词">站立</div>
+        </div>
+      </div>
+    </div>
+    <div class="sem" id="sem">
+      <div class="sem-join" id="semJoin"></div>
+      <div class="surface" id="surface"></div>
+      <div class="scene-wrap" id="sceneWrap">
+        <div class="scene-label">词根组合 · 最原始的意义</div>
+        <div class="scene" id="sceneBox" title="点击可重播画面"></div>
+      </div>
+      <div class="derive-label" id="deriveLabel">由此逐步推生</div>
+      <div class="derive" id="derive"></div>
+    </div>`;
+}
+function buildClassicDOM(){
+  return `
+    <div class="lab" id="lab" style="height:auto;min-height:120px;">
+      <div class="view" id="classicView"></div>
+    </div>
+    <div class="sem" id="sem"></div>`;
+}
+function ensureMode(mode){
+  if(!stageEl || currentMode===mode) return;
+  currentMode=mode;
+  stageEl.innerHTML = mode==='merge' ? buildMergeDOM() : buildClassicDOM();
+  const box=document.getElementById('sceneBox');
+  if(box) box.addEventListener('click',()=>{
+    if(runner.current && runner.current.id==='assist'){
+      const video=box.querySelector('video');
+      if(video){ video.currentTime=0; video.play().catch(()=>{}); return; }
+    }
+    if(runner.current) box.innerHTML=sceneInner(runner.current.scene);
+  });
+  bindRootLinks();
+}
+
+const View={
+  _swapT:0,
+  prepare(w,{isSwitch,mode}){
+    ensureMode(mode);
+    stageEl.classList.toggle('with-scene', mode==='merge' && !!w.scene);
+    if(mode==='classic'){ this.prepareClassic(w); return; }
+    document.getElementById('sceneWrap').style.display = w.scene ? '' : 'none';
+    const pre=document.getElementById('preGroup');
+    const main=document.getElementById('mainGroup');
+    const pair=document.getElementById('pair');
+    this.setInstant(pre,{transform:'none',opacity:'1'});
+    this.setInstant(main,{transform:'none',opacity:'1'});
+    this.setInstant(pair,{transform:'none'});
+    pre.classList.remove('entering');
+    main.classList.remove('swap');
+    main.classList.toggle('boot', !isSwitch);
+    document.getElementById('preCn').classList.remove('show');
+    document.querySelector('.main .cn').classList.remove('show');
+    if(!isSwitch) document.getElementById('preLetters').innerHTML='';
+    document.getElementById('semJoin').innerHTML='两个词根合在一起 ↓'+(w.note?` <span class="sem-note">（${w.note}）</span>`:'');
+    document.getElementById('surface').textContent=w.surface;
+    document.getElementById('derive').innerHTML=(w.derived||[]).map((d,i)=>
+      `<div class="derive-item" style="--i:${i};transition-delay:${(i*.55).toFixed(2)}s">
+        <span class="d-arrow">→</span><span class="d-text lv${Math.min(i+1,3)}">${d}</span></div>`).join('');
+    ['semJoin','surface','sceneWrap','deriveLabel'].forEach(id=>document.getElementById(id).classList.remove('show'));
+    document.querySelectorAll('#derive .derive-item').forEach(e=>e.classList.remove('show'));
+    document.getElementById('sceneBox').innerHTML='';
+    // 切换时保留旧字母用于离场；新字母从左侧进入，词根中文义等合词动画完成后再展示
+  },
+  writeMain(w){
+    const box=document.getElementById('mainLetters');
+    if(box.dataset.text!==w.mainText){
+      const had=!!box.dataset.text;
+      box.innerHTML=lettersHTML(w.mainText);
+      box.dataset.text=w.mainText;
+      if(had){                      // 拼写变化（exist 的 ist / insist 的 sist）时轻换字母
+        const g=document.getElementById('mainGroup');
+        g.classList.remove('swap'); void g.offsetWidth; g.classList.add('swap');
+        clearTimeout(this._swapT);
+        this._swapT=setTimeout(()=>g.classList.remove('swap'),620);
+      }
+    }
+  },
+  setInstant(el,styles){
+    if(!el) return;
+    el.style.transition='none';
+    Object.assign(el.style,styles);
+    void el.offsetWidth;
+    el.style.transition='';
+  },
+  setStyle(el,styles){ if(el) Object.assign(el.style,styles); },
+  writeWordParts(w){
+    const pre=document.getElementById('preGroup');
+    const preCn=document.getElementById('preCn');
+    document.getElementById('preLetters').innerHTML=lettersHTML(ROOTS[w.pre].en);
+    preCn.textContent=ROOTS[w.pre].cn;
+    preCn.dataset.root=w.pre;
+    this.writeMain(w);
+    this.setInstant(pre,{transform:'none',opacity:'1'});
+    pre.classList.remove('entering'); void pre.offsetWidth; pre.classList.add('entering');
+    bindRootLinks();
+  },
+  applyPhase(phase,ctx){
+    const w=ctx.word;
+    const $=id=>document.getElementById(id);
+    switch(phase){
+      case 'drop':      this.setStyle($('preGroup'),{transform:'translateX(220px)',opacity:'0'}); break;
+      case 'retreat':   this.setStyle($('mainGroup'),{transform:'translateX(-30px) scale(.96)',opacity:'.72'}); break;
+      case 'enter':     this.writeWordParts(w); break;
+      case 'recenter':  this.setStyle($('mainGroup'),{transform:'none',opacity:'1'}); break;
+      case 'merge':
+        $('pair').classList.add('merged'); break;
+      case 'rootMeanings':
+        $('preCn').classList.add('show');
+        document.querySelector('.main .cn').classList.add('show'); break;
+      case 'surface':
+        $('semJoin').classList.add('show'); $('surface').classList.add('show'); break;
+      case 'scene': {
+        $('sceneWrap').classList.add('show');
+        const box=$('sceneBox');
+        if(w.id==='assist'){
+          box.classList.add('video-scene');
+          box.innerHTML='<video class="scene-video" src="media/assist-stand-beside.mp4" autoplay muted playsinline preload="auto" aria-label="一个人走到另一人身边，表示帮助"></video><span class="scene-video-tag">assist · 站到旁边</span>';
+          const video=box.querySelector('video');
+          const play=video.play();
+          if(play && play.catch) play.catch(()=>{ video.controls=true; });
+        }else{
+          box.classList.remove('video-scene');
+          box.innerHTML=sceneInner(w.scene);
+        }
+        break;
+      }
+      case 'deriveLabel':
+        $('deriveLabel').classList.add('show'); break;
+      case 'derived':
+        document.querySelectorAll('#derive .derive-item').forEach(e=>e.classList.add('show')); break;
+      case 'classicShow':
+        document.querySelectorAll('#classicView .root-unit,#classicView .op.plus,#classicView .eq,#classicView .result-word,#classicView .result-meaning,#classicView .result-logic')
+          .forEach((e,i)=>setTimeout(()=>e.classList.add('show'), i*90)); break;
+    }
+  },
+  clearBurst(){
+    const p=document.getElementById('pair'), l=document.getElementById('lab');
+    if(p) p.classList.remove('merged');
+    if(l) l.classList.remove('shake');
+  },
+  prepareClassic(w){
+    const parts=w.parts||[];
+    const units=parts.map((p,i)=>{
+      const plus=i>0?'<div class="op plus">+</div>':'';
+      const cls=p.text.endsWith('-')?'prefix':'stem';
+      return `${plus}<div class="root-unit ${i>0?'right':''}">
+        <div class="root-en ${cls}" data-root="${p.key}" title="查看 ${p.key} 的关联词">${p.text}</div>
+        <div class="root-cn">${BRIEF[p.key]||p.key}</div></div>`;
+    }).join('');
+    document.getElementById('classicView').innerHTML=`
+      <div class="roots-row">${units}</div>
+      <div class="eq">=</div>
+      <div class="result-word">${w.word}</div>
+      <div class="result-meaning">${w.meaning}</div>
+      <div class="result-logic">${w.logic}</div>`;
+    bindRootLinks();
+  }
+};
+
+/* ============ 5. BOOT：路由与交互 ============ */
+const VOICE_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M4.2 9.4h3.1L12.4 5.6v12.8l-5.1-3.8H4.2z"/>
+  <g class="waves"><path d="M15.6 9.4a3.8 3.8 0 0 1 0 5.2"/><path d="M18.2 7a7.2 7.2 0 0 1 0 10"/></g>
+  <path class="slash" d="M15.8 9.6l4.7 4.9M20.5 9.6l-4.7 4.9"/>
+</svg>`;
+
+function rootList(key){
+  if(key==='sist') return {mode:'merge', list:WORDS, group:'sist'};
+  if(ROOT_WORDS[key]) return {mode:'classic', list:ROOT_WORDS[key], group:'root:'+key};
+  return {mode:'classic', list:[], group:'root:'+key};
+}
+function parseState(){
+  const h=location.hash;
+  let m=h.match(/^#\/sist\/(\d+)$/);
+  if(m) return {...rootList('sist'), index:(+m[1])%WORDS.length};
+  m=h.match(/^#\/root\/([^/]+)(?:\/(\d+))?$/);
+  if(m){
+    const key=decodeURIComponent(m[1]);
+    if(key==='sist') return {...rootList('sist'), index:0};
+    const r=rootList(key), n=r.list.length;
+    return {...r, index: n?Math.min(+(m[2]||0),n-1):0};
+  }
+  m=h.match(/^#\/w\/(\d+)$/);
+  if(m) return {mode:'classic', list:HOME_WORDS, group:'home', index:(+m[1])%HOME_WORDS.length};
+  return {...rootList('sist'), index:0};
+}
+function hashFor(s,idx){
+  if(s.group==='sist') return `#/sist/${idx}`;
+  if(s.group==='home') return `#/w/${idx}`;
+  return `#/root/${s.group.slice(5)}/${idx}`;
+}
+function go(delta){
+  const s=parseState(), n=s.list.length;
+  if(!n) return;
+  location.hash=hashFor(s,(s.index+delta+n)%n);
+}
+function bindRootLinks(){
+  document.querySelectorAll('[data-root]').forEach(el=>{
+    if(el.dataset.bound) return;
+    el.dataset.bound='1';
+    el.addEventListener('click',()=>{
+      const k=el.dataset.root;
+      location.hash = (k==='sist') ? '#/sist/0' : '#/root/'+k;
+    });
+  });
+}
+
+let lastKey='', lastIndex=-1;
+function render(){
+  const s=parseState();
+  const word=s.list[s.index];
+  const key=s.group+'|'+s.mode;
+  const isSwitch = !!stageEl && key===lastKey && s.mode==='merge' && lastIndex!==s.index;
+  lastKey=key; lastIndex=s.index;
+
+  if(!stageEl){
+    app.innerHTML=`<div class="stage" id="stage"></div>`;
+    stageEl=document.getElementById('stage');
+  }
+  const label = s.group==='sist' ? 'sist 词根家族'
+              : s.group==='home' ? 'as- 前缀构词' : `${s.group.slice(5)} 关联词`;
+  const prog=s.list.length?`${String(s.index+1).padStart(2,'0')} / ${String(s.list.length).padStart(2,'0')}`:'—';
+
+  document.querySelectorAll('.topbar,.voice-btn,.home-link,.next-btn,.progress').forEach(e=>e.remove());
+  const ui=document.createElement('div');
+  const vTitle=Speech.enabled?'关闭语音':'开启语音';
+  ui.innerHTML=`
+    <div class="topbar">词根实验室 · ${label}</div>
+    ${s.mode==='classic'?'<button class="home-link" id="homeBtn">← 返回 sist</button>':''}
+    <button class="voice-btn${Speech.enabled?'':' off'}" id="voiceBtn" title="${vTitle}" aria-label="${vTitle}" aria-pressed="${Speech.enabled}">${VOICE_ICON}</button>
+    <button class="next-btn" id="nextBtn">下一个 →</button>
+    <div class="progress">${prog}</div>`;
+  while(ui.firstChild) app.appendChild(ui.firstChild);
+
+  if(word) runner.play(word,{isSwitch:isSwitch||false, mode:s.mode});
+  else { ensureMode(s.mode); stageEl.innerHTML='<div class="empty">该词根暂未收录关联词</div>'; }
+
+  document.getElementById('nextBtn').onclick=()=>go(1);
+  const hb=document.getElementById('homeBtn');
+  if(hb) hb.onclick=()=>{ location.hash='#/sist/0'; };
+  const vb=document.getElementById('voiceBtn');
+  vb.onclick=()=>{
+    const on=!Speech.enabled;
+    Speech.setEnabled(on);
+    const t=on?'关闭语音':'开启语音';
+    vb.title=t; vb.setAttribute('aria-label',t); vb.setAttribute('aria-pressed',String(on));
+    if(on){
+      Speech.unlocked=true; Speech.hideHint();
+      if(runner.current) runner.replay();     // 开启语音后从当前词重播，音画对齐
+    }
+  };
+  bindRootLinks();
+  window.scrollTo(0,0);
+}
+
+window.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'){ e.preventDefault(); go(1); }
+  else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){ e.preventDefault(); go(-1); }
+  else if(e.key==='Escape'){ location.hash='#/sist/0'; }
+});
+window.addEventListener('hashchange',render);
+
+/* 全局语音解锁提示：仅在浏览器拦截自动播放时出现，点击页面或提示即解锁 */
+(function(){
+  const hint=document.createElement('div');
+  hint.className='voice-hint'; hint.id='voiceHint';
+  hint.textContent='点击页面任意处，开启女声解说';
+  document.body.appendChild(hint);
+  const unlock=e=>Speech.unlock(e);
+  ['pointerdown','touchstart','keydown'].forEach(ev=>
+    window.addEventListener(ev, unlock, {passive:true}));
+  hint.addEventListener('click', unlock);
+})();
+
+Speech.init();
+render();
+
+/* 宿主接口：小程序 / App 可替换 Platform 的 applyPhase / speak，再直接调用 */
+window.RootLab={config:RootLabConfig, Platform, Speech, runner, go,
+  setVoice:v=>Speech.setEnabled(v), play:(w,o)=>runner.play(w,o)};
+</script>
+</body>
+</html>

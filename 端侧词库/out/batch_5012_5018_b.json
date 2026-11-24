@@ -1,0 +1,196 @@
+[
+  {
+    "word": "respective",
+    "gloss_zh": "分别的；各自的",
+    "status": "ANALYZED",
+    "split": "re-(回；向后) + spect(看) + -ive(有…性质的)",
+    "morphemes": [
+      {
+        "form": "re",
+        "type": "prefix",
+        "table_form": "re-",
+        "meaning": "再；回；向后",
+        "source": "前缀"
+      },
+      {
+        "form": "spect",
+        "type": "root",
+        "table_form": "spect",
+        "meaning": "看",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "ive",
+        "type": "suffix",
+        "table_form": "-ive",
+        "meaning": "有…性质的；倾向于…的；…的人或物",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：respective (adj.) mid-15c. 'relative, having relation or reference to something' ← 中古拉丁 respectivus 'having regard for' ← 拉丁 respect-（respicere 的过去分词词干）'look back at, regard, consider'；'relating or pertaining severally each to each' 义始于 1640s。respect (v.) ← 拉丁 respicere = re- 'back' + specere 'look at'（PIE *spek- 'to observe'）。按实际拼写切 re- + spect + -ive，拼回完全吻合；re-（前缀，回/向后）、spect（字根，看）、-ive（后缀，…的）均为 v2 表内词元（通道①），词典 respicere = re- + specere 与表中义吻合。词典未标存疑。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "re-",
+        "g": "回"
+      },
+      {
+        "s": "spect",
+        "g": "看"
+      },
+      {
+        "s": "-ive",
+        "g": "…的"
+      }
+    ],
+    "synthesis": "分别的、各自的",
+    "extensions": [
+      "逐一对应",
+      "各别"
+    ],
+    "narrative": "回＋看＋…的→各自分别的；逐一对应、各别"
+  },
+  {
+    "word": "probable",
+    "gloss_zh": "很可能的；大概的",
+    "status": "ANALYZED",
+    "split": "prob(试验；证明) + -able(可…的)",
+    "morphemes": [
+      {
+        "form": "prob",
+        "type": "root",
+        "table_form": "prob",
+        "meaning": "试验",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "able",
+        "type": "suffix",
+        "table_form": "-able",
+        "meaning": "能…的；可…的",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：probable (adj.) late 14c. 'likely, reasonable, plausible, having more evidence for than against' ← 古法语 probable 'provable, demonstrable' ← 拉丁 probabilis 'worthy of approval; provable, credible' ← probare 'to try, to test'（见 prove）← probus 'worthy, good'。按实际拼写切 prob + -able，拼回完全吻合；prob（字根，试验）与 -able（后缀，可…的）均为 v2 表内词元（通道①），词典 probare '试验/证明' 与表中义吻合。词典未标存疑。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "prob",
+        "g": "试验"
+      },
+      {
+        "s": "-able",
+        "g": "可…的"
+      }
+    ],
+    "synthesis": "可证明的、很可能的",
+    "extensions": [
+      "大概的",
+      "可信的"
+    ],
+    "narrative": "试验＋可…的→可证明、很可能；大概、可信"
+  },
+  {
+    "word": "sheriff",
+    "gloss_zh": "郡治安官；县治安官",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：sheriff ← 中古英语 shir-reve ← 晚期古英语 scirgerefa = scir(shire 郡) + gerefa(reeve 长官)，词源明确。但按真实成分 shire+reeve 拼出 shirereeve，与现代拼写 sheriff 不吻合（中间经 shir-reve→sheriff 缩合音变），若按现拼写硬割 sher+iff 则 iff 非任何合法词元，属字母碎片。三重门槛①（拼回吻合）与③（现代构词语义）不满足，与 surroundings 同类：词源真实但拼写脱节。判 NEEDS_REVIEW 整词保留，讲解只给基本义，待补「历史缩合拼写」规则后复核。",
+    "kind": "whole",
+    "parts": [],
+    "synthesis": "郡治安官；县治安官",
+    "extensions": [],
+    "narrative": "郡治安官；县治安官"
+  },
+  {
+    "word": "miserable",
+    "gloss_zh": "悲惨的；痛苦的",
+    "status": "ANALYZED",
+    "split": "miser(悲惨的，词典词源) + -able(可…的)",
+    "morphemes": [
+      {
+        "form": "miser",
+        "type": "stem",
+        "table_form": "miser",
+        "meaning": "悲惨的；可怜的（拉丁 miser「不幸的、可怜的」）",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "miserable / miser",
+          "note": "miserable (adj.) early 15c. 'full of misery, causing wretchedness,' from Old French miserable (14c.) and directly from Latin miserabilis 'pitiable, miserable, deplorable,' from miserari 'to pity, lament,' from miser 'wretched'; miser (adj.) Latin 'unhappy, wretched, pitiable, in distress' (no acceptable PIE pedigree has been found — de Vaan)"
+        }
+      },
+      {
+        "form": "able",
+        "type": "suffix",
+        "table_form": "-able",
+        "meaning": "能…的；可…的",
+        "source": "后缀"
+      }
+    ],
+    "reason": "假朋友核查结论：库中 'mis- + -er + able' 切分错误，须 fix。Etymonline：miserable (adj.) early 15c. 'full of misery, causing wretchedness' ← 古法语 miserable 及拉丁 miserabilis 'pitiable, miserable' ← miserari 'to pity, lament' ← miser 'wretched, unhappy, pitiable'（见 miser）。即本词来自拉丁 miser '可怜的/悲惨的' + -able（-abilis），并非前缀 mis- '坏' + -er + -able。表中 mis-（前缀，错误；坏）与 mis（字根，送；释放，源出 mit/miss）均属同形异源，依 §3.4 不得混用；miser 不在 v2 表内，走通道②（附 evidence），-able 为 v2 表内后缀（通道①）。按实际拼写切 miser + -able，拼回完全吻合。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "miser",
+        "g": "悲惨的"
+      },
+      {
+        "s": "-able",
+        "g": "可…的"
+      }
+    ],
+    "synthesis": "悲惨的、痛苦的",
+    "extensions": [
+      "可怜的",
+      "凄惨的"
+    ],
+    "narrative": "悲惨＋可…的→悲惨的、痛苦的；可怜、凄惨"
+  },
+  {
+    "word": "dual",
+    "gloss_zh": "双重的；双的",
+    "status": "ANALYZED",
+    "split": "du(二，词典词源) + -al(与…有关的)",
+    "morphemes": [
+      {
+        "form": "du",
+        "type": "stem",
+        "table_form": "du",
+        "meaning": "二；双（拉丁 duo「二」在元音前的结合词干 du-）",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "dual",
+          "note": "dual (adj.) c.1600, in grammar, 'the form or number relating to two,' from Latin dualis 'that contains two; the dual number, duality,' from duo 'two' (from PIE root *dwo- 'two'); general sense 'relating to two, expressing two, composed or consisting of two parts' is from 1650s"
+        }
+      },
+      {
+        "form": "al",
+        "type": "suffix",
+        "table_form": "-al",
+        "meaning": "①与…有关的 ②…的动作／过程",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：dual (adj.) c.1600（语法）'the form or number relating to two' ← 拉丁 dualis 'that contains two; the dual number, duality' ← duo 'two'（PIE *dwo- 'two'）；general sense 'composed of two parts' 始于 1650s。dualis = duo '二' + -alis '…的'（拉丁形容词后缀，对应英语 -al）；元音前词干作 du-，省去词尾 o，故实际拼写为 du + al = dual，拼回吻合，并非不可拆的整体借词。du 为权威词典词源词干（通道②，附 evidence），-al 为 v2 表内后缀（通道①）。词源明确、成分语义可说明，三重门槛全过。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "du",
+        "g": "二"
+      },
+      {
+        "s": "-al",
+        "g": "…的"
+      }
+    ],
+    "synthesis": "双重的、双的",
+    "extensions": [
+      "两部分",
+      "成对"
+    ],
+    "narrative": "二＋…的→双重的、双的；两部分、成对"
+  }
+]

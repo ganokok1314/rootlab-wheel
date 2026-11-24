@@ -1,0 +1,119 @@
+[
+  {
+    "word": "authentic",
+    "gloss_zh": "真实的；可信的",
+    "status": "ANALYZED",
+    "split": "aut(自己，auto-结合式) + hent(做者；存在者，词典词源) + -ic(…的)",
+    "morphemes": [
+      {
+        "form": "aut",
+        "type": "prefix",
+        "table_form": "auto-",
+        "meaning": "自己",
+        "source": "前缀"
+      },
+      {
+        "form": "hent",
+        "type": "root",
+        "table_form": "hentes",
+        "meaning": "做者；存在者",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "authentic",
+          "note": "mid-14c., from Greek authentikos < authentes 'one acting on one's own authority' < autos 'self' (see auto-) + hentes 'doer, being'"
+        }
+      },
+      {
+        "form": "ic",
+        "type": "suffix",
+        "table_form": "-ic",
+        "meaning": "…的；具有…性质的",
+        "source": "后缀"
+      }
+    ],
+    "reason": "mid-14c.；Etymonline authentic：from Greek authentikos 'original, genuine' < authentes 'one acting on one's own authority' < autos 'self' (see auto-) + hentes 'doer, being'。aut 为 auto-(autos 自己)结合式(o 脱落)，hent 为词典明确词源词干，inic 为后缀。拼写 aut+hent+ic 与原词完全吻合；hent 取词典「做者；存在者」义，非表中任何同形词元。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "aut",
+        "g": "自己"
+      },
+      {
+        "s": "hent",
+        "g": "做者"
+      },
+      {
+        "s": "-ic",
+        "g": "…的"
+      }
+    ],
+    "synthesis": "自己做成，真实可信",
+    "extensions": [
+      "正宗的；地道",
+      "真迹的；货真价实"
+    ],
+    "narrative": "自己＋做者＋…的→真实可信；正宗、地道"
+  },
+  {
+    "word": "tenure",
+    "gloss_zh": "任期；终身职位",
+    "status": "ANALYZED",
+    "split": "ten(持有；保持) + -ure(…的行为或结果)",
+    "morphemes": [
+      {
+        "form": "ten",
+        "type": "root",
+        "table_form": "ten",
+        "meaning": "持有；保持",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "ure",
+        "type": "suffix",
+        "table_form": "-ure",
+        "meaning": "…的行为或结果",
+        "source": "后缀"
+      }
+    ],
+    "reason": "early 15c.；Etymonline tenure：from Anglo-French & Old French tenure 'a tenure, estate in land' < Old French tenir 'to hold' < Vulgar Latin *tenire < Latin tenere 'to hold'。ten 为表中字根「持有；保持」，-ure 为表中名词后缀「…的行为或结果」，对应拉丁 tenere 的词干与抽象名词后缀。拼写 ten+ure 与原词完全吻合。",
+    "kind": "split",
+    "parts": [
+      {
+        "s": "ten",
+        "g": "持有"
+      },
+      {
+        "s": "-ure",
+        "g": "…的行为"
+      }
+    ],
+    "synthesis": "持有的状态；任期",
+    "extensions": [
+      "任职期限",
+      "保有；使用权"
+    ],
+    "narrative": "持有＋…的行为→持有状态；任期、保有"
+  },
+  {
+    "word": "dome",
+    "gloss_zh": "圆顶；穹顶",
+    "status": "ANALYZED",
+    "split": "dom(家；房屋) + 词尾不发音-e",
+    "morphemes": [
+      {
+        "form": "dom",
+        "type": "root",
+        "table_form": "dom",
+        "meaning": "家",
+        "source": "字根-中文含义"
+      }
+    ],
+    "reason": "1650s；Etymonline dome：from French dome < Provençal doma < Greek dōma 'a house, housetop,' related to domos 'house,' from PIE root *dem- 'house, household'。词干 dom 对应词典 dōma/domos「房屋」，与表中 dom「家」同源同义（非 dom「统治」）；词尾 -e 不发音，属拼写标记非词元。拼写 dom+不发音-e 与原词吻合。按第0条铁律，词典给出明确词干与义即拆。",
+    "kind": "whole",
+    "parts": [],
+    "synthesis": "圆顶；穹顶",
+    "extensions": [],
+    "narrative": "圆顶；穹顶"
+  }
+]

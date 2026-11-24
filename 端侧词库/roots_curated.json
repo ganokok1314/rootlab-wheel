@@ -1,0 +1,801 @@
+{
+ "_meta": {
+  "desc": "最小含义词元·词根权威清单（人工核定）。build_min_morphemes.py 以此为准对齐库存。",
+  "source": "用户 2026-11-22 提供的 69 条 canonical / variants / role / meaning 表",
+  "action 取值": {
+   "keep": "库存已有，不动",
+   "upgrade_root": "该词面原是 free_base（自由词），与词根同源同义 → 升为 root，free_standing=1",
+   "add_root": "库存没有 → 新增 root（若同形自由词义不同，保留 free_base 作同形异义）",
+   "add_combining": "新增 combining_form",
+   "replace_free_base": "原 free_base 是误收（不是英语词）→ 换成 root",
+   "add_variant_of": "与已有词根同源（元音交替/词尾脱落）→ 不另立，登记为变体"
+  }
+ },
+ "roots": [
+  {
+   "form": "sist",
+   "canonical": "sist",
+   "role": "bound_root",
+   "variants": [
+    "sta",
+    "stat",
+    "stit"
+   ],
+   "gloss_zh": "站立；使站立；安置",
+   "gloss_en": "cause to stand, stand",
+   "action": "keep"
+  },
+  {
+   "form": "sign",
+   "canonical": "sign",
+   "role": "bound_root",
+   "variants": [
+    "signi"
+   ],
+   "gloss_zh": "标记；记号",
+   "gloss_en": "to mark; mark; sign",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "spect",
+   "canonical": "spect",
+   "role": "bound_root",
+   "variants": [
+    "spec",
+    "spic"
+   ],
+   "gloss_zh": "看",
+   "gloss_en": "look at",
+   "action": "keep"
+  },
+  {
+   "form": "vent",
+   "canonical": "vent",
+   "role": "bound_root",
+   "variants": [
+    "ven"
+   ],
+   "gloss_zh": "来",
+   "gloss_en": "come",
+   "action": "add_root"
+  },
+  {
+   "form": "cline",
+   "canonical": "cline",
+   "role": "bound_root",
+   "variants": [
+    "clin"
+   ],
+   "gloss_zh": "弯曲；倾斜",
+   "gloss_en": "to bend, to incline",
+   "action": "keep"
+  },
+  {
+   "form": "duct",
+   "canonical": "duc/duct",
+   "role": "bound_root",
+   "variants": [
+    "duc",
+    "duce"
+   ],
+   "gloss_zh": "引导；带领",
+   "gloss_en": "to lead, bring",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "fer",
+   "canonical": "fer",
+   "role": "bound_root",
+   "variants": [
+    "lat"
+   ],
+   "gloss_zh": "运送；携带",
+   "gloss_en": "to carry",
+   "action": "keep"
+  },
+  {
+   "form": "form",
+   "canonical": "form",
+   "role": "bound_root",
+   "variants": [
+    "format"
+   ],
+   "gloss_zh": "形状；形式",
+   "gloss_en": "form, shape",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "it",
+   "canonical": "it",
+   "role": "bound_root",
+   "variants": [
+    "itiner"
+   ],
+   "gloss_zh": "走",
+   "gloss_en": "to go",
+   "action": "add_root",
+   "slot": "final",
+   "note": "2 字母词根，只允许出现在词尾（exit/transit/circuit），避免 unit→un+it 这类误切"
+  },
+  {
+   "form": "mand",
+   "canonical": "mand",
+   "role": "bound_root",
+   "variants": [
+    "mend"
+   ],
+   "gloss_zh": "命令；委托",
+   "gloss_en": "to order, entrust",
+   "action": "keep"
+  },
+  {
+   "form": "port",
+   "canonical": "port",
+   "role": "bound_root",
+   "variants": [
+    "portat"
+   ],
+   "gloss_zh": "运送；携带；传达",
+   "gloss_en": "to carry, bear, convey",
+   "action": "keep"
+  },
+  {
+   "form": "scribe",
+   "canonical": "scribe",
+   "role": "bound_root",
+   "variants": [
+    "scrib",
+    "script"
+   ],
+   "gloss_zh": "写",
+   "gloss_en": "write",
+   "action": "add_root"
+  },
+  {
+   "form": "sum",
+   "canonical": "sum",
+   "role": "bound_root",
+   "variants": [
+    "sumpt"
+   ],
+   "gloss_zh": "取；拿；消耗",
+   "gloss_en": "take; consume",
+   "action": "add_root"
+  },
+  {
+   "form": "vert",
+   "canonical": "vert",
+   "role": "bound_root",
+   "variants": [
+    "vers"
+   ],
+   "gloss_zh": "转",
+   "gloss_en": "to turn",
+   "action": "add_root"
+  },
+  {
+   "form": "agonist",
+   "canonical": "agonist",
+   "role": "bound_root",
+   "variants": [
+    "agon"
+   ],
+   "gloss_zh": "参与者；竞赛者",
+   "gloss_en": "combatant, participant",
+   "action": "add_root"
+  },
+  {
+   "form": "aqu",
+   "canonical": "aqu",
+   "role": "bound_root",
+   "variants": [
+    "aqua",
+    "aque"
+   ],
+   "gloss_zh": "水",
+   "gloss_en": "water",
+   "action": "add_root"
+  },
+  {
+   "form": "bel",
+   "canonical": "bel",
+   "role": "combining_form",
+   "variants": [
+    "bell"
+   ],
+   "gloss_zh": "作战",
+   "gloss_en": "to wage war",
+   "action": "add_combining"
+  },
+  {
+   "form": "but",
+   "canonical": "but",
+   "role": "bound_root",
+   "variants": [
+    "butt"
+   ],
+   "gloss_zh": "目标；靶子",
+   "gloss_en": "aim, goal, target",
+   "action": "add_root"
+  },
+  {
+   "form": "caffe",
+   "canonical": "caffe",
+   "role": "bound_root",
+   "variants": [
+    "cafe",
+    "caf"
+   ],
+   "gloss_zh": "咖啡",
+   "gloss_en": "coffee",
+   "action": "add_root"
+  },
+  {
+   "form": "cern",
+   "canonical": "cern",
+   "role": "bound_root",
+   "variants": [
+    "cret",
+    "creet"
+   ],
+   "gloss_zh": "分辨；区分",
+   "gloss_en": "distinguish",
+   "action": "keep"
+  },
+  {
+   "form": "cor",
+   "canonical": "cor",
+   "role": "bound_root",
+   "variants": [
+    "cord",
+    "cardi"
+   ],
+   "gloss_zh": "心；头脑",
+   "gloss_en": "heart; mind",
+   "action": "replace_free_base"
+  },
+  {
+   "form": "demic",
+   "canonical": "demic",
+   "role": "bound_root",
+   "variants": [
+    "dem"
+   ],
+   "gloss_zh": "人民的；民众的",
+   "gloss_en": "of the people",
+   "action": "add_root"
+  },
+  {
+   "form": "dic",
+   "canonical": "dic",
+   "role": "bound_root",
+   "variants": [
+    "dict"
+   ],
+   "gloss_zh": "宣告；（本义）指向",
+   "gloss_en": "to declare; to point",
+   "action": "add_root"
+  },
+  {
+   "form": "fic",
+   "canonical": "fic",
+   "role": "bound_root",
+   "variants": [],
+   "gloss_zh": "做；制作",
+   "gloss_en": "do, make",
+   "action": "add_variant_of",
+   "of": "fac"
+  },
+  {
+   "form": "file",
+   "canonical": "file",
+   "role": "bound_root",
+   "variants": [
+    "fil"
+   ],
+   "gloss_zh": "线；线条；线状物",
+   "gloss_en": "a line, stroke, thread",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "flect",
+   "canonical": "flect",
+   "role": "bound_root",
+   "variants": [
+    "flex"
+   ],
+   "gloss_zh": "弯曲",
+   "gloss_en": "to bend, to curve",
+   "action": "keep"
+  },
+  {
+   "form": "fort",
+   "canonical": "fort",
+   "role": "bound_root",
+   "variants": [
+    "forc"
+   ],
+   "gloss_zh": "强壮的",
+   "gloss_en": "strong",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "front",
+   "canonical": "front",
+   "role": "bound_root",
+   "variants": [
+    "fronti"
+   ],
+   "gloss_zh": "前额；前面",
+   "gloss_en": "front, forehead",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "fung",
+   "canonical": "fung",
+   "role": "bound_root",
+   "variants": [
+    "fungi"
+   ],
+   "gloss_zh": "蘑菇；真菌",
+   "gloss_en": "mushroom",
+   "action": "add_root"
+  },
+  {
+   "form": "gage",
+   "canonical": "gage",
+   "role": "bound_root",
+   "variants": [
+    "wage",
+    "gag"
+   ],
+   "gloss_zh": "抵押；担保",
+   "gloss_en": "pledge",
+   "action": "add_root"
+  },
+  {
+   "form": "gen",
+   "canonical": "gen",
+   "role": "bound_root",
+   "variants": [
+    "gener",
+    "genit"
+   ],
+   "gloss_zh": "种类；属；出生",
+   "gloss_en": "genus, kind; be born",
+   "action": "add_root"
+  },
+  {
+   "form": "gust",
+   "canonical": "gust",
+   "role": "bound_root",
+   "variants": [
+    "gustat"
+   ],
+   "gloss_zh": "味；味道",
+   "gloss_en": "taste",
+   "action": "add_root"
+  },
+  {
+   "form": "hap",
+   "canonical": "hap",
+   "role": "bound_root",
+   "variants": [
+    "happ"
+   ],
+   "gloss_zh": "机会；偶然",
+   "gloss_en": "chance, coincidence",
+   "action": "keep"
+  },
+  {
+   "form": "labor",
+   "canonical": "labor",
+   "role": "bound_root",
+   "variants": [
+    "labour",
+    "laborat"
+   ],
+   "gloss_zh": "劳动；辛劳",
+   "gloss_en": "work, toil",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "lax",
+   "canonical": "lax",
+   "role": "bound_root",
+   "variants": [
+    "laxat"
+   ],
+   "gloss_zh": "松的；开放的；自由的",
+   "gloss_en": "open, free, loose",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "licit",
+   "canonical": "licit",
+   "role": "bound_root",
+   "variants": [
+    "lic"
+   ],
+   "gloss_zh": "被允许的",
+   "gloss_en": "allowed, permitted",
+   "action": "add_root"
+  },
+  {
+   "form": "macule",
+   "canonical": "macule",
+   "role": "bound_root",
+   "variants": [
+    "macul"
+   ],
+   "gloss_zh": "玷污；斑点；瑕疵",
+   "gloss_en": "to spot, stain; blemish",
+   "action": "add_root"
+  },
+  {
+   "form": "mine",
+   "canonical": "mine",
+   "role": "bound_root",
+   "variants": [
+    "min"
+   ],
+   "gloss_zh": "突出；伸出",
+   "gloss_en": "jut, project",
+   "action": "add_root"
+  },
+  {
+   "form": "nect",
+   "canonical": "nect",
+   "role": "bound_root",
+   "variants": [
+    "nex"
+   ],
+   "gloss_zh": "绑；连接",
+   "gloss_en": "bind",
+   "action": "add_root"
+  },
+  {
+   "form": "nocent",
+   "canonical": "nocent",
+   "role": "bound_root",
+   "variants": [
+    "noc",
+    "nox"
+   ],
+   "gloss_zh": "有害的；有罪的",
+   "gloss_en": "harmful; guilty",
+   "action": "add_root"
+  },
+  {
+   "form": "pand",
+   "canonical": "pand",
+   "role": "bound_root",
+   "variants": [
+    "pans"
+   ],
+   "gloss_zh": "展开；散布",
+   "gloss_en": "to spread",
+   "action": "keep"
+  },
+  {
+   "form": "par",
+   "canonical": "par",
+   "role": "bound_root",
+   "variants": [
+    "parat"
+   ],
+   "gloss_zh": "相等的",
+   "gloss_en": "equal",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "part",
+   "canonical": "part",
+   "role": "bound_root",
+   "variants": [
+    "parti"
+   ],
+   "gloss_zh": "分开；分割",
+   "gloss_en": "part, divide",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "pati",
+   "canonical": "pati",
+   "role": "bound_root",
+   "variants": [
+    "pass",
+    "pat"
+   ],
+   "gloss_zh": "受苦",
+   "gloss_en": "to suffer",
+   "action": "add_root"
+  },
+  {
+   "form": "pend",
+   "canonical": "pend",
+   "role": "bound_root",
+   "variants": [
+    "pens"
+   ],
+   "gloss_zh": "悬挂；吊着",
+   "gloss_en": "to be suspended, hang",
+   "action": "keep"
+  },
+  {
+   "form": "pet",
+   "canonical": "pet",
+   "role": "bound_root",
+   "variants": [
+    "petit"
+   ],
+   "gloss_zh": "寻求；争取",
+   "gloss_en": "to seek; strive for",
+   "action": "add_root"
+  },
+  {
+   "form": "plaud",
+   "canonical": "plaud",
+   "role": "bound_root",
+   "variants": [
+    "plaus",
+    "plod"
+   ],
+   "gloss_zh": "拍打；鼓掌",
+   "gloss_en": "to strike, clap",
+   "action": "add_root"
+  },
+  {
+   "form": "plore",
+   "canonical": "plore",
+   "role": "bound_root",
+   "variants": [
+    "plor"
+   ],
+   "gloss_zh": "哭；喊",
+   "gloss_en": "to cry",
+   "action": "add_root"
+  },
+  {
+   "form": "prehend",
+   "canonical": "prehend",
+   "role": "bound_root",
+   "variants": [
+    "prehens",
+    "pris"
+   ],
+   "gloss_zh": "抓住",
+   "gloss_en": "to seize",
+   "action": "keep"
+  },
+  {
+   "form": "proli",
+   "canonical": "proli",
+   "role": "bound_root",
+   "variants": [
+    "prol"
+   ],
+   "gloss_zh": "后代",
+   "gloss_en": "offspring",
+   "action": "add_root"
+  },
+  {
+   "form": "pute",
+   "canonical": "pute",
+   "role": "bound_root",
+   "variants": [
+    "put",
+    "putat"
+   ],
+   "gloss_zh": "估算；考虑；思考",
+   "gloss_en": "to reckon, consider",
+   "action": "add_root"
+  },
+  {
+   "form": "sec",
+   "canonical": "sec",
+   "role": "bound_root",
+   "variants": [
+    "sect"
+   ],
+   "gloss_zh": "切",
+   "gloss_en": "to cut",
+   "action": "keep"
+  },
+  {
+   "form": "sent",
+   "canonical": "sent",
+   "role": "bound_root",
+   "variants": [
+    "sens"
+   ],
+   "gloss_zh": "感觉",
+   "gloss_en": "to feel",
+   "action": "add_root"
+  },
+  {
+   "form": "ser",
+   "canonical": "ser",
+   "role": "bound_root",
+   "variants": [
+    "sert"
+   ],
+   "gloss_zh": "连接；交织",
+   "gloss_en": "join, bind together",
+   "action": "add_root"
+  },
+  {
+   "form": "sol",
+   "canonical": "sol",
+   "role": "bound_root",
+   "variants": [
+    "solu"
+   ],
+   "gloss_zh": "溶液；解开",
+   "gloss_en": "solution; loosen",
+   "action": "keep"
+  },
+  {
+   "form": "somn",
+   "canonical": "somn",
+   "role": "bound_root",
+   "variants": [
+    "somnus"
+   ],
+   "gloss_zh": "睡眠",
+   "gloss_en": "sleep",
+   "action": "add_root"
+  },
+  {
+   "form": "sorb",
+   "canonical": "sorb",
+   "role": "bound_root",
+   "variants": [
+    "sorpt"
+   ],
+   "gloss_zh": "吸入；吞入",
+   "gloss_en": "suck in, swallow",
+   "action": "add_root"
+  },
+  {
+   "form": "spire",
+   "canonical": "spire",
+   "role": "bound_root",
+   "variants": [
+    "spir"
+   ],
+   "gloss_zh": "呼吸",
+   "gloss_en": "breathe",
+   "action": "add_root"
+  },
+  {
+   "form": "struct",
+   "canonical": "struct",
+   "role": "bound_root",
+   "variants": [
+    "stru"
+   ],
+   "gloss_zh": "堆积；堆起",
+   "gloss_en": "to heap up, pile",
+   "action": "add_root"
+  },
+  {
+   "form": "surd",
+   "canonical": "surd",
+   "role": "bound_root",
+   "variants": [
+    "surdi"
+   ],
+   "gloss_zh": "无声的；聋的；沉闷的",
+   "gloss_en": "silent, deaf, dull",
+   "action": "add_root"
+  },
+  {
+   "form": "terri",
+   "canonical": "terri",
+   "role": "bound_root",
+   "variants": [
+    "terr",
+    "terror"
+   ],
+   "gloss_zh": "使害怕；使惊恐",
+   "gloss_en": "to frighten, terrify",
+   "action": "add_root",
+   "note": "与 terr（土地，territory/terrain）同形异义，靠义项区分"
+  },
+  {
+   "form": "torpe",
+   "canonical": "torpe",
+   "role": "bound_root",
+   "variants": [
+    "torp"
+   ],
+   "gloss_zh": "僵硬；麻木；迟钝",
+   "gloss_en": "to be stiff, numb",
+   "action": "add_root"
+  },
+  {
+   "form": "tribute",
+   "canonical": "tribute",
+   "role": "bound_root",
+   "variants": [
+    "tribut"
+   ],
+   "gloss_zh": "给予；赋予",
+   "gloss_en": "to give, impart",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "und",
+   "canonical": "und",
+   "role": "bound_root",
+   "variants": [
+    "unda",
+    "undu"
+   ],
+   "gloss_zh": "涌起；淹没；波浪",
+   "gloss_en": "to surge, flood; a wave",
+   "action": "add_root",
+   "note": "与前缀 under- 同形，靠槽位与词面区分"
+  },
+  {
+   "form": "val",
+   "canonical": "val",
+   "role": "bound_root",
+   "variants": [
+    "vall"
+   ],
+   "gloss_zh": "栅栏；墙",
+   "gloss_en": "palisade, wall",
+   "action": "keep",
+   "note": "库存另有 val「强壮」（valid/value），同形异义"
+  },
+  {
+   "form": "vest",
+   "canonical": "vest",
+   "role": "bound_root",
+   "variants": [
+    "vesti"
+   ],
+   "gloss_zh": "给……穿衣；衣服",
+   "gloss_en": "to clothe, dress",
+   "action": "upgrade_root"
+  },
+  {
+   "form": "vince",
+   "canonical": "vince",
+   "role": "bound_root",
+   "variants": [
+    "vinc",
+    "vict"
+   ],
+   "gloss_zh": "征服；战胜",
+   "gloss_en": "to conquer",
+   "action": "add_root"
+  },
+  {
+   "form": "vise",
+   "canonical": "vise",
+   "role": "bound_root",
+   "variants": [
+    "vis"
+   ],
+   "gloss_zh": "察看；看见",
+   "gloss_en": "examine; see",
+   "action": "keep"
+  },
+  {
+   "form": "vive",
+   "canonical": "vive",
+   "role": "bound_root",
+   "variants": [
+    "viv",
+    "vit"
+   ],
+   "gloss_zh": "活着；生存",
+   "gloss_en": "to be alive, survive",
+   "action": "add_variant_of",
+   "of": "viv"
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+  "_meta": {
+    "desc": "词缀/词根裁决落实表。build_min_morphemes.py 按 op 逐条执行，结果写进 min_morpheme 的 auto_match / match_scope / verified_words / etymon / review_status。",
+    "op 取值": {
+      "disable": "库存保留可查，但不参与自动切分（删除/暂停通用匹配）",
+      "limit": "允许匹配，但只在这些核验词例里（限定词例/限定领域）",
+      "reclass": "改类型（mtype）或规范形",
+      "remove": "从库存删除（自由词误标词缀、拼写残留）",
+      "merge_combining": "并成组合形式：删掉词缀行，保留/新建一条 combining_form（原本是自由词的标 free_standing=1）",
+      "set": "只改字段（释义/词源/变体/复核状态）"
+    },
+    "match_scope": {
+      "any": "任意位置",
+      "final": "只允许词尾",
+      "initial": "只允许词首",
+      "listed": "只允许 verified_words 里的词"
+    },
+    "review_status": {
+      "ok": "可用",
+      "limited": "已限制",
+      "historical": "历史词元，只对核验词例生效",
+      "pending": "暂缓确认，待词源核验"
+    }
+  },
+  "suffix_rulings": [
+    {
+      "form": "me",
+      "from": "suffix",
+      "op": "disable",
+      "note": "缺少可靠的独立词元边界证据，多为 problem→proble+m 一类残余"
+    },
+    {
+      "form": "ur",
+      "from": "suffix",
+      "op": "disable",
+      "note": "极易成为词尾残留"
+    },
+    {
+      "form": "th",
+      "from": "suffix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OE -þu（名词化）",
+      "verified_words": "depth width breadth warmth strength length height growth truth wealth health death birth filth mirth stealth sloth wrath youth dearth",
+      "gloss_zh": "名词后缀：由形容词/动词构成抽象名词（深、宽、暖、长…）",
+      "note": "depth/width/warmth 有真实构词关系；但不能对任意以 th 结尾的词匹配（with/both/south/month 不是 -th 派生）"
+    },
+    {
+      "form": "es",
+      "from": "suffix",
+      "op": "reclass",
+      "to": "inflection",
+      "slot": "final",
+      "gloss_zh": "复数 / 第三人称单数（屈折，非派生）",
+      "note": "移出派生后缀表，归入屈折形态规则；切分时仍作为词尾段使用"
+    },
+    {
+      "form": "in",
+      "from": "suffix",
+      "op": "disable",
+      "note": "暂停通用匹配，某些专门词汇中可能有意义，需逐词核验"
+    },
+    {
+      "form": "on",
+      "from": "suffix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "Greek -on（中性词尾）",
+      "verified_words": "electron proton neutron photon positron meson hadron lepton boson fermion gluon tachyon cyclotron magneton",
+      "gloss_zh": "（物理/希腊语）粒子、中性名词词尾",
+      "note": "限定领域保留：electron/proton 等有专门构词用途，不作通用后缀"
+    },
+    {
+      "form": "id",
+      "from": "suffix",
+      "op": "disable",
+      "note": "暂停通用匹配；化学 -ide 与拉丁 -idus 不应混为一谈"
+    },
+    {
+      "form": "le",
+      "from": "suffix",
+      "op": "disable",
+      "note": "删除通用匹配，大量情况下属于词干拼写（table/simple 的 le 不是后缀）"
+    },
+    {
+      "form": "ce",
+      "from": "suffix",
+      "op": "disable",
+      "note": "缺少独立构词边界证据"
+    },
+    {
+      "form": "el",
+      "from": "suffix",
+      "op": "disable",
+      "note": "暂停通用匹配，需独立词例支持"
+    },
+    {
+      "form": "et",
+      "from": "suffix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OF -et（指小）",
+      "verified_words": "tablet droplet booklet leaflet ringlet streamlet floweret casket lancet hatchet cornet sonnet",
+      "gloss_zh": "指小后缀：小的…",
+      "note": "diminutive 特定构词存在，但不能泛化到所有 -et 词尾"
+    },
+    {
+      "form": "ie",
+      "from": "suffix",
+      "op": "disable",
+      "note": "暂停通用匹配；昵称等形式有用法，不能普遍匹配"
+    },
+    {
+      "form": "ry",
+      "from": "suffix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OF -erie / Latin -arium",
+      "verified_words": "bakery brewery creamery distillery fishery machinery pottery refinery tannery winery artistry bravery imagery jewelry rivalry slavery",
+      "gloss_zh": "名词后缀：…的场所、行业或集合",
+      "note": "bakery/machinery 确有派生用法；不通用匹配（carry/marry 的 ry 不是后缀）"
+    },
+    {
+      "form": "it",
+      "from": "suffix",
+      "op": "disable",
+      "note": "保留记录，但禁止普通后缀匹配（-it 多来自 credit/orbit 一类错切）"
+    }
+  ],
+  "combining_rulings": [
+    {
+      "form": "sphere",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek sphaira（球）"
+    },
+    {
+      "form": "phone",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek phōnē（声音）"
+    },
+    {
+      "form": "scope",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek skopein（看）"
+    },
+    {
+      "form": "gram",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek gramma（写下的东西）"
+    },
+    {
+      "form": "log",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek logos（言说、学问）"
+    },
+    {
+      "form": "morph",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek morphē（形状）"
+    },
+    {
+      "form": "polis",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek polis（城邦）"
+    },
+    {
+      "form": "cosm",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "final",
+      "etymon": "Greek kosmos（宇宙、秩序）"
+    },
+    {
+      "form": "phil",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "any",
+      "etymon": "Greek philos（爱、亲）",
+      "gloss_zh": "爱；亲；嗜"
+    },
+    {
+      "form": "poly",
+      "from": "suffix",
+      "op": "merge_combining",
+      "slot": "initial",
+      "etymon": "Greek polys（多）",
+      "gloss_zh": "多；聚"
+    }
+  ],
+  "prefix_rulings": [
+    {
+      "form": "se",
+      "from": "prefix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "Latin se-（分开）",
+      "verified_words": "separate select seclude secure seduce secede secrete sequester sever",
+      "gloss_zh": "分开；离开（拉丁 se-）",
+      "note": "拉丁前缀，限定词例；不作通用前缀匹配"
+    },
+    {
+      "form": "for",
+      "from": "prefix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OE for-（穿过、破坏、极度）",
+      "verified_words": "forbid forgive forget forgo forsake forswear",
+      "gloss_zh": "（历史前缀）禁止；舍弃；极度——义随词变，不统一训释",
+      "review_status": "historical",
+      "note": "原释义误把介词 for（为/因为）写进前缀。forbid/forgive/forget 各有独立的历史构词与语义演变，不能归结为单一现代义；只对核验词例建历史分析"
+    },
+    {
+      "form": "on",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：on 是自由词/功能词，不是前缀"
+    },
+    {
+      "form": "by",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：by 是自由词"
+    },
+    {
+      "form": "with",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：with 是自由词（withdraw 按自由词复合处理）"
+    },
+    {
+      "form": "step",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：复合词组成部分，保留 free_base:step"
+    },
+    {
+      "form": "half",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：复合词组成部分，保留 free_base:half"
+    },
+    {
+      "form": "twi",
+      "from": "prefix",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OE twi-（二）",
+      "verified_words": "twilight twilit twibill",
+      "gloss_zh": "二；双（历史、低生产性）",
+      "note": "限制保留：只在 twilight 一类历史词例中成立"
+    },
+    {
+      "form": "ant",
+      "from": "prefix",
+      "op": "remove",
+      "note": "移出前缀表：原条目释义「蚂蚁」是自由词 ant，前缀证据不足"
+    },
+    {
+      "form": "mon",
+      "from": "prefix",
+      "op": "disable",
+      "etymon": "Latin monere（警告）",
+      "note": "暂停通用匹配：实为拉丁词根 mon-（monitor/admonish），非前缀；与希腊 mono- 不同源，需按词形区分"
+    },
+    {
+      "form": "ine",
+      "from": "prefix",
+      "op": "remove",
+      "note": "删除通用匹配：高度怀疑为 in- 的词形残留"
+    },
+    {
+      "form": "dif",
+      "from": "prefix",
+      "op": "set",
+      "auto_match": 0,
+      "variant_of": "dis",
+      "match_scope": "listed",
+      "etymon": "Latin dis- 的同化变体（f 前）",
+      "verified_words": "different differ difference difficult diffident diffuse",
+      "review_status": "historical",
+      "note": "dis- 在 f 前的历史/词形变体，标记为变体而非独立前缀；不因为某词以 dif 开头就拆解"
+    },
+    {
+      "form": "aristo",
+      "from": "prefix",
+      "op": "reclass",
+      "to": "combining_form",
+      "slot": "initial",
+      "etymon": "Greek aristos（最好）",
+      "gloss_zh": "最好；贵族",
+      "note": "重新归类为希腊组合形式"
+    },
+    {
+      "form": "idi",
+      "from": "prefix",
+      "op": "reclass",
+      "to": "combining_form",
+      "slot": "initial",
+      "canonical": "idio-",
+      "etymon": "Greek idios（自己的）",
+      "gloss_zh": "自己的；独特的",
+      "match_scope": "listed",
+      "verified_words": "idiom idiot idiocy idiosyncrasy idiolect idiopathic",
+      "note": "重新归类为 idio- 的组合形式，限定词例"
+    }
+  ],
+  "homograph_rulings": [
+    {
+      "form": "terr",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin terra（土地）",
+      "gloss_zh": "土地",
+      "note": "与 terri（惊恐）同形近形，不同词源；独立 ID"
+    },
+    {
+      "form": "terri",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin terrere（使害怕）",
+      "gloss_zh": "使害怕；使惊恐",
+      "variants": "terror",
+      "review_status": "pending",
+      "note": "从变体里摘掉 terr（terr 归土地义）；terri 可能只是 terrere 的词干形式，待核验。注意 n_word 被 territory 一族虚高"
+    },
+    {
+      "form": "und",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin unda（波浪）",
+      "gloss_zh": "涌起；淹没；波浪",
+      "note": "与 under- 无关，不允许把 under- 拆成 und + er"
+    },
+    {
+      "form": "but",
+      "mtype": "root",
+      "op": "limit",
+      "match_scope": "listed",
+      "etymon": "OF but（目标、端头）",
+      "verified_words": "rebut rebuttal buttress butt",
+      "gloss_zh": "目标；靶子",
+      "note": "连词 but 不参与词根匹配；只对核验词例生效，避免 butter/button 被切成 but+ter / but+ton"
+    },
+    {
+      "form": "gust",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin gustus（味）",
+      "gloss_zh": "味；味道",
+      "note": "与自由词 gust（阵风，古诺斯 gustr）不同词源，双条目独立 ID"
+    },
+    {
+      "form": "vent",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin venire（来）",
+      "gloss_zh": "来",
+      "note": "与自由词 vent（通风口，拉丁 ventus 风）不同词源，双条目独立 ID"
+    },
+    {
+      "form": "mine",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin minere（突出）",
+      "gloss_zh": "突出；伸出",
+      "review_status": "pending",
+      "note": "暂缓确认：「突出」义的准确词源与实际词例待核验；暂与自由词 mine（矿）分开记录"
+    },
+    {
+      "form": "pet",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin petere（寻求）",
+      "gloss_zh": "寻求；争取",
+      "review_status": "pending",
+      "note": "暂缓确认：拉丁 petere 与英语自由词 pet（宠物）的关系不能仅凭拼写推定"
+    },
+    {
+      "form": "sum",
+      "mtype": "root",
+      "op": "set",
+      "etymon": "Latin sumere（取）",
+      "gloss_zh": "取；拿；消耗",
+      "note": "与自由词 sum（总和，拉丁 summa）分别记录"
+    }
+  ],
+  "free_base_fix": [
+    {
+      "form": "vent",
+      "op": "set",
+      "gloss_zh": "通风口；排气口",
+      "etymon": "Latin ventus（风）",
+      "note": "上游把词根义「来」错挂到自由词上，已改回通风口"
+    },
+    {
+      "form": "gust",
+      "op": "set",
+      "gloss_zh": "阵风；一阵（情绪）",
+      "etymon": "ON gustr（阵风）"
+    },
+    {
+      "form": "mine",
+      "op": "set",
+      "gloss_zh": "矿；矿藏；地雷",
+      "etymon": "OF mine（矿）"
+    },
+    {
+      "form": "sum",
+      "op": "set",
+      "gloss_zh": "总数；总和；金额",
+      "etymon": "Latin summa（总和）"
+    }
+  ],
+  "inflection_add": [
+    {
+      "form": "s",
+      "mtype": "inflection",
+      "slot": "final",
+      "gloss_zh": "复数 / 第三人称单数（屈折，非派生）",
+      "note": "与 -es 同属屈折形态规则；英语最高频词尾，缺了它 particulars/explosives 这类只能整词"
+    }
+  ],
+  "no_split": [
+    {
+      "word": "unit",
+      "note": "unus（一），不是 un- + it"
+    },
+    {
+      "word": "profit",
+      "note": "profectus（进展），不是 pro- + fit"
+    },
+    {
+      "word": "promise",
+      "note": "promissum，不是 pro- + mise"
+    },
+    {
+      "word": "palace",
+      "note": "palatium，不是 pal + -ace"
+    },
+    {
+      "word": "seed",
+      "note": "sæd（种子），与 see 无关；不是 see + -ed"
+    },
+    {
+      "word": "feed",
+      "note": "fōdan（喂养），与 fee 无关；不是 fee + -ed"
+    },
+    {
+      "word": "president",
+      "note": "prae- + sedēre 的 -sid-，preside 是逆构词；不作 preside + -ent"
+    },
+    {
+      "word": "talent",
+      "note": "talanton（重量单位），与 tale 无关；不是 tale + -ent"
+    },
+    {
+      "word": "pageant",
+      "note": "与 page 无关；不是 page + -ant"
+    },
+    {
+      "word": "regiment",
+      "note": "与 regime 同源但非 regime + -ent；按整词处理"
+    },
+    {
+      "word": "covenant",
+      "note": "convenire 的现在分词，-ven- 不是 vent（来）；按整词处理"
+    },
+    {
+      "word": "salary",
+      "note": "salārium（盐钱），不是 sale + -ary"
+    },
+    {
+      "word": "rosary",
+      "note": "rosārium（玫瑰园），与 rose 同源但非 rose + -ary；按整词处理"
+    }
+  ]
+}

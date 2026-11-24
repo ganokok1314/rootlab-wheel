@@ -1,0 +1,62 @@
+# ============ 密钥与凭据（绝不入库）============
+*.jks
+*.keystore
+**/key.properties
+**/LocalTeam.xcconfig
+**/local.properties
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+*.p8
+*.mobileprovision
+*.p12
+
+# ============ 抓取网页缓存（969MB / 6.5万文件，非资产）============
+词根实验室/stage0/pages/
+
+# ============ 数据库备份快照（*.bak*，本地回滚用）============
+*.db.bak*
+*.db-*bak*
+*.bak
+
+# ============ 上游可下载 / 可重建的大文件（见 docs/资产清单.md）============
+# 全量切分中间库，可从 lexicon.db 重建
+端侧词库/out/split.db
+# ECDICT 原始 CSV（MIT，可从 github.com/skywind3000/ECDICT 重新下载）
+词根实验室/data/ecdict.csv
+# 构建产物 APK（可从源码重建：flutter build apk --release）
+rootlab_flutter/dist/*.apk
+
+# ============ 构建缓存与生成物 ============
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.gradle/
+**/.gradle/
+ephemeral/
+*.symbols
+*.map.json
+coverage/
+
+# ============ 编辑器 / 系统 ============
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============ Python ============
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ============ Playwright / 浏览器临时 ============
+test-results/
+playwright-report/
+
+# 注意：workbuddy 项目数据目录 .workbuddy-ai/ 保留（含项目记忆），不忽略

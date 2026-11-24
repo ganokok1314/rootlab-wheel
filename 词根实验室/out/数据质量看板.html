@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第①步 · 数据质量看板</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --line:#e6e8ec; --txt:#16181d; --dim:#6b7280;
+  --indigo:#4f46e5; --green:#0d9488; --amber:#d97706; --red:#dc2626; --blue:#2563eb;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0f1115; --card:#171a21; --line:#262b36; --txt:#e8eaee; --dim:#9aa3b2;
+    --indigo:#818cf8; --green:#2dd4bf; --amber:#fbbf24; --red:#f87171; --blue:#60a5fa; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);
+ font:14px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 64px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:-.3px}
+.sub{color:var(--dim);font-size:13px;margin-bottom:28px}
+h2{font-size:16px;margin:36px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2 span{color:var(--dim);font-weight:400;font-size:13px;margin-left:8px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.kpi .n{font-size:26px;font-weight:650;letter-spacing:-.5px;line-height:1.2}
+.kpi .l{color:var(--dim);font-size:12px;margin-top:4px}
+.kpi .h{font-size:11px;margin-top:8px;color:var(--dim)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.brow{display:grid;grid-template-columns:150px 1fr 130px;align-items:center;gap:12px;margin:9px 0}
+.blab{font-size:13px;color:var(--dim)}
+.btrack{height:20px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:5px;overflow:hidden}
+.bfill{height:100%;border-radius:5px;transition:width .6s}
+.bval{font-size:13px;font-variant-numeric:tabular-nums;text-align:right}
+.muted{color:var(--dim)}
+.rrow{display:grid;grid-template-columns:70px 1fr 40px 210px;align-items:center;gap:10px;margin:6px 0}
+.rroot{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--indigo);font-weight:600}
+.rtrack{height:14px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:4px;overflow:hidden}
+.rfill{height:100%;background:linear-gradient(90deg,var(--indigo),var(--blue));border-radius:4px}
+.rnum{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.rmean{font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:500;color:var(--dim);font-size:12px;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:7px 10px;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+tr:last-child td{border-bottom:none}
+.idx{color:var(--dim);width:34px;font-variant-numeric:tabular-nums}
+.wd{font-family:ui-monospace,Menlo,monospace;width:170px}
+.sp{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;width:210px}
+.zh{color:var(--dim);font-size:12.5px}
+.tg{width:70px;font-size:11.5px;color:var(--dim)}
+.pfx,.rt,.sfx{padding:1px 3px;border-radius:4px;margin-right:1px}
+.pfx{color:var(--amber);background:color-mix(in srgb,var(--amber) 13%,transparent)}
+.rt{color:var(--indigo);font-weight:650;background:color-mix(in srgb,var(--indigo) 12%,transparent)}
+.sfx{color:var(--green);background:color-mix(in srgb,var(--green) 13%,transparent)}
+tr.ok .tg{color:var(--green)} tr.no .tg{color:var(--dim)} tr.base .tg{color:var(--blue)}
+.note{background:color-mix(in srgb,var(--amber) 10%,transparent);border-left:3px solid var(--amber);
+ border-radius:0 8px 8px 0;padding:12px 16px;font-size:13px;margin:14px 0;color:var(--txt)}
+.concl li{margin:8px 0}
+.concl b{color:var(--indigo)}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;background:var(--card)}
+.chip b{font-variant-numeric:tabular-nums}
+.foot{margin-top:36px;color:var(--dim);font-size:12px;text-align:center}
+</style></head><body><div class="wrap">
+
+<h1>第 ① 步 · 数据质量看板</h1>
+<div class="sub">ECDICT 770,611 条 → 5 万词候选表 &nbsp;·&nbsp; 目标：先确认数据够不够支撑"全词根扩展"</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="n">50,000</div><div class="l">候选词</div><div class="h">全部带中文释义</div></div>
+  <div class="kpi"><div class="n">12,573</div><div class="l">基础词（不切分）</div><div class="h">本身即学习起点</div></div>
+  <div class="kpi"><div class="n">3,590</div><div class="l">成功切出词根</div><div class="h">精度 ≈86%</div></div>
+  <div class="kpi"><div class="n">354</div><div class="l">覆盖词根数</div><div class="h">平均 10.1 词/根</div></div>
+</div>
+
+<h2>清洗漏斗 <span>每级保留多少</span></h2>
+<div class="card">
+<div class="brow"><div class="blab">ECDICT 原始</div>
+    <div class="btrack"><div class="bfill" style="width:100.00%;background:var(--dim)"></div></div>
+    <div class="bval">770,611 <span class="muted">100%</span></div></div>
+<div class="brow"><div class="blab">纯小写字母词</div>
+    <div class="btrack"><div class="bfill" style="width:36.99%;background:var(--blue)"></div></div>
+    <div class="bval">285,016 <span class="muted">37.0%</span></div></div>
+<div class="brow"><div class="blab">入选 5 万表</div>
+    <div class="btrack"><div class="bfill" style="width:6.49%;background:var(--indigo)"></div></div>
+    <div class="bval">50,000 <span class="muted">6.5%</span></div></div>
+</div>
+<div class="note">剔除的 48.5 万条主要是：带空格/连字符/大写的词组与专名 <b>43.9 万</b>、人名地名 <b>3.7 万</b>、缩写 <b>0.9 万</b>。</div>
+
+<h2>词根切分：覆盖率 vs 精度 <span>纯规则方案的天花板</span></h2>
+<div class="two">
+  <div class="card">
+    <div style="font-size:13px;font-weight:600;margin-bottom:4px">词根 ≥3 字母 · 高覆盖</div>
+    <div class="muted" style="font-size:12px;margin-bottom:12px">518 词根 / 6,459 词</div>
+    <div class="brow"><div class="blab">可拆解词覆盖</div>
+    <div class="btrack"><div class="bfill" style="width:17.26%;background:var(--amber)"></div></div>
+    <div class="bval">6,459 <span class="muted">17.3%</span></div></div>
+    <div class="brow"><div class="blab">目检精度（%）</div>
+    <div class="btrack"><div class="bfill" style="width:66.00%;background:var(--red)"></div></div>
+    <div class="bval">66</div></div>
+    <div class="muted" style="font-size:12px;margin-top:10px">假切分多：<code>start→sta</code>、<code>costa→sta</code>、<code>hypothesis→the</code></div>
+  </div>
+  <div class="card">
+    <div style="font-size:13px;font-weight:600;margin-bottom:4px">词根 ≥4 字母 · 高精度 <span style="color:var(--green);font-size:11px">已采用</span></div>
+    <div class="muted" style="font-size:12px;margin-bottom:12px">354 词根 / 3,590 词</div>
+    <div class="brow"><div class="blab">可拆解词覆盖</div>
+    <div class="btrack"><div class="bfill" style="width:9.59%;background:var(--green)"></div></div>
+    <div class="bval">3,590 <span class="muted">9.6%</span></div></div>
+    <div class="brow"><div class="blab">目检精度（%）</div>
+    <div class="btrack"><div class="bfill" style="width:86.00%;background:var(--green)"></div></div>
+    <div class="bval">86</div></div>
+    <div class="muted" style="font-size:12px;margin-top:10px">代价：覆盖从 17.3% 降到 9.6%，只有 3,590 词可用</div>
+  </div>
+</div>
+<div class="note"><b>结论：</b>3 字母词根（sta / par / mon / the / tri / mar）在词源学上成立，但构词上极度泛化。
+把下限提到 4 字母，精度 66%→86%，覆盖 6.5k→3.6k。<b>纯规则方案最多做到 3,600 词、86% 精度</b>，
+再往上必须换成人工核验过的切分数据（Wiktionary 模板 / MorphoLex）。</div>
+
+<h2>派生词最多的 20 个词根 <span>页面"词根列"的数据基础</span></h2>
+<div class="card">
+<div class="rrow"><div class="rroot">form</div>
+    <div class="rtrack"><div class="rfill" style="width:100.0%"></div></div>
+    <div class="rnum">57</div>
+    <div class="rmean">shape, form</div></div><div class="rrow"><div class="rroot">port</div>
+    <div class="rtrack"><div class="rfill" style="width:80.7%"></div></div>
+    <div class="rnum">46</div>
+    <div class="rmean">carry</div></div><div class="rrow"><div class="rroot">vers</div>
+    <div class="rtrack"><div class="rfill" style="width:71.9%"></div></div>
+    <div class="rnum">41</div>
+    <div class="rmean">to turn; to be occupied wi</div></div><div class="rrow"><div class="rroot">tract</div>
+    <div class="rtrack"><div class="rfill" style="width:70.2%"></div></div>
+    <div class="rnum">40</div>
+    <div class="rmean">draw, pull</div></div><div class="rrow"><div class="rroot">ject</div>
+    <div class="rtrack"><div class="rfill" style="width:68.4%"></div></div>
+    <div class="rnum">39</div>
+    <div class="rmean">throw; lie</div></div><div class="rrow"><div class="rroot">duct</div>
+    <div class="rtrack"><div class="rfill" style="width:63.2%"></div></div>
+    <div class="rnum">36</div>
+    <div class="rmean">lead; draw along</div></div><div class="rrow"><div class="rroot">vent</div>
+    <div class="rtrack"><div class="rfill" style="width:61.4%"></div></div>
+    <div class="rnum">35</div>
+    <div class="rmean">to come</div></div><div class="rrow"><div class="rroot">miss</div>
+    <div class="rtrack"><div class="rfill" style="width:56.1%"></div></div>
+    <div class="rnum">32</div>
+    <div class="rmean">send, let go</div></div><div class="rrow"><div class="rroot">para</div>
+    <div class="rtrack"><div class="rfill" style="width:56.1%"></div></div>
+    <div class="rnum">32</div>
+    <div class="rmean">defense against</div></div><div class="rrow"><div class="rroot">fect</div>
+    <div class="rtrack"><div class="rfill" style="width:54.4%"></div></div>
+    <div class="rnum">31</div>
+    <div class="rmean">make, do</div></div><div class="rrow"><div class="rroot">medi</div>
+    <div class="rtrack"><div class="rfill" style="width:54.4%"></div></div>
+    <div class="rnum">31</div>
+    <div class="rmean">middle</div></div><div class="rrow"><div class="rroot">lect</div>
+    <div class="rtrack"><div class="rfill" style="width:50.9%"></div></div>
+    <div class="rnum">29</div>
+    <div class="rmean">gather; choose; read</div></div><div class="rrow"><div class="rroot">serv</div>
+    <div class="rtrack"><div class="rfill" style="width:50.9%"></div></div>
+    <div class="rnum">29</div>
+    <div class="rmean">slave</div></div><div class="rrow"><div class="rroot">stat</div>
+    <div class="rtrack"><div class="rfill" style="width:50.9%"></div></div>
+    <div class="rnum">29</div>
+    <div class="rmean">stand, standing, stabilize</div></div><div class="rrow"><div class="rroot">struct</div>
+    <div class="rtrack"><div class="rfill" style="width:47.4%"></div></div>
+    <div class="rnum">27</div>
+    <div class="rmean">build</div></div><div class="rrow"><div class="rroot">cept</div>
+    <div class="rtrack"><div class="rfill" style="width:47.4%"></div></div>
+    <div class="rnum">27</div>
+    <div class="rmean">to take, catch</div></div><div class="rrow"><div class="rroot">prov</div>
+    <div class="rtrack"><div class="rfill" style="width:45.6%"></div></div>
+    <div class="rnum">26</div>
+    <div class="rmean">good; test, prove</div></div><div class="rrow"><div class="rroot">plic</div>
+    <div class="rtrack"><div class="rfill" style="width:45.6%"></div></div>
+    <div class="rnum">26</div>
+    <div class="rmean">fold, plait</div></div><div class="rrow"><div class="rroot">flat</div>
+    <div class="rtrack"><div class="rfill" style="width:45.6%"></div></div>
+    <div class="rnum">26</div>
+    <div class="rmean">blow, puff</div></div><div class="rrow"><div class="rroot">sens</div>
+    <div class="rtrack"><div class="rfill" style="width:45.6%"></div></div>
+    <div class="rnum">26</div>
+    <div class="rmean">to feel, to perceive</div></div>
+</div>
+
+<h2>词频分布 &amp; 考试标签</h2>
+<div class="two">
+  <div class="card">
+    <div class="muted" style="font-size:12px;margin-bottom:10px">按 ECDICT COCA/BNC 排名</div>
+    <div class="brow"><div class="blab">1–3k</div>
+    <div class="btrack"><div class="bfill" style="width:6.09%;background:var(--indigo)"></div></div>
+    <div class="bval">3,044 <span class="muted">6%</span></div></div><div class="brow"><div class="blab">3k–10k</div>
+    <div class="btrack"><div class="bfill" style="width:14.20%;background:var(--indigo)"></div></div>
+    <div class="bval">7,098 <span class="muted">14%</span></div></div><div class="brow"><div class="blab">10k–20k</div>
+    <div class="btrack"><div class="bfill" style="width:19.77%;background:var(--indigo)"></div></div>
+    <div class="bval">9,884 <span class="muted">20%</span></div></div><div class="brow"><div class="blab">20k–50k</div>
+    <div class="btrack"><div class="bfill" style="width:52.36%;background:var(--indigo)"></div></div>
+    <div class="bval">26,178 <span class="muted">52%</span></div></div><div class="brow"><div class="blab">无词频</div>
+    <div class="btrack"><div class="bfill" style="width:7.59%;background:var(--indigo)"></div></div>
+    <div class="bval">3,796 <span class="muted">8%</span></div></div>
+  </div>
+  <div class="card">
+    <div class="muted" style="font-size:12px;margin-bottom:10px">带考试标签的词数（学习价值信号）</div>
+    <div class="tagrow">
+    <div class="chip">GRE <b>7,104</b></div><div class="chip">托福 <b>6,829</b></div><div class="chip">六级 <b>5,343</b></div><div class="chip">考研 <b>4,782</b></div><div class="chip">雅思 <b>4,660</b></div><div class="chip">四级 <b>3,794</b></div><div class="chip">高考 <b>3,543</b></div><div class="chip">中考 <b>1,528</b></div>
+    </div>
+    <div class="muted" style="font-size:12px;margin-top:14px">词性覆盖 49,714 / 50,000：
+    n. 25,598, adj. 9,925, 空 6,558, adv. 2,426, vt. 2,407, v. 2,119, vi. 608, num. 73</div>
+  </div>
+</div>
+
+<h2>切分抽查 <span>18 个已切分 + 6 个基础词 + 6 个未切出，颜色区分 前缀 / 词根 / 后缀</span></h2>
+<div class="card" style="padding:6px 14px">
+<table><thead><tr><th>#</th><th>单词</th><th>切分</th><th>中文释义</th><th>状态</th></tr></thead>
+<tbody><tr class="ok"><td class="idx">1</td><td class="wd">stated</td><td class="sp"><span class="pfx"></span><span class="rt">stat</span><span class="sfx">ed</span></td><td class="zh">a. 决定了的, 一定的, 阐明的, 规定的\n[经] 固定的, 规</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">2</td><td class="wd">auditing</td><td class="sp"><span class="pfx"></span><span class="rt">audit</span><span class="sfx">ing</span></td><td class="zh">[计] 审查, 审计处理\n[经] 查帐, 审计学</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">3</td><td class="wd">importer</td><td class="sp"><span class="pfx">im</span><span class="rt">port</span><span class="sfx">er</span></td><td class="zh">n. 输入者, 进口商\n[法] 进口商, 输入者</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">4</td><td class="wd">consolidated</td><td class="sp"><span class="pfx">con</span><span class="rt">soli</span><span class="sfx">ed</span></td><td class="zh">a. 整理过的；巩固的；统一的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">5</td><td class="wd">obsessed</td><td class="sp"><span class="pfx">ob</span><span class="rt">sess</span><span class="sfx">ed</span></td><td class="zh">a. 着迷的；无法摆脱的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">6</td><td class="wd">committed</td><td class="sp"><span class="pfx">com</span><span class="rt">mitt</span><span class="sfx">ed</span></td><td class="zh">a. 献身于某种事业的\n[计] 委托的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">7</td><td class="wd">investing</td><td class="sp"><span class="pfx">in</span><span class="rt">vest</span><span class="sfx">ing</span></td><td class="zh">[医] 包埋, 围模</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">8</td><td class="wd">accreditation</td><td class="sp"><span class="pfx">ac</span><span class="rt">credit</span><span class="sfx">ation</span></td><td class="zh">n. 委派, 信托, 鉴定合格\n[法] 立案, 备案, 任命</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">9</td><td class="wd">protected</td><td class="sp"><span class="pfx"></span><span class="rt">prot</span><span class="sfx">ed</span></td><td class="zh">a. 受保护的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">10</td><td class="wd">explicitly</td><td class="sp"><span class="pfx">ex</span><span class="rt">plic</span><span class="sfx">ly</span></td><td class="zh">adv. 明确地；明白地</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">11</td><td class="wd">pediatrician</td><td class="sp"><span class="pfx"></span><span class="rt">pedi</span><span class="sfx">ician</span></td><td class="zh">n. 儿科医生, 儿科专家\n[医] 儿科医师, 儿科学家</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">12</td><td class="wd">episcopal</td><td class="sp"><span class="pfx">epi</span><span class="rt">scop</span><span class="sfx">al</span></td><td class="zh">a. 主教的, 主教制度的, 英国国教的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">13</td><td class="wd">grammatical</td><td class="sp"><span class="pfx"></span><span class="rt">gram</span><span class="sfx">ical</span></td><td class="zh">a. 语法的, 合乎语法的\n[法] 语法上的, 符合语法规则的, </td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">14</td><td class="wd">aspiration</td><td class="sp"><span class="pfx">a</span><span class="rt">spir</span><span class="sfx">ation</span></td><td class="zh">n. 热望, 志向, 渴望\n[医] 吸入; 吸[引], 吸引术</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">15</td><td class="wd">radial</td><td class="sp"><span class="pfx"></span><span class="rt">radi</span><span class="sfx">al</span></td><td class="zh">a. 光线的, 光线状的, 放射状的, 半径的, 径向的\nn. 光</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">16</td><td class="wd">mandate</td><td class="sp"><span class="pfx"></span><span class="rt">mand</span><span class="sfx">ate</span></td><td class="zh">n. 命令, 指令, 要求\nvt. 委任统治</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">17</td><td class="wd">portal</td><td class="sp"><span class="pfx"></span><span class="rt">port</span><span class="sfx">al</span></td><td class="zh">n. 入口, 大门\na. 肝门的</td><td class="tg">已切分</td></tr><tr class="ok"><td class="idx">18</td><td class="wd">recognised</td><td class="sp"><span class="pfx">re</span><span class="rt">cogn</span><span class="sfx">ed</span></td><td class="zh">v. 承认；认出；辨别（recognise的过去分词）\na. 认可</td><td class="tg">已切分</td></tr><tr class="base"><td class="idx">19</td><td class="wd">with</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">prep. 和...在一起, 以, 由于</td><td class="tg">基础词</td></tr><tr class="base"><td class="idx">20</td><td class="wd">body</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">n. 身体, 人, 尸体, 主要部分, 团体\nvt. 赋以形体\n</td><td class="tg">基础词</td></tr><tr class="base"><td class="idx">21</td><td class="wd">take</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引</td><td class="tg">基础词</td></tr><tr class="base"><td class="idx">22</td><td class="wd">see</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">vt. 看见, 查看, 参观, 游览, 理解, 知道, 同意\nvi</td><td class="tg">基础词</td></tr><tr class="base"><td class="idx">23</td><td class="wd">would</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">aux. 将, 愿意</td><td class="tg">基础词</td></tr><tr class="base"><td class="idx">24</td><td class="wd">put</td><td class="sp"><span class="muted">本身即词根/基础词</span></td><td class="zh">vt. 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, </td><td class="tg">基础词</td></tr><tr class="no"><td class="idx">25</td><td class="wd">jordan</td><td class="sp"><span class="muted">—</span></td><td class="zh">n. 约旦, 约旦河, 尿壶</td><td class="tg">未切出</td></tr><tr class="no"><td class="idx">26</td><td class="wd">shit</td><td class="sp"><span class="muted">—</span></td><td class="zh">vi. 拉屎\nvt. 欺骗, 在...拉屎\nn. 粪, 屎\ni</td><td class="tg">未切出</td></tr><tr class="no"><td class="idx">27</td><td class="wd">chosen</td><td class="sp"><span class="muted">—</span></td><td class="zh">choose的过去分词</td><td class="tg">未切出</td></tr><tr class="no"><td class="idx">28</td><td class="wd">neighboring</td><td class="sp"><span class="muted">—</span></td><td class="zh">a. 附近的, 邻近的, 邻接的</td><td class="tg">未切出</td></tr><tr class="no"><td class="idx">29</td><td class="wd">synthesis</td><td class="sp"><span class="muted">—</span></td><td class="zh">n. 综合, 组织, 综合体\n[化] 合成</td><td class="tg">未切出</td></tr><tr class="no"><td class="idx">30</td><td class="wd">equality</td><td class="sp"><span class="muted">—</span></td><td class="zh">n. 平等, 均匀, 相等\n[法] 同等, 平等, 相等</td><td class="tg">未切出</td></tr></tbody></table>
+</div>
+
+<h2>这次摸底得到的三条结论</h2>
+<div class="card concl"><ol>
+<li><b>词表和释义够用。</b>5 万词 100% 有中文释义、86.9% 有词性、88% 是词元（非屈折形式），
+高考 3,543 / 四级 3,794 / 六级 5,343 / 考研 4,782 —— 作为学习产品的底表可以直接用。</li>
+<li><b>切分不够用，这是真正的瓶颈。</b>ECDICT 自带的 <code>wordroot.txt</code> 只有 423 个词根，
+是"词源学词典"而非"构词法词典"，纯规则切分只能覆盖 3,590 词（86% 精度）。
+距离"扩展到所有单词"还差一个数量级。</li>
+<li><b>第 ② 步必须换数据源。</b>要用 Wiktionary 的每词形态学模板 + MorphoLex（人工核验切分），
+规则切分退化为兜底。否则词根列会大量出现 <code>start→sta</code> 这类错误引导。</li>
+</ol></div>
+
+<div class="foot">生成于 词根实验室 · build_candidates.py + make_dashboard.py</div>
+</div></body></html>

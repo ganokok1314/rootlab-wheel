@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词元拆解 · 按最小单位记单词</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --card2:#fbfbfd; --line:#e7e9ee; --txt:#15171c; --dim:#6b7280;
+  --indigo:#4f46e5; --green:#0d9488; --amber:#c2740a; --red:#dc2626; --blue:#2563eb;
+  --pfx:#c2740a; --rt:#4f46e5; --sfx:#0d9488;
+  --pfxbg:rgba(194,116,10,.10); --rtbg:rgba(79,70,229,.09); --sfxbg:rgba(13,148,136,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1014; --card:#16191f; --card2:#1b1f26; --line:#282d37; --txt:#e9ebef; --dim:#98a1b0;
+    --indigo:#8b93f8; --green:#2dd4bf; --amber:#f5b942; --red:#f87171; --blue:#60a5fa;
+    --pfx:#f5b942; --rt:#8b93f8; --sfx:#2dd4bf;
+    --pfxbg:rgba(245,185,66,.12); --rtbg:rgba(139,147,248,.13); --sfxbg:rgba(45,212,191,.12);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--txt);
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:900px;margin:0 auto;padding:26px 20px 80px}
+
+/* ---- 顶栏 ---- */
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.brand{font-size:15px;font-weight:680;letter-spacing:-.2px;margin-right:auto}
+.brand em{font-style:normal;color:var(--indigo)}
+.search{
+  flex:0 0 210px;height:36px;border:1px solid var(--line);border-radius:9px;
+  background:var(--card);color:var(--txt);padding:0 12px;font-size:14px;outline:none;
+}
+.search:focus{border-color:var(--indigo)}
+.btn{
+  height:36px;padding:0 15px;border:1px solid var(--line);border-radius:9px;
+  background:var(--card);color:var(--txt);font-size:13.5px;cursor:pointer;
+  transition:.15s;font-family:inherit;
+}
+.btn:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn:active{transform:scale(.98)}
+
+/* ---- 频段 ---- */
+.bands{display:flex;gap:7px;margin-bottom:16px;flex-wrap:wrap}
+.band{
+  padding:5px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);
+  color:var(--dim);font-size:12.5px;cursor:pointer;font-family:inherit;transition:.15s;
+}
+.band:hover{color:var(--txt)}
+.band.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.band span{opacity:.66;margin-left:4px;font-variant-numeric:tabular-nums}
+
+/* ---- 单词卡 ---- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.word{font-size:31px;font-weight:660;letter-spacing:-.5px;line-height:1.25;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.meta{display:flex;gap:10px;align-items:baseline;margin-top:6px;flex-wrap:wrap}
+.pos{font-size:12.5px;color:var(--dim);font-style:italic}
+.zh{font-size:14.5px;color:var(--dim)}
+.grade{font-size:11px;padding:1px 6px;border-radius:5px;background:var(--card2);
+  border:1px solid var(--line);color:var(--dim)}
+.freq{font-size:11px;padding:1px 6px;border-radius:5px;background:var(--card2);
+  border:1px solid var(--line);color:var(--dim);font-variant-numeric:tabular-nums}
+
+/* ---- 拆解条 ---- */
+.segs{display:flex;gap:6px;margin:20px 0 8px;flex-wrap:wrap}
+.seg{
+  padding:7px 13px;border-radius:9px;cursor:pointer;font-size:19px;font-weight:600;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.3px;
+  border:1px solid transparent;transition:.15s;user-select:none;position:relative;
+}
+.seg.prefix{color:var(--pfx);background:var(--pfxbg)}
+.seg.root{color:var(--rt);background:var(--rtbg)}
+.seg.suffix{color:var(--sfx);background:var(--sfxbg)}
+.seg:hover{transform:translateY(-1px)}
+.seg.on{border-color:currentColor;box-shadow:0 0 0 3px color-mix(in srgb,currentColor 14%,transparent)}
+.segglos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.sg{font-size:11.5px;color:var(--dim);text-align:center;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;padding:0 4px}
+
+/* ---- 讲解区 ---- */
+.detail{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.dhead{display:flex;align-items:baseline;gap:9px;margin-bottom:10px}
+.dform{font-size:20px;font-weight:650;font-family:ui-monospace,monospace}
+.role{font-size:11px;padding:2px 7px;border-radius:5px;font-weight:500}
+.role.prefix{color:var(--pfx);background:var(--pfxbg)}
+.role.root{color:var(--rt);background:var(--rtbg)}
+.role.suffix{color:var(--sfx);background:var(--sfxbg)}
+.dzh{font-size:15.5px;line-height:1.7;margin-bottom:5px}
+.den{font-size:13px;color:var(--dim);font-style:italic}
+.dnote{font-size:12.5px;color:var(--dim);margin-top:8px;padding:9px 12px;
+  background:var(--card2);border-radius:8px;border:1px solid var(--line)}
+
+/* ---- 同族/同词元 ---- */
+.sec{margin-top:22px}
+.sech{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.sech h2{font-size:13px;font-weight:600;margin:0;color:var(--dim);
+  text-transform:uppercase;letter-spacing:.6px}
+.sech .cnt{font-size:12px;color:var(--dim)}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{
+  padding:6px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);
+  font-size:13.5px;cursor:pointer;transition:.15s;font-family:inherit;color:var(--txt);
+}
+.chip:hover{border-color:var(--indigo);color:var(--indigo)}
+.chip.cur{border-color:var(--indigo);color:var(--indigo);font-weight:600}
+.chip .cn{color:var(--dim);font-size:11.5px;margin-left:5px;font-weight:400}
+
+/* ---- 词表 ---- */
+.list{margin-top:26px}
+.lrow{display:flex;align-items:baseline;gap:10px;padding:9px 12px;border-radius:8px;
+  cursor:pointer;border:1px solid transparent}
+.lrow:hover{background:var(--card);border-color:var(--line)}
+.lrow .lw{font-family:ui-monospace,monospace;font-size:14.5px;font-weight:560;min-width:150px}
+.lrow .lp{font-size:11.5px;color:var(--dim);min-width:34px}
+.lrow .lz{font-size:13px;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty{color:var(--dim);font-size:14px;padding:30px 0;text-align:center}
+.hide{display:none !important}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 60px}
+  .word{font-size:26px}
+  .seg{font-size:16px;padding:6px 10px}
+  .search{flex:1 1 130px}
+  .lrow .lw{min-width:110px;font-size:13.5px}
+  .lrow .lz{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">词元拆解 <em>·</em> 按最小单位记单词</div>
+    <input class="search" id="q" placeholder="搜索单词…" autocomplete="off">
+    <button class="btn" id="rand" type="button">随机</button>
+  </div>
+
+  <div class="bands" id="bands">
+    <button class="band on" data-lo="0" data-hi="5000">基础包 <span id="b1"></span></button>
+    <button class="band" data-lo="5000" data-hi="15001">进阶 <span id="b2"></span></button>
+    <button class="band" data-lo="15001" data-hi="999999">扩展 <span id="b3"></span></button>
+    <button class="band" data-lo="0" data-hi="999999">全部 <span id="b0"></span></button>
+  </div>
+
+  <section class="card" id="main">
+    <div class="word" id="word"></div>
+    <div class="meta">
+      <span class="pos" id="pos"></span>
+      <span class="zh" id="zh"></span>
+      <span class="grade" id="grade"></span>
+      <span class="freq" id="freq"></span>
+    </div>
+    <div class="segs" id="segs"></div>
+    <div class="segglos" id="glos"></div>
+    <div class="detail hide" id="detail"></div>
+
+    <div class="sec hide" id="famSec">
+      <div class="sech"><h2>同族词</h2><span class="cnt" id="famCnt"></span></div>
+      <div class="chips" id="fam"></div>
+    </div>
+
+    <div class="sec hide" id="swapSec">
+      <div class="sech"><h2>换成别的词元</h2><span class="cnt" id="swapCnt"></span></div>
+      <div class="chips" id="swap"></div>
+    </div>
+
+    <div class="sec hide" id="morphemeSec">
+      <div class="sech"><h2>含该词元的词</h2><span class="cnt" id="mCnt"></span></div>
+      <div class="chips" id="mWords"></div>
+    </div>
+  </section>
+
+  <div class="sec list">
+    <div class="sech"><h2>词表</h2><span class="cnt" id="lcount"></span></div>
+    <div id="list"></div>
+  </div>
+
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  // 数据按「基本包 / 资源包」分文件：data.js 先加载，extra.js 切到扩展频段时再拉。
+  // 成分在文件里只存字典引用（m），这里展开成完整对象，后面逻辑不用关心存储格式。
+  var WORDS = [], BYW = {}, BYM = {}, POP = {}, FAM = {};
+
+  // zipf 值换算成人类可读的使用频次。
+  // wordfreq 的 zipf = log10(每十亿词出现次数)，所以每百万词出现 10^(z-3) 次。
+  // 例：the 的 zipf 是 7.73 → 每百万词 5.37 万次（约占 5%）；receive 是 4.85 → 约 71 次。
+  function freqText(z){
+    if (!z) return "";
+    var n = Math.pow(10, z - 3);
+    var s;
+    if (n >= 10000) s = (n / 10000).toFixed(1) + " 万";
+    else if (n >= 1000) s = (n / 1000).toFixed(1) + " 千";
+    else if (n >= 10) s = String(Math.round(n));
+    else if (n >= 1) s = n.toFixed(1);
+    else s = n.toFixed(2);
+    return "每百万词 " + s + " 次";
+  }
+  function norm(s){
+    return (s||"").toLowerCase().replace(/[^a-z]/g,"");
+  }
+  // 词元短释义：优先中文，缺中文时退回英文（这些词元的 AI 中文解读后补）
+  function short(p){
+    var t = p.zh || p.en || "";
+    if (!t) return "—";
+    return t.split("：").pop().split("；")[0].slice(0, 10);
+  }
+
+  function absorb(D){
+    if (!D || !D.words) return 0;
+    var M = D.morphemes || {}, added = 0;
+    D.words.forEach(function(w){
+      if (BYW[w.w]) return;
+      w.parts = w.parts.map(function(p){
+        var m = M[p.m] || {};
+        return { m: p.m, s: p.s, i: p.i,
+                 l: m.l || p.m, r: m.r || "root", k: m.k || p.m,
+                 zh: m.zh || "", en: m.en || "", src: m.src || "" };
+      });
+      WORDS.push(w);
+      BYW[w.w] = w;
+      added++;
+    });
+    return added;
+  }
+
+  function rebuildIndexes(){
+    BYM = {}; POP = {}; FAM = {};
+    WORDS.forEach(function(w){
+      var seen = {};
+      w.parts.forEach(function(p){
+        var k = p.k || norm(p.l);
+        if (!k) return;
+        POP[p.r + "|" + k] = (POP[p.r + "|" + k] || 0) + 1;
+        if (seen[k]) return;
+        seen[k] = 1;
+        (BYM[k] = BYM[k] || []).push(w.w);
+      });
+      (FAM[w.rk] = FAM[w.rk] || []).push(w.w);
+    });
+  }
+
+  absorb(window.DATA);
+  rebuildIndexes();
+  WORDS.sort(function(a, b){ return (a.rank || 9e9) - (b.rank || 9e9); });
+
+  var cur = null, curSeg = -1;
+  var band = { lo: 0, hi: 5000 };   // 默认基础包
+
+  function $(id){ return document.getElementById(id); }
+
+  // 当前频段内的词
+  function pool(){
+    return WORDS.filter(function(w){ return w.rank >= band.lo && w.rank < band.hi; });
+  }
+
+  // 词缀在第几个槽位：前缀数左边有几个前缀，后缀数右边有几个后缀。
+  // un+con+sist+ent+ly 里 un 是 P0、con 是 P1、ent 是 S1、ly 是 S0。
+  function slotOf(parts, i){
+    var p = parts[i];
+    if (p.r === "prefix") {
+      var k = 0;
+      for (var j = 0; j < i; j++) if (parts[j].r === "prefix") k++;
+      return "P" + k;
+    }
+    if (p.r === "suffix") {
+      var m = 0;
+      for (var j = i + 1; j < parts.length; j++) if (parts[j].r === "suffix") m++;
+      return "S" + m;
+    }
+    return "R";
+  }
+
+  // 这一格能换成哪些词元
+  //  · 严格：其余各段完全相同的词 → 换掉这一段就得到另一个真实存在的词（最可信）
+  //  · 松散：只对前后缀开放。词根是词族核心，随便换只会拼出根本不存在的词，
+  //          所以词根没有严格匹配就不给滑动条（对应"无组词可能不显示滑动条"）
+  function alternatives(i){
+    var seg = cur.parts[i], role = seg.r;
+    var curKey = seg.k || norm(seg.l);
+    var slot = slotOf(cur.parts, i);
+    // 垃圾词元：碎片、无释义、非拉丁拼写
+    var JUNK = /^(th|sh|ch|gh|ph|wh|ck|ng|qu|rh|sc|sp|st|tr|pr|br|cr|dr|fr|gr|no|to|by|io|se)$/;
+    function ok(s, k){
+      if (!k || k.length < 2 || JUNK.test(k)) return false;
+      if (!s.zh && !s.en) return false;
+      if (!/^[a-z]+$/.test(k)) return false;
+      return true;
+    }
+    var strict = [], seen = {}, loose = {};
+    WORDS.forEach(function(w){
+      if (w.w === cur.w) return;
+      // ① 严格：第 i 段角色相同、其余各段完全相同 → 换掉这一段就是另一个真词
+      var s = w.parts.length === cur.parts.length ? w.parts[i] : null;
+      if (s && s.r === role) {
+        var k = s.k || norm(s.l);
+        if (k !== curKey && ok(s, k)) {
+          var exact = true;
+          for (var j = 0; j < cur.parts.length; j++) {
+            if (j === i) continue;
+            if ((w.parts[j].k || "") !== (cur.parts[j].k || "")) { exact = false; break; }
+          }
+          if (exact && !seen[k]) { seen[k] = 1; strict.push({ w: w, seg: s, key: k, idx: i }); }
+        }
+      }
+      // ② 松散（仅词缀）：不限定第 i 段。多词缀词（in+de+pend+ence）在第 i 段往往
+      //    没有同类，把整词里所有同角色成分都收进来，靠槽位排序把最贴合的顶上去
+      if (role !== "root") {
+        w.parts.forEach(function(s2, j){
+          if (s2.r !== role) return;
+          var k2 = s2.k || norm(s2.l);
+          if (k2 === curKey || !ok(s2, k2)) return;
+          var old = loose[k2];
+          if (!old || (w.rank || 9e9) < (old.w.rank || 9e9)) {
+            loose[k2] = { w: w, seg: s2, key: k2, idx: j };
+          }
+        });
+      }
+    });
+
+    if (strict.length >= 1) {
+      strict.sort(function(a, b){ return (a.w.rank || 9e9) - (b.w.rank || 9e9); });
+      return { list: strict, exact: true };
+    }
+    if (role === "root") return { list: [], exact: false, reason: "root" };
+
+    var out = Object.keys(loose).map(function(k){ return loose[k]; });
+    // 同槽位的排前面（P0 前缀和 P1 前缀毕竟不完全等价），但不硬性过滤，
+    // 否则多词缀词（in+de+pend+ence）会一个可选项都没有
+    out.sort(function(a, b){
+      var sa = slotOf(a.w.parts, a.idx) === slot ? 0 : 1;
+      var sb = slotOf(b.w.parts, b.idx) === slot ? 0 : 1;
+      if (sa !== sb) return sa - sb;
+      // 越常用的词元越靠前（能组成更多词），再按代表词频
+      var pa = POP[a.seg.r + "|" + a.key] || 0, pb = POP[b.seg.r + "|" + b.key] || 0;
+      if (pa !== pb) return pb - pa;
+      return (a.w.rank || 9e9) - (b.w.rank || 9e9);
+    });
+    return { list: out, exact: false, reason: "loose" };
+  }
+
+  function render(w){
+    cur = w;
+    curSeg = -1;
+    $("word").textContent = w.w;
+    $("pos").textContent = w.pos || "";
+    $("zh").textContent = w.zh || "";
+    $("grade").textContent = w.g === "A" ? "英语内部构词" : "回溯拉丁/希腊";
+    var ft = freqText(w.z);
+    $("freq").textContent = ft;
+    $("freq").style.display = ft ? "" : "none";
+    $("grade").className = "grade";
+
+    // 拆解条：按区间切词面，保证拼写合并时也显示正确
+    var segs = $("segs"), glos = $("glos");
+    segs.innerHTML = "";
+    glos.innerHTML = "";
+    w.parts.forEach(function(p, i){
+      var txt = w.w.slice(p.i[0], p.i[1]);
+      var el = document.createElement("span");
+      el.className = "seg " + p.r;
+      el.textContent = txt;
+      el.dataset.i = i;
+      el.addEventListener("click", function(){ openSeg(i); });
+      segs.appendChild(el);
+
+      var g = document.createElement("span");
+      g.className = "sg";
+      g.style.minWidth = el.offsetWidth + "px";
+      g.textContent = short(p);
+      glos.appendChild(g);
+    });
+
+    // 同族词
+    // 同族词：按词根键分组，前端算，不占数据体积
+    var fam = (FAM[w.rk] || []).filter(function(x){ return x !== w.w && BYW[x]; }).slice(0, 12);
+    if (fam.length) {
+      $("famSec").classList.remove("hide");
+      $("famCnt").textContent = fam.length + " 个";
+      $("fam").innerHTML = "";
+      fam.forEach(function(x){
+        var b = document.createElement("button");
+        b.className = "chip";
+        b.innerHTML = x + '<span class="cn">' + (BYW[x].zh || "").slice(0, 10) + "</span>";
+        b.addEventListener("click", function(){ go(x); });
+        $("fam").appendChild(b);
+      });
+    } else {
+      $("famSec").classList.add("hide");
+    }
+
+    $("detail").classList.add("hide");
+    $("morphemeSec").classList.add("hide");
+    $("swapSec").classList.add("hide");
+    highlight();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function openSeg(i){
+    if (curSeg === i) {  // 再点一次收起
+      curSeg = -1;
+      $("detail").classList.add("hide");
+      $("morphemeSec").classList.add("hide");
+      $("swapSec").classList.add("hide");
+      highlight();
+      return;
+    }
+    curSeg = i;
+    var p = cur.parts[i];
+    var roleName = { prefix: "前缀", root: "词根", suffix: "后缀", circumfix: "环缀" }[p.r] || "词元";
+
+    var html = '<div class="dhead">'
+      + '<span class="dform">' + (p.r === "suffix" ? "-" : "") + p.l + (p.r === "prefix" ? "-" : "") + "</span>"
+      + '<span class="role ' + p.r + '">' + roleName + "</span>"
+      + "</div>";
+    html += '<div class="dzh">' + (p.zh || p.en || "（释义待补）") + "</div>";
+    if (p.en) html += '<div class="den">' + p.en + "</div>";
+    if (cur.tip) html += '<div class="dnote">拼写说明：' + cur.tip + "</div>";
+    $("detail").innerHTML = html;
+    $("detail").classList.remove("hide");
+
+    // 这一格能换成哪些词元 —— 转盘的等价交互
+    var alt = alternatives(i);
+    var alts = alt.list.slice(0, 30);
+    if (alts.length) {
+      $("swapSec").classList.remove("hide");
+      $("swapCnt").textContent = alt.exact
+        ? "同一组词里可换 " + alts.length + " 个"
+        : "同位置可换成 " + alts.length + " 个";
+      $("swap").innerHTML = "";
+      alts.forEach(function(x){
+        var b = document.createElement("button");
+        b.className = "chip";
+        b.innerHTML = x.seg.l
+          + '<span class="cn">' + (short(x.seg) !== "—" ? short(x.seg) + " · " : "")
+          + x.w.w + "</span>";
+        b.addEventListener("click", function(){ go(x.w.w); });
+        $("swap").appendChild(b);
+      });
+    } else if (alt.reason === "root") {
+      // 词根是词族的核心，换成别的词根拼不出真词，所以不给滑动条，只做说明
+      $("swapSec").classList.remove("hide");
+      $("swapCnt").textContent = "";
+      $("swap").innerHTML = '<div class="empty">词根是这个词族的核心，'
+        + '不参与替换。它的派生词见上方「同族词」。</div>';
+    } else {
+      $("swapSec").classList.add("hide");
+    }
+
+    // 含该词元的所有词
+    var k = p.k || norm(p.l);
+    var ws = (BYM[k] || []).slice(0, 40);
+    if (ws.length > 1) {
+      $("morphemeSec").classList.remove("hide");
+      $("mCnt").textContent = ws.length + " 个词共用";
+      $("mWords").innerHTML = "";
+      ws.forEach(function(x){
+        var b = document.createElement("button");
+        b.className = "chip" + (x === cur.w ? " cur" : "");
+        b.textContent = x;
+        b.addEventListener("click", function(){ go(x); });
+        $("mWords").appendChild(b);
+      });
+    } else {
+      $("morphemeSec").classList.add("hide");
+    }
+    highlight();
+  }
+
+  function highlight(){
+    var segs = $("segs").children;
+    for (var i = 0; i < segs.length; i++) {
+      segs[i].classList.toggle("on", i === curSeg);
+    }
+  }
+
+  function go(name){
+    var w = BYW[name];
+    if (w) render(w);
+  }
+
+  // ---- 搜索 ----
+  var q = $("q");
+  q.addEventListener("input", function(){
+    var s = q.value.trim().toLowerCase();
+    if (!s) { renderList(WORDS.slice(0, 120)); return; }
+    var hit = WORDS.filter(function(w){
+      return w.w.indexOf(s) === 0 || (w.zh || "").indexOf(s) >= 0;
+    }).slice(0, 120);
+    renderList(hit);
+  });
+  q.addEventListener("keydown", function(e){
+    if (e.key === "Enter") {
+      var s = q.value.trim().toLowerCase();
+      var hit = WORDS.filter(function(w){ return w.w === s; })[0]
+             || WORDS.filter(function(w){ return w.w.indexOf(s) === 0; })[0];
+      if (hit) { go(hit.w); q.blur(); }
+    }
+  });
+
+  function renderList(ws){
+    $("lcount").textContent = ws.length + (ws.length >= 120 ? "+ 个（已截断）" : " 个");
+    var box = $("list");
+    box.innerHTML = "";
+    if (!ws.length) { box.innerHTML = '<div class="empty">没有匹配的词</div>'; return; }
+    ws.forEach(function(w){
+      var row = document.createElement("div");
+      row.className = "lrow";
+      row.innerHTML = '<span class="lw">' + w.w + "</span>"
+        + '<span class="lp">' + (w.pos || "") + "</span>"
+        + '<span class="lz">' + (w.zh || "") + "</span>";
+      row.addEventListener("click", function(){ go(w.w); });
+      box.appendChild(row);
+    });
+  }
+
+  // ---- 随机 ----
+  $("rand").addEventListener("click", function(){
+    var w = WORDS[Math.floor(Math.random() * WORDS.length)];
+    go(w.w);
+  });
+
+  // ---- 频段 ----
+  function refreshBandCounts(){
+    var c = { "0": 0, "1": 0, "2": 0, "3": 0 };
+    WORDS.forEach(function(w){
+      c["0"]++;
+      if (w.rank < 5000) c["1"]++;
+      else if (w.rank < 15001) c["2"]++;
+      else c["3"]++;
+    });
+    $("b0").textContent = WORDS.length + (extraState === 2 ? 0 : EXTRA_N);
+    $("b1").textContent = c["1"];
+    $("b2").textContent = c["2"];
+    // 扩展频段没加载时用清单里的词数，加载后就是实际数量
+    $("b3").textContent = Math.max(c["3"], EXTRA_N);
+    // 当前语料没覆盖到的频段直接隐藏，别显示"进阶 0"这种空包
+    [["b1", "1"], ["b2", "2"], ["b3", "3"]].forEach(function(x){
+      var n = x[1] === "3" ? Math.max(c["3"], EXTRA_N) : c[x[1]];
+      $(x[0]).parentNode.style.display = n ? "" : "none";
+    });
+  }
+
+  // ---- 资源包（extra.js）按需加载 ----
+  // 需求里的「基本包 + 资源包下载」：基本包随页面加载，扩展词表切到高频段再拉。
+  var META = (window.DATA && window.DATA.meta) || {};
+  var EXTRA_N = META.extra || 0;
+  var extraState = 0, extraWait = [];
+  function ensureExtra(cb){
+    if (extraState === 2) return cb();
+    extraWait.push(cb);
+    if (extraState === 1) return;
+    extraState = 1;
+    var s = document.createElement("script");
+    s.src = "extra.js";
+    s.onload = function(){
+      absorb(window.DATA_EXTRA);
+      WORDS.sort(function(a, b){ return (a.rank || 9e9) - (b.rank || 9e9); });
+      rebuildIndexes();
+      extraState = 2;
+      refreshBandCounts();
+      extraWait.splice(0).forEach(function(f){ f(); });
+    };
+    s.onerror = function(){ extraState = 0; $("word").textContent = "资源包加载失败"; };
+    document.head.appendChild(s);
+  }
+
+  document.querySelectorAll(".band").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var lo = +btn.dataset.lo, hi = +btn.dataset.hi;
+      var needExtra = hi > 10000;
+      function apply(){
+        document.querySelectorAll(".band").forEach(function(x){ x.classList.remove("on"); });
+        btn.classList.add("on");
+        band.lo = lo;
+        band.hi = hi;
+        var ps = pool();
+        renderList(ps.slice(0, 120));
+        var f = ps.filter(function(w){
+          return w.q && w.parts.length >= 2 && w.parts.some(function(p){ return p.r !== "root"; });
+        })[0];
+        if (f || ps.length) render(f || ps[0]);
+        q.value = "";
+      }
+      if (needExtra && extraState !== 2) {
+        btn.classList.add("on");
+        $("lcount").textContent = "正在下载资源包…";
+        ensureExtra(apply);
+      } else {
+        apply();
+      }
+    });
+  });
+
+  // ---- 启动 ----
+  if (WORDS.length) {
+    refreshBandCounts();
+    var ps = pool();
+    // 首屏别拿释义残缺的词当范例：优先「每个成分都有释义 + 至少带一个词缀」
+    var first = (ps.length ? ps : WORDS).filter(function(w){
+      return w.q && w.parts.length >= 2 && w.parts.some(function(p){ return p.r !== "root"; });
+    })[0];
+    render(first || (ps.length ? ps[0] : WORDS[0]));
+    renderList(ps.slice(0, 120));
+  } else {
+    $("word").textContent = "数据未加载";
+  }
+})();
+</script>
+</body>
+</html>

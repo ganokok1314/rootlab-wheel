@@ -1,0 +1,808 @@
+{
+  "version": 2,
+  "note": "变体规则的唯一事实来源。键 = (form, type, slot)，不是单纯的 form。check_variants.py 用它校验 lexicon.db。",
+  "gates": [
+    {
+      "id": "V1",
+      "name": "type",
+      "rule": "变体只能在同一 morpheme_type 内匹配"
+    },
+    {
+      "id": "V2",
+      "name": "slot",
+      "rule": "prefix 只在 part_index=0，suffix 只在末位，root 不限"
+    },
+    {
+      "id": "V3",
+      "name": "phon_env",
+      "rule": "同化变体必须满足后继首音条件"
+    },
+    {
+      "id": "V4",
+      "name": "unique",
+      "rule": "一个 (form,type,slot) 只指向一个规范形"
+    },
+    {
+      "id": "V5",
+      "name": "semantic",
+      "rule": "同源不同义不合并，走 word_relations"
+    },
+    {
+      "id": "V6",
+      "name": "minimal",
+      "rule": "变体不短于 2 字母（a-/e-/i- 等单字母前缀除外）；不切自由词基"
+    },
+    {
+      "id": "V7",
+      "name": "canonical",
+      "rule": "规范形必须是该词元出现频次最高的形态，或是可证明的词源原形；不得是错切碎片"
+    }
+  ],
+  "rules": [
+    {
+      "code": "ASSIM_AD",
+      "class": "assimilation",
+      "canonical": "ad",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "朝向；加强",
+      "variants": [
+        {
+          "form": "ac",
+          "env": "c"
+        },
+        {
+          "form": "af",
+          "env": "f"
+        },
+        {
+          "form": "ag",
+          "env": "g"
+        },
+        {
+          "form": "al",
+          "env": "l"
+        },
+        {
+          "form": "ap",
+          "env": "p"
+        },
+        {
+          "form": "ar",
+          "env": "r"
+        },
+        {
+          "form": "as",
+          "env": "s"
+        },
+        {
+          "form": "at",
+          "env": "t"
+        }
+      ],
+      "collides_with": [
+        "suffix:al",
+        "free_base:all"
+      ],
+      "note": "al 作前缀才是 ad- 的同化；al 作后缀是 -al。a- 不并入（away/asleep 是独立前缀 a-）"
+    },
+    {
+      "code": "ASSIM_CON",
+      "class": "assimilation",
+      "canonical": "con",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "一起；共同；完全",
+      "variants": [
+        {
+          "form": "com",
+          "env": "m|p|b"
+        },
+        {
+          "form": "col",
+          "env": "l"
+        },
+        {
+          "form": "cor",
+          "env": "r"
+        }
+      ],
+      "collides_with": [
+        "free_base:con",
+        "free_base:come"
+      ],
+      "note": "com/col/cor 是 con- 的同化；co- 单独成元（cooperate 的 co- 与 con- 语义等同，走 relation 不走 variant）"
+    },
+    {
+      "code": "ASSIM_IN",
+      "class": "assimilation",
+      "canonical": "in",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "不；进入",
+      "variants": [
+        {
+          "form": "im",
+          "env": "m|p|b"
+        },
+        {
+          "form": "il",
+          "env": "l"
+        },
+        {
+          "form": "ir",
+          "env": "r"
+        }
+      ],
+      "collides_with": [
+        "free_base:in",
+        "suffix:in"
+      ],
+      "note": "in- 有否定/进入两义，变体只解决形态，义项由 sense_no 决定"
+    },
+    {
+      "code": "ASSIM_SUB",
+      "class": "assimilation",
+      "canonical": "sub",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "在下；次",
+      "variants": [
+        {
+          "form": "suc",
+          "env": "c"
+        },
+        {
+          "form": "suf",
+          "env": "f"
+        },
+        {
+          "form": "sup",
+          "env": "p"
+        },
+        {
+          "form": "sus",
+          "env": "s|p|t"
+        },
+        {
+          "form": "su",
+          "env": "vowel"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ASSIM_OB",
+      "class": "assimilation",
+      "canonical": "ob",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "反对；朝向；加强",
+      "variants": [
+        {
+          "form": "oc",
+          "env": "c"
+        },
+        {
+          "form": "of",
+          "env": "f"
+        },
+        {
+          "form": "op",
+          "env": "p"
+        },
+        {
+          "form": "o",
+          "env": "m"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ASSIM_SYN",
+      "class": "assimilation",
+      "canonical": "syn",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "共同；同时",
+      "variants": [
+        {
+          "form": "sym",
+          "env": "m|p|b"
+        },
+        {
+          "form": "syl",
+          "env": "l"
+        },
+        {
+          "form": "sy",
+          "env": "vowel"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ASSIM_EN",
+      "class": "assimilation",
+      "canonical": "en",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "使…进入状态",
+      "variants": [
+        {
+          "form": "em",
+          "env": "m|p|b"
+        }
+      ],
+      "collides_with": [
+        "suffix:en",
+        "root:en"
+      ]
+    },
+    {
+      "code": "ASSIM_DIS",
+      "class": "assimilation",
+      "canonical": "dis",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "不；分开；相反",
+      "variants": [
+        {
+          "form": "di",
+          "env": "b|d|g|l|m|v|z"
+        }
+      ],
+      "collides_with": [
+        "prefix:di"
+      ],
+      "note": "di- 只在下述浊辅音前成立；di- 另有「二」义（dioxide），靠义项表区分"
+    },
+    {
+      "code": "ELIS_EX",
+      "class": "elision",
+      "canonical": "ex",
+      "type": "prefix",
+      "slot": "initial",
+      "gloss": "出；向外；以前的",
+      "variants": [
+        {
+          "form": "ef",
+          "env": "f"
+        },
+        {
+          "form": "e",
+          "env": "consonant"
+        }
+      ],
+      "collides_with": [
+        "prefix:e"
+      ]
+    },
+    {
+      "code": "ABLAUT_FAC",
+      "class": "ablaut",
+      "canonical": "fac",
+      "type": "root",
+      "slot": "any",
+      "gloss": "做；造",
+      "variants": [
+        {
+          "form": "fact",
+          "env": "participle"
+        },
+        {
+          "form": "fect",
+          "env": "prefix"
+        },
+        {
+          "form": "fic",
+          "env": "unstressed"
+        },
+        {
+          "form": "fash",
+          "env": "french"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_CAP",
+      "class": "ablaut",
+      "canonical": "cap",
+      "type": "root",
+      "slot": "any",
+      "gloss": "抓；取",
+      "variants": [
+        {
+          "form": "cip",
+          "env": "unstressed"
+        },
+        {
+          "form": "cept",
+          "env": "participle"
+        },
+        {
+          "form": "ceiv",
+          "env": "french"
+        },
+        {
+          "form": "cup",
+          "env": "noun"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_CAD",
+      "class": "ablaut",
+      "canonical": "cad",
+      "type": "root",
+      "slot": "any",
+      "gloss": "落；降临",
+      "variants": [
+        {
+          "form": "cid",
+          "env": "unstressed"
+        },
+        {
+          "form": "cas",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_CED",
+      "class": "ablaut",
+      "canonical": "ced",
+      "type": "root",
+      "slot": "any",
+      "gloss": "走；让",
+      "variants": [
+        {
+          "form": "cess",
+          "env": "participle"
+        },
+        {
+          "form": "ceed",
+          "env": "english"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_DUC",
+      "class": "ablaut",
+      "canonical": "duc",
+      "type": "root",
+      "slot": "any",
+      "gloss": "引导",
+      "variants": [
+        {
+          "form": "duct",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_MIT",
+      "class": "ablaut",
+      "canonical": "mit",
+      "type": "root",
+      "slot": "any",
+      "gloss": "送；放",
+      "variants": [
+        {
+          "form": "miss",
+          "env": "noun|adj"
+        },
+        {
+          "form": "mitt",
+          "env": "latin"
+        }
+      ],
+      "collides_with": [],
+      "note": "mitt 是拉丁原形，mit 是英语词干，规范形取 mit；旧的 M:root:mitt:0 应废弃"
+    },
+    {
+      "code": "ABLAUT_PEL",
+      "class": "ablaut",
+      "canonical": "pel",
+      "type": "root",
+      "slot": "any",
+      "gloss": "推；驱",
+      "variants": [
+        {
+          "form": "puls",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_SCRIB",
+      "class": "ablaut",
+      "canonical": "scrib",
+      "type": "root",
+      "slot": "any",
+      "gloss": "写",
+      "variants": [
+        {
+          "form": "script",
+          "env": "participle"
+        }
+      ],
+      "collides_with": [],
+      "note": "scribe 是 scrib 加 e，scribe 不是规范形；cribe 是错切（丢了首 s）"
+    },
+    {
+      "code": "ABLAUT_SPOND",
+      "class": "ablaut",
+      "canonical": "spond",
+      "type": "root",
+      "slot": "any",
+      "gloss": "承诺；回应",
+      "variants": [
+        {
+          "form": "spons",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_VOLV",
+      "class": "ablaut",
+      "canonical": "volv",
+      "type": "root",
+      "slot": "any",
+      "gloss": "转；卷",
+      "variants": [
+        {
+          "form": "volut",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_GRAD",
+      "class": "ablaut",
+      "canonical": "grad",
+      "type": "root",
+      "slot": "any",
+      "gloss": "走；步",
+      "variants": [
+        {
+          "form": "gress",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_SPEC",
+      "class": "ablaut",
+      "canonical": "spec",
+      "type": "root",
+      "slot": "any",
+      "gloss": "看",
+      "variants": [
+        {
+          "form": "spect",
+          "env": "participle"
+        },
+        {
+          "form": "spic",
+          "env": "unstressed"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_TEND",
+      "class": "ablaut",
+      "canonical": "tend",
+      "type": "root",
+      "slot": "any",
+      "gloss": "伸展",
+      "variants": [
+        {
+          "form": "tens",
+          "env": "participle"
+        },
+        {
+          "form": "tent",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_VERT",
+      "class": "ablaut",
+      "canonical": "vert",
+      "type": "root",
+      "slot": "any",
+      "gloss": "转",
+      "variants": [
+        {
+          "form": "vers",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_REG",
+      "class": "ablaut",
+      "canonical": "reg",
+      "type": "root",
+      "slot": "any",
+      "gloss": "统治；直",
+      "variants": [
+        {
+          "form": "rect",
+          "env": "participle"
+        },
+        {
+          "form": "regi",
+          "env": "noun"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_SCIND",
+      "class": "ablaut",
+      "canonical": "scind",
+      "type": "root",
+      "slot": "any",
+      "gloss": "切",
+      "variants": [
+        {
+          "form": "sciss",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ABLAUT_STRING",
+      "class": "ablaut",
+      "canonical": "string",
+      "type": "root",
+      "slot": "any",
+      "gloss": "束紧",
+      "variants": [
+        {
+          "form": "strict",
+          "env": "participle"
+        }
+      ],
+      "collides_with": []
+    },
+    {
+      "code": "ORTH_Y_TO_I",
+      "class": "orthographic",
+      "canonical": "",
+      "type": "any",
+      "slot": "junction",
+      "gloss": "",
+      "variants": [
+        {
+          "form": "y>i",
+          "env": "consonant+y + suffix"
+        }
+      ],
+      "collides_with": [],
+      "note": "happy+ness→happiness；carry+ed→carried"
+    },
+    {
+      "code": "ORTH_E_DROP",
+      "class": "orthographic",
+      "canonical": "",
+      "type": "any",
+      "slot": "junction",
+      "gloss": "",
+      "variants": [
+        {
+          "form": "e>0",
+          "env": "silent e + vowel suffix"
+        }
+      ],
+      "collides_with": [],
+      "note": "create+ion→creation；move+able→movable"
+    },
+    {
+      "code": "ORTH_AL_AR",
+      "class": "orthographic",
+      "canonical": "al",
+      "type": "suffix",
+      "slot": "final",
+      "gloss": "形容词后缀：与…有关的",
+      "variants": [
+        {
+          "form": "ar",
+          "env": "latin_stem"
+        }
+      ],
+      "collides_with": [
+        "prefix:al"
+      ],
+      "note": "拉丁 -ālis 在英语有 -al / -ar 两形；-ad/-ac/-at 是错切，不是变体"
+    },
+    {
+      "code": "TRANSLIT_GREEK",
+      "class": "transliteration",
+      "canonical": "",
+      "type": "any",
+      "slot": "any",
+      "gloss": "",
+      "variants": [
+        {
+          "form": "ph",
+          "env": "φ"
+        },
+        {
+          "form": "th",
+          "env": "θ"
+        },
+        {
+          "form": "ch",
+          "env": "χ"
+        },
+        {
+          "form": "y",
+          "env": "-ia"
+        }
+      ],
+      "collides_with": []
+    }
+  ],
+  "rejected": [
+    {
+      "morpheme": "M:free_base:spite:0",
+      "variant": "spect",
+      "why": "同源不同义，应走 word_relations"
+    },
+    {
+      "morpheme": "M:free_base:spite:0",
+      "variant": "spec",
+      "why": "同源不同义"
+    },
+    {
+      "morpheme": "M:free_base:spite:0",
+      "variant": "spic",
+      "why": "同源不同义"
+    },
+    {
+      "morpheme": "M:free_base:tire:0",
+      "variant": "teg",
+      "why": "无词源关系，误学"
+    },
+    {
+      "morpheme": "M:free_base:tire:0",
+      "variant": "tang",
+      "why": "无词源关系，误学"
+    },
+    {
+      "morpheme": "M:free_base:tire:0",
+      "variant": "tact",
+      "why": "无词源关系，误学"
+    },
+    {
+      "morpheme": "M:root:knitt:0",
+      "variant": "knit",
+      "why": "knitt 是 knitting 去 -ing 的错切，knit 才是原形"
+    },
+    {
+      "morpheme": "M:root:scribe:0",
+      "variant": "cribe",
+      "why": "cribe 丢了首字母 s，describe = de + scrib"
+    },
+    {
+      "morpheme": "M:root:ceed:0",
+      "variant": "cessive",
+      "why": "cessive = cess + ive，不是变体"
+    },
+    {
+      "morpheme": "M:root:fac:0",
+      "variant": "fetti",
+      "why": "confetti 的碎片，不是词根"
+    },
+    {
+      "morpheme": "M:root:fac:0",
+      "variant": "fectuate",
+      "why": "effectuate 的词干，不是变体"
+    },
+    {
+      "morpheme": "M:root:tant:0",
+      "variant": "stance",
+      "why": "stance = st + ance，tant 本身是错切"
+    },
+    {
+      "morpheme": "M:root:tant:0",
+      "variant": "sist",
+      "why": "sist 是独立词根，不是 tant 的变体"
+    },
+    {
+      "morpheme": "M:root:curren:0",
+      "variant": "current",
+      "why": "current 是 curren 加 t，不是变体"
+    },
+    {
+      "morpheme": "M:prefix:trans:1",
+      "variant": "tra",
+      "why": "tra- 不是 trans- 的合法变体"
+    }
+  ],
+  "ambiguous": [
+    {
+      "form": "a",
+      "candidates": [
+        "ad-（同化）",
+        "a-（表状态：away/asleep/alive）"
+      ],
+      "resolve": "sense"
+    },
+    {
+      "form": "co",
+      "candidates": [
+        "con-（弱化）",
+        "co-（共同）"
+      ],
+      "resolve": "sense"
+    },
+    {
+      "form": "di",
+      "candidates": [
+        "dis-（弱化）",
+        "di-（二）"
+      ],
+      "resolve": "sense"
+    },
+    {
+      "form": "e",
+      "candidates": [
+        "ex-（省略 x）",
+        "e-（出）"
+      ],
+      "resolve": "sense"
+    },
+    {
+      "form": "de",
+      "candidates": [
+        "de-（向下）",
+        "de-（去除）"
+      ],
+      "resolve": "sense"
+    },
+    {
+      "form": "in",
+      "candidates": [
+        "in-（否定）",
+        "in-（进入）"
+      ],
+      "resolve": "sense_no"
+    },
+    {
+      "form": "en",
+      "candidates": [
+        "en-（使动）",
+        "-en（动词/形容词后缀）"
+      ],
+      "resolve": "type"
+    },
+    {
+      "form": "an",
+      "candidates": [
+        "ad-（同化）",
+        "an-（无）",
+        "-an（人/形容词后缀）"
+      ],
+      "resolve": "type"
+    }
+  ]
+}

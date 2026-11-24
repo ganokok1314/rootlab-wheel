@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  flutter build ipa 的导出选项模板。占位符由 tool/build_ios.sh 替换，
+  不要直接把本文件传给 export-options-plist 参数。
+
+  method 取值：
+    app-store   → 上传 App Store / TestFlight（默认，需付费开发者账号）
+    ad-hoc      → 安装到已注册 UDID 的设备（最多 100 台，需付费账号）
+    development → 开发调试设备（免费 Apple ID 也可用，签名 7 天过期）
+-->
+<plist version="1.0">
+<dict>
+	<key>method</key>
+	<string>__METHOD__</string>
+	<key>teamID</key>
+	<string>__TEAM_ID__</string>
+	<key>signingStyle</key>
+	<string>automatic</string>
+	<key>destination</key>
+	<string>export</string>
+	<key>uploadSymbols</key>
+	<true/>
+	<key>stripSwiftSymbols</key>
+	<true/>
+</dict>
+</plist>

@@ -1,0 +1,897 @@
+[
+ {
+  "word": "ninth",
+  "gloss_zh": "第九；九分之一",
+  "status": "ANALYZED",
+  "split": "nin(九) + -th(序数词后缀)",
+  "morphemes": [
+   {
+    "form": "nin",
+    "type": "stem",
+    "table_form": "nine",
+    "meaning": "九（基数词）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "ninth",
+     "note": "Origin before 900; Middle English ninthe (see nine, -th), from Old English nigon 'nine'"
+    }
+   },
+   {
+    "form": "th",
+    "type": "suffix",
+    "table_form": "-th",
+    "meaning": "序数词后缀（构成序数词，如第九）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Dictionary.com：ninth 源自中古英语 ninthe（see nine, -th），由基数词 nine 加序数后缀 -th 构成，古英语 nigon→ninth 词尾不发音 -e 脱落，按 §3.5 写 nin + th，拼回 ninth 吻合。表内 -th 原注为抽象名词后缀，此处按词典取序数义；v3.3 要求派生后缀必须拆出。"
+ },
+ {
+  "word": "outbreak",
+  "gloss_zh": "爆发；暴动；（疾病）暴发",
+  "status": "ANALYZED",
+  "split": "out-(出；向外) + break(爆发；打破)",
+  "morphemes": [
+   {
+    "form": "out",
+    "type": "prefix",
+    "table_form": "out-",
+    "meaning": "出；超过；胜过",
+    "source": "前缀"
+   },
+   {
+    "form": "break",
+    "type": "stem",
+    "table_form": "break",
+    "meaning": "爆发；突然破裂",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "outbreaking",
+     "note": "Middle English outbreking, from out entry 3 + breking, gerund of breken to break (after breken out 'to break out')"
+    }
+   }
+  ],
+  "reason": "Merriam-Webster：outbreak 源自中古英语 outbreking = out + breking（breken 的动名词），即 out + break 复合；Dictionary.com：First recorded in 1595–1605; out- + break。out- 走表内前缀通道①，break 为自由词干走通道②并附 evidence，拼写 out+break 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "knot",
+  "gloss_zh": "结；群；难题；打结",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。词典词源为古英语 cnotta（绳结），系日耳曼语固有单音节词，权威词典未给出可辨认的复合构词成分；表中 kn- 之类字母碎片非登记词元，不得硬拆。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "lyrics",
+  "gloss_zh": "歌词；抒情诗",
+  "status": "ANALYZED",
+  "split": "lyr(里拉琴) + -ic(…的) + -s(复数)",
+  "morphemes": [
+   {
+    "form": "lyr",
+    "type": "root",
+    "table_form": "lyr",
+    "meaning": "里拉琴（lyre）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "lyric",
+     "note": "Origin of lyric 1575–85; < Latin lyricus < Greek lyrikós. See lyre, -ic"
+    }
+   },
+   {
+    "form": "ic",
+    "type": "suffix",
+    "table_form": "-ic",
+    "meaning": "…的；具有…性质的",
+    "source": "后缀"
+   },
+   {
+    "form": "s",
+    "type": "suffix",
+    "table_form": "-s",
+    "meaning": "名词复数（复数词尾）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Dictionary.com：lyric 源自拉丁 lyricus < 希腊 lyrikós（lyre 里拉琴 + -ic），1575–85 年入英语；lyrics 为 lyric 加复数词尾 -s。v3.3 要求 -s 作为 suffix 词元拆出，拼写 lyr+ic+s=lyrics 吻合。表内 -s 原注为副词后缀，此处按词典取复数义。"
+ },
+ {
+  "word": "strive",
+  "gloss_zh": "努力；奋斗；斗争",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Dictionary.com：strive 源自中古英语 striven < 古法语 estriver『争吵、竞争』< 日耳曼语；Merriam-Webster：Middle English, from Anglo-French estriver to quarrel, from estri/estrif strife。词典只给来源语言、未写出英语可辨认的复合构词成分，按 §4/§5.5 判 HISTORICAL，暂不拆分。"
+ },
+ {
+  "word": "gambling",
+  "gloss_zh": "赌博",
+  "status": "ANALYZED",
+  "split": "gamble(赌博) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "gamble",
+    "type": "stem",
+    "table_form": "gamble",
+    "meaning": "赌博；碰运气",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "gamble",
+     "note": "Middle English gamen 'game, play' + frequentative -le; gambling attested 1726"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；动名词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "gamble 为自由词干（源自中古英语 gamen『游戏』+ 频度后缀 -le，gambling 于 1726 年见诸文献），走通道②并附 evidence；-ing 为表内后缀，v3.3 要求屈折/派生后缀必须拆出。拼写 gamble + -ing 直接拼回 gambling，判 ANALYZED。"
+ },
+ {
+  "word": "spur",
+  "gloss_zh": "马刺；刺激物；用马刺策马",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。词典词源为古英语 spora/spur（马刺），属日耳曼语固有单音节词，权威词典未给出可辨认的复合构词成分。按 §5.2 判 NOT_ANALYZABLE，不得按字母相似硬拆。"
+ },
+ {
+  "word": "warfare",
+  "gloss_zh": "战争；交战；斗争",
+  "status": "ANALYZED",
+  "split": "war(战争) + fare(通行；行进)",
+  "morphemes": [
+   {
+    "form": "war",
+    "type": "stem",
+    "table_form": "war",
+    "meaning": "战争；战事",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "warfare",
+     "note": "Middle English, from werre, warre war + fare 'journey, passage' — more at fare; first known use 15th century"
+    }
+   },
+   {
+    "form": "fare",
+    "type": "stem",
+    "table_form": "fare",
+    "meaning": "通行；行进（词典义 journey, passage）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "warfare",
+     "note": "Middle English werre/warre war + fare 'journey, passage'"
+    }
+   }
+  ],
+  "reason": "Merriam-Webster：warfare 源自中古英语，from werre/warre 'war' + fare 'journey, passage'，15 世纪首见。war、fare 均为自由词干走通道②并附 evidence；含义取词典义（war 取『战争』，fare 取『通行/行进』，不套用表内 fare『去』以外的他义）。拼写 war+fare 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "mound",
+  "gloss_zh": "土墩；堤；小山；堆积",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词源存疑。权威词典对 mound 的来源仅作推测：或来自古法语 mont『山』（与 mount 同源），或为中古英语固有 mound，未给出可确认的复合构词成分；无法同时满足三重门槛的拼写与词源条件，按 §4 判 NEEDS_REVIEW，待补录词源证据后复核。"
+ },
+ {
+  "word": "tilt",
+  "gloss_zh": "倾斜；倾向；车篷；使倾斜",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词源存疑。Merriam-Webster：tilt 源自中古英语 tulten/tilten『倾倒』< 未见于记载的古英语 *tyltan，或与古英语 tealt『不稳定的』相关；AHD 注 perhaps of Scandinavian origin。词典仅给出推测性单一词根，未写出可辨认的复合成分，按 §4 判 NEEDS_REVIEW。"
+ },
+ {
+  "word": "propaganda",
+  "gloss_zh": "宣传；宣传活动",
+  "status": "ANALYZED",
+  "split": "pro-(向前) + pag(捆绑；固定) + -anda(可被…的)",
+  "morphemes": [
+   {
+    "form": "pro",
+    "type": "prefix",
+    "table_form": "pro-",
+    "meaning": "向前；在前",
+    "source": "前缀"
+   },
+   {
+    "form": "pag",
+    "type": "root",
+    "table_form": "pag",
+    "meaning": "捆绑；固定（源 pangere）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "propaganda / propagate",
+     "note": "Latin propagatus, pp. of propagare 'to set slips, propagate', pro- 'before' + pangere 'to fasten'"
+    }
+   },
+   {
+    "form": "anda",
+    "type": "suffix",
+    "table_form": "-anda",
+    "meaning": "可被…的；应被…的（拉丁动形容词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "propaganda",
+     "note": "from New Latin congregatio de propaganda fide; propagandus = gerundive of propagare"
+    }
+   }
+  ],
+  "reason": "v3.4 改判（补词元）：Merriam-Webster（propaganda/propagate）源自拉丁 propagare = pro-'before'+pangere'to fasten'；Dictionary.com 明确英语词形反映拉丁动形容词 propagandus。按实际拼写 pro+pag+-anda 拼回 propaganda 完全吻合。pro- 为表内前缀（通道①），pag（捆绑/固定）与 -anda（拉丁动形容词后缀）已按 v3.4 补入字根表并附词典 evidence（通道②）。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "rob",
+  "gloss_zh": "抢夺；抢掠；剥夺",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Dictionary.com：Middle English robben < Old French rober < Germanic（*raubōjan）；权威词典只给来源语言、未写出可辨认的英语复合构词成分。注意表内 rob『强壮的』与本词不同源，不得套用。按 §4/§5.5 判 HISTORICAL。"
+ },
+ {
+  "word": "advocacy",
+  "gloss_zh": "拥护；支持；辩护",
+  "status": "ANALYZED",
+  "split": "ad-(朝向；加强) + voc(呼喊；声音) + -acy(…的行为/状态)",
+  "morphemes": [
+   {
+    "form": "ad",
+    "type": "prefix",
+    "table_form": "ad-",
+    "meaning": "朝向；至；为",
+    "source": "前缀"
+   },
+   {
+    "form": "voc",
+    "type": "root",
+    "table_form": "voc",
+    "meaning": "呼喊；声音（拉丁 vocare/vox）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "advocate",
+     "note": "Latin advocatus 'one called to aid,' from ad- 'to' + vocare 'to call' (vox 'voice')"
+    }
+   },
+   {
+    "form": "acy",
+    "type": "suffix",
+    "table_form": "-acy",
+    "meaning": "…的行为或状态（抽象名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "advocacy",
+     "note": "First recorded 1375–1425; late Middle English advocacye, from Medieval Latin advocātia; see advocate, -acy"
+    }
+   }
+  ],
+  "reason": "Dictionary.com：advocacy 源自中古英语 advocacye < 中世纪拉丁 advocātia，see advocate, -acy；Merriam-Webster（advocate）：拉丁 advocatus = ad- + vocare『呼叫』（vox『声音』）。ad- 为表内前缀走通道①，voc 与 -acy 为权威词典词源词干走通道②并附 evidence。拼写 ad+voc+acy=advocacy 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "biologist",
+  "gloss_zh": "生物学家",
+  "status": "ANALYZED",
+  "split": "bio(生命) + log(…学；说) + -ist(…的人)",
+  "morphemes": [
+   {
+    "form": "bio",
+    "type": "root",
+    "table_form": "bio",
+    "meaning": "生命",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "log",
+    "type": "root",
+    "table_form": "log",
+    "meaning": "说（组合成 -logy『…学』）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ist",
+    "type": "suffix",
+    "table_form": "-ist",
+    "meaning": "…的人（从事／信奉）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "biology = bio『生命』+ -logy『…学』（表内 -logy 登记），biologist 由 biology 加 -ist『…的人』构成。三个词元 bio、log、-ist 均在 v2 表内走通道①，拼写 bio+log+ist=biologist 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "territorial",
+  "gloss_zh": "领土的；区域的；本土的",
+  "status": "ANALYZED",
+  "split": "territori(领土) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "territori",
+    "type": "stem",
+    "table_form": "territory",
+    "meaning": "领土；领地（词典义 land around a town）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "territory",
+     "note": "Middle English, from Latin territorium 'land around a town,' from terra 'land'; first known use 14th century"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster：territory 源自拉丁 territorium『城镇周边土地』< terra『土地』；territorial = territory + -al。按 §3.5 词尾 y 变 i 后加 -al，form 写 territori，拼回 territorial 吻合。territori 走通道②并附 evidence，-al 为表内后缀走通道①，判 ANALYZED。"
+ },
+ {
+  "word": "baron",
+  "gloss_zh": "男爵；大王；贵族",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Dictionary.com：1200–50, Middle English < Anglo-French/Old French < Late Latin barōn- (stem of barō) 'man' < Germanic。词典只给来源语言与笼统语义，未写出可辨认的英语复合构词成分；表内 bar『棒子；障碍』与此不同源，不得套用。按 §4/§5.5 判 HISTORICAL。"
+ },
+ {
+  "word": "antibiotic",
+  "gloss_zh": "抗生素；抗生的",
+  "status": "ANALYZED",
+  "split": "anti-(反对；抗) + bio(生命) + -tic(…的)",
+  "morphemes": [
+   {
+    "form": "anti",
+    "type": "prefix",
+    "table_form": "anti-",
+    "meaning": "反对；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "bio",
+    "type": "root",
+    "table_form": "bio",
+    "meaning": "生命",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "tic",
+    "type": "suffix",
+    "table_form": "-tic",
+    "meaning": "…的（形容词后缀，对应希腊 -tikos）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "antibiotic",
+     "note": "1855–60, for an earlier sense; anti- + biotic, from Greek biotikos 'of life' (bios 'life' + -tikos)"
+    }
+   }
+  ],
+  "reason": "Dictionary.com：antibiotic 1855–60 年造词，anti- + biotic；biotic 源自希腊 biotikos『生命的』= bios『生命』+ -tikos。anti-、bio 走表内通道①，-tic 为词典词源形容词后缀走通道②并附 evidence。拼写 anti+bio+tic=antibiotic 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "prosperity",
+  "gloss_zh": "繁荣；成功；茂盛",
+  "status": "ANALYZED",
+  "split": "prosper(繁荣；兴旺) + -ity(…的状态/性质)",
+  "morphemes": [
+   {
+    "form": "prosper",
+    "type": "stem",
+    "table_form": "prosper",
+    "meaning": "繁荣；兴旺（拉丁 prosperus）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "prosperity",
+     "note": "First recorded 1175–1225; Middle English prosperite, from Old French, from Latin prosperitās; see prosperous, -ity"
+    }
+   },
+   {
+    "form": "ity",
+    "type": "suffix",
+    "table_form": "-ity",
+    "meaning": "…的状态或性质（拉丁 -itās 抽象名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "prosperity",
+     "note": "see prosperous, -ity; Latin prosperitās, from prosperus + -itās (state/quality)"
+    }
+   }
+  ],
+  "reason": "Dictionary.com：prosperity 源自中古英语 prosperite < 古法语 < 拉丁 prosperitās，see prosperous, -ity；-ity 对应拉丁抽象名词后缀 -itās。prosper 为词典词干、-ity 为词典后缀，均走通道②并附 evidence。拼写 prosper+ity=prosperity 吻合，按 v3.3 派生后缀必须拆出，判 ANALYZED。"
+ },
+ {
+  "word": "turner",
+  "gloss_zh": "车工；旋工；体育协会会员",
+  "status": "ANALYZED",
+  "split": "turn(转动；车削) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "turn",
+    "type": "stem",
+    "table_form": "turn",
+    "meaning": "转动；车削（拉丁 tornare『在车床上旋转』）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "turn",
+     "note": "Middle English turnen, from Old English turnian, from Latin tornare 'to turn on a lathe'"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物（施事名词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "turn 为自由词干（古英语 turnian < 拉丁 tornare『车削』），走通道②并附 evidence；-er 为表内后缀，v3.3 要求必须拆出。拼写 turn+er=turner 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "inland",
+  "gloss_zh": "内陆的；国内的；内地",
+  "status": "ANALYZED",
+  "split": "in-(在内；向内) + land(土地；陆地)",
+  "morphemes": [
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "进入；在内",
+    "source": "前缀"
+   },
+   {
+    "form": "land",
+    "type": "stem",
+    "table_form": "land",
+    "meaning": "陆地；土地",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "land",
+     "note": "Old English land, akin to Old High German lant 'land'"
+    }
+   }
+  ],
+  "reason": "inland 由 in- + land 复合而成：in- 为表内前缀走通道①，land 为自由词干走通道②并附 evidence。拼写 in+land=inland 吻合，按 §3.7 复合成分含义取词典义（land 取『陆地』），判 ANALYZED。"
+ },
+ {
+  "word": "exile",
+  "gloss_zh": "放逐；流放；被放逐者",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词典给出拉丁词源但英语词形已丢失关键成分，切分不干净，判 NEEDS_REVIEW；详见 rule_gap。Dictionary.com：Middle English exil 'banishment,' from Latin ex(s)ilium, equivalent to exsul 'banished person' + -ium；Merriam-Webster：from Latin exilium, from exul/exsul 'an exile'。 ｜v3.4：音变/缩合/截短/专名类，按 §5.6 固化整词口径，不再列 rule_gap。"
+ },
+ {
+  "word": "weep",
+  "gloss_zh": "哭；哭泣；流泪；哀悼",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。词典词源为古英语 wepan（哭泣），系日耳曼语固有单音节词，权威词典未给出可辨认的复合构词成分。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "implicit",
+  "gloss_zh": "暗示的；含蓄的；固有的；绝对的",
+  "status": "ANALYZED",
+  "split": "im-(向内；加强) + plic(折叠) + -it(…的；过去分词形容词尾)",
+  "morphemes": [
+   {
+    "form": "im",
+    "type": "prefix",
+    "table_form": "im-",
+    "meaning": "进入；在内（此处向内/加强）",
+    "source": "前缀"
+   },
+   {
+    "form": "plic",
+    "type": "root",
+    "table_form": "plic",
+    "meaning": "折叠",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "it",
+    "type": "suffix",
+    "table_form": "-it",
+    "meaning": "…的（拉丁过去分词 -itus 形容词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "implicit",
+     "note": "French implicite, from Medieval Latin implicitus 'involved, implied,' variant past participle of implicāre 'to fold about itself' (im- 'in' + plicāre 'to fold')"
+    }
+   }
+  ],
+  "reason": "Merriam-Webster：implicit 源自法语 implicite < 中世纪拉丁 implicitus，为 implicāre『折叠在内』的过去分词变体（im- + plicāre）；Dictionary.com：1590–1600, from Latin implicitus; see implicate, -ite。im- 为表内同化前缀走通道①，plic 为表内字根走通道①，-it 为词典词源形容词后缀走通道②并附 evidence。拼写 im+plic+it=implicit 吻合，判 ANALYZED（原切分 im-+ply-+cit- 的字母碎片拆法已弃用）。"
+ },
+ {
+  "word": "architectural",
+  "gloss_zh": "建筑的；建筑学的",
+  "status": "ANALYZED",
+  "split": "architectur(建筑学) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "architectur",
+    "type": "stem",
+    "table_form": "architecture",
+    "meaning": "建筑学；建筑术",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "architecture",
+     "note": "First recorded 1555–65; from Middle French, from Latin architectūra; see architect"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "architecture = architect + -ure，Dictionary.com：architecture 1555–65 年入英语，源自拉丁 architectūra。architectural = architecture + -al，按 §3.5 词尾不发音 -e 脱落写 architectur + al，拼回 architectural 吻合。architectur 走通道②并附 evidence，-al 为表内后缀走通道①，判 ANALYZED。"
+ },
+ {
+  "word": "prosecute",
+  "gloss_zh": "起诉；告发；彻底进行；从事",
+  "status": "ANALYZED",
+  "split": "pro-(向前；彻底) + secut(跟随) + -ute(…的；动词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "pro",
+    "type": "prefix",
+    "table_form": "pro-",
+    "meaning": "向前；在前；为了",
+    "source": "前缀"
+   },
+   {
+    "form": "secut",
+    "type": "root",
+    "table_form": "sequ",
+    "meaning": "跟随（sequ 的登记变体 secut）",
+    "source": "字根-变体"
+   },
+   {
+    "form": "ute",
+    "type": "suffix",
+    "table_form": "-ute",
+    "meaning": "…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster：prosecute 源自中古英语 < 拉丁 prosecutus, past participle of prosequi『to pursue』；AHD：prō-『forward』+ sequī『to follow』。pro- 为表内前缀，secut 为表内登记变体（sequ | secut），-ute 为表内后缀，三词元全走通道①，拼写 pro+secut+ute=prosecute 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "lancaster",
+  "gloss_zh": "兰开斯特（英国地名/美国城市）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（地名）。兰开斯特为英格兰地名及美国城市名，虽可远溯至 Lanca + cester 的历史地形构词，但作为专名按 §5.2 判 NOT_ANALYZABLE；v2 表中无对应可登记词元，暂不拆分。"
+ },
+ {
+  "word": "choir",
+  "gloss_zh": "唱诗班；合唱；唱诗班席位",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Merriam-Webster：choir 源自中古英语 quer < Anglo-French queor < Medieval Latin chorus < Latin chorus（希腊 choros）；Dictionary.com 同。词典只给来源语言、未写出可辨认的英语复合构词成分，按 §4/§5.5 判 HISTORICAL。"
+ },
+ {
+  "word": "glow",
+  "gloss_zh": "赤热；光辉；热情；发红光",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。词典词源为古英语 glowan（发光、灼热），系日耳曼语固有单音节词，权威词典未给出可辨认的复合构词成分。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "embody",
+  "gloss_zh": "体现；使具体化；合并",
+  "status": "ANALYZED",
+  "split": "em-(使…进入；在内) + body(身体；实体)",
+  "morphemes": [
+   {
+    "form": "em",
+    "type": "prefix",
+    "table_form": "en-",
+    "meaning": "使…进入状态；在内（en- 在 b/p/m 前的同化形）",
+    "source": "前缀"
+   },
+   {
+    "form": "body",
+    "type": "stem",
+    "table_form": "body",
+    "meaning": "身体；实体",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "body",
+     "note": "Old English bodig 'body, trunk'; akin to Old High German boto"
+    }
+   }
+  ],
+  "reason": "embody = em- + body，em- 为 en-『使…进入状态』在 b 前的同化形（与表内 im- 同化规则一致），走通道①并注明原形 en- 与同化说明；body 为自由词干走通道②并附 evidence。拼写 em+body=embody 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "precedent",
+  "gloss_zh": "先例；前例；在先的",
+  "status": "ANALYZED",
+  "split": "pre-(在前；预先) + ced(走；让步) + -ent(…的)",
+  "morphemes": [
+   {
+    "form": "pre",
+    "type": "prefix",
+    "table_form": "pre-",
+    "meaning": "在前；预先",
+    "source": "前缀"
+   },
+   {
+    "form": "ced",
+    "type": "root",
+    "table_form": "cede",
+    "meaning": "走；让步",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ent",
+    "type": "suffix",
+    "table_form": "-ent",
+    "meaning": "…的；…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "precedent = pre- + ced + -ent，来自拉丁 praecedere『走在前面』= prae-『before』+ cedere『to go』。pre- 为表内前缀，ced 为表内字根 cede 的词尾 -e 脱落形（§3.5），-ent 为表内后缀，三词元全走通道①，拼写 pre+ced+ent=precedent 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "unacceptable",
+  "gloss_zh": "无法接受的；不受欢迎的",
+  "status": "ANALYZED",
+  "split": "un-(不；非) + accept(接受) + -able(能…的)",
+  "morphemes": [
+   {
+    "form": "un",
+    "type": "prefix",
+    "table_form": "un-",
+    "meaning": "不；非",
+    "source": "前缀"
+   },
+   {
+    "form": "accept",
+    "type": "stem",
+    "table_form": "accept",
+    "meaning": "接受；认可",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "accept",
+     "note": "Middle English, from Latin acceptus, past participle of accipere 'to accept,' from ad- 'to' + capere 'to take'"
+    }
+   },
+   {
+    "form": "able",
+    "type": "suffix",
+    "table_form": "-able",
+    "meaning": "能…的；可…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "unacceptable = un- + accept + -able。un-、able 为表内前后缀走通道①；accept 为自由词干（拉丁 accipere 的过去分词 acceptus），走通道②并附 evidence。拼写 un+accept+able=unacceptable 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "integral",
+  "gloss_zh": "整体；积分；整数；完整的",
+  "status": "ANALYZED",
+  "split": "in-(不；未) + integr(完整；未被触碰) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "不；非（否定前缀）",
+    "source": "前缀"
+   },
+   {
+    "form": "integr",
+    "type": "stem",
+    "table_form": "integr",
+    "meaning": "完整；未被触碰（拉丁 integer）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Oxford Advanced Learner's Dictionary",
+     "entry": "integral",
+     "note": "mid 16th cent.: from late Latin integralis, from integer 'whole', from in- (expressing negation) + the root of tangere 'to touch'"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Oxford：integral 源自晚期拉丁 integralis < integer『完整』< in-『不』+ tangere『触碰』的词根，字面『未被触碰的』。in- 为表内前缀（取否定义②）走通道①，integr 为词典词源词干走通道②并附 evidence，-al 为表内后缀走通道①。拼写 in+integr+al=integral 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "horizontal",
+  "gloss_zh": "水平线；水平面；水平的",
+  "status": "ANALYZED",
+  "split": "horizont(地平线；界限) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "horizont",
+    "type": "stem",
+    "table_form": "horizon",
+    "meaning": "地平线（希腊 horos『界限』）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "horizon",
+     "note": "Middle English orizon, from Late Latin horizont-, horizon, from Greek horizont-, horizōn, from present participle of horizein 'to bound, define,' from horos 'boundary'"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "horizontal = horizon + -al。Merriam-Webster：horizon 源自希腊 horizōn『限定（的圆圈）』< horizein『划界』< horos『界限』。horizont 为词典词源词干走通道②并附 evidence，-al 为表内后缀走通道①，拼写 horizont+al=horizontal 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "cooper",
+  "gloss_zh": "制桶工人；箍桶匠；制桶",
+  "status": "ANALYZED",
+  "split": "coop(木桶；箍桶) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "coop",
+    "type": "stem",
+    "table_form": "coop",
+    "meaning": "木桶；制桶（拉丁 cupa『桶』）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "cooper",
+     "note": "Origin of cooper 1350–1400; Middle English couper < Middle Low German kūper/Middle Dutch cūper < Medieval Latin cūpārius (Latin cūp(a) 'cask, vat' + -ārius)"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人（施事名词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Dictionary.com：cooper 1350–1400 年，中古英语 couper < 中古低地德语 kūper < 中世纪拉丁 cūpārius（拉丁 cūpa『桶』+ -ārius）。coop 为词典词源词干走通道②并附 evidence，-er 为表内后缀走通道①，拼写 coop+er=cooper 吻合，判 ANALYZED。注意表内 co- 前缀在此不适用（cooper 非 co-+oper）。"
+ },
+ {
+  "word": "fake",
+  "gloss_zh": "假货；欺骗；假的；伪造",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词源存疑。Merriam-Webster：fake originally underworld argot, of uncertain origin（首见于 1810 年 faik）；Dictionary.com：1805–15, vagrants' slang, perhaps variant of obsolete feak/feague。权威词典明确标注词源不确定且未写出可辨认的复合构词成分，按 §4 判 NEEDS_REVIEW。"
+ },
+ {
+  "word": "bradford",
+  "gloss_zh": "布拉德福德（英格兰北部城市）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（地名）。布拉德福德为英格兰北部城市名，虽可远溯至历史地形成分，但作为专名按 §5.2 判 NOT_ANALYZABLE；v2 表无对应可登记词元，暂不拆分。"
+ },
+ {
+  "word": "crab",
+  "gloss_zh": "螃蟹；沙果；偏航；捕蟹",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Merriam-Webster：crab 源自中古英语 crabbe < 古英语 crabba，与古高地德语 krebiz 同源；系日耳曼语固有单音节词，权威词典未给出可辨认的复合构词成分。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "viewpoint",
+  "gloss_zh": "观点；视角；观察点",
+  "status": "ANALYZED",
+  "split": "view(看；视野) + point(点；位置)",
+  "morphemes": [
+   {
+    "form": "view",
+    "type": "stem",
+    "table_form": "view",
+    "meaning": "看；视野；景色（拉丁 videre『看』）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "view",
+     "note": "Middle English vewe, from Anglo-French, from Latin videre 'to see'"
+    }
+   },
+   {
+    "form": "point",
+    "type": "stem",
+    "table_form": "point",
+    "meaning": "点；位置（拉丁 punctum『点』）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "point",
+     "note": "Middle English, from Anglo-French point, from Latin punctum 'point,' from pungere 'to prick'"
+    }
+   }
+  ],
+  "reason": "viewpoint 为 view + point 的复合词：view（看/视野）与 point（点/位置）均为自由词干，走通道②并附 evidence。两成分含义取词典义，拼写 view+point=viewpoint 吻合，按 §3.7 判 ANALYZED。"
+ },
+ {
+  "word": "hydrogen",
+  "gloss_zh": "氢",
+  "status": "ANALYZED",
+  "split": "hydro(水) + gen(生成；产生)",
+  "morphemes": [
+   {
+    "form": "hydro",
+    "type": "root",
+    "table_form": "hydr",
+    "meaning": "水",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "gen",
+    "type": "root",
+    "table_form": "gen",
+    "meaning": "生产；生成",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "hydrogen 源自法语 hydrogène（拉瓦锡 1783 年命名）＜希腊 hydor『水』+ gennan/genēs『生成』，因燃烧生成水而得名。hydr（水）、gen（生产；生成）均为表内字根走通道①，连接元音 o 保留在 hydro 形态中，拼写 hydro+gen=hydrogen 吻合，判 ANALYZED。"
+ },
+ {
+  "word": "seventeenth",
+  "gloss_zh": "第十七；十七分之一",
+  "status": "ANALYZED",
+  "split": "seventeen(十七) + -th(序数词后缀)",
+  "morphemes": [
+   {
+    "form": "seventeen",
+    "type": "stem",
+    "table_form": "seventeen",
+    "meaning": "十七（基数词，seven + teen）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Dictionary.com",
+     "entry": "seventeenth",
+     "note": "Old English seofontīene 'seventeen' (seofon 'seven' + tīen 'ten'); seventeenth = seventeen + -th (ordinal suffix)"
+    }
+   },
+   {
+    "form": "th",
+    "type": "suffix",
+    "table_form": "-th",
+    "meaning": "序数词后缀（构成序数词，如第十七）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "seventeenth = seventeen + -th。seventeen 为基数词词干（古英语 seofontīene = seven + ten），走通道②并附 evidence；-th 为表内后缀，此处取词典序数义，v3.3 要求派生后缀必须拆出。拼写 seventeen+th=seventeenth 吻合，判 ANALYZED。"
+ }
+]

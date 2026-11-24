@@ -1,0 +1,440 @@
+{
+ "_meta": {
+  "desc": "对 min_morpheme_core_v0.3_cleaned.csv 的修复表。三件事：① 补 60 条「仅因缺释义被隔离」的释义；② 合并 3 条与同形条目重复的前缀；③ 明确哪些隔离是真隔离（同形/证据不足），哪些补完释义即可恢复自动匹配。④ gloss_patch 覆盖式修正释义漏标词性的后缀（语义旁证筛查发现）。",
+  "policy": "隔离原因若只是「释义缺失」，补释义后恢复 auto_match=1；若为重复/同形/证据不足，保持隔离。gloss_patch 为覆盖式改写，用于修正 v0.3 释义中「只标一种词性、漏掉另一类构词」的错误。",
+  "date": "2026-11-22"
+ },
+ "gloss_patch": {
+  "al:suffix": {
+   "zh": "形容词后缀：与…有关的；亦作名词后缀表行为或结果（proposal / arrival / refusal）",
+   "en": "relating to (adj.); action or result (n.)",
+   "why": "原释义只标形容词，导致 proposal / approval / refusal 一类正确切分被词性闸门误拒"
+  },
+  "ary:suffix": {
+   "zh": "形容词/名词后缀：与…有关的；…的人或处所（secretary / dictionary / boundary）",
+   "en": "relating to (adj.); person or place (n.)",
+   "why": "原释义只标形容词，secretary / dictionary / commentary 为名词"
+  },
+  "ant:suffix": {
+   "zh": "名词/形容词后缀：…的人；处于…状态的",
+   "en": "one who (n.); being in a state (adj.)",
+   "why": "原释义只标形容词，servant / accountant / contestant / pollutant 为名词"
+  },
+  "ic:suffix": {
+   "zh": "形容词后缀：…的、具有…性质的；亦作名词后缀（critic / music / clinic）",
+   "en": "relating to (adj.); noun use (n.)",
+   "why": "原释义只标形容词，critic / music / clinic / topic 为名词"
+  },
+  "ive:suffix": {
+   "zh": "形容词/名词后缀：有…性质的；…的人或物（native / captive / archive）",
+   "en": "having a quality (adj.); person or thing (n.)",
+   "why": "原释义只标形容词，native / captive / executive 为名词"
+  },
+  "ful:suffix": {
+   "zh": "形容词后缀：充满…的；亦作名词后缀表容量（handful / mouthful / spoonful）",
+   "en": "full of (adj.); amount that fills (n.)",
+   "why": "原释义只标形容词，handful / mouthful / roomful 为名词"
+  },
+  "en:suffix": {
+   "zh": "动词后缀：使…、变成…；亦作形容词后缀（golden / wooden）与名词后缀（chicken / maiden）",
+   "en": "make (v.); made of (adj.); diminutive noun (n.)",
+   "why": "原释义只标动词，golden / wooden / silken 为形容词，chicken / maiden 为名词"
+  }
+ },
+ "gloss_fill": {
+  "neuro": {
+   "zh": "神经",
+   "en": "nerve"
+  },
+  "aero": {
+   "zh": "空气；航空",
+   "en": "air"
+  },
+  "homo": {
+   "zh": "相同；同类",
+   "en": "same"
+  },
+  "chron": {
+   "zh": "时间",
+   "en": "time"
+  },
+  "electro": {
+   "zh": "电",
+   "en": "electric"
+  },
+  "hydro": {
+   "zh": "水",
+   "en": "water"
+  },
+  "physio": {
+   "zh": "自然；生理",
+   "en": "nature, physiology"
+  },
+  "archi": {
+   "zh": "首要；原始",
+   "en": "chief, prime"
+  },
+  "avi": {
+   "zh": "鸟",
+   "en": "bird"
+  },
+  "choreo": {
+   "zh": "舞蹈",
+   "en": "dance"
+  },
+  "endo": {
+   "zh": "内部",
+   "en": "within"
+  },
+  "gastr": {
+   "zh": "胃",
+   "en": "stomach"
+  },
+  "holo": {
+   "zh": "全部；完整",
+   "en": "whole"
+  },
+  "neutro": {
+   "zh": "中性",
+   "en": "neuter, neutral"
+  },
+  "patri": {
+   "zh": "父亲；祖国",
+   "en": "father, fatherland"
+  },
+  "socio": {
+   "zh": "社会",
+   "en": "society"
+  },
+  "spectro": {
+   "zh": "光谱",
+   "en": "spectrum"
+  },
+  "atmo": {
+   "zh": "气；蒸汽",
+   "en": "vapor, air"
+  },
+  "litho": {
+   "zh": "石",
+   "en": "stone"
+  },
+  "psych": {
+   "zh": "心理；精神",
+   "en": "mind, soul"
+  },
+  "theo": {
+   "zh": "神",
+   "en": "god"
+  },
+  "atic": {
+   "zh": "形容词后缀：…的（希腊 -atikos）",
+   "en": "of, relating to"
+  },
+  "logue": {
+   "zh": "名词后缀：…的言说、…学（希腊 -logos）",
+   "en": "speech, discourse, study"
+  },
+  "ster": {
+   "zh": "名词后缀：从事…的人",
+   "en": "one who does"
+  },
+  "etic": {
+   "zh": "形容词后缀：…的（希腊 -etikos）",
+   "en": "relating to"
+  },
+  "ics": {
+   "zh": "名词后缀：…学；…活动",
+   "en": "science, art, activity"
+  },
+  "ie": {
+   "zh": "名词后缀：指小或亲昵",
+   "en": "diminutive, familiar"
+  },
+  "itude": {
+   "zh": "名词后缀：…的性质、状态",
+   "en": "quality, state"
+  },
+  "osis": {
+   "zh": "名词后缀：…病；…过程",
+   "en": "condition, process, disease"
+  },
+  "uous": {
+   "zh": "形容词后缀：…的（拉丁 -uosus）",
+   "en": "full of, characterized by"
+  },
+  "ade": {
+   "zh": "名词后缀：…的行动；…的集合或饮料",
+   "en": "action, product, collective"
+  },
+  "archy": {
+   "zh": "名词后缀：…统治",
+   "en": "rule, government"
+  },
+  "atory": {
+   "zh": "形容词/名词后缀：…的；…的场所",
+   "en": "relating to; place of"
+  },
+  "ety": {
+   "zh": "名词后缀：…的性质（-ity 的变体）",
+   "en": "quality, state"
+  },
+  "ification": {
+   "zh": "名词后缀：…化（-ify + -cation）",
+   "en": "making, causing"
+  },
+  "itis": {
+   "zh": "名词后缀：…炎",
+   "en": "inflammation"
+  },
+  "ulent": {
+   "zh": "形容词后缀：多…的",
+   "en": "full of"
+  },
+  "ator": {
+   "zh": "名词后缀：做…的人或物",
+   "en": "one who does"
+  },
+  "cracy": {
+   "zh": "名词后缀：…统治、…政体",
+   "en": "rule, government"
+  },
+  "crat": {
+   "zh": "名词后缀：…统治者、…拥护者",
+   "en": "ruler, supporter"
+  },
+  "cratic": {
+   "zh": "形容词后缀：…统治的",
+   "en": "relating to rule"
+  },
+  "ess": {
+   "zh": "名词后缀：女性…（阴性）",
+   "en": "female"
+  },
+  "grapher": {
+   "zh": "名词后缀：…的书写者、记录者",
+   "en": "one who writes or records"
+  },
+  "ide": {
+   "zh": "名词后缀：化学…化物",
+   "en": "chemical compound"
+  },
+  "ino": {
+   "zh": "名词后缀：指小或材料（意大利语 -ino）",
+   "en": "diminutive, material"
+  },
+  "ol": {
+   "zh": "名词后缀：化学…醇、…油",
+   "en": "alcohol, oil"
+  },
+  "scopy": {
+   "zh": "名词后缀：…检查法、…观察术",
+   "en": "examination, viewing"
+  },
+  "aire": {
+   "zh": "名词后缀：…的人",
+   "en": "one who"
+  },
+  "ceps": {
+   "zh": "名词后缀：…头（拉丁 -ceps）",
+   "en": "head"
+  },
+  "emia": {
+   "zh": "名词后缀：…血症",
+   "en": "blood condition"
+  },
+  "fy": {
+   "zh": "动词后缀：使…化（-ify 的变体）",
+   "en": "make, cause to be"
+  },
+  "ier": {
+   "zh": "名词后缀：…的人或物",
+   "en": "one who, that which"
+  },
+  "illa": {
+   "zh": "名词后缀：指小（拉丁 -illa）",
+   "en": "diminutive"
+  },
+  "ite": {
+   "zh": "名词后缀：…的人；矿物或化学…盐",
+   "en": "person; mineral, salt"
+  },
+  "lysis": {
+   "zh": "名词后缀：分解；松解",
+   "en": "loosening, decomposition"
+  },
+  "oma": {
+   "zh": "名词后缀：…瘤",
+   "en": "tumor"
+  },
+  "opsy": {
+   "zh": "名词后缀：…检查（活检）",
+   "en": "examination"
+  },
+  "otic": {
+   "zh": "形容词后缀：…的（-osis 的形容词形）",
+   "en": "relating to a condition"
+  },
+  "plicate": {
+   "zh": "形容词/动词后缀：…折的；折叠",
+   "en": "folded"
+  },
+  "scopic": {
+   "zh": "形容词后缀：…观察的",
+   "en": "relating to viewing"
+  },
+  "sis": {
+   "zh": "名词后缀：…过程、…状态（希腊 -sis）",
+   "en": "process, state"
+  },
+  "cens": {
+   "zh": "审查；估计（拉丁 censere）",
+   "en": "to assess, estimate"
+  },
+  "insula": {
+   "zh": "岛",
+   "en": "island"
+  },
+  "liqu": {
+   "zh": "液体；流动",
+   "en": "liquid, to flow"
+  },
+  "med": {
+   "zh": "中间；治疗",
+   "en": "middle; to heal"
+  },
+  "pessim": {
+   "zh": "最坏的",
+   "en": "worst"
+  },
+  "pict": {
+   "zh": "画；描绘",
+   "en": "to paint"
+  },
+  "rode": {
+   "zh": "咬；啃（拉丁 rodere）",
+   "en": "to gnaw"
+  },
+  "dec": {
+   "zh": "十；适当（拉丁 decem / decet）",
+   "en": "ten; fitting"
+  },
+  "deci": {
+   "zh": "十分之一",
+   "en": "one tenth"
+  },
+  "mari": {
+   "zh": "海",
+   "en": "sea"
+  },
+  "polis": {
+   "zh": "城邦（希腊 polis）",
+   "en": "city"
+  }
+ },
+ "merge_duplicate": {
+  "bio": {
+   "into": "combining_form",
+   "why": "与 combining_form:bio 重复，保留组合形式那条"
+  },
+  "astro": {
+   "into": "combining_form",
+   "why": "与 combining_form:astro 重复，保留组合形式那条"
+  },
+  "milli": {
+   "into": "prefix",
+   "why": "root:milli 与 prefix:milli 重复，保留前缀那条"
+  }
+ },
+ "keep_quarantine": {
+  "en:prefix": "en-/em- 异形需按词项判定，且与 en-（使…）和 in- 都有纠缠",
+  "an:prefix": "需与 -an 后缀及 privative an- 分开，逐词核验",
+  "retro:prefix": "与英语自由词 retro 同形，需按词项判定",
+  "retro:free_morpheme": "与拉丁前缀 retro- 同形，需按词项判定",
+  "ped:prefix": "与 ped-（脚）、ped-（儿童）同形，证据不足",
+  "ped:root": "与 ped-（脚）、ped-（儿童）同形，证据不足",
+  "in:suffix": "与 prefix in- 同形，释义与词类均缺证据",
+  "gen:suffix": "原释义错误（消息/真相），-gen 构词义需单独核验",
+  "it:suffix": "-it 词类与来源不足，不作通用后缀匹配",
+  "ter:root": "与 terr 近形、短字符串误匹配风险高",
+  "terr:root": "terra/territory 词族的共时关系待核，不与 ter 自动合并",
+  "ture:suffix": "与 -ure 释义完全重复（t + -ure），留着只会凑出 manufacture = -manu- + -fac- + -ture；-ure 已覆盖 nature / picture / culture / creature"
+ },
+ "revive": {
+  "MIN:prefix:in_negative": "新增否定义 in-，im-/il-/ir- 是其受语音环境制约的异形，独立成条后可参与匹配",
+  "MIN:prefix:milli": "与 root:milli 的重复已由合并解决，前缀条保留",
+  "MIN:root:it": "用户裁决：it（走）作为词根保留；slot 锁 final，只做词尾词根，不参与普通后缀匹配（it:suffix 仍隔离）",
+  "MIN:root:macule": "用户裁决：macule/macul-（玷污、斑点）补入；词例 immaculate / immaculately"
+ },
+ "scope_patch": {
+  "MIN:root:it": {
+   "scope": "listed",
+   "words": "exit transit transition initial initiate initiative ambition circuit",
+   "note": "it（走，拉丁 ire）只在这些词例里认：exit / transit / transition / initial / ambition 是真 it-；credit / profit / visit / edit / suit / limit 里的 -it 只是同形巧合"
+  },
+  "MIN:suffix:ar": {
+   "scope": "listed",
+   "words": "particular particularly particle particulate",
+   "note": "ar 只在这几个词里认：lunar/solar/popular 确实也含拉丁 -aris，但 lun-/sol-/popul- 不在词元库，硬拆会产出「未知词根+-ar」的假解，等补齐再放开；similar 是 -ilis，本就不该拆"
+  }
+ },
+ "add_morpheme": [
+  {
+   "id": "MIN:suffix:icul",
+   "form": "icul",
+   "canonical": "-icul-",
+   "mtype": "suffix",
+   "slot": "any",
+   "gloss_zh": "指小后缀：小…（拉丁 -icul-）",
+   "gloss_en": "diminutive",
+   "n_word": "0",
+   "variants": "",
+   "free_standing": "0",
+   "derived": "0",
+   "derived_from": "",
+   "sense_ambiguous": "0",
+   "sense_ids": "",
+   "legacy_ids": "",
+   "review_status": "curated",
+   "review_note": "大模型审计补入：particular 拆到最小所需",
+   "evidence_level": "A",
+   "analysis_scope": "synchronic",
+   "review_version": "audit100",
+   "wheel_ready": "1"
+  },
+  {
+   "id": "MIN:suffix:ar",
+   "form": "ar",
+   "canonical": "-ar",
+   "mtype": "suffix",
+   "slot": "final",
+   "gloss_zh": "形容词后缀：…的",
+   "gloss_en": "-ar, pertaining to",
+   "n_word": "0",
+   "variants": "",
+   "free_standing": "0",
+   "derived": "0",
+   "derived_from": "",
+   "sense_ambiguous": "0",
+   "sense_ids": "",
+   "legacy_ids": "",
+   "review_status": "curated",
+   "review_note": "大模型审计补入：particular 拆到最小所需",
+   "evidence_level": "A",
+   "analysis_scope": "synchronic",
+   "review_version": "audit100",
+   "wheel_ready": "1"
+  }
+ ],
+ "field_patch": {
+  "MIN:suffix:icul": {
+   "variant_of": "cle",
+   "gloss_zh": "指小后缀 -cle 的 -i- 扩展形（拉丁 -iculus / -icula）：小…",
+   "note_zh": "不是独立词元。拉丁指小后缀是 -culus/-cula，-i- 只是连接元音（part-i-cula 与 fasci-culus、auri-cula 同构）；按「最小语义」整体登记为 -cle 的变体"
+  },
+  "MIN:suffix:ar": {
+   "variant_of": "al",
+   "gloss_zh": "形容词后缀 -al 的异化变体（拉丁 -aris）：…的",
+   "note_zh": "拉丁 -alis 在含 l 的词干后异化为 -aris（particula→particularis、militaris、solaris、popularis），所以 particular 用 -ar 不用 -al"
+  }
+ }
+}

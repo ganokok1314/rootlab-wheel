@@ -1,0 +1,137 @@
+[
+  {
+    "word": "intensify",
+    "gloss_zh": "加强；强化",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这个词来自拉丁语，本就整体借用，记成让程度变强就好。",
+    "reason": "in-（进入；不）、tens（拉伸）、-ify（使…化）看似可切且均在表，但 intensify 实为整体借自拉丁 intendere 的过去分词 intensus 所成词干 intense 再加 -ify；in-＋tens 属拉丁构词层，现代英语中 tens 并不独立承担「拉伸」义，词源门槛不满足。按规则 3.1／5.4 判 HISTORICAL，禁止进 split。"
+  },
+  {
+    "word": "melissa",
+    "gloss_zh": "蜜蜂花，蜜里萨香草",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是个源自希腊语的植物名，本义是蜜蜂，记成一种香草就行。",
+    "reason": "melissa 为希腊语「蜜蜂」的整体借词兼植物专名（蜜蜂花），与表中 mell（蜂蜜）仅印欧语远亲，无现代构词关系；按规则 5.2／5.4 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "biopsy",
+    "gloss_zh": "活组织检查",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "医学上指取活组织来检查，拼合时省了一个音，先把意思记牢。",
+    "reason": "bio-（生命）与 -opsy（检查；检视）两词元均在表，但按实际拼写 bio＋opsy 中间省略一个 o，属连接元音缩合；C4 缩合规则默认关闭，需缩合规则，按实际拼写切不干净，故判 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "arc",
+    "gloss_zh": "弧，弧形；弧光",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是个单纯词，本身就是一个完整意思，指弧形或电弧，记住形状就好。",
+    "reason": "arc 为单纯词（拉丁 arcus 弓／弧整体借入），无「前缀＋词根＋后缀」结构，表中无可切分成分；判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "colitis",
+    "gloss_zh": "结肠炎",
+    "status": "ANALYZED",
+    "split": "col(大肠) + -itis(炎症；…炎（医学）)",
+    "morphemes": [
+      {
+        "form": "col",
+        "type": "root",
+        "table_form": "col",
+        "meaning": "大肠",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "itis",
+        "type": "suffix",
+        "table_form": "-itis",
+        "meaning": "炎症；…炎（医学）",
+        "source": "后缀"
+      }
+    ],
+    "teacher_explanation": "col是大肠，itis是炎症，大肠一发炎，就成了结肠炎。",
+    "reason": "col 须取表中「大肠」义，不可取「耕种」义（col/cult 变体指耕种，此处属同形异源，须分开）；-itis 为医学「炎症」后缀。按实际拼写 col＋itis 拼回 colitis 完全吻合，两词元均在 v2 表且在现代构词中确指结肠炎症，三重门槛全过，判 ANALYZED。"
+  },
+  {
+    "word": "sway",
+    "gloss_zh": "摇摆，影响力；摇动，支配",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这是一个地道的本族词，形容来回摇，也引申出支配力，记住两种用法。",
+    "reason": "sway 为英语本族单纯词（古英语 swēgian 摇动），无表内前缀／词根／后缀结构，无法可靠拆分；判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "whichever",
+    "gloss_zh": "无论哪一个，任何一个",
+    "status": "COMPOUND",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "由 which 和 ever 两个现成词拼成，表示无论哪个，连起来理解即可。",
+    "reason": "whichever 由两个表外自由整词 which＋ever 复合而成，属复合词，与「前缀＋词根＋后缀」不是同一套构词；按规则 5.1 不补词元、暂不拆分，判 COMPOUND。"
+  },
+  {
+    "word": "vicious",
+    "gloss_zh": "邪恶的，堕落的，恶毒的",
+    "status": "ANALYZED",
+    "split": "vic(缺陷；罪恶) + -ious(有…性质的；充满…的)",
+    "morphemes": [
+      {
+        "form": "vic",
+        "type": "root",
+        "table_form": "vic",
+        "meaning": "缺陷；罪恶",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "ious",
+        "type": "suffix",
+        "table_form": "-ious",
+        "meaning": "有…性质的；充满…的（-ous 的变体）",
+        "source": "后缀"
+      }
+    ],
+    "teacher_explanation": "vic是缺陷和罪恶，ious把词变成形容词，有恶习的，自然就恶毒了。",
+    "reason": "vic（缺陷；罪恶，与 viti 为表中登记变体）＋ -ious（-ous 的正式变体，v2 已补录）。按实际拼写 vic＋ious 拼回 vicious 完全吻合，两词元均在 v2 表且在现代构词中确指「有恶习的／邪恶的」，三重门槛全过，判 ANALYZED。"
+  },
+  {
+    "word": "exaggerate",
+    "gloss_zh": "夸大，夸张",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "这个词来自拉丁语，本义是堆得过高，现在指把事情说得过头。",
+    "reason": "表面可切为 ex-＋ag＋ger＋-ate 且各片段均在表，但真实词源是 ex-＋aggerare（堆积），agger 表外；ag（行动）与 ger（携带）只是字母碎片，并非独立词元；ad-→ag- 仅存于拉丁构词层，不得当现代前缀变体。按规则 3.1／5.4 判 HISTORICAL，禁止进 split。"
+  },
+  {
+    "word": "upgrade",
+    "gloss_zh": "升级，上升；使升级，提升",
+    "status": "ANALYZED",
+    "split": "up-(向上；在上) + grad(走)",
+    "morphemes": [
+      {
+        "form": "up",
+        "type": "prefix",
+        "table_form": "up-",
+        "meaning": "向上；在上",
+        "source": "前缀"
+      },
+      {
+        "form": "grad",
+        "type": "root",
+        "table_form": "grad",
+        "meaning": "走",
+        "source": "字根-中文含义"
+      }
+    ],
+    "teacher_explanation": "up是向上，grad是走，一步步往上走，就升了级。",
+    "reason": "up-（向上；在上）＋ grad（走），按实际拼写 up＋grad 拼回 upgrade 完全吻合；词尾 -e 不发音，非词元，不计入 morphemes。两词元均在 v2 表且在现代构词中确指「向上走／提升」，三重门槛全过，判 ANALYZED。"
+  }
+]

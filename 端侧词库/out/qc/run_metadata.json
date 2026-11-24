@@ -1,0 +1,21 @@
+{
+  "tool_version": "0.1.0",
+  "run_id": "20261123T002351Z",
+  "run_at_utc": "2026-11-23T00:23:51.894741+00:00",
+  "target_lexemes": 14683,
+  "morpheme_inventory_records": 13914,
+  "analysis_records": 14683,
+  "status_counts": {
+    "UNRESOLVED": 422,
+    "PASS": 6964,
+    "REVIEW": 7297
+  },
+  "blocklist_sha256": "301cb1501761614c3101914c2f7752d23aec5861889aca60daf415575b43276f",
+  "limitations": [
+    "Heuristic QC scaffold, not an English morphology parser.",
+    "Candidate inventory presence is not proof of a morpheme in a specific word.",
+    "Semantic_check is an asserted review field, not independently inferred by this script.",
+    "PASS means implemented checks passed; it is not linguist certification.",
+    "Do not import output directly into production without benchmark adjudication."
+  ]
+}

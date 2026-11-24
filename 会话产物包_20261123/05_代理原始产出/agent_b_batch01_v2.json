@@ -1,0 +1,107 @@
+[
+  {
+    "word": "postwar",
+    "gloss_zh": "战后的",
+    "status": "COMPOUND",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "战争打完以后进入的时期，我们就叫战后，挺直观",
+    "reason": "post- 虽在 v2 前缀表（在后；之后），但 war 为表外自由整词，二者构成复合词 post+war，非「前缀+词根+后缀」构词；按 C1 不补词元，标 COMPOUND，暂不拆分。"
+  },
+  {
+    "word": "travelling",
+    "gloss_zh": "旅行的，旅行用的，移动的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "出门在外到处走就是旅行，词尾带ing表示正在旅途当中",
+    "reason": "travel 为表外自由整词，-ing 是现在分词/形容词语法标记（规则 3.5 非词元）；词干表外，无可拆分词元，按规则标 NOT_ANALYZABLE，暂不拆分。"
+  },
+  {
+    "word": "continuously",
+    "gloss_zh": "不断地，连续地",
+    "status": "NEEDS_REVIEW",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "一件事接连不断、一直延续，就是连续地，中间的音是连读来的",
+    "reason": "con-（com- 在 t 前的同化形式，一起）＋ tin（持有；保持）＋ u ＋ -ous ＋ -ly 中，u 非词元；-uous 缺一手词典明确条目，按 5.4/5.5 词源待复核，标 NEEDS_REVIEW，暂不拆分。"
+  },
+  {
+    "word": "manifest",
+    "gloss_zh": "载货单；显然的；表明",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "清楚摆在眼前让人一看就明白，就是显然；名词指列清货物的清单",
+    "reason": "man（手/停留）、fest（节日）虽在表内，但 -festus 词源存疑且与 fest 不同源，man 亦非此词真实来源；整体借词，属历史关联，按规则标 HISTORICAL，禁止进 split，暂不拆分。"
+  },
+  {
+    "word": "overtake",
+    "gloss_zh": "赶上；突然降临；压倒；代替",
+    "status": "COMPOUND",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "从后面追上并超过去，就是赶上、超越，也可指事情突然降临",
+    "reason": "over- 虽在 v2 前缀表（在上；越过；过度），但 take 为表外自由整词，属复合词 over+take，非「前缀+词根+后缀」构词；按 C1 标 COMPOUND，暂不拆分。"
+  },
+  {
+    "word": "distort",
+    "gloss_zh": "扭曲，歪曲；曲解，篡改",
+    "status": "ANALYZED",
+    "split": "dis-(不；分开；相反) + tort(扭；拧)",
+    "morphemes": [
+      {
+        "form": "dis-",
+        "type": "prefix",
+        "table_form": "dis-",
+        "meaning": "不；分开；相反",
+        "source": "前缀"
+      },
+      {
+        "form": "tort",
+        "type": "root",
+        "table_form": "tort",
+        "meaning": "扭；拧",
+        "source": "字根-中文含义"
+      }
+    ],
+    "teacher_explanation": "dis表相反，tort是拧，往反方向拧歪，就是扭曲歪曲",
+    "reason": "dis- 见前缀表（不；分开；相反），tort 见字根-中文含义表（扭；拧，A 类已补录，变体 tors 见字根-变体段 884 行）；dis- 在 t 前不发生同化，拼写 dis+tort 与原词完全吻合，现代构词义为「扭向反面、弄歪」，三重门槛全过。"
+  },
+  {
+    "word": "sophomore",
+    "gloss_zh": "（大学）二年级生；二年级学生的",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "大学二年级学生叫sophomore，传说源自聪明的傻瓜这个玩笑说法",
+    "reason": "soph（聪明的；智慧）、mor（习俗）虽在表内，但「sophos+moros=wise fool」是民间词源；真实来源为 sophister/sophumer（大学辩论者），属历史关联，按规则标 HISTORICAL，暂不拆分。"
+  },
+  {
+    "word": "recreational",
+    "gloss_zh": "消遣的，娱乐的",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "忙完后放松身心、图个开心，就是消遣娱乐，本义是恢复精力",
+    "reason": "recreatio < recreare = re-（恢复，非「再」）＋ creare，英语为整体借词；cre（制造；生长）不参与该词现代构词，属历史关联，按规则标 HISTORICAL，暂不拆分。"
+  },
+  {
+    "word": "ruine",
+    "gloss_zh": "路因碱",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "路因碱是个药名，按读音译过来的，记住这个音就好",
+    "reason": "[医]「路因碱」为音译药名，属单纯词/音译名，无构词结构，按规则标 NOT_ANALYZABLE，暂不拆分。"
+  },
+  {
+    "word": "entertaining",
+    "gloss_zh": "使人愉快的，有趣的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "teacher_explanation": "好玩、让人开心就是有趣的，词尾ing把它变成形容词，形容事物讨喜",
+    "reason": "词干 entertain 为表外自由整词，其 entre- 来自 inter-，与表中 enter（肠）同形异源（规则 5.4 B 类）；-ing 为屈折/派生语法标记（规则 3.5 非词元），按规则标 NOT_ANALYZABLE，暂不拆分。"
+  }
+]

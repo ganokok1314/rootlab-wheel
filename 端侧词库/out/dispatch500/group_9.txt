@@ -1,0 +1,41 @@
+# 第9组 40词
+1. inject | W005670 | 现切分:in- + -ject- | 词义:注射, 注入, 使入轨 | [医] 注射
+2. microphone | W005671 | 现切分:micro- + phone | 词义:扩音器, 麦克风 | [医] 扩音器, 传声器
+3. bracket | W005672 | 现切分:bracket | 词义:支架, 括弧, 托架 | 装托架, 括入括弧 | [计] 方括号; 括号
+4. goodbye | W005673 | 现切分:goodbye | 词义:interj. 再见
+5. realization | W005674 | 现切分:real + -ize + -ation | 词义:实现, 领悟, 实得 | [医] 现实化, 实现
+6. aluminium | W005675 | 现切分:aluminium | 词义:铝 | 铝的
+7. meadow | W005676 | 现切分:meadow | 词义:草地, 牧场
+8. unreasonable | W005677 | 现切分:un- + reason + -able | 词义:不合理的, 过度的, 不切实际的 | [法] 不讲道理的, 非理智的, 不合理的
+9. cherry | W005678 | 现切分:cherry | 词义:樱桃, 樱桃树, 樱桃色 | [医] 樱桃
+10. eldest | W005679 | 现切分:eldest | 词义:最年长的, 排行中第一的 | 最年长者, 排行中第一者
+11. defy | W005680 | 现切分:defy | 词义:藐视, 挑衅, 使落空 | 挑战
+12. unwilling | W005681 | 现切分:unwilling | 词义:不愿意的, 勉强的 | [法] 不愿意的, 勉强的, 不服从的
+13. magical | W005682 | 现切分:magic + -al | 词义:魔术的, 有魔力的, 不可思议的
+14. plug | W005683 | 现切分:plug | 词义:塞子, 栓, 插头 | 插入, 塞住, 接插头 | 被塞住
+15. reconcile | W005684 | 现切分:reconcile | 词义:使和解, 调停, 使和谐, 使一致, 使听从 | [经] 对帐, 使一致
+16. nicely | W005685 | 现切分:nice + -ly | 词义:漂亮地, 谨慎地, 恰好地
+17. wallet | W005686 | 现切分:wallet | 词义:皮夹 | [法] 皮包, 皮夹, 钱袋
+18. uneasy | W005687 | 现切分:un- + easy | 词义:心神不安的, 不自在的, 不稳定的, 不舒服的
+19. lunchtime | W005688 | 现切分:lunch + time | 词义:午餐时间
+20. fundamentally | W005689 | 现切分:fundamental + -ly | 词义:基础, 首要, 主要, 十分重要, 基本, 根本, 原始, 基频, 基音, 基谐波
+21. accord | W005690 | 现切分:ac- + -cord- | 词义:一致, 调和, 协定 | 给与, 使一致 | 相符合
+22. heap | W005691 | 现切分:heap | 词义:堆, 许多, 累积 | 堆积, 装满 | [计] 堆
+23. wildly | W005692 | 现切分:wild + -ly | 词义:狂暴地, 激动地, 狂热地, 鲁莽地, 轻率地
+24. axis | W005693 | 现切分:axis | 词义:轴 | [计] 坐标轴
+25. bundle | W005694 | 现切分:bundle | 词义:捆, 束 | 包扎, 胡乱塞进 | 匆忙离开
+26. applause | W005695 | 现切分:applause | 词义:鼓掌, 喝彩, 赞许
+27. spontaneous | W005696 | 现切分:spontaneous | 词义:自然的, 自发的, 未经琢磨的 | [医] 自发的, 特发的, 自生的
+28. reluctantly | W005697 | 现切分:reluctant + -ly | 词义:不情愿地, 勉强地
+29. suitcase | W005698 | 现切分:suit + case | 词义:手提箱
+30. evenly | W005699 | 现切分:even + -ly | 词义:平衡地, 平坦地, 平等地
+31. vaguely | W005700 | 现切分:vague + -ly | 词义:含糊地, 暧昧地
+32. clearance | W005701 | 现切分:clearance | 词义:清除, 间隙 | [化] 间隙; 空隙
+33. unusually | W005702 | 现切分:un- + usually | 词义:不寻常地, 异乎寻常地, (非正式)非常
+34. financing | W005703 | 现切分:financing | 词义:融资, 理财, 筹集的资金 | [经] 筹措资金, 理财
+35. reluctance | W005704 | 现切分:reluctance | 词义:不情愿, 勉强 | [电] 磁阻
+36. harder | W005705 | 现切分:hard + -er | 词义:更难的；更努力的；更坚固的（hard的比较级）
+37. presently | W005706 | 现切分:present + -ly | 词义:目前, 不久
+38. admiration | W005707 | 现切分:admire + -ation | 词义:赞赏, 钦佩, 引人赞赏的对象
+39. fried | W005708 | 现切分:fry + -ed | 词义:油炸的
+40. simplicity | W005709 | 现切分:simply + city | 词义:单纯, 简朴, 朴素, 坦率, 天真 | [计] 简明性

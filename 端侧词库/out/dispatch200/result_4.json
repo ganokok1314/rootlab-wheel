@@ -1,0 +1,885 @@
+[
+ {
+  "word": "canterbury",
+  "gloss_zh": "坎特伯雷（英国宗教朝圣地名）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有地名（英国肯特郡城市，中世纪宗教朝圣地），按 v3.3 §5.2 专名归 NOT_ANALYZABLE、暂不拆分。Etymonline canterbury：古英语 Cantware-buruh（fortified town of the Kentish people），由 Cant-ware（肯特人）+ buruh（设防城镇，即 borough）构成；词源虽可辨认，但成分 Cant-/burh 不在 v2 表且属专名，不作硬拆。 ｜v3.4：音变/缩合/截短/专名类，按 §5.6 固化整词口径，不再列 rule_gap。"
+ },
+ {
+  "word": "predominantly",
+  "gloss_zh": "主要地；显著地；大多数地",
+  "status": "ANALYZED",
+  "split": "pre-(在前；加强) + domin(统治) + -ant(有…性质的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "pre",
+    "type": "prefix",
+    "table_form": "pre-",
+    "meaning": "在前；预先",
+    "source": "前缀"
+   },
+   {
+    "form": "domin",
+    "type": "root",
+    "table_form": "domin",
+    "meaning": "统治",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ant",
+    "type": "suffix",
+    "table_form": "-ant",
+    "meaning": "…的；处于…状态的",
+    "source": "后缀"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "四词元全在 v2 表且拼回吻合：pre-+domin+-ant+-ly=predominantly。Etymonline predominant：1570s，from Medieval Latin praedominantem，from Latin prae 'before' + dominari 'to rule' ← dominus 'lord'（v2 表 domin=统治，pre-=在前）。-ant 形容词后缀、-ly 副词后缀按 v3.3 均拆出并计入 morphemes。"
+ },
+ {
+  "word": "torch",
+  "gloss_zh": "火把；火炬；启发之物",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline torch：mid-13c. torche，from Old French torche，said to be (Watkins) probably from Vulgar Latin torca, alteration of Late Latin torqua, from Latin torquere 'to twist'。词典只给出来源语言链并标 probably，未写出可辨认的英语复合成分，无可拆词元，按 v3.3 §4 判 HISTORICAL。"
+ },
+ {
+  "word": "kidney",
+  "gloss_zh": "肾；个性",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词，来源不明。Etymonline kidney：early 14c. kidenere, a word of unknown origin, perhaps a compound of Old English cwid 'womb' + ey 'egg'（指器官形状）。词典明确标 unknown origin，所谓复合仅为推测（perhaps），无可确认成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "knight",
+  "gloss_zh": "骑士；爵士",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline knight：Old English cniht 'boy, youth; servant, attendant'，common to the nearby Germanic languages, of unknown origin。词源不明且无可辨认复合成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "documentation",
+  "gloss_zh": "文件（总称）；文档编制",
+  "status": "ANALYZED",
+  "split": "document(文件；记录) + -ation(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "document",
+    "type": "stem",
+    "table_form": "document",
+    "meaning": "文件；记录（源自拉丁 documentum ← docere 教导）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "document",
+     "note": "from Latin documentum 'a lesson, proof,' from docere 'to teach'；v2 表 doc=教导，document 作整体英语词干"
+    }
+   },
+   {
+    "form": "ation",
+    "type": "suffix",
+    "table_form": "-ation",
+    "meaning": "…的动作或结果（名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "documentation",
+     "note": "from document + -ation；-ation 为名词后缀（= -ate + -ion），不在 v2 表，走通道②"
+    }
+   }
+  ],
+  "reason": "document + -ation 拼回吻合。Etymonline documentation：from document + -ation；document ← Latin documentum ← docere 'to teach'（v2 表 doc=教导）。document 含连接元音 u（doc+u+ment），按 §3.5 连接元音非词元，故 document 整体作词典词干；-ation 不在 v2 表，走通道②并附 evidence。"
+ },
+ {
+  "word": "inclusion",
+  "gloss_zh": "包含；内含物；蕴含",
+  "status": "ANALYZED",
+  "split": "in-(在内；进入) + clus(关闭) + -ion(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "进入；在内",
+    "source": "前缀"
+   },
+   {
+    "form": "clus",
+    "type": "root",
+    "table_form": "clus",
+    "meaning": "关闭",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "三词元全在 v2 表且拼回吻合：in-+clus+-ion=inclusion。Etymonline inclusion：from Latin inclusio, from includere 'to shut in' = in- + claudere（= v2 表 clus/clud/close 关闭）。-ion 名词后缀按规则拆出并计入。"
+ },
+ {
+  "word": "booklet",
+  "gloss_zh": "小册子",
+  "status": "ANALYZED",
+  "split": "book(书) + -let(小的…)",
+  "morphemes": [
+   {
+    "form": "book",
+    "type": "stem",
+    "table_form": "book",
+    "meaning": "书",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "booklet",
+     "note": "from book + -let；book 为自由英语词干"
+    }
+   },
+   {
+    "form": "let",
+    "type": "suffix",
+    "table_form": "-let",
+    "meaning": "小的…",
+    "source": "后缀"
+   }
+  ],
+  "reason": "book + -let 拼回吻合。Etymonline booklet：from book + -let；book 为自由英语词干（古英语 bōc），走通道②；-let 为 v2 表登记后缀（小的…），走通道①。两词元来源分标清晰。"
+ },
+ {
+  "word": "healing",
+  "gloss_zh": "治愈的；恢复健康的；修复",
+  "status": "ANALYZED",
+  "split": "heal(治愈) + -ing(现在分词/…的)",
+  "morphemes": [
+   {
+    "form": "heal",
+    "type": "stem",
+    "table_form": "heal",
+    "meaning": "治愈",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "heal",
+     "note": "Old English hǣlan 'to heal, cure'；heal 为自由英语词干"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "heal + -ing 拼回吻合。heal 为自由英语词干（古英语 hǣlan），走通道②；-ing 为 v2 表登记后缀，按 v3.3 §3.5 必须拆出并计入 morphemes。"
+ },
+ {
+  "word": "abolition",
+  "gloss_zh": "废除；废奴运动",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词，构词成分存疑。Etymonline abolition：1520s，from Latin abolitionem，noun of action from past-participle stem of abolere 'destroy'；abolish 条下称 abolere 'perhaps from ab (off, away) + the second element of adolere (to grow)'，但又说 the Latin word rather could be from a root in common with Greek olluein 'destroy'，Tucker 亦指出词形混淆。词典只标 perhaps、未确认可辨认的 A+B 成分，且 v2 表 ol=气味 与此处'生长'义同形异源、表中无 -ition 后缀，故不硬拆，按 §4 判 HISTORICAL。"
+ },
+ {
+  "word": "literacy",
+  "gloss_zh": "读写能力；识字；精通文学",
+  "status": "ANALYZED",
+  "split": "liter(字母；文字) + -acy(…的状态/性质)",
+  "morphemes": [
+   {
+    "form": "liter",
+    "type": "root",
+    "table_form": "liter",
+    "meaning": "字母；文字",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "acy",
+    "type": "suffix",
+    "table_form": "-acy",
+    "meaning": "…的状态或性质（名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "literacy",
+     "note": "1883, from literate + -acy；-acy 为名词后缀（状态/性质），不在 v2 表，走通道②"
+    }
+   }
+  ],
+  "reason": "liter + -acy 拼回吻合。Etymonline literacy：1883，from literate + -acy；liter 为 v2 表登记词根（字母；文字，源自拉丁 littera），-acy 为名词后缀，不在 v2 表，走通道②并附 evidence。"
+ },
+ {
+  "word": "destiny",
+  "gloss_zh": "命运；定数",
+  "status": "ANALYZED",
+  "split": "destin(注定；命运) + -y(…的状态)",
+  "morphemes": [
+   {
+    "form": "destin",
+    "type": "stem",
+    "table_form": "destin",
+    "meaning": "注定；命运（拉丁 destinare）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "destiny",
+     "note": "late 14c., from Old French destinee, from Latin destinare 'to make fast, establish' = de- 'from, down' + stare 'to stand'；destin 作词典词干"
+    }
+   },
+   {
+    "form": "y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态/性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "destin + -y 拼回吻合。Etymonline destiny：late 14c. ← Old French destinee ← Latin destinare 'to make fast, establish'，即 de-（v2 表前缀，向下/加强）+ stare 'to stand'（v2 表 st(a)=站；设立）。因中间成分无法在英语层面干净切分，destin 整体作词典词干走通道②，-y 为 v2 表后缀。"
+ },
+ {
+  "word": "disclosure",
+  "gloss_zh": "揭发；泄露；披露的事实",
+  "status": "ANALYZED",
+  "split": "dis-(分开；相反) + clos(关闭) + -ure(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "dis",
+    "type": "prefix",
+    "table_form": "dis-",
+    "meaning": "不；分开；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "clos",
+    "type": "root",
+    "table_form": "close",
+    "meaning": "关闭",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ure",
+    "type": "suffix",
+    "table_form": "-ure",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "dis-+clos+-ure 拼回吻合（clos 为 close 脱落词尾 e 的形态，同 v3.3 不发音 e 脱落处理）。Etymonline disclosure：from disclose + -ure；disclose = dis- + close（v2 表 close/clus=关闭）。-ure 为 v2 表名词后缀，三词元全走通道①。"
+ },
+ {
+  "word": "binding",
+  "gloss_zh": "装订；联编；绑定；捆绑",
+  "status": "ANALYZED",
+  "split": "bind(捆；绑) + -ing(现在分词/…的)",
+  "morphemes": [
+   {
+    "form": "bind",
+    "type": "stem",
+    "table_form": "bind",
+    "meaning": "捆；绑",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "bind",
+     "note": "Old English bindan 'to bind'；bind 为自由英语词干"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "bind + -ing 拼回吻合。bind 为自由英语词干（古英语 bindan），走通道②；-ing 为 v2 表后缀，按 v3.3 必须拆出并计入。"
+ },
+ {
+  "word": "bargaining",
+  "gloss_zh": "讨价还价；谈判；议价",
+  "status": "ANALYZED",
+  "split": "bargain(议价；交易) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "bargain",
+    "type": "stem",
+    "table_form": "bargain",
+    "meaning": "议价；交易",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "bargain",
+     "note": "c.1400, from Old French bargaignier 'to haggle over the price'；bargain 为自由英语词干"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "bargain + -ing 拼回吻合。bargain 为自由英语词干（古法语 bargaignier），走通道②；-ing 为 v2 表后缀，按 v3.3 拆出并计入。"
+ },
+ {
+  "word": "solo",
+  "gloss_zh": "独奏；独唱；单独表演；单独的",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline solo：1690s，from Italian solo 'alone'，from Latin solus 'alone'（词源不明，perhaps related to se 'oneself'）。词典只给来源语言与原义，无可辨认的英语复合成分；虽 v2 表有词根 sol=单独的，但词末 -o 为意大利语阳性词尾而非英语词元，若拆为 sol+-o 属硬拆。按 §4 判 HISTORICAL。"
+ },
+ {
+  "word": "fusion",
+  "gloss_zh": "熔合物；结合；熔合；聚变",
+  "status": "ANALYZED",
+  "split": "fus(注入；倒入) + -ion(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "fus",
+    "type": "root",
+    "table_form": "fuse",
+    "meaning": "注入；倒入",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "fus+-ion 拼回吻合（fus 为 v2 表词根 fuse 脱落词尾 e 的形态）。Etymonline fusion：from Latin fusio, from fus-（past-participle stem of fundere 'to pour'）= v2 表 fuse=注入；倒入。-ion 为 v2 表名词后缀，两词元全走通道①。"
+ },
+ {
+  "word": "leak",
+  "gloss_zh": "漏洞；漏处；泄漏；使渗漏",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词，来源不确定。Etymonline leak：late 14c. leken 'to leak', possibly from Old English hleccan 或 from Old Norse，来源存疑，无可辨认复合成分。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "greenhouse",
+  "gloss_zh": "温室",
+  "status": "ANALYZED",
+  "split": "green(绿色的) + house(房屋)",
+  "morphemes": [
+   {
+    "form": "green",
+    "type": "stem",
+    "table_form": "green",
+    "meaning": "绿色的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "greenhouse",
+     "note": "1660s, 'house for growing plants,' from green + house；两成分均为自由词干"
+    }
+   },
+   {
+    "form": "house",
+    "type": "stem",
+    "table_form": "house",
+    "meaning": "房屋",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "greenhouse",
+     "note": "from green + house；house 为自由词干"
+    }
+   }
+  ],
+  "reason": "green + house 拼回吻合。Etymonline greenhouse：1660s 'a house for growing plants,' from green + house。两个自由整词词干按 §3.7 作复合词拆出，type=stem，均走通道②并附 evidence。"
+ },
+ {
+  "word": "maid",
+  "gloss_zh": "少女；未婚女子；女仆",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline maid：mid-13c.，为 maiden 的缩略形式（a shortened form of maiden），义为 young woman, girl。maid 在现代英语中为单一自由词干，无词缀可拆，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "trillion",
+  "gloss_zh": "大量；兆（万亿）",
+  "status": "ANALYZED",
+  "split": "tri-(三) + -llion(百万量级)",
+  "morphemes": [
+   {
+    "form": "tri",
+    "type": "prefix",
+    "table_form": "tri-",
+    "meaning": "三",
+    "source": "前缀"
+   },
+   {
+    "form": "llion",
+    "type": "suffix",
+    "table_form": "-llion",
+    "meaning": "百万量级（大数后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "trillion",
+     "note": "'from French trillion, from Italian trilione; see tri- + million'（tri- 三 + million 缩合为 -llion）"
+    }
+   }
+  ],
+  "reason": "v3.4 改判（补词元）：Etymonline trillion 源自 French trillion ← Italian trilione，即 tri- + million 缩合。按实际拼写 tri+-llion 拼回 trillion 完全吻合。-llion（百万量级大数后缀）已按 v3.4 补入字根表并附词典 evidence（通道②），tri- 为表内前缀（通道①）。三重门槛全过，改判 ANALYZED。"
+ },
+ {
+  "word": "corps",
+  "gloss_zh": "军；队；部队；兵种；团体",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline corps：1704，from French corps d'armée，from French corps 'body' ← Latin corpus 'body'。corps 单复数同形，词末 -s 为法语/拉丁 corpus 的一部分、并非英语复数词缀；故现切分 corp+-s 不能成立。按 §4 判 HISTORICAL。 ｜v3.4：音变/缩合/截短/专名类，按 §5.6 固化整词口径，不再列 rule_gap。"
+ },
+ {
+  "word": "loving",
+  "gloss_zh": "亲爱的；钟情的；忠诚的",
+  "status": "ANALYZED",
+  "split": "lov(爱) + -ing(…的)",
+  "morphemes": [
+   {
+    "form": "lov",
+    "type": "stem",
+    "table_form": "love",
+    "meaning": "爱",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "love",
+     "note": "Old English lufu 'love'；love 为自由英语词干，词尾不发音 e 脱落写 lov"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "love + -ing，词尾不发音 e 脱落后 form 写 lov+-ing，拼回 loving。love 为自由英语词干（古英语 lufu）走通道②；-ing 为 v2 表后缀，按 v3.3 拆出计入。"
+ },
+ {
+  "word": "fertility",
+  "gloss_zh": "肥沃；丰饶；生产力；生育力",
+  "status": "ANALYZED",
+  "split": "fertil(多产的；肥沃的) + -ity(…的状态/性质)",
+  "morphemes": [
+   {
+    "form": "fertil",
+    "type": "stem",
+    "table_form": "fertile",
+    "meaning": "多产的；肥沃的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fertility",
+     "note": "from Latin fertilis 'fruitful, productive,' from ferre 'to bear'（v2 表 fer=结果实）；fertile 词尾不发音 e 脱落写 fertil"
+    }
+   },
+   {
+    "form": "ity",
+    "type": "suffix",
+    "table_form": "-ity",
+    "meaning": "…的状态或性质（名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fertility",
+     "note": "from Latin fertilis + -ity（状态名词后缀），不在 v2 表，走通道②"
+    }
+   }
+  ],
+  "reason": "fertile + -ity，词尾不发音 e 脱落后 form 写 fertil+-ity，拼回 fertility。Etymonline fertility ← Latin fertilis 'fruitful' ← ferre 'to bear'（v2 表 fer=结果实）。-ity 不在 v2 表，走通道②并附 evidence。"
+ },
+ {
+  "word": "emergence",
+  "gloss_zh": "出现；浮现；发生",
+  "status": "ANALYZED",
+  "split": "e-(出；向外) + merg(沉浸；浸没) + -ence(…的动作/状态)",
+  "morphemes": [
+   {
+    "form": "e",
+    "type": "prefix",
+    "table_form": "ex-",
+    "meaning": "出；向外；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "merg",
+    "type": "root",
+    "table_form": "merg",
+    "meaning": "沉浸；浸没",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ence",
+    "type": "suffix",
+    "table_form": "-ence",
+    "meaning": "…的动作或状态（名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "emergence",
+     "note": "from Latin emergere 'to bring forth' = e- 'out' + mergere 'to dip, plunge'；-ence 为名词后缀（-ance 变体），不在 v2 表，走通道②"
+    }
+   }
+  ],
+  "reason": "e-+merg+-ence 拼回吻合（e 为 ex- 在 m 前的缩合变体，emerg+ence=emergence）。Etymonline emergence ← Latin emergere = e- 'out' + mergere 'plunge'（v2 表 merg=沉浸；浸没）。-ence 不在 v2 表，走通道②；ex-/merg 走通道①。"
+ },
+ {
+  "word": "grouping",
+  "gloss_zh": "分组；分组的",
+  "status": "ANALYZED",
+  "split": "group(组；群) + -ing(现在分词/…的)",
+  "morphemes": [
+   {
+    "form": "group",
+    "type": "stem",
+    "table_form": "group",
+    "meaning": "组；群",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "group",
+     "note": "late 17c., from French groupe 'cluster, group'；group 为自由英语词干"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "group + -ing 拼回吻合。group 为自由英语词干（法语 groupe），走通道②；-ing 为 v2 表后缀，按 v3.3 拆出并计入。"
+ },
+ {
+  "word": "homicide",
+  "gloss_zh": "杀人；杀人者",
+  "status": "ANALYZED",
+  "split": "homi(人) + cide(切；杀)",
+  "morphemes": [
+   {
+    "form": "homi",
+    "type": "stem",
+    "table_form": "homo",
+    "meaning": "人",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "homicide",
+     "note": "from Latin homicidium 'manslaughter' = homo 'man' + -cidium 'act of killing'；homi- 为 homo 的结合词干，走通道②"
+    }
+   },
+   {
+    "form": "cide",
+    "type": "root",
+    "table_form": "cide",
+    "meaning": "切割；杀",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "homi+cide 拼回吻合。Etymonline homicide：early 13c. ← Latin homicidium = homo 'man' + -cidium（← caedere 'to kill, cut down'，v2 表 cide=切割，此处义为'杀'）。homi- 为词典词干走通道②（v2 表 hum=人 拼写不符，不用）；cide 走通道①。"
+ },
+ {
+  "word": "herd",
+  "gloss_zh": "兽群；人群；牧人；放牧",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline herd：Old English heord 'flock, herd'（PIE *kerdho- 'group'）。herd 本身为单一自由词干；v2 表 -herd（…的看守人；牧人）是构成 shepherd 等复合词的后缀，与独立词 herd 不同层面，不构成 herd 的词元，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "passionate",
+  "gloss_zh": "热情的；热烈的；易怒的；热恋的",
+  "status": "ANALYZED",
+  "split": "pass(遭受；感受) + -ion(…的状态) + -ate(有…的)",
+  "morphemes": [
+   {
+    "form": "pass",
+    "type": "root",
+    "table_form": "pass",
+    "meaning": "遭受；感受",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   },
+   {
+    "form": "ate",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "有…的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "pass+-ion+-ate 拼回吻合（passion+ate=passionate）。Etymonline passion ← Latin passio 'suffering, passion' ← pati 'to suffer'（v2 表 pass=遭受，pat 为其同义形式）；-ate 为 v2 表形容词后缀（有…的）。三词元全走通道①。"
+ },
+ {
+  "word": "biblical",
+  "gloss_zh": "圣经的",
+  "status": "ANALYZED",
+  "split": "bibl(书) + -ical(…的)",
+  "morphemes": [
+   {
+    "form": "bibl",
+    "type": "root",
+    "table_form": "bibl",
+    "meaning": "书",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ical",
+    "type": "suffix",
+    "table_form": "-ical",
+    "meaning": "…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "bibl+-ical 拼回吻合。Bible ← Greek biblos 'book'（v2 表 bibl=书，为 Bible 的来源词根）；-ical 为 v2 表形容词后缀（…的）。两词元全走通道①。"
+ },
+ {
+  "word": "brow",
+  "gloss_zh": "眉毛；额",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline brow：Old English brū 'eyebrow, brow'（PIE *bhru- 'eyebrow'）。单一自由词干，无可辨认复合成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "addiction",
+  "gloss_zh": "入迷；瘾；癖嗜",
+  "status": "ANALYZED",
+  "split": "ad-(朝向；加强) + dict(说) + -ion(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "ad",
+    "type": "prefix",
+    "table_form": "ad-",
+    "meaning": "朝向；至；为",
+    "source": "前缀"
+   },
+   {
+    "form": "dict",
+    "type": "root",
+    "table_form": "dict",
+    "meaning": "说",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "ad-+dict+-ion 拼回吻合（ad+dict=addict，双 d 相接）。Etymonline addiction：1520s ← Latin addictus 'given over, devoted' ← addicere 'to give over, assign' = ad- 'to' + dicere 'to say'（v2 表 dict=说，dic 为其同义形式）。-ion 为 v2 表名词后缀，三词元全走通道①。"
+ },
+ {
+  "word": "wee",
+  "gloss_zh": "很小的；微小的；一点点",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词，来源不明。Etymonline wee：early 15c.，from Middle English we 'small, little'，来源不确定。无可辨认复合成分，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "psychiatrist",
+  "gloss_zh": "精神病医生；精神病学家",
+  "status": "ANALYZED",
+  "split": "psych(心智；灵魂) + iatr(治疗；医疗) + -ist(…的人)",
+  "morphemes": [
+   {
+    "form": "psych",
+    "type": "root",
+    "table_form": "psych",
+    "meaning": "灵魂；心智",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "iatr",
+    "type": "stem",
+    "table_form": "iatr",
+    "meaning": "治疗；医疗",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "psychiatry",
+     "note": "from Greek psykhē 'mind' + iatreia 'healing, care'（from iatros 'healer'）；iatr 为词典词干，不在 v2 表，走通道②"
+    }
+   },
+   {
+    "form": "ist",
+    "type": "suffix",
+    "table_form": "-ist",
+    "meaning": "…的人（从事/信奉）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "psych+iatr+-ist 拼回吻合。Etymonline psychiatry：1846 ← French psychiatrie ← Greek psykhē 'mind'（v2 表 psych=心智；灵魂）+ iatreia 'healing'（← iatros 'healer'），+ -ist（v2 表…的人）。iatr 不在 v2 表，走通道②并附 evidence。"
+ },
+ {
+  "word": "pipeline",
+  "gloss_zh": "管道；管线；传递途径",
+  "status": "ANALYZED",
+  "split": "pipe(管子) + line(线)",
+  "morphemes": [
+   {
+    "form": "pipe",
+    "type": "stem",
+    "table_form": "pipe",
+    "meaning": "管子",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "pipeline",
+     "note": "from pipe + line；两成分均为自由词干"
+    }
+   },
+   {
+    "form": "line",
+    "type": "stem",
+    "table_form": "line",
+    "meaning": "线",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "pipeline",
+     "note": "from pipe + line；line 为自由词干"
+    }
+   }
+  ],
+  "reason": "pipe + line 拼回吻合。pipeline 由两个自由整词构成（pipe 管子 + line 线），按 §3.7 复合词拆为 stem+stem，走通道②并附 evidence。"
+ },
+ {
+  "word": "hood",
+  "gloss_zh": "头巾；兜帽；覆盖；罩上",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词，需与同形后缀区分。Etymonline hood：Old English hōd 'hood'（PIE *(s)keud- 'to cover'），指头巾/兜帽，为单一自由词干；v2 表后缀 -hood（…的状态或时期，如 childhood）源自古英语 hād 'person, condition'，与本词 hood 同形异源（§3.4），不可套用。按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "specified",
+  "gloss_zh": "规定的；详细说明的",
+  "status": "ANALYZED",
+  "split": "spec(看) + -ify(使…化) + -ed(已…的)",
+  "morphemes": [
+   {
+    "form": "spec",
+    "type": "root",
+    "table_form": "spec",
+    "meaning": "看",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ifi",
+    "type": "suffix",
+    "table_form": "-ify",
+    "meaning": "使…化",
+    "source": "后缀"
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式/过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "spec+-ify+-ed，specify 词尾 y 在 -ed 前变 i，form 写 spec+ifi+ed，拼回 specified。Etymonline specify ← Latin specificare 'make specific' ← species（spec=看，v2 表）；-ify=使…化、-ed=过去分词均在 v2 表，按 v3.3 后缀拆出并计入，三词元全走通道①。"
+ },
+ {
+  "word": "summarise",
+  "gloss_zh": "概括；总结；摘要；概述",
+  "status": "ANALYZED",
+  "split": "summar(摘要；总结) + -ise(使…化)",
+  "morphemes": [
+   {
+    "form": "summar",
+    "type": "stem",
+    "table_form": "summar",
+    "meaning": "摘要；总结",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "summary",
+     "note": "from Latin summarium 'an epitome, abstract, summary,' from summa 'totality, gist'；summar 作词典词干"
+    }
+   },
+   {
+    "form": "ise",
+    "type": "suffix",
+    "table_form": "-ise",
+    "meaning": "使…化（英式）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "summar+-ise 拼回吻合。Etymonline summarize：1837，from summary + -ize；summary ← Latin summarium ← summa 'totality, gist'。summar 整体作词典词干走通道②（v2 表无 summ 词根），-ise 为 v2 表后缀（使…化，英式）。"
+ },
+ {
+  "word": "baking",
+  "gloss_zh": "烘焙；一次烘焙的量；烘、焙、烤干",
+  "status": "ANALYZED",
+  "split": "bak(烤；烘) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "bak",
+    "type": "stem",
+    "table_form": "bake",
+    "meaning": "烤；烘",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "bake",
+     "note": "Old English bacan 'to bake'；bake 为自由英语词干，词尾不发音 e 脱落写 bak"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "bake + -ing，词尾不发音 e 脱落后 form 写 bak+-ing，拼回 baking。bake 为自由英语词干（古英语 bacan）走通道②；-ing 为 v2 表后缀，按 v3.3 拆出并计入。"
+ },
+ {
+  "word": "tariff",
+  "gloss_zh": "关税；关税表；价格表；收费表",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline tariff：1590s 'official list of customs duties,' from Italian tariffa ← Medieval Latin tarifa ← Arabic ta'rif 'information, notification, inventory of fees' ← arafa 'he made known'。词典只给出经由地中海商业术语借入的来源链，无英语层面可辨认的复合成分，按 §4 判 HISTORICAL。"
+ }
+]

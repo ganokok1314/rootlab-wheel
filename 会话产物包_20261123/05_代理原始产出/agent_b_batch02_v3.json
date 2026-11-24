@@ -1,0 +1,231 @@
+[
+  {
+    "word": "additionally",
+    "gloss_zh": "另外；此外",
+    "status": "ANALYZED",
+    "split": "ad-(至；朝向) + dit(放；置，词典词干) + -ion(…的动作或结果) + -al(…的) + -ly(以…方式)",
+    "morphemes": [
+      {
+        "form": "ad",
+        "type": "prefix",
+        "table_form": "ad-",
+        "meaning": "朝向；至；为",
+        "source": "前缀"
+      },
+      {
+        "form": "dit",
+        "type": "root",
+        "table_form": "dit",
+        "meaning": "放；置（addere 的过去分词词干 -dit-，PIE *dhe-）",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "addition",
+          "note": "addition (n.) late 14c., from Latin additionem, noun of action from past-participle stem of addere 'add to' = ad 'to' + -dere, combining form meaning 'to put, place' (PIE root *dhe- 'to put, set'); -dit- 即 addere 的过去分词词干，义为放、置"
+        }
+      },
+      {
+        "form": "ion",
+        "type": "suffix",
+        "table_form": "-ion",
+        "meaning": "…的动作或结果",
+        "source": "后缀"
+      },
+      {
+        "form": "al",
+        "type": "suffix",
+        "table_form": "-al",
+        "meaning": "与…有关的；…的",
+        "source": "后缀"
+      },
+      {
+        "form": "ly",
+        "type": "suffix",
+        "table_form": "-ly",
+        "meaning": "以…方式（副词）",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：additional (adj.) 1640s, from addition + -al (1)；addition late 14c. from Latin additionem, noun of action from past-participle stem of addere 'add to' = ad 'to' + -dere 'to put, place' (PIE *dhe-)；Additionally 为 additional + -ly。ad-/ion/al/ly 走通道①（表内前缀／后缀）；dit 为词典明确给出的 addere 过去分词词干（addit-），走通道②并附 evidence。拼写 ad+dit+ion+al+ly 与原词完全吻合。dit 取词典义「放；置」；表中 dat/don「给予」属同形异源，不套用（addere 之 -dere 为 put/place 而非 give）。"
+  },
+  {
+    "word": "freezing",
+    "gloss_zh": "冰冻的；严寒的；冻结（作用）",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：freeze 源自中古英语 fresen ← 古英语 freosan ← 原始日耳曼语 *freusan（PIE 词根 *preus- 'to freeze, also to burn'），为单一词根的单纯词，词典未写出可辨认的 A+B 构词成分；freez 不在 roots_table_v2.txt 四段内，-ing 在此为屈折／形容词后缀。按规则单纯词＋屈折后缀不拆（同 travelling 处理），暂不拆分。"
+  },
+  {
+    "word": "sitting",
+    "gloss_zh": "入席；就座；开庭；坐着的",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：sit ← 中古英语 sitten ← 古英语 sittan ← 原始日耳曼语 *setjan ← PIE 词根 *sed- 'to sit'，为单一词根的单纯词，无复合构词成分；表中 sed/sid/sess「坐」为拉丁同源词，并非 sitting 的现代构词成分（历史同源不等于现代构词），不可套用。sitting 为 sit 加 -ing 并双写词尾 t 的屈折形式（双写 t 属拼写规则，非词元）。按规则单纯词＋屈折后缀不拆，暂不拆分。"
+  },
+  {
+    "word": "vulnerability",
+    "gloss_zh": "易受伤（性）；易损性",
+    "status": "ANALYZED",
+    "split": "vulner(创伤，词典词干) + -abil(能…的，即 -able 接 -ity 时的拼写形态) + -ity(…的性质，词典词源)",
+    "morphemes": [
+      {
+        "form": "vulner",
+        "type": "root",
+        "table_form": "vulner",
+        "meaning": "创伤；伤口",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "vulnerable",
+          "note": "vulnerable (adj.) c. 1600, from Late Latin vulnerabilis 'wounding', from Latin vulnerare 'to wound, hurt', from vulnus (genitive vulneris) 'wound'; vulner- 为词典给出的词干，义为创伤、伤口"
+        }
+      },
+      {
+        "form": "abil",
+        "type": "suffix",
+        "table_form": "-able",
+        "meaning": "能…的；可…的",
+        "source": "后缀"
+      },
+      {
+        "form": "ity",
+        "type": "suffix",
+        "table_form": "ity",
+        "meaning": "…的性质",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "-ity",
+          "note": "-ity, word-forming element making abstract nouns from adjectives and meaning 'condition or quality of being ___,' from Middle English -ite, from Old French -ete (Modern French -ité) and directly from Latin -itatem (nominative -itas), suffix denoting state or condition"
+        }
+      }
+    ],
+    "reason": "Etymonline：vulnerable c. 1600 from Late Latin vulnerabilis ← Latin vulnerare 'to wound' ← vulnus/vulneris 'wound'；vulnerability 为 vulnerable + -ity。vulner 为表外词典词干，走通道②并附 evidence；-able 接 -ity 时按英语构词规律拼写为 -abil（对应拉丁 -abilis 结合形式），-able 为表内后缀走通道①；-ity 不在 roots_table_v2.txt 后缀段，走通道②并附 evidence（Etymonline -ity 词条：源自拉丁 -itas/-itatem，表「性质／状态」的抽象名词后缀）。按实际拼写切为 vulner+abil+ity，逐段拼回与原词完全吻合（若写 vulner+able+ity 则成 vulnerableity，与原词不符）。"
+  },
+  {
+    "word": "fairness",
+    "gloss_zh": "公正；晴朗；美丽",
+    "status": "ANALYZED",
+    "split": "fair(美丽；公正，词典自由词干) + -ness(…的性质或状态)",
+    "morphemes": [
+      {
+        "form": "fair",
+        "type": "stem",
+        "table_form": "fair",
+        "meaning": "美丽的；公正的；晴朗的",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "fair",
+          "note": "fair (adj.) Old English fæger 'beautiful, pleasing; (of weather) bright, clear', from Proto-Germanic *fagraz；英语自由形容词词干，mid-14c. 起有 'equitable, just, impartial' 义"
+        }
+      },
+      {
+        "form": "ness",
+        "type": "suffix",
+        "table_form": "-ness",
+        "meaning": "…的性质或状态",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：fair (adj.) 源自古英语 fæger（Proto-Germanic *fagraz，或许 PIE *pek- 'to make pretty'），中古英语起有「公正、晴朗」义，是明确的英语自由词干；fairness = fair + -ness。fair 表外，作自由整词词干走通道②并附 evidence；-ness 为表内派生后缀走通道①。拼写 fair+ness 与原词完全吻合。与 travelling 类 -ing 屈折不同，-ness 为能产派生后缀，故可拆。"
+  },
+  {
+    "word": "skeleton",
+    "gloss_zh": "骨骼；骨架；梗概",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：skeleton 1570s from Modern Latin sceleton ← Greek skeletos 'dried-up'（中性形式） ← skellein 'dry up, parch'（PIE 词根 *skele-）。词典仅给出来源语言与希腊语词源，未写出可辨认的英语构词成分（非 A+B 复合，skelet- 为不可再分的表外词干），属整体借词。按 v3.2 HISTORICAL 定义（词典只给来源语言、未写出可辨认构词成分的整体借词）暂不拆分。"
+  },
+  {
+    "word": "slash",
+    "gloss_zh": "猛砍；乱砍；斜线",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：slash (v.) 1540s, perhaps from French esclachier 'to break'（esclater 的变体），词源存疑且未给出可辨认的构词成分，属词源不明的单纯词／拟声借词；roots_table_v2.txt 中无对应词元。按规则暂不拆分。"
+  },
+  {
+    "word": "swap",
+    "gloss_zh": "交换；交易；以货易货",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline：swap (v.) c. 1200 swappen, a word of uncertain origin, possibly imitative of a hitting or slapping sound；表「交换、以货易货」义（1590s）系由「击掌成交」引申。词典未给出任何可辨认构词成分，为词源不确定的单纯词（或拟声词），表中无对应词元。按规则暂不拆分。"
+  },
+  {
+    "word": "diner",
+    "gloss_zh": "用餐者",
+    "status": "ANALYZED",
+    "split": "din(用餐，词典词干 dine 接 -er 时词尾 e 脱落) + -er(…的人)",
+    "morphemes": [
+      {
+        "form": "din",
+        "type": "stem",
+        "table_form": "dine",
+        "meaning": "用餐；进餐",
+        "source": "权威词典词源",
+        "evidence": {
+          "dictionary": "Etymonline",
+          "entry": "dine",
+          "note": "dine (v.) c. 1300, from Old French disner ← Gallo-Roman *desjunare ← Vulgar Latin *disjejunare 'to break one's fast' = dis- 'undo' + Late Latin jejunare 'to fast'; 英语词干为 dine（非 din）"
+        }
+      },
+      {
+        "form": "er",
+        "type": "suffix",
+        "table_form": "-er",
+        "meaning": "…的人",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：dine (v.) c. 1300 from Old French disner ← Vulgar Latin *disjejunare 'break one's fast' = dis- 'undo' + Late Latin jejunare 'to fast'；diner 为 dine + -er（表内后缀「…的人」）。dine 为词典明确词干（非 din），走通道②并附 evidence；-er 走通道①。按实际拼写切为 din+er，与原词 diner 完全吻合：词干 dine 接 -er 时词尾不发音 e 脱落，故 form 记为 din、table_form 保留 dine。"
+  },
+  {
+    "word": "exceptionally",
+    "gloss_zh": "特殊地；异常地；例外地",
+    "status": "ANALYZED",
+    "split": "ex-(出；向外) + cept(拿；捉住) + -ion(…的动作或结果) + -al(…的) + -ly(以…方式)",
+    "morphemes": [
+      {
+        "form": "ex",
+        "type": "prefix",
+        "table_form": "ex-",
+        "meaning": "出；向外；完全",
+        "source": "前缀"
+      },
+      {
+        "form": "cept",
+        "type": "root",
+        "table_form": "cept",
+        "meaning": "拿；捉住",
+        "source": "字根-中文含义"
+      },
+      {
+        "form": "ion",
+        "type": "suffix",
+        "table_form": "-ion",
+        "meaning": "…的动作或结果",
+        "source": "后缀"
+      },
+      {
+        "form": "al",
+        "type": "suffix",
+        "table_form": "-al",
+        "meaning": "与…有关的；…的",
+        "source": "后缀"
+      },
+      {
+        "form": "ly",
+        "type": "suffix",
+        "table_form": "-ly",
+        "meaning": "以…方式（副词）",
+        "source": "后缀"
+      }
+    ],
+    "reason": "Etymonline：exception late 14c. from Latin exceptionem, noun of action from past-participle stem of excipere 'to take out' = ex 'out' + capere 'to take' (PIE root *kap- 'to grasp')；except 词条明确 ex- + capere；exceptionally = exception + -al + -ly。ex-/cept/ion/al/ly 全部走通道①：ex- 表内前缀，cept 为表内字根「拿；捉住」（cap 的登记变体，见字根-变体表 cap | cept），ion/al/ly 为表内后缀。cept 取「拿；捉住」正合 excipere（ex+capere）本义，非同形异源。拼写 ex+cept+ion+al+ly 逐段拼回与原词完全吻合。"
+  }
+]

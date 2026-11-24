@@ -1,0 +1,99 @@
+﻿kind,word,seg,surface,role,morpheme,detail
+V2 槽位不符,concentration,con- + centr + -at + -ion,at,suffix,M:suffix:ad:0,suffix 出现在第 2 段（共 4 段）
+V2 槽位不符,independence,in- + de- + pend + -ence,de,prefix,M:prefix:de:0,prefix 出现在第 1 段（共 4 段）
+V2 槽位不符,sensitive,sens + -it + -ive,it,suffix,M:suffix:it:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,teenage,-teen + -age,teen,suffix,M:suffix:teen:0,suffix 出现在第 0 段（共 2 段）
+V2 槽位不符,gasoline,gas + -ol + -ine,ol,suffix,M:suffix:ol:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,ridicule,rid + -ic + -ule,ic,suffix,M:suffix:ic:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,proletariat,prole + -tari + -at,tari,suffix,M:suffix:tari:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,idiosyncratic,idio- + syn- + -cratic,syn,prefix,M:prefix:syn:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,horticultural,horti- + cult + -ur + -al,ur,suffix,M:suffix:ur:0,suffix 出现在第 2 段（共 4 段）
+V2 槽位不符,epithelium,epi- + thel- + -ium,thel,prefix,M:prefix:thel:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,habitually,habit + -ual + -ly,ual,suffix,M:suffix:ual:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,metamorphosis,meta- + -morph + -osis,morph,suffix,M:suffix:morph:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,synchronize,syn- + chron- + -ize,chron,prefix,M:prefix:chron:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,carnation,car + -nat + -ion,nat,suffix,M:suffix:nat:0,suffix 出现在第 1 段（共 3 段）
+V2 槽位不符,dissonance,dis- + son- + -ance,son,prefix,M:prefix:son:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,anachronism,ana- + chron- + -ism,chron,prefix,M:prefix:chron:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,idiosyncrasy,idio- + syn- + -crasy,syn,prefix,M:prefix:syn:0,prefix 出现在第 1 段（共 3 段）
+V2 槽位不符,holographic,holo- + -graph + -ic,graph,suffix,M:suffix:graph:0,suffix 出现在第 1 段（共 3 段）
+V3 环境不符,direct,di- + rect,di,prefix,M:prefix:dis:0,ASSIM_DIS 要求后继 ∈ b|d|g|l|m|v|z，实际 rect
+V3 环境不符,alone,al- + one,al,prefix,M:prefix:ad:0,ASSIM_AD 要求后继 ∈ l，实际 one
+V3 环境不符,acquire,ac- + quire,ac,prefix,M:prefix:ad:0,ASSIM_AD 要求后继 ∈ c，实际 quire
+V3 环境不符,dioxide,di- + oxide,di,prefix,M:prefix:dis:0,ASSIM_DIS 要求后继 ∈ b|d|g|l|m|v|z，实际 oxide
+V3 环境不符,colitis,col- + itis,col,prefix,M:prefix:con:0,ASSIM_CON 要求后继 ∈ l，实际 itis
+V3 环境不符,aspire,as- + pire,as,prefix,M:prefix:ad:0,ASSIM_AD 要求后继 ∈ s，实际 pire
+V4 同形重复词元,,,in,prefix,M:prefix:in:1 | M:prefix:in:2 | M:prefix:in:0,3 个 prefix 共用形式 in
+V4 变体多指向,,,miss,,M:root:mit:1 | M:root:mitt:0,同一变体形指向多个词元
+V4 变体多指向,,,mit,,M:root:mit:1 | M:root:mitt:0,同一变体形指向多个词元
+V5 应废弃变体,,,spec,,M:free_base:spite:0,同源非变体 / 错切产物
+V5 应废弃变体,,,spect,,M:free_base:spite:0,同源非变体 / 错切产物
+V5 应废弃变体,,,spic,,M:free_base:spite:0,同源非变体 / 错切产物
+V5 应废弃变体,,,tact,,M:free_base:tire:0,同源非变体 / 错切产物
+V5 应废弃变体,,,tang,,M:free_base:tire:0,同源非变体 / 错切产物
+V5 应废弃变体,,,teg,,M:free_base:tire:0,同源非变体 / 错切产物
+V5 应废弃变体,,,tra,,M:prefix:trans:1,同源非变体 / 错切产物
+V5 应废弃变体,,,cessive,,M:root:ceed:0,同源非变体 / 错切产物
+V5 应废弃变体,,,current,,M:root:curren:0,同源非变体 / 错切产物
+V5 应废弃变体,,,fectuate,,M:root:fac:0,同源非变体 / 错切产物
+V5 应废弃变体,,,fetti,,M:root:fac:0,同源非变体 / 错切产物
+V5 应废弃变体,,,knit,,M:root:knitt:0,同源非变体 / 错切产物
+V5 应废弃变体,,,cribe,,M:root:scribe:0,同源非变体 / 错切产物
+V5 应废弃变体,,,sist,,M:root:tant:0,同源非变体 / 错切产物
+V5 应废弃变体,,,stance,,M:root:tant:0,同源非变体 / 错切产物
+未登记变体,,,al,suffix,ad,289 次：ad ← al
+未登记变体,,,e,suffix,ex,23 次：ex ← e
+未登记变体,,,ficient,root,fac,4 次：fac ← ficient
+未登记变体,,,capt,root,ceive,3 次：ceive ← capt
+未登记变体,,,mittere,root,mit,2 次：mit ← mittere
+未登记变体,,,al,root,ad,2 次：ad ← al
+未登记变体,,,il,suffix,in,2 次：in ← il
+未登记变体,,,plex,suffix,plicate,2 次：plicate ← plex
+未登记变体,,,current,root,curren,2 次：curren ← current
+未登记变体,,,sess,root,cede,2 次：cede ← sess
+未登记变体,,,at,suffix,ad,2 次：ad ← at
+未登记变体,,,stant,root,tant,2 次：tant ← stant
+未登记变体,,,ag,root,ad,2 次：ad ← ag
+未登记变体,,,ac,suffix,ad,2 次：ad ← ac
+未登记变体,,,ar,root,ad,2 次：ad ← ar
+未登记变体,,,string,root,tres,2 次：tres ← string
+未登记变体,,,sistere,root,sist,1 次：sist ← sistere
+未登记变体,,,specere,root,spect,1 次：spect ← specere
+未登记变体,,,missio,root,mit,1 次：mit ← missio
+未登记变体,,,portare,root,port,1 次：port ← portare
+未登记变体,,,y,suffix,ia,1 次：ia ← y
+未登记变体,,,graphein,root,graph,1 次：graph ← graphein
+未登记变体,,,historia,root,histor,1 次：histor ← historia
+未登记变体,,,stat,root,tant,1 次：tant ← stat
+未登记变体,,,stance,root,tant,1 次：tant ← stance
+未登记变体,,,ac,root,ad,1 次：ad ← ac
+未登记变体,,,spect,suffix,spite,1 次：spite ← spect
+未登记变体,,,cret,root,crete,1 次：crete ← cret
+未登记变体,,,cupy,root,ceive,1 次：ceive ← cupy
+未登记变体,,,cessive,root,ceed,1 次：ceed ← cessive
+未登记变体,,,fat,root,fes,1 次：fes ← fat
+未登记变体,,,mans,root,mand,1 次：mand ← mans
+未登记变体,,,plaud,root,plode,1 次：plode ← plaud
+未登记变体,,,quer,root,quiry,1 次：quiry ← quer
+未登记变体,,,em,root,en,1 次：en ← em
+未登记变体,,,stat,suffix,tant,1 次：tant ← stat
+未登记变体,,,mulsion,root,mulgate,1 次：mulgate ← mulsion
+未登记变体,,,op,root,ob,1 次：ob ← op
+未登记变体,,,knit,root,knitt,1 次：knitt ← knit
+未登记变体,,,tra,prefix,trans,1 次：trans ← tra
+V7 规范形不符,,,im,prefix,M:prefix:in:1,form_norm=in，实际词面 im 2/2
+V7 规范形不符,,,al,root,M:root:ad:0,form_norm=ad，实际词面 al 2/7
+V7 规范形不符,,,al,suffix,M:suffix:ad:0,form_norm=ad，实际词面 al 289/319
+V7 规范形不符,,,ficient,root,M:root:fac:0,form_norm=fac，实际词面 ficient 4/13
+V7 规范形不符,,,e,suffix,M:suffix:ex:0,form_norm=ex，实际词面 e 23/23
+V7 规范形不符,,,cess,root,M:root:ceed:0,form_norm=ceed，实际词面 cess 4/8
+V7 规范形不符,,,gress,root,M:root:gres:0,form_norm=gres，实际词面 gress 4/4
+V7 规范形不符,,,stant,root,M:root:tant:0,form_norm=tant，实际词面 stant 2/5
+V7 规范形不符,,,tact,free_base,M:free_base:tire:0,form_norm=tire，实际词面 tact 4/7
+V7 规范形不符,,,rect,root,M:root:regi:0,form_norm=regi，实际词面 rect 5/7
+V7 规范形不符,,,strict,root,M:root:tres:0,form_norm=tres，实际词面 strict 3/5
+V7 规范形不符,,,com,free_base,M:free_base:con:0,form_norm=con，实际词面 com 2/2
+V7 规范形不符,,,plex,suffix,M:suffix:plicate:0,form_norm=plicate，实际词面 plex 2/2
+V7 规范形不符,,,current,root,M:root:curren:0,form_norm=curren，实际词面 current 2/3
+V7 规范形不符,,,vert,free_base,M:free_base:version:0,form_norm=version，实际词面 vert 5/6
+V7 规范形不符,,,puls,root,M:root:pell:0,form_norm=pell，实际词面 puls 2/2

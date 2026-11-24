@@ -1,0 +1,422 @@
+[
+  {
+    "word": "humanitarian",
+    "gloss_zh": "人道主义者；人道主义的",
+    "status": "ANALYZED",
+    "split": "human(人类) + -itarian(…主义的；…主义者)",
+    "morphemes": [
+      {"form": "human", "type": "stem", "table_form": "human", "meaning": "人类；人", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "humanitarian", "note": "1794 神学义 'one who affirms the humanity of Christ'，from human (adj.) + suffix from unitarian, etc."}},
+      {"form": "itarian", "type": "suffix", "table_form": "-itarian", "meaning": "…主义的；…主义者", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "humanitarian", "note": "词典明示 human + 仿 unitarian 的后缀 -itarian"}}
+    ],
+    "reason": "Etymonline 词条 humanitarian：1794 年神学义，from human (adj.) + suffix from unitarian, etc.；human 为自由词干，-itarian 为词典明示的派生后缀，按实际拼写 human+itarian 与原词吻合，三重门槛通过。"
+  },
+  {
+    "word": "repay",
+    "gloss_zh": "偿还；报答",
+    "status": "ANALYZED",
+    "split": "re-(再；回) + pay(支付)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "pay", "type": "stem", "table_form": "pay", "meaning": "支付；偿还", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "repay", "note": "mid-15c. repaien，from Old French repaier = re- 'back' + payer 'to pay'"}}
+    ],
+    "reason": "Etymonline repay：mid-15c. from Old French repaier = re- 'back' + payer 'to pay'；re- 为表内前缀，pay 为词典词干，拼写 re+pay 吻合。"
+  },
+  {
+    "word": "torture",
+    "gloss_zh": "拷问；折磨",
+    "status": "ANALYZED",
+    "split": "tort(扭；拧) + -ure(…的行为或结果)",
+    "morphemes": [
+      {"form": "tort", "type": "root", "table_form": "tort", "meaning": "扭；拧", "source": "字根-中文含义"},
+      {"form": "ure", "type": "suffix", "table_form": "-ure", "meaning": "…的行为或结果", "source": "后缀"}
+    ],
+    "reason": "Etymonline torture：late 14c. from Latin tortura 'a twisting, wringing' < torquere 'to twist'；表内字根 tort(扭；拧) 与后缀 -ure 对应词典构词链，拼写 tort+ure 吻合。"
+  },
+  {
+    "word": "chorus",
+    "gloss_zh": "合唱队；齐声",
+    "status": "ANALYZED",
+    "split": "chor(跳舞) + -us(拉丁/希腊名词主格词尾)",
+    "morphemes": [
+      {"form": "chor", "type": "root", "table_form": "chor", "meaning": "跳舞", "source": "字根-中文含义"},
+      {"form": "us", "type": "suffix", "table_form": "-us", "meaning": "拉丁/希腊第二变格法主格词尾", "source": "权威词典词源", "evidence": {"dictionary": "Dictionary.com", "entry": "chorus", "note": "Origin of chorus: 1555–65; < Latin < Greek chorós a dance, band of dancers and singers"}}
+    ],
+    "reason": "Dictionary.com 词条 chorus：< Latin < Greek chorós 'a dance, band of dancers and singers'；表内有字根 chor(跳舞)，-us 为词典所示拉丁/希腊主格词尾（走通道②附 evidence），拼写 chor+us 与原词吻合；依第 0 条铁律词源明确必须拆分。"
+  },
+  {
+    "word": "roar",
+    "gloss_zh": "吼；咆哮；轰鸣",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词（拟声/日耳曼语来源，中古英语 raren，比较 slap/clap 类拟声词），无可辨认的前缀、词根、后缀，依 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "glorious",
+    "gloss_zh": "光荣的；辉煌的",
+    "status": "ANALYZED",
+    "split": "glor(光荣) + -ious(…的)",
+    "morphemes": [
+      {"form": "glor", "type": "stem", "table_form": "gloria", "meaning": "光荣；荣耀", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "glorious", "note": "late 13c. from Anglo-French glorious < Latin gloriosus 'full of glory, famous' < gloria 'glory'"}},
+      {"form": "ious", "type": "suffix", "table_form": "-ious", "meaning": "有…性质的；充满…的（-ous 的变体）", "source": "后缀"}
+    ],
+    "reason": "Etymonline glorious：from Latin gloriosus 'full of glory' < gloria；-ious 为表内 -ous 的登记变体（§3.2），词典词干 glor 拼写 glor+ious 与原词吻合。"
+  },
+  {
+    "word": "adequately",
+    "gloss_zh": "足够地；适当地",
+    "status": "ANALYZED",
+    "split": "ad-(朝向；加强) + equ(相等的) + -ate(使…) + -ly(…地)",
+    "morphemes": [
+      {"form": "ad", "type": "prefix", "table_form": "ad-", "meaning": "朝向；至；为", "source": "前缀"},
+      {"form": "equ", "type": "root", "table_form": "equ", "meaning": "相等的", "source": "字根-中文含义"},
+      {"form": "ate", "type": "suffix", "table_form": "-ate", "meaning": "使…；有…的", "source": "后缀"},
+      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词后缀）", "source": "后缀"}
+    ],
+    "reason": "adequate 源拉丁 adaequatus = ad- 'to' + aequus 'equal' + -atus；ad-/equ/-ate/-ly 均为表内词元，拼写 ad+equ+ate+ly 与原词吻合。"
+  },
+  {
+    "word": "comic",
+    "gloss_zh": "滑稽的；喜剧的；连环漫画",
+    "status": "ANALYZED",
+    "split": "com(狂欢；喜剧) + -ic(…的)",
+    "morphemes": [
+      {"form": "com", "type": "stem", "table_form": "komos", "meaning": "狂欢；欢闹（喜剧之源）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "comic", "note": "late 14c. from Latin comicus < Greek kōmikos, from kōmos 'revel, carousal, merry-making'"}},
+      {"form": "ic", "type": "suffix", "table_form": "-ic", "meaning": "…的；具有…性质的", "source": "后缀"}
+    ],
+    "reason": "Etymonline comic：from Latin comicus < Greek kōmikos < kōmos 'revel'；词干 com 取自词典希腊语源，-ic 为表内后缀，拼写 com+ic 吻合。注意表中 com- 前缀义为'一起/共同'（拉丁 com），与本词希腊 kōmos 同形异源，不得套用，故 com 走通道②并附 evidence。"
+  },
+  {
+    "word": "supporting",
+    "gloss_zh": "支持的；辅助的；支撑",
+    "status": "ANALYZED",
+    "split": "support(支持) + -ing(现在分词；…的)",
+    "morphemes": [
+      {"form": "support", "type": "stem", "table_form": "support", "meaning": "支持；支撑", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "support", "note": "late 14c. from Old French supporter < Latin supportare 'carry from below' = sub 'under' + portare 'carry'"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的（形容词后缀）", "source": "后缀"}
+    ],
+    "reason": "Etymonline support：from Latin supportare = sub- + portare；英语 support 为整体词干（sub→sup 属拉丁层同化，非现代登记前缀变体，不作硬拆），-ing 为表内后缀（v3.3 必须拆出），拼写 support+ing 吻合。"
+  },
+  {
+    "word": "fountain",
+    "gloss_zh": "喷泉；水源；本源",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline fountain：early 15c. < Old French fontaine < Medieval Latin fontana < Latin fons (gen. fontis) 'spring'，据 Watkins 源 PIE *dhen- 'run, flow'；词典仅给来源语言与拉丁词形，英语词形经古法语音变（font→fount）无法按英语词元干净拼回（§5.6），依 §4 判 HISTORICAL。"
+  },
+  {
+    "word": "revenge",
+    "gloss_zh": "报仇；复仇",
+    "status": "ANALYZED",
+    "split": "re-(再；加强) + venge(报仇)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后（词典此处或为加强语气）", "source": "前缀"},
+      {"form": "venge", "type": "stem", "table_form": "venge", "meaning": "报仇；报复", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "revenge", "note": "late 14c. from Old French revengier = re- (here perhaps an intensive prefix) + vengier 'take revenge' < Latin vindicare 'avenge'"}}
+    ],
+    "reason": "Etymonline revenge：from Old French revengier = re- + vengier < Latin vindicare；re- 为表内前缀，词典注明此处 re- 或仅为加强语气（语义贡献存疑，依 §3.7 不妨碍拆分，不编造精确义）；venge 为词典词干，拼写 re+venge 吻合。"
+  },
+  {
+    "word": "sour",
+    "gloss_zh": "酸的；变酸",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词（古英语 sūr，日耳曼语来源），无可辨认构词成分，依 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "underground",
+    "gloss_zh": "地下的；秘密地",
+    "status": "ANALYZED",
+    "split": "under-(在下) + ground(地面)",
+    "morphemes": [
+      {"form": "under", "type": "prefix", "table_form": "under-", "meaning": "在下；不足", "source": "前缀"},
+      {"form": "ground", "type": "stem", "table_form": "ground", "meaning": "地面；土地", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "underground", "note": "late 14c. 'below the surface of the earth,' from under + ground"}}
+    ],
+    "reason": "Etymonline underground：late 14c. from under + ground；under- 为表内前缀，ground 为词典词干（古英语 grund），拼写 under+ground 吻合。"
+  },
+  {
+    "word": "unclear",
+    "gloss_zh": "不清楚的；含混的",
+    "status": "ANALYZED",
+    "split": "un-(不；非) + clear(清楚的)",
+    "morphemes": [
+      {"form": "un", "type": "prefix", "table_form": "un-", "meaning": "不；非", "source": "前缀"},
+      {"form": "clear", "type": "stem", "table_form": "clear", "meaning": "清楚的；清澈的", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "clear", "note": "from Latin clarus 'clear, bright' via Old French cler"}}
+    ],
+    "reason": "un- 为表内前缀；clear 源自拉丁 clarus（表内有同义字根 clar，但英语词形经音变不能按 clar 拼回），故 clear 作词典词干走通道②，拼写 un+clear 吻合。"
+  },
+  {
+    "word": "endangered",
+    "gloss_zh": "有生命危险的；濒临灭绝的",
+    "status": "ANALYZED",
+    "split": "en-(使…) + danger(危险) + -ed(…的)",
+    "morphemes": [
+      {"form": "en", "type": "prefix", "table_form": "en-", "meaning": "使…进入状态；在…；进入", "source": "前缀"},
+      {"form": "danger", "type": "stem", "table_form": "danger", "meaning": "危险；危险状态", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "endanger", "note": "from en- 'in' + danger; danger < Old French dangier < Latin dominus 'lord'"}},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+    ],
+    "reason": "Etymonline endanger：from en- + danger；en-、-ed 为表内词元，danger 为词典词干，拼写 en+danger+ed 吻合。"
+  },
+  {
+    "word": "passport",
+    "gloss_zh": "护照；通行证",
+    "status": "ANALYZED",
+    "split": "pass(通过) + port(港口)",
+    "morphemes": [
+      {"form": "pass", "type": "root", "table_form": "pass", "meaning": "通过；传递", "source": "字根-中文含义"},
+      {"form": "port", "type": "root", "table_form": "port", "meaning": "大门；港口", "source": "字根-中文含义"}
+    ],
+    "reason": "Etymonline passport：c.1500 'authorization to travel through a country,' from Old French passeport = passe (imperative of passer 'to pass') + port 'port'；表内字根 pass(通过) 与 port(港口) 与词典成分对应且拼写吻合，port 取表中'大门；港口'义（非'运送'义），无同形异源混用。"
+  },
+  {
+    "word": "reside",
+    "gloss_zh": "居住；居留",
+    "status": "ANALYZED",
+    "split": "re-(回；再) + side(坐；居住)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "side", "type": "stem", "table_form": "side", "meaning": "坐；停留；居住", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "reside", "note": "late 15c. from Latin residere = re- 'back' + sedere 'to sit' (PIE *sed-)"}}
+    ],
+    "reason": "Etymonline reside：from Latin residere = re- 'back' + sedere 'to sit'；re- 为表内前缀，side 为词典词干（源于 sedere '坐'，与表中字根 sed/sid 同源，但英语词形 side 不能按 sed 拼回），拼写 re+side 吻合。"
+  },
+  {
+    "word": "query",
+    "gloss_zh": "疑问；查询",
+    "status": "ANALYZED",
+    "split": "quer(问；寻求) + -y(…的状态；名词后缀)",
+    "morphemes": [
+      {"form": "quer", "type": "root", "table_form": "quer", "meaning": "寻求；问", "source": "字根-中文含义"},
+      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "…的状态／性质（名词后缀）", "source": "后缀"}
+    ],
+    "reason": "Etymonline query：from Latin quaerere 'to ask, seek'；表内字根 quer(寻求；问) 与名词后缀 -y 拼写 quer+y 吻合。注意表中另有 quer(抱怨) 词元，与本词同形异源，此处取'问/寻求'义，不得混用。"
+  },
+  {
+    "word": "preferred",
+    "gloss_zh": "首选的",
+    "status": "ANALYZED",
+    "split": "pre-(在前) + ferr(拿；运送) + -ed(…的)",
+    "morphemes": [
+      {"form": "pre", "type": "prefix", "table_form": "pre-", "meaning": "在前；预先", "source": "前缀"},
+      {"form": "ferr", "type": "root", "table_form": "fer", "meaning": "运送；忍受；结果实", "source": "字根-中文含义"},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+    ],
+    "reason": "Etymonline prefer：from Latin prae 'before' + ferre 'to carry/bear'；pre-、fer、-ed 均为表内词元；-ed 前辅音双写，词干实际 form 写 ferr（参 §3.5 sitt+-ed 例），拼写 pre+ferr+ed 与原词吻合。"
+  },
+  {
+    "word": "lure",
+    "gloss_zh": "饵；诱惑",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline lure：c.1400 < Anglo-French/Old French lure, loire < 日耳曼语 *loth-（比较 Dutch luren）；词典仅给来源语言与词形，未写出可在英语中辨认的复合成分，依 §4/§5.5 判 HISTORICAL。"
+  },
+  {
+    "word": "coherent",
+    "gloss_zh": "连贯的；凝聚的；清晰的",
+    "status": "ANALYZED",
+    "split": "co-(一起) + her(粘着) + -ent(…的)",
+    "morphemes": [
+      {"form": "co", "type": "prefix", "table_form": "co-", "meaning": "（com- 在元音/h/gn 前的变体）一起；共同", "source": "前缀"},
+      {"form": "her", "type": "root", "table_form": "here", "meaning": "粘着；依附", "source": "字根-中文含义"},
+      {"form": "ent", "type": "suffix", "table_form": "-ent", "meaning": "…的；处于…状态的", "source": "后缀"}
+    ],
+    "reason": "Etymonline coherent：from Latin cohaerere = com 'together' + haerere 'to adhere, stick'；co- 为表内 com- 变体，here(粘着) 为表内字根（此处词尾不发音 -e 脱落，form 写 her），-ent 为表内后缀，拼写 co+her+ent 吻合。"
+  },
+  {
+    "word": "nationally",
+    "gloss_zh": "全国性地；举国一致地",
+    "status": "ANALYZED",
+    "split": "nat(出生；天生) + -ion(…的动作或结果) + -al(…的) + -ly(…地)",
+    "morphemes": [
+      {"form": "nat", "type": "root", "table_form": "nat", "meaning": "出生；天生", "source": "字根-中文含义"},
+      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"},
+      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的动作／过程", "source": "后缀"},
+      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词后缀）", "source": "后缀"}
+    ],
+    "reason": "nation 源拉丁 natio < natus 'born'（字根 nat 出生），+ -ion 名词后缀构成 nation，再 + -al + -ly 构成 nationally；四词元均在表内，拼写 nat+ion+al+ly 吻合。"
+  },
+  {
+    "word": "erupt",
+    "gloss_zh": "爆发；喷出",
+    "status": "ANALYZED",
+    "split": "e-(出；向外) + rupt(破裂)",
+    "morphemes": [
+      {"form": "e", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "erupt", "note": "1650s from Latin eruptus, pp. of erumpere 'to break out' = assimilated form of ex 'out' + rumpere 'to break'; ex- often reduced to e- before consonants"}},
+      {"form": "rupt", "type": "root", "table_form": "rupt", "meaning": "破裂", "source": "字根-中文含义"}
+    ],
+    "reason": "Etymonline erupt：from Latin erumpere = ex 'out' (assimilated to e-) + rumpere 'to break'；e- 为 ex- 的拉丁同化形（词典明示，走通道②附 evidence，非表内登记同化变体，不作硬套），rupt 为表内字根，拼写 e+rupt 吻合。"
+  },
+  {
+    "word": "terminate",
+    "gloss_zh": "结束；终止",
+    "status": "ANALYZED",
+    "split": "termin(界限；末端) + -ate(使…)",
+    "morphemes": [
+      {"form": "termin", "type": "stem", "table_form": "terminus", "meaning": "界限；末端；终点", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "terminate", "note": "early 15c. from Latin terminatus, pp. of terminare 'to mark the end or boundary' < terminus 'end, limit'"}},
+      {"form": "ate", "type": "suffix", "table_form": "-ate", "meaning": "使…；有…的", "source": "后缀"}
+    ],
+    "reason": "Etymonline terminate：from Latin terminare < terminus 'end, limit'；termin 为词典词干（表内无该词元，按第 0 条铁律走通道②并附 evidence），-ate 为表内后缀，拼写 termin+ate 吻合。"
+  },
+  {
+    "word": "ashamed",
+    "gloss_zh": "惭愧的；羞耻的",
+    "status": "ANALYZED",
+    "split": "a-(使；加强) + shame(羞耻) + -ed(…的)",
+    "morphemes": [
+      {"form": "a", "type": "prefix", "table_form": "a-", "meaning": "使…；处于…状态；加强语气", "source": "前缀"},
+      {"form": "sham", "type": "stem", "table_form": "shame", "meaning": "羞耻；羞愧", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "ashamed", "note": "Old English asceamed, from a- intensive prefix + scamian 'be ashamed' < scamu 'shame'"}},
+      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去分词", "source": "后缀"}
+    ],
+    "reason": "Etymonline ashamed：Old English asceamed = a- (intensive) + scamian 'be ashamed' < scamu 'shame'；a-、-ed 为表内词元，shame 为词典词干（词尾不发音 -e 在 -ed 前脱落，form 写 sham），拼写 a+sham+ed 吻合。"
+  },
+  {
+    "word": "loom",
+    "gloss_zh": "织布机；隐约出现",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词（名词源古英语 loma 'tool, implement'；动词'隐约出现'为另一中古英语来源），无可辨认构词成分，依 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "repetition",
+    "gloss_zh": "重复；背诵",
+    "status": "ANALYZED",
+    "split": "re-(再) + petit(寻求) + -ion(…的动作或结果)",
+    "morphemes": [
+      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
+      {"form": "petit", "type": "root", "table_form": "petit", "meaning": "寻求；追求", "source": "字根-中文含义"},
+      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
+    ],
+    "reason": "Etymonline repetition：from Latin repetitio = re- 'again' + petere 'to seek'；re- 为表内前缀，petit 为表内字根（pet 的登记变体），-ion 为表内后缀，拼写 re+petit+ion 吻合。"
+  },
+  {
+    "word": "majesty",
+    "gloss_zh": "威严；王权；雄伟",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline majesty：c.1300 < Old French majeste < Latin maiestas 'greatness, dignity,' from stem of maior (comparative of magnus 'great') < PIE *meg-；表内虽有字根 magn(很大的)，但 magnus→maior→maiestas→majesty 经音变无法按 magn 拼回（§5.6），固化整词口径，依 §4 判 HISTORICAL。"
+  },
+  {
+    "word": "witch",
+    "gloss_zh": "巫婆；女巫；施巫术",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词（古英语 wicce，日耳曼语来源），无可辨认构词成分，依 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "endorsement",
+    "gloss_zh": "支持；认可；背书",
+    "status": "ANALYZED",
+    "split": "en-(使；在内) + dorse(背面) + -ment(…的行为或结果)",
+    "morphemes": [
+      {"form": "en", "type": "prefix", "table_form": "en-", "meaning": "使…进入状态；在…；进入", "source": "前缀"},
+      {"form": "dorse", "type": "root", "table_form": "dors", "meaning": "背面；背后", "source": "字根-中文含义"},
+      {"form": "ment", "type": "suffix", "table_form": "-ment", "meaning": "…的行为或结果", "source": "后缀"}
+    ],
+    "reason": "Etymonline endorse：from Old French endosser 'put on the back' = en- 'in, on' + dos 'back' < Latin dorsum；en-、dors(背面)、-ment 均为表内词元，词尾不发音 -e 保留在实际拼写 form 'dorse' 中，拼写 en+dorse+ment 吻合。"
+  },
+  {
+    "word": "triangle",
+    "gloss_zh": "三角形",
+    "status": "ANALYZED",
+    "split": "tri-(三) + angle(角)",
+    "morphemes": [
+      {"form": "tri", "type": "prefix", "table_form": "tri-", "meaning": "三；三倍", "source": "前缀"},
+      {"form": "angle", "type": "root", "table_form": "angl", "meaning": "角；角度", "source": "字根-中文含义"}
+    ],
+    "reason": "Etymonline triangle：late 14c. < Latin triangulum = tri- 'three' + angulus 'corner, angle'；tri- 为表内前缀，angl(角) 为表内字根（form 写实际拼写 angle，含词尾不发音 -e），拼写 tri+angle 吻合。"
+  },
+  {
+    "word": "salvation",
+    "gloss_zh": "拯救；救助；救世",
+    "status": "ANALYZED",
+    "split": "salvat(拯救) + -ion(…的行为或结果)",
+    "morphemes": [
+      {"form": "salvat", "type": "stem", "table_form": "salvare", "meaning": "拯救；使安全", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "salvation", "note": "c.1200 < Late Latin salvationem, noun of action from past-participle stem of salvare 'to save' < Latin salvus 'safe'"}},
+      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
+    ],
+    "reason": "Etymonline salvation：noun of action from past-participle stem of salvare 'to save' < Latin salvus 'safe'；salvat 为词典所示过去分词词干（表内无该词元，走通道②附 evidence），-ion 为表内后缀，拼写 salvat+ion 吻合。表中 sal(盐/跳)、san(健康) 与本词不同源，未套用。"
+  },
+  {
+    "word": "dusty",
+    "gloss_zh": "灰尘多的；粉末状的",
+    "status": "ANALYZED",
+    "split": "dust(灰尘) + -y(有…特征的)",
+    "morphemes": [
+      {"form": "dust", "type": "stem", "table_form": "dust", "meaning": "灰尘；尘土", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "dusty", "note": "early 13c. 'filled with dust' < Old English dustig; see dust (n.) + -y"}},
+      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "有…特征的；充满…的", "source": "后缀"}
+    ],
+    "reason": "Etymonline dusty：from dust + -y；dust 为词典词干（古英语 dust），-y 为表内后缀，拼写 dust+y 吻合。"
+  },
+  {
+    "word": "cane",
+    "gloss_zh": "手杖；藤条；细长的茎",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline cane：late 14c. < Old French cane < Latin canna 'reed, cane' < Greek kanna，或源自巴比伦-亚述语 qanu 'tube, reed'（可能来自苏美尔-阿卡德语 gin）；词典仅给来源语言链条，无英语层面可辨认构词成分，依 §4/§5.5 判 HISTORICAL。"
+  },
+  {
+    "word": "nuisance",
+    "gloss_zh": "讨厌的人或物；损害",
+    "status": "ANALYZED",
+    "split": "nuis(伤害；损害) + -ance(…的状态或行为)",
+    "morphemes": [
+      {"form": "nuis", "type": "stem", "table_form": "nuire", "meaning": "伤害；损害", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "nuisance", "note": "c.1400 < Anglo-French nusaunce/Old French nuisance 'harm, wrong, damage,' from past-participle stem of nuire 'to harm' < Latin nocere 'to hurt'"}},
+      {"form": "ance", "type": "suffix", "table_form": "-ance", "meaning": "…的状态或行为", "source": "后缀"}
+    ],
+    "reason": "Etymonline nuisance：from Old French nuisance < nuire 'to harm' < Latin nocere 'to hurt'；表内虽有 noc(伤害)，但 nocere→nuire→nuis 经法语音变不能按 noc 拼回（§5.6），故取词典词干 nuis 走通道②并附 evidence，-ance 为表内后缀，拼写 nuis+ance 吻合。"
+  },
+  {
+    "word": "inflict",
+    "gloss_zh": "施以；使承受；加害",
+    "status": "ANALYZED",
+    "split": "in-(在内；使) + flict(打；击)",
+    "morphemes": [
+      {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "进入；在内；使…", "source": "前缀"},
+      {"form": "flict", "type": "root", "table_form": "flict", "meaning": "打", "source": "字根-中文含义"}
+    ],
+    "reason": "Etymonline inflict：from Latin inflictus, pp. of infligere 'to strike against' = in- 'in' + fligere 'to strike'；in- 为表内前缀，flict(打) 为表内字根，拼写 in+flict 吻合。"
+  },
+  {
+    "word": "rap",
+    "gloss_zh": "轻敲；责骂；说唱",
+    "status": "NOT_ANALYZABLE",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "单纯词（早期 14c. rappe 'a quick, light blow'，拟声/斯堪的纳维亚来源，比较 slap/clap），与表中字根 rap(夺取，源拉丁 rapere) 同形异源，不得套用；依 §5.2 判 NOT_ANALYZABLE。"
+  },
+  {
+    "word": "forge",
+    "gloss_zh": "锻造；伪造；铁工厂",
+    "status": "HISTORICAL",
+    "split": "暂不拆分",
+    "morphemes": [],
+    "reason": "Etymonline forge：late 14c. < Old French forge (earlier faverge) < Latin fabrica 'workshop, smith's shop' < faber 'smith'；词典仅给来源语言与拉丁词形，英语词形经音变无法按英语词元干净拼回（§5.6），依 §4 判 HISTORICAL。"
+  },
+  {
+    "word": "surgical",
+    "gloss_zh": "外科的；手术的",
+    "status": "ANALYZED",
+    "split": "surg(外科；手术) + -ical(…的)",
+    "morphemes": [
+      {"form": "surg", "type": "stem", "table_form": "surgery", "meaning": "外科；手术", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "surgical / surgery", "note": "surgical 1770 'of or pertaining to surgery' from surgery + -ical; surgery < Late Latin chirurgia < Greek kheirourgia = kheir 'hand' + ergon 'work'"}},
+      {"form": "ical", "type": "suffix", "table_form": "-ical", "meaning": "…的；具有…性质的", "source": "后缀"}
+    ],
+    "reason": "Etymonline surgical：from surgery + -ical；surgery 源希腊 kheir(手，表内 chir) + ergon(工作，表内 erg)，但经 Late Latin chirurgia→Old French surgerie 缩合音变，无法按 chir+erg 拼回（§5.6），故取词典词干 surg 走通道②并附 evidence，-ical 为表内后缀，拼写 surg+ical 吻合。"
+  },
+  {
+    "word": "aging",
+    "gloss_zh": "老化；变陈",
+    "status": "ANALYZED",
+    "split": "ag(年龄；变老) + -ing(…的过程)",
+    "morphemes": [
+      {"form": "ag", "type": "stem", "table_form": "age", "meaning": "年龄；变老", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "aging / age", "note": "from age + -ing; age < Old French age < Latin aetas 'age'"}},
+      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的（形容词后缀）", "source": "后缀"}
+    ],
+    "reason": "age + -ing；age 为词典词干（源拉丁 aetas），-ing 为表内后缀（v3.3 必须拆出），词尾不发音 -e 脱落，form 写 ag + ing，拼回 aging。"
+  }
+]

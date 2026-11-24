@@ -1,0 +1,1084 @@
+[
+ {
+  "word": "evoke",
+  "gloss_zh": "唤起；引起；召（魂）",
+  "status": "ANALYZED",
+  "split": "e-(出；向外) + voke(呼唤；召唤)",
+  "morphemes": [
+   {
+    "form": "e-",
+    "type": "prefix",
+    "table_form": "ex-",
+    "meaning": "出；向外；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "voke",
+    "type": "root",
+    "table_form": "voke",
+    "meaning": "呼唤；召唤",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "evoke",
+     "note": "1620s, from French évoquer or directly from Latin evocare 'call out, rouse, summon' = assimilated form of ex 'out' + vocare 'to call' (related to vox 'voice'); voke 为 vocare 在英语中的词干形态"
+    }
+   }
+  ],
+  "reason": "Etymonline evoke 词条：1620s，源自拉丁 evocare 'call out, rouse, summon'，由 ex 'out'（ex- 在 v 前弱化为 e-，见该站 ex- 词条）+ vocare 'to call' 构成。拼写 e+voke 与原词完全吻合；e- 对应通道①表内前缀 ex- 的弱化形，voke 走通道②词典词干并带 evidence。三重门槛全过。"
+ },
+ {
+  "word": "comparatively",
+  "gloss_zh": "比较地；相对地",
+  "status": "ANALYZED",
+  "split": "com-(一起；共同) + par(相等的) + -ative(…的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "com-",
+    "type": "prefix",
+    "table_form": "com-",
+    "meaning": "一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "par",
+    "type": "root",
+    "table_form": "par",
+    "meaning": "相等的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ative",
+    "type": "suffix",
+    "table_form": "-ative",
+    "meaning": "…的；有…倾向的（形容词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "comparative",
+     "note": "mid-15c., from Middle French comparatif, from Latin comparativus 'pertaining to comparison,' from comparat-, past participle stem of comparare (com- 'together' + par 'equal') + -ivus; 英语 -ative 为对应拉丁 -ivus 的形容词后缀（≈ -ate + -ive）"
+    }
+   },
+   {
+    "form": "-ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline comparative 词条：mid-15c.，from Latin comparativus，from comparat-（comparare 的过去分词干，= com- 'together' + par 'equal'）+ -ivus。拼写 com+par+ative+ly 与原词吻合；com-/par/-ly 走通道①（par 取表中「相等的」义，与词典 par 'equal' 对应），-ative 走通道②词典派生后缀并带 evidence。v3.3 要求 -ly 作为后缀词元拆出。"
+ },
+ {
+  "word": "backing",
+  "gloss_zh": "后退；衬背；后援；支持者",
+  "status": "ANALYZED",
+  "split": "back(背部；支持) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "back",
+    "type": "stem",
+    "table_form": "back",
+    "meaning": "背部；后部；支持",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "back",
+     "note": "Word History: Middle English, from Old English bæc; first known use before the 12th century; backing 由 back + -ing 构成"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；动名词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster back 词条：名词 back 源自中古英语←古英语 bæc（12 世纪前首见），副词 back 源自中古英语 bac（aback 的词首脱落形，13 世纪）。backing 由自由词干 back 加 -ing 构成；v3.3 规定 -ing 必须作为 suffix 词元拆出。拼写 back+ing 吻合，back 走通道②并带 evidence，-ing 走通道①。"
+ },
+ {
+  "word": "pal",
+  "gloss_zh": "朋友；伙伴；同志；同谋",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline pal 词条：1680s 俚语，said to be from Romany (English Gypsy) pal 'brother, comrade'，大陆罗姆语变体 pral/plal/phral，probably from Sanskrit bhrata 'brother'。整体借词单纯词，词典未写出英语内部可辨认构词成分；按 v3.3 单纯词/借词判 NOT_ANALYZABLE，暂不拆分。"
+ },
+ {
+  "word": "affirmative",
+  "gloss_zh": "肯定的；赞成的；积极的",
+  "status": "ANALYZED",
+  "split": "af-(朝向；加强) + firm(坚固的) + -ative(…的)",
+  "morphemes": [
+   {
+    "form": "af-",
+    "type": "prefix",
+    "table_form": "af-",
+    "meaning": "朝向；至；加强语气",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "ad-",
+     "note": "word-forming element from Latin ad 'to, toward'; modified to ac- before many consonants and then re-spelled af-, ag-, al- in conformity with the following consonant; affirmative 中 ad- 在 f 前同化为 af-"
+    }
+   },
+   {
+    "form": "firm",
+    "type": "root",
+    "table_form": "firm",
+    "meaning": "坚固的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ative",
+    "type": "suffix",
+    "table_form": "-ative",
+    "meaning": "…的；有…倾向的（形容词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "affirmative",
+     "note": "mid-15c., from Old French affirmatif, from Latin affirmativus, from affirmat- (past-participle stem of affirmare 'to make steady; strengthen; confirm') + -ivus"
+    }
+   }
+  ],
+  "reason": "Etymonline affirmative 词条：mid-15c.，from Latin affirmativus，from affirmat-（affirmare 的过去分词干）from ad 'to' + firmare 'strengthen, make firm' ← firmus 'strong'。ad- 在 f 前同化为 af-（见 Etymonline ad- 词条）；firm 走通道①，表中义「坚固的」与词典 firmus 'strong' 对应；-ative 走通道②词典后缀并带 evidence。拼写 af+firm+ative 吻合。"
+ },
+ {
+  "word": "surrender",
+  "gloss_zh": "交出；放弃；投降；自首",
+  "status": "ANALYZED",
+  "split": "sur-(在下；下方) + render(归还；交出)",
+  "morphemes": [
+   {
+    "form": "sur-",
+    "type": "prefix",
+    "table_form": "sur-",
+    "meaning": "在下；下方（此处来自拉丁 sub，非 super）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "surrender",
+     "note": "Word History: Middle English surrendre, from Anglo-French surrendre/susrendre 'to relinquish,' from sur- & sus-, suz 'under' + rendre 'to give back'; first known use 15th century"
+    }
+   },
+   {
+    "form": "render",
+    "type": "stem",
+    "table_form": "render",
+    "meaning": "归还；交出；给予回报",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "surrender",
+     "note": "from Anglo-French rendre 'to give back' — more at render; render 为英语自由词干，义「交出、归还」"
+    }
+   }
+  ],
+  "reason": "Merriam-Webster surrender 词条：15th century，from Anglo-French surrendre/susrendre 'to relinquish,' from sur- & sus-, suz 'under' + rendre 'to give back'。本词 sur- 来自拉丁 sub「在下」，非表内 super-「在上」，故走通道②并带 evidence，避免同形异源误用；render 为自由词干，走通道②。拼写 sur+render 吻合。"
+ },
+ {
+  "word": "scar",
+  "gloss_zh": "疤痕；伤痕；悬崖",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster scar 词条：疤痕义 14th century，Middle English escare/scar ← Middle French escare ← Late Latin eschara ← Greek 'hearth, brazier, scab'；悬崖义 14th century，Middle English skere ← Old Norse sker 'skerry'，probably akin to skera 'to cut'。词典仅给出来源语言与源词，未写出英语内部可辨认构词成分，属单纯词，按 v3.3 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "unconscious",
+  "gloss_zh": "未意识到的；无意识的；神志丧失的",
+  "status": "ANALYZED",
+  "split": "un-(不；非) + con-(一起；共同) + sci(知道) + -ous(有…性质的)",
+  "morphemes": [
+   {
+    "form": "un-",
+    "type": "prefix",
+    "table_form": "un-",
+    "meaning": "不；非",
+    "source": "前缀"
+   },
+   {
+    "form": "con-",
+    "type": "prefix",
+    "table_form": "con-",
+    "meaning": "一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "sci",
+    "type": "root",
+    "table_form": "sci",
+    "meaning": "知道",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ous",
+    "type": "suffix",
+    "table_form": "-ous",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster conscious 词条：Latin conscius, from com- + scire 'to know'（Kids Definition 同：derived from con-, com- 'with' and scire 'to know'）。un-（不）、con-（com- 的同化形）、sci（知道，对应 scire）、-ous（形容词后缀）均在 v2 表内，走通道①；拼写 un+con+sci+ous 与原词完全吻合，三重门槛全过。"
+ },
+ {
+  "word": "surviving",
+  "gloss_zh": "继续存在的；未死的；依然健在的",
+  "status": "ANALYZED",
+  "split": "sur-(在…之上；超过) + viv(活着；生存) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "sur-",
+    "type": "prefix",
+    "table_form": "sur-",
+    "meaning": "在上；超过（super- 的弱化形）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "survive",
+     "note": "Word History: Middle English 'to outlive,' from Anglo-French survivre, from Latin supervivere, from super- + vivere 'to live'; first known use 15th century"
+    }
+   },
+   {
+    "form": "viv",
+    "type": "root",
+    "table_form": "viv",
+    "meaning": "活着；生存",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "survive",
+     "note": "from Latin supervivere, from super- + vivere 'to live'; viv 为 vivere 的词干，表中无此词元"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster survive 词条：15th century，from Anglo-French survivre ← Latin supervivere, from super- + vivere 'to live'。英语中 sur- 为 super- 的弱化形，viv 为 vivere 词干（v2 表无 viv，走通道②并带 evidence）；-ing 按 v3.3 作为 suffix 词元拆出，走通道①。拼写 sur+viv+ing 吻合。"
+ },
+ {
+  "word": "variance",
+  "gloss_zh": "不一致；变化；变异；方差",
+  "status": "ANALYZED",
+  "split": "vari(变化；不同) + -ance(状态；行为)",
+  "morphemes": [
+   {
+    "form": "vari",
+    "type": "stem",
+    "table_form": "vari",
+    "meaning": "变化；不同",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "variance",
+     "note": "14c., from Old French variance, borrowed from Latin variantia 'diversity, variety,' from variant-/varians [variant] + -ia; 词源链指向 variare 'to change' (see vary)"
+    }
+   },
+   {
+    "form": "-ance",
+    "type": "suffix",
+    "table_form": "-ance",
+    "meaning": "…的状态或行为",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline variance 词条：14c.，from Old French variance ← Latin variantia 'difference, diversity,' from variare 'to change' (see vary)。词干 vari 走通道②并带 evidence（v2 表无 vari，不能硬套 he 等碎片）；-ance 走通道①后缀。拼写 vari+ance 与原词吻合。"
+ },
+ {
+  "word": "multiply",
+  "gloss_zh": "繁殖；乘；增加",
+  "status": "ANALYZED",
+  "split": "multi-(多) + ply(折叠；倍增)",
+  "morphemes": [
+   {
+    "form": "multi-",
+    "type": "prefix",
+    "table_form": "multi-",
+    "meaning": "多",
+    "source": "前缀"
+   },
+   {
+    "form": "ply",
+    "type": "root",
+    "table_form": "ply",
+    "meaning": "折叠",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "Etymonline multiply 词条：mid-12c.，from Old French multiplier ← Latin multiplicare 'to increase,' from multiplex 'having many folds,' from multus 'much, many' + -plex '-fold' ← PIE *plek- 'to plait'。multi- 走通道①前缀「多」；ply 走通道①字根「折叠」（对应词典 -plex/-plicare，同源 *plek-），未套用其他同形义。拼写 multi+ply 与原词吻合。"
+ },
+ {
+  "word": "surge",
+  "gloss_zh": "巨涌；汹涌；澎湃；猛冲",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster surge 词条：1511（动词）/1520（名词），from Latin surgere 'to rise, spring up'，from sub- 'up' + regere 'to lead straight'。词典虽写出拉丁构词成分，但英语 surge 系拉丁 surrigere→surgere 缩合凝固后整体借入，拼写无法由 sub-/super- + reg 干净拼回（sur+reg≠surge）；若切成 sur + ge，则 'ge' 为凭空字母碎片，违反字母碎片禁令。按 §2.7「历史词源有关联但无法确认现代构词关系」及 v3.3 判 HISTORICAL，暂不拆分。 ｜v3.4：音变/缩合/截短/专名类，按 §5.6 固化整词口径，不再列 rule_gap。"
+ },
+ {
+  "word": "amateur",
+  "gloss_zh": "业余爱好者；外行；爱好者",
+  "status": "ANALYZED",
+  "split": "am(喜爱) + -ateur(…的人)",
+  "morphemes": [
+   {
+    "form": "am",
+    "type": "root",
+    "table_form": "am",
+    "meaning": "喜爱",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ateur",
+    "type": "suffix",
+    "table_form": "-ateur",
+    "meaning": "…的人；爱好者（施事名词后缀）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "amateur",
+     "note": "1784, from French amateur 'one who loves, lover' (16c.), from Latin amatorem (nom. amator) 'lover, friend,' agent noun from amatus, past participle of amare 'to love'; -ateur 为拉丁 -ator 施事名词后缀在法语/英语中的形态"
+    }
+   }
+  ],
+  "reason": "Etymonline amateur 词条：1784，from French amateur 'one who loves, lover' ← Latin amatorem (amator) 'lover,' agent noun from amatus, past participle of amare 'to love'。am 走通道①字根「喜爱」，与词典 amare 对应；-ateur 为词典施事名词后缀，v2 表未收，走通道②并带 evidence。拼写 am+ateur 吻合。"
+ },
+ {
+  "word": "sailor",
+  "gloss_zh": "水手；船员；海员",
+  "status": "ANALYZED",
+  "split": "sail(航行；帆) + -or(…的人)",
+  "morphemes": [
+   {
+    "form": "sail",
+    "type": "stem",
+    "table_form": "sail",
+    "meaning": "航行；帆",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sailor",
+     "note": "c. 1400, sailer, 'one who sails,' agent noun from sail (v.); sail (v.) from Old English segilan; 16c. 受 tailor 等影响改写为 -or 并沿用"
+    }
+   },
+   {
+    "form": "-or",
+    "type": "suffix",
+    "table_form": "-or",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline sailor 词条：c. 1400, sailer, 'one who sails,' agent noun from sail (v.)；16 世纪受 tailor 等词影响误拼为 -or 并固定。sail 为自由词干，走通道②并带 evidence；-or 走通道①后缀。拼写 sail+or 吻合，无需硬改拼回 -er。"
+ },
+ {
+  "word": "appraisal",
+  "gloss_zh": "评价；估价",
+  "status": "ANALYZED",
+  "split": "ap-(朝向；至) + prais(估价；定价) + -al(…的行为/结果)",
+  "morphemes": [
+   {
+    "form": "ap-",
+    "type": "prefix",
+    "table_form": "ap-",
+    "meaning": "朝向；至；加强语气",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "appraise",
+     "note": "c. 1400, appreisen, from stem of Old French aprisier 'appraise, set a price on' (14c.), from Late Latin appretiare 'value, estimate,' from ad 'to' + pretium 'price'; ad- 在 p 前同化为 ap-"
+    }
+   },
+   {
+    "form": "prais",
+    "type": "stem",
+    "table_form": "prais",
+    "meaning": "估价；定价",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "appraise",
+     "note": "from Late Latin appretiare, from ad 'to' + pretium 'price'; 原英语拼写 apprize 受 praise 影响改为 appraise，词干 prais 义为「估价」，非表中任何词元"
+    }
+   },
+   {
+    "form": "-al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "…的动作／过程；与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline appraisal 词条：by 1784, American English, from appraise + -al；appraise 词条：c. 1400, from Old French aprisier ← Late Latin appretiare 'value, estimate' = ad 'to' + pretium 'price'，拼写后受 praise 影响。ad- 在 p 前同化为 ap-；prais 为词典词干「估价」（不可用表中 preci 硬套，因拼不回）；-al 走通道①。拼写 ap+prais+al 吻合。"
+ },
+ {
+  "word": "commentary",
+  "gloss_zh": "注释；评论；说明",
+  "status": "ANALYZED",
+  "split": "com-(一起；共同) + ment(心智；想法) + -ary(与…有关的；…的场所)",
+  "morphemes": [
+   {
+    "form": "com-",
+    "type": "prefix",
+    "table_form": "com-",
+    "meaning": "一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "ment",
+    "type": "root",
+    "table_form": "ment",
+    "meaning": "心智",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ary",
+    "type": "suffix",
+    "table_form": "-ary",
+    "meaning": "与…有关的；…的场所／集合",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Merriam-Webster comment 词条：Middle English ← Late Latin commentum ← Latin 'invention,' neuter of commentus, past participle of comminisci 'to invent,' from com- + -minisci (akin to ment-, mens 'mind')。com-（共同）、ment（心智，对应词典 ment-/mens）、-ary 均在 v2 表内，走通道①；拼写 com+ment+ary 与原词完全吻合。"
+ },
+ {
+  "word": "cleaner",
+  "gloss_zh": "清洁工人；清洁剂；滤清器",
+  "status": "ANALYZED",
+  "split": "clean(清洁；干净的) + -er(…的人或物)",
+  "morphemes": [
+   {
+    "form": "clean",
+    "type": "stem",
+    "table_form": "clean",
+    "meaning": "清洁；干净的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cleaner",
+     "note": "agent noun from clean (adj.) 'one that cleans'; clean 源自 Old English clǣne 'clean, pure'; -er (2) 施事名词后缀"
+    }
+   },
+   {
+    "form": "-er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline cleaner 词条：由 clean（形容词，源自古英语 clǣne）加施事后缀 -er 构成，义为 'one that cleans'。v3.3 规定 -er 必须作为 suffix 词元拆出；clean 为自由词干，走通道②并带 evidence，-er 走通道①。拼写 clean+er 吻合。"
+ },
+ {
+  "word": "chemist",
+  "gloss_zh": "化学家；药剂师",
+  "status": "ANALYZED",
+  "split": "chem(化学的) + -ist(…的人)",
+  "morphemes": [
+   {
+    "form": "chem",
+    "type": "root",
+    "table_form": "chem",
+    "meaning": "化学的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ist",
+    "type": "suffix",
+    "table_form": "-ist",
+    "meaning": "…的人（从事／信奉）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline chemist 词条：16 世纪，from chemistry + -ist（或 French chimiste ← Latin/Greek chymeia 'fusion, infusion'）。chem 在 v2 表中为字根「化学的」，-ist 为表中后缀「…的人」，均走通道①；拼写 chem+ist 与原词吻合。"
+ },
+ {
+  "word": "penetrate",
+  "gloss_zh": "穿透；刺穿；渗透；洞察",
+  "status": "ANALYZED",
+  "split": "penetr(刺入；进入) + -ate(使…；…的)",
+  "morphemes": [
+   {
+    "form": "penetr",
+    "type": "stem",
+    "table_form": "penetr",
+    "meaning": "刺入；进入；穿透",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "penetrate",
+     "note": "1520s, 'to pierce into or through,' from Latin penetratus, past participle of penetrare 'to put or get into, enter into'; related to penitus 'within, inmost,' penus 'innermost part of a temple'"
+    }
+   },
+   {
+    "form": "-ate",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "使…；有…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline penetrate 词条：1520s, 'to pierce into or through,' from Latin penetratus, past participle of penetrare 'to put or get into, enter into'。penetr 为词典词干，走通道②并带 evidence；-ate 走通道①后缀。表中 pen「处罚」与本词 pen-（源自 penus「内部；食物」）同形异源，按 §3.4 不得套用其义。拼写 penetr+ate 吻合。"
+ },
+ {
+  "word": "spectator",
+  "gloss_zh": "观众；目击者；旁观者",
+  "status": "ANALYZED",
+  "split": "spect(看) + -ator(…的人)",
+  "morphemes": [
+   {
+    "form": "spect",
+    "type": "root",
+    "table_form": "spect",
+    "meaning": "看",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ator",
+    "type": "suffix",
+    "table_form": "-ator",
+    "meaning": "…的人；施事名词后缀",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "spectator",
+     "note": "1580s, 'one who looks on, a beholder,' from Latin spectator 'viewer, watcher,' agent noun from past-participle stem of spectare 'to view, watch' (frequentative of specere 'to look at'); -ator 为拉丁施事名词后缀"
+    }
+   }
+  ],
+  "reason": "Etymonline spectator 词条：1580s，from Latin spectator 'viewer, watcher,' agent noun from past-participle stem of spectare 'to view, watch'（spectare 为 specere 'to look at' 的反复形）。spect 走通道①字根「看」（对应 specere/spectare）；-ator 为词典施事名词后缀，v2 表未单列，走通道②并带 evidence。拼写 spect+ator 吻合。"
+ },
+ {
+  "word": "ranking",
+  "gloss_zh": "等级；地位；排名",
+  "status": "ANALYZED",
+  "split": "rank(等级；排列) + -ing(现在分词/名词尾)",
+  "morphemes": [
+   {
+    "form": "rank",
+    "type": "stem",
+    "table_form": "rank",
+    "meaning": "等级；地位；排列",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "rank",
+     "note": "late 13c., from Old French ranc 'rank, excessive,' probably from Frankish *hring or another Germanic source; rank 为英语自由词干，ranking 由 rank + -ing 构成"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；动名词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline rank 词条：late 13c.，from Old French ranc 'rank, excessive'（终极日耳曼来源未定）；ranking 由自由词干 rank 加 -ing 构成。v3.3 要求 -ing 作为 suffix 词元拆出。rank 走通道②并带 evidence，-ing 走通道①；拼写 rank+ing 吻合，词干终极来源不明已如实注明。"
+ },
+ {
+  "word": "outlook",
+  "gloss_zh": "观点；景色；前途；展望",
+  "status": "ANALYZED",
+  "split": "out-(出；超过) + look(看；望)",
+  "morphemes": [
+   {
+    "form": "out-",
+    "type": "prefix",
+    "table_form": "out-",
+    "meaning": "出；超过；胜过",
+    "source": "前缀"
+   },
+   {
+    "form": "look",
+    "type": "stem",
+    "table_form": "look",
+    "meaning": "看；望；神情",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "outlook",
+     "note": "compound of out- + look; look (v.) from Old English lōcian 'to look, gaze'; outlook 由「向外看」引申为「景色、展望、观点」"
+    }
+   }
+  ],
+  "reason": "Etymonline outlook 词条：由 out- + look 构成的复合词，look 源自古英语 lōcian 'to look, gaze'。out- 在 v2 表内为前缀「出；超过；胜过」，走通道①；look 为自由词干，走通道②并带 evidence。拼写 out+look 完全吻合，符合 v3.3 复合词拆分规则。"
+ },
+ {
+  "word": "fuck",
+  "gloss_zh": "与…性交；咒骂（粗俗语）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline fuck 词条：书面最早 1503（fukkit），1535 出现现拼写；来源不确定，可能借自低地德语/北海日耳曼语（比较 Middle Dutch fokken、German ficken），OED 指出相关日耳曼词 'cannot be shown to be related'，并驳斥首字母缩写等民间词源。词典未给出可辨认的英语构词成分，属单纯词，按 v3.3 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "cheerful",
+  "gloss_zh": "快活的；高兴的；兴高采烈的",
+  "status": "ANALYZED",
+  "split": "cheer(高兴；情绪) + -ful(充满…的)",
+  "morphemes": [
+   {
+    "form": "cheer",
+    "type": "stem",
+    "table_form": "cheer",
+    "meaning": "情绪；欢乐；高兴",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cheer",
+     "note": "c. 1200, 'the face, countenance,' from Anglo-French chere/Old French chiere 'face,' from Late Latin cara 'face'; mid-13c. 'frame of mind, mood,' c. 1400 'state of gladness or joy'"
+    }
+   },
+   {
+    "form": "-ful",
+    "type": "suffix",
+    "table_form": "-ful",
+    "meaning": "充满…的；有…性质的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cheerful",
+     "note": "c. 1400, 'full of cheer, having good spirits,' from cheer (n.) + -ful; -ful 为源自古英语 full 的形容词后缀，v2 后缀段未收录"
+    }
+   }
+  ],
+  "reason": "Etymonline cheerful 词条：c. 1400, 'full of cheer, having good spirits,' from cheer (n.) + -ful；cheer 源自 Anglo-French chere/Old French chiere 'face' ← Late Latin cara。v2 表后缀段无 -ful，故 -ful 走通道②并带 evidence；cheer 为自由词干，走通道②。拼写 cheer+ful 吻合。"
+ },
+ {
+  "word": "hover",
+  "gloss_zh": "盘旋；翱翔；徘徊",
+  "status": "ANALYZED",
+  "split": "hov(徘徊；停留) + -er(反复做)",
+  "morphemes": [
+   {
+    "form": "hov",
+    "type": "stem",
+    "table_form": "hov",
+    "meaning": "徘徊；停留；盘旋",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "hover",
+     "note": "c. 1400, hoveren, frequentative of hoven 'hover, tarry, linger'; hove (v.1) 'remain suspended in air' mid-13c., of unknown origin; hov 为 hoven 的词干形态"
+    }
+   },
+   {
+    "form": "-er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "反复做（反复/强化动词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline hover 词条：c. 1400, hoveren, frequentative of hoven 'hover, tarry, linger'（底层 hove 词源不明）。hov 为词典词干（来自 hoven），走通道②并带 evidence；-er 在 v2 表中含「③反复做」义，正对应词典 frequentative，走通道①。拼写 hov+er 吻合；根词终极来源不明已在 evidence/reason 中如实注明。"
+ },
+ {
+  "word": "attain",
+  "gloss_zh": "达到；获得",
+  "status": "ANALYZED",
+  "split": "at-(朝向；至) + tain(触碰；触及)",
+  "morphemes": [
+   {
+    "form": "at-",
+    "type": "prefix",
+    "table_form": "at-",
+    "meaning": "朝向；至（ad- 在 t 前的同化形）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "attain",
+     "note": "Word History: Middle English atteynen, from Anglo-French ateindre, from Vulgar Latin *attangere, alteration of Latin attingere, from ad- + tangere 'to touch'; first known use 14th century"
+    }
+   },
+   {
+    "form": "tain",
+    "type": "root",
+    "table_form": "tain",
+    "meaning": "触碰；触及",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "attain",
+     "note": "from Latin attingere = ad- + tangere 'to touch'; 此处 tain 来自 tangere「触碰」，与 v2 表中 tain「持有；保持」（源自 tenere）同形异源，不得套用表中义"
+    }
+   }
+  ],
+  "reason": "Merriam-Webster attain 词条：14th century，from Anglo-French ateindre ← Vulgar Latin *attangere（Latin attingere 的变体）= ad- + tangere 'to touch'。at- 为 ad- 在 t 前的同化形；tain 此处语义为「触碰」而非表中「持有」（tenere），按 §3.4 同形异源必须分开，故两成分均走通道②并带 evidence。拼写 at+tain 吻合。"
+ },
+ {
+  "word": "stunning",
+  "gloss_zh": "打昏迷的；令人震惊的；极好的",
+  "status": "ANALYZED",
+  "split": "stunn(使昏晕；使震惊) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "stunn",
+    "type": "stem",
+    "table_form": "stun",
+    "meaning": "使昏晕；使震惊",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "stunning",
+     "note": "1660s, 'dazzling, that stuns or astounds by fine quality or appearance,' present-participle adjective from stun (v.); stun early 14c. 'to daze or render unconscious,' probably shortening of astonen ← Old French estoner"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline stunning 词条：1660s，present-participle adjective from stun (v.)。v3.3 规定 -ing 必须作为 suffix 词元拆出；按 §3.5 辅音双写，词干实际拼写形态写 'stunn'，与 'ing' 拼回 stunning。词干 stun 走通道②词典词干并带 evidence，-ing 走通道①。"
+ },
+ {
+  "word": "orthodox",
+  "gloss_zh": "正统的；传统的；惯常的",
+  "status": "ANALYZED",
+  "split": "ortho-(直；正) + dox(意见；看法)",
+  "morphemes": [
+   {
+    "form": "ortho-",
+    "type": "prefix",
+    "table_form": "ortho-",
+    "meaning": "直；正",
+    "source": "前缀"
+   },
+   {
+    "form": "dox",
+    "type": "root",
+    "table_form": "dox",
+    "meaning": "意见；看法；赞誉",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "orthodox",
+     "note": "mid-15c., from Late Latin orthodoxus, from Greek orthodoxos 'having the right opinion' = orthos 'right, true, straight' (ortho-) + doxa 'opinion, praise' (from dokein 'to seem')"
+    }
+   }
+  ],
+  "reason": "Etymonline orthodox 词条：mid-15c.，from Late Latin orthodoxus ← Greek orthodoxos 'having the right opinion,' from orthos 'right, true, straight' + doxa 'opinion, praise'。ortho- 走通道①前缀「直；正」；dox 为希腊语词干「意见」，v2 表无 dox，走通道②并带 evidence。拼写 ortho+dox 与原词吻合。"
+ },
+ {
+  "word": "trout",
+  "gloss_zh": "鲑鱼；鳟鱼",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Merriam-Webster trout 词条：before the 12th century，Middle English ← Old English trūht ← Late Latin trocta/tructa 'a fish with sharp teeth' ← Greek trōktēs 'literally, gnawer' ← trōgein 'to gnaw'。英语 trout 为整体借词单纯词，词典未写出英语内部可辨认构词成分，拼写亦无法按希腊语成分切分，按 v3.3 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "frighten",
+  "gloss_zh": "使惊吓；惊恐",
+  "status": "ANALYZED",
+  "split": "fright(恐惧；惊骇) + -en(使…；变成…)",
+  "morphemes": [
+   {
+    "form": "fright",
+    "type": "stem",
+    "table_form": "fright",
+    "meaning": "恐惧；惊骇；可怕的景象",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "frighten",
+     "note": "1660s, 'strike with fear, terrify,' from fright (n.) + -en (1); fright ← Middle English freiht ← Old English (Northumbrian) fryhto, metathesis of fyrhtu 'fear, dread, trembling'"
+    }
+   },
+   {
+    "form": "-en",
+    "type": "suffix",
+    "table_form": "-en",
+    "meaning": "使…；变成…",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline frighten 词条：1660s, 'strike with fear, terrify,' from fright (n.) + -en (1)；fright 源自古英语 fyrhtu 'fear, dread'。fright 为自由词干，走通道②并带 evidence；-en 走通道①后缀「使…；变成…」。拼写 fright+en 吻合。"
+ },
+ {
+  "word": "cowboy",
+  "gloss_zh": "牛仔；牛郎；牧童",
+  "status": "ANALYZED",
+  "split": "cow(牛) + boy(男孩；小伙子)",
+  "morphemes": [
+   {
+    "form": "cow",
+    "type": "stem",
+    "table_form": "cow",
+    "meaning": "牛；母牛",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cowboy",
+     "note": "compound of cow + boy, 'boy who tends cattle'; 两成分均为英语自由词干，作定语的 cow 表「牛的」"
+    }
+   },
+   {
+    "form": "boy",
+    "type": "stem",
+    "table_form": "boy",
+    "meaning": "男孩；小伙子；仆役",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "cowboy",
+     "note": "Word History: first known use 1623 (noun); cowboy 由 cow + boy 复合而成，义为照看牛群的人"
+    }
+   }
+  ],
+  "reason": "cowboy 为 cow + boy 的透明复合词，Merriam-Webster cowboy 词条记录名词首见于 1623 年，释义 'one who tends cattle or horses'；Etymonline cowboy 词条亦标明由 cow + boy 构成。两成分均为英语自由词干，走通道②并带 evidence（表中无 cow/boy 词元，不硬套近似字根）。拼写 cow+boy 完全吻合。"
+ },
+ {
+  "word": "disagreement",
+  "gloss_zh": "不合；争论；不一致",
+  "status": "ANALYZED",
+  "split": "dis-(不；相反) + agree(同意；一致) + -ment(…的行为或结果)",
+  "morphemes": [
+   {
+    "form": "dis-",
+    "type": "prefix",
+    "table_form": "dis-",
+    "meaning": "不；分开；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "agree",
+    "type": "stem",
+    "table_form": "agree",
+    "meaning": "同意；一致；使满意",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "agree",
+     "note": "from Old French agrecier 'to please someone, agree to' (12c., Modern French agréer), from a- 'to, at' (see ad-) + gre, gret 'pleasure, kindness, good will,' from Latin gratum 'pleasing'"
+    }
+   },
+   {
+    "form": "-ment",
+    "type": "suffix",
+    "table_form": "-ment",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline agree 词条：from Old French agrecier 'to please someone, agree to' (12c.), from a- 'to, at' + gre/gret 'pleasure, goodwill' ← Latin gratum 'pleasing'。dis- 与 -ment 走通道①；agree 为自由词干，走通道②并带 evidence（其内 a-+gre 在英语中已凝固，且 gre 非表内可拼回词元，故不再下切）。拼写 dis+agree+ment 吻合。"
+ },
+ {
+  "word": "snatch",
+  "gloss_zh": "抢夺；攫取；片断",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "Etymonline snatch 词条：early 13c. snacchen, of a dog, 'make a sudden snap or bite,' a word of uncertain origin; perhaps from an unrecorded Old English *snæccan or Middle Dutch snacken 'to snatch, chatter'。词典明示词源不确定且未写出可辨认构词成分，属单纯词，按 v3.3 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "viable",
+  "gloss_zh": "能养活的；能生长发育的；有活力的",
+  "status": "ANALYZED",
+  "split": "vi(生命；生存) + -able(能…的；可…的)",
+  "morphemes": [
+   {
+    "form": "vi",
+    "type": "stem",
+    "table_form": "vi",
+    "meaning": "生命；生存",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "viable",
+     "note": "1823, 'capable of living, likely to live,' from French viable 'capable of life' (1530s), from vie 'life' (from Latin vita 'life') + -able; vi 为 vie/vita 的词干形态"
+    }
+   },
+   {
+    "form": "-able",
+    "type": "suffix",
+    "table_form": "-able",
+    "meaning": "能…的；可…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline viable 词条：1823，from French viable 'capable of life' ← vie 'life'（from Latin vita 'life'）+ -able。vi 为词典词干「生命」，走通道②并带 evidence；-able 走通道①后缀。注意表中 vit「缺陷；罪恶」与本词 vi「生命」（源自 vita）同形异源，按 §3.4 不得套用。拼写 vi+able 吻合。"
+ },
+ {
+  "word": "precision",
+  "gloss_zh": "精密；精确；精度",
+  "status": "ANALYZED",
+  "split": "pre-(在前；预先) + cis(切割) + -ion(…的动作或结果)",
+  "morphemes": [
+   {
+    "form": "pre-",
+    "type": "prefix",
+    "table_form": "pre-",
+    "meaning": "在前；预先",
+    "source": "前缀"
+   },
+   {
+    "form": "cis",
+    "type": "root",
+    "table_form": "cis",
+    "meaning": "切割",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline precise 词条：mid-15c.，from Old French précis ← Medieval Latin precisus ← Latin praecisus 'abrupt, abridged, cut off,' past participle of praecidere 'to cut off, shorten' = prae 'before' (pre-) + -cidere (combining form of caedere 'to cut')。pre-、cis、−ion 均在 v2 表内，走通道①；拼写 pre+cis+ion 与原词完全吻合（词尾不发音 -e 已脱落）。"
+ },
+ {
+  "word": "countless",
+  "gloss_zh": "数不尽的；无数的",
+  "status": "ANALYZED",
+  "split": "count(数；计算) + -less(没有…的)",
+  "morphemes": [
+   {
+    "form": "count",
+    "type": "root",
+    "table_form": "count",
+    "meaning": "数；计算",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "-less",
+    "type": "suffix",
+    "table_form": "-less",
+    "meaning": "没有…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "count 在 v2 字根表中为「数；计算」，-less 为表中后缀「没有…的」，两成分均走通道①；拼写 count+less 与原词完全吻合，三重门槛全过。词典词源（Etymonline countless: from count + -less）与构词一致。"
+ },
+ {
+  "word": "swiftly",
+  "gloss_zh": "很快地；即刻",
+  "status": "ANALYZED",
+  "split": "swift(迅速的；快的) + -ly(以…方式)",
+  "morphemes": [
+   {
+    "form": "swift",
+    "type": "stem",
+    "table_form": "swift",
+    "meaning": "迅速的；快的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "swift",
+     "note": "Old English swift 'moving or able to move fast, fleet,' from Proto-Germanic *swiftaz; swiftly = swift + -ly (adverbial suffix)"
+    }
+   },
+   {
+    "form": "-ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）；有…特征的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline swift 词条：古英语 swift 'moving fast' ← 原始日耳曼语 *swiftaz；swiftly 由 swift 加副词后缀 -ly 构成。v3.3 规定 -ly 必须作为 suffix 词元拆出。swift 为自由词干，走通道②并带 evidence；-ly 走通道①。拼写 swift+ly 吻合。"
+ },
+ {
+  "word": "selling",
+  "gloss_zh": "卖的；销路好的；出售",
+  "status": "ANALYZED",
+  "split": "sell(卖；出售) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "sell",
+    "type": "stem",
+    "table_form": "sell",
+    "meaning": "卖；出售",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sell",
+     "note": "Old English sellan 'to give, deliver, surrender, sell,' from Proto-Germanic *saljanan; selling = sell + -ing"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；动名词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline sell 词条：古英语 sellan 'to give, deliver, surrender, sell' ← 原始日耳曼语 *saljanan；selling 由 sell + -ing 构成。v3.3 规定 -ing 必须拆出。sell 为自由词干，走通道②并带 evidence；-ing 走通道①。拼写 sell+ing 吻合。"
+ },
+ {
+  "word": "upcoming",
+  "gloss_zh": "即将来临的；即将出现的",
+  "status": "ANALYZED",
+  "split": "up-(向上；在上) + come(来；到来) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "up-",
+    "type": "prefix",
+    "table_form": "up-",
+    "meaning": "向上；在上",
+    "source": "前缀"
+   },
+   {
+    "form": "come",
+    "type": "stem",
+    "table_form": "come",
+    "meaning": "来；到来",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "come",
+     "note": "Old English cuman 'to come, approach, arrive,' from Proto-Germanic *kwemanan; upcoming 由 up + come + -ing 构成，'coming up' 义"
+    }
+   },
+   {
+    "form": "-ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词；…的（形容词后缀）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline come 词条：古英语 cuman 'to come, approach, arrive' ← 原始日耳曼语 *kwemanan；upcoming 即 'coming up'，由 up + come + -ing 构成。up- 走通道①前缀，come 为自由词干走通道②并带 evidence，-ing 按 v3.3 作为后缀词元拆出走通道①。拼写 up+come+ing 吻合。"
+ },
+ {
+  "word": "exert",
+  "gloss_zh": "发挥；运用；施以影响；施加",
+  "status": "ANALYZED",
+  "split": "ex-(出；向外) + ert(放置；结合；发挥)",
+  "morphemes": [
+   {
+    "form": "ex-",
+    "type": "prefix",
+    "table_form": "ex-",
+    "meaning": "出；向外；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "ert",
+    "type": "root",
+    "table_form": "ert",
+    "meaning": "放置；结合；排列（发挥出来）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "exert",
+     "note": "1660s, 'thrust forth, push out,' from Latin exertus/exsertus, past participle of exerere/exserere 'thrust out, put forth,' from ex 'out, from within' + serere 'attach, join; arrange, line up' (PIE *ser- 'to line up'); 表中 sert「结合；放」同源，但本词实际形态为 exsertus 脱 s 后的 ert"
+    }
+   }
+  ],
+  "reason": "Etymonline exert 词条：1660s，from Latin exertus/exsertus, past participle of exerere/exserere 'thrust out, put forth' = ex 'out' + serere 'attach, join; arrange'。ex- 走通道①前缀；ert 为词典词干（对应表中 sert「结合；放」，因 exsertus 脱 s 而拼作 ert），走通道②并带 evidence，不硬以 sert 拼回。拼写 ex+ert 与原词吻合。"
+ }
+]

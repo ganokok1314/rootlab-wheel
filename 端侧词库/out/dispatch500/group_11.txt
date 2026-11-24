@@ -1,0 +1,41 @@
+# 第11组 40词
+1. altar | W005750 | 现切分:altar | 词义:圣坛, 祭坛
+2. flu | W005751 | 现切分:flu | 词义:流感, 流行性感冒
+3. sausage | W005752 | 现切分:sausage | 词义:香肠, 腊肠
+4. notify | W005753 | 现切分:notify | 词义:通知, 通告, 报告 | [计] 通知
+5. millennium | W005754 | 现切分:millennium | 词义:千禧年, 一千年
+6. lieutenant | W005755 | 现切分:lieutenant | 词义:中尉, 助理人员, 副官
+7. mosquito | W005756 | 现切分:mosquito | 词义:蚊子 | [医] 蚊
+8. reasoning | W005757 | 现切分:reason + -ing | 词义:推论, 推理, 论证 | [化] 推理
+9. listing | W005758 | 现切分:list + -ing | 词义:[计] 列表, 清单, 编目 | [经] 挂牌, 上市, 编表
+10. applied | W005759 | 现切分:apply + -ed | 词义:应用的 | [机] 应用的; 应用, 申请
+11. intimacy | W005760 | 现切分:intimacy | 词义:亲密, 熟悉, 亲昵行为(言语) | [法] 亲近的行为, 亲密, 隐私
+12. pottery | W005761 | 现切分:pottery | 词义:陶器, 陶器厂 | [化] 陶器
+13. nationality | W005762 | 现切分:national + -ity | 词义:国籍, 国家, 民族性 | [法] 国家, 民族, 国民
+14. thoughtful | W005763 | 现切分:thought + -ful | 词义:深思的, 体贴的
+15. trench | W005764 | 现切分:trench | 词义:渠, 沟渠, 战壕 | 在...开沟, 挖战壕于, 用战壕围住 | 挖战壕, 开沟
+16. vine | W005765 | 现切分:vine | 词义:藤本植物, 葡萄, 藤, 蔓 | 形成藤蔓
+17. absurd | W005766 | 现切分:ab- + -surd- | 词义:荒谬的, 不合理的, 可笑的 | 荒诞
+18. principally | W005767 | 现切分:principal + -ly | 词义:主要地, 大部分
+19. simulation | W005768 | 现切分:simulate + -ion | 词义:模拟, 假冒物, 模仿 | [计] 模拟
+20. disruption | W005769 | 现切分:disrupt + -ion | 词义:分裂, 崩溃, 瓦解
+21. awaken | W005770 | 现切分:awaken | 词义:唤醒, 唤起, 使意识到 | 觉醒, 意识到
+22. linen | W005771 | 现切分:linen | 词义:亚麻布, 亚麻线, 亚麻制品 | 亚麻布制的, 亚麻的
+23. indirectly | W005772 | 现切分:in- + direct + -ly | 词义:间接, 曲折, 迂回, 不直截了当, 不诚实, 不坦率 | [计] 间接地
+24. strangely | W005773 | 现切分:strange + -ly | 词义:奇妙地, 奇怪地, 不可思议地
+25. outrage | W005774 | 现切分:outrage | 词义:暴行, 侮辱, 愤怒 | 凌辱, 虐待, 触犯
+26. constrain | W005775 | 现切分:con- + strain | 词义:强迫, 限制, 关押
+27. nun | W005776 | 现切分:nun | 词义:修女, 尼姑
+28. shaw | W005777 | 现切分:shaw | 词义:杂木林
+29. broth | W005778 | 现切分:broth | 词义:原汁清汤, 肉汤 | [医] 肉汤(培养基)
+30. optional | W005779 | 现切分:option + -al | 词义:可选择的, 随意的 | [化] 选购的
+31. shilling | W005780 | 现切分:shilling | 词义:先令 | [经] 先令
+32. aloud | W005781 | 现切分:aloud | 词义:出声地, 大声地
+33. puzzled | W005782 | 现切分:puzzle + -ed | 词义:困惑的, 迷惑的
+34. dangle | W005783 | 现切分:dangle | 词义:摇晃地悬挂着, 追求 | 使摇晃地悬挂 | 悬垂
+35. cigar | W005784 | 现切分:cigar | 词义:雪茄
+36. jealous | W005785 | 现切分:jealous | 词义:嫉妒的, 羡慕的, 留心的, 戒备的
+37. haven | W005786 | 现切分:haven | 词义:港, 避难所, 安息所 | 安置...于港中, 庇护, 入港
+38. rainbow | W005787 | 现切分:rainbow | 词义:彩虹 | 五彩缤纷的
+39. offset | W005788 | 现切分:off- + set | 词义:抵消, 把...并列, 旁系, 支管, 用胶印法印 | 弥补, 抵消, 胶印 | 装支管 | 偏移量 | [计] 偏移量
+40. constructive | W005789 | 现切分:construct + -ive | 词义:建设性的, 构造上的 | [医] 构成的
