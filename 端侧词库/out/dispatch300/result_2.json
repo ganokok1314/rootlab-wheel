@@ -1,418 +1,926 @@
 [
-  {
-    "word": "brandy",
-    "gloss_zh": "白兰地酒",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词（缩合）。Etymonline『brandy』：1650s，为 brandy-wine（1620s）的缩写，源自荷兰语 brandewijn『burnt wine』（brand 烧灼 + wijn 酒），因蒸馏得名。荷兰语复合词经缩合后整体借入英语，现代拼写 brandy 无法按英语词元逐段拼回（wijn→y 缩合），三重门槛第①条受阻，按整体借词固化整词。",
-    "rule_gap": {"why_cannot_split": "荷兰语 brandewijn 缩合为 brandy，wijn→y，现代英语拼写无法干净拼回", "suggestion": "按整体借词/缩合词固化整词，不拆 brand+y 字母碎片"}
-  },
-  {
-    "word": "mosque",
-    "gloss_zh": "清真寺",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词。Etymonline『mosque』：源自法语 mosquée ← 阿拉伯语 masjid『礼拜场所』（词根 s-j-d『崇拜』），借入英语后为单语素词，无英语构词成分可拆，按整体借词处理。"
-  },
-  {
-    "word": "closing",
-    "gloss_zh": "结束；结束的",
-    "status": "ANALYZED",
-    "split": "clos(关闭) + -ing(现在分词／形容词尾)",
-    "morphemes": [
-      {"form": "clos", "type": "root", "table_form": "close", "meaning": "关闭", "source": "字根-中文含义"},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "close（关闭，表内字根，与 claus/clud 组同源）＋ -ing（表内后缀，v3.3 要求屈折后缀必须拆出）；词尾不发音 -e 脱落，实际拼写 clos+ing 拼回 closing；三重门槛全过，均通道①。"
-  },
-  {
-    "word": "excellence",
-    "gloss_zh": "优秀；卓越；优点",
-    "status": "ANALYZED",
-    "split": "excell(优秀／出众) + -ence(…的状态／性质)",
-    "morphemes": [
-      {"form": "excell", "type": "stem", "table_form": "excell", "meaning": "优秀；出众", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "excellence", "note": "late 14c., from Latin excellentia, from excellere 'to rise up, be eminent,' from ex- 'out' + -cellere 'to rise, project'"}},
-      {"form": "ence", "type": "suffix", "table_form": "-ence", "meaning": "…的状态／性质", "source": "后缀"}
-    ],
-    "reason": "excell（词典词干，对应拉丁 excellere 的双 l 词干）＋ -ence（表内后缀，v3.4 补录）；拼写 excell+ence 拼回 excellence。Etymonline『excellence』：late 14c. ← 拉丁 excellentia ← excellere（ex- + -cellere『升起、突出』）；表内 cel『天国/天空』与之同形异源，未套用其义。"
-  },
-  {
-    "word": "counsellor",
-    "gloss_zh": "顾问；辅导员；律师",
-    "status": "ANALYZED",
-    "split": "counsell(建议／商议) + -or(…的人)",
-    "morphemes": [
-      {"form": "counsell", "type": "stem", "table_form": "counsel", "meaning": "建议；商议", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "counsel", "note": "early 13c., from Old French conseil, from Latin consilium 'advice, judgment,' from consulere 'to consult'; British spelling counsellor doubles the stem-final l"}},
-      {"form": "or", "type": "suffix", "table_form": "-or", "meaning": "①…的人或物 ②…的行为或结果", "source": "后缀"}
-    ],
-    "reason": "counsell＋-or；英式拼写词干词尾 l 双写，实际拼写 counsell+or 拼回 counsellor。Etymonline『counsel』：early 13c. ← 古法语 conseil ← 拉丁 consilium『建议、判断』（consulere『商议』）；-or 为表内后缀「…的人」。"
-  },
-  {
-    "word": "recycle",
-    "gloss_zh": "使再循环；重新利用；再循环",
-    "status": "ANALYZED",
-    "split": "re-(再／回) + cycle(循环／周期)",
-    "morphemes": [
-      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
-      {"form": "cycle", "type": "stem", "table_form": "cycle", "meaning": "循环；周期", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "cycle", "note": "late 14c., from Latin cyclus, from Greek kyklos 'circle, wheel, ring'"}}
-    ],
-    "reason": "re-（表内前缀「再；回」）＋ cycle（英语自由词干，词典词源）；拼写 re+cycle 拼回 recycle。Etymonline『cycle』：late 14c. ← 拉丁 cyclus ← 希腊 kyklos『圆圈、轮子』；表内 cycl『圆；环』为同源词根，cycle 作自由词干走通道②并附 evidence。"
-  },
-  {
-    "word": "par",
-    "gloss_zh": "标准；票面价值；平均数量；同等水平",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "单纯词。该词义源自拉丁语 par『相等』（对应表内字根 par『相等的』），借入英语后为单语素词，无前后缀可分；按单纯词口径处理（同 arc/sway），不与表内多义 par 词元强行叠加构词成分。"
-  },
-  {
-    "word": "harmful",
-    "gloss_zh": "有害的；伤害的",
-    "status": "ANALYZED",
-    "split": "harm(伤害) + -ful(充满…的／有…性质的)",
-    "morphemes": [
-      {"form": "harm", "type": "stem", "table_form": "harm", "meaning": "伤害；痛苦", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "harm", "note": "Old English hearm 'hurt, evil, pain,' from Proto-Germanic *harmon"}},
-      {"form": "ful", "type": "suffix", "table_form": "-ful", "meaning": "充满…的；有…性质的", "source": "后缀"}
-    ],
-    "reason": "harm＋-ful；拼写 harm+ful 拼回 harmful。Etymonline『harm』：古英语 hearm『伤害、痛苦』← 原始日耳曼语 *harmon；-ful 为表内后缀（v3.4 补录，源古英语 full）。harm 非表内词元，走通道②。"
-  },
-  {
-    "word": "ant",
-    "gloss_zh": "蚂蚁",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "单纯词。Etymonline『ant』：源自中古英语 amte／古英语 æmette『蚂蚁』，单语素；与表内后缀 -ant『…的人』仅字母同形而非同源，按同形异源排除，不作后缀拆分。"
-  },
-  {
-    "word": "ministerial",
-    "gloss_zh": "部长的；内阁的；执政的",
-    "status": "ANALYZED",
-    "split": "minister(服务→部长／阁员) + -ial(…的)",
-    "morphemes": [
-      {"form": "minister", "type": "root", "table_form": "minister", "meaning": "服务", "source": "字根-中文含义"},
-      {"form": "ial", "type": "suffix", "table_form": "-ial", "meaning": "与…有关的", "source": "后缀"}
-    ],
-    "reason": "minister（表内字根「服务」，语义引申为「部长／阁员」）＋ -ial（表内后缀「与…有关的」）；拼写 minister+ial 拼回 ministerial。Etymonline『minister』：late 14c. ← 拉丁 minister『仆人、侍者』（含「服务」义），与表内词元对应。"
-  },
-  {
-    "word": "feminine",
-    "gloss_zh": "女性的；阴性的；柔弱的",
-    "status": "ANALYZED",
-    "split": "femin(女性) + -ine(…的)",
-    "morphemes": [
-      {"form": "femin", "type": "stem", "table_form": "femin", "meaning": "女性；女人", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "feminine", "note": "late 14c., from Latin femininus 'of women,' from femina 'woman'"}},
-      {"form": "ine", "type": "suffix", "table_form": "-ine", "meaning": "…的；…的物质", "source": "后缀"}
-    ],
-    "reason": "femin＋-ine；拼写 femin+ine 拼回 feminine。Etymonline『feminine』：late 14c. ← 古法语 feminin ← 拉丁 femininus『女性的』← femina『女人』；-ine 为表内后缀。femin 非表内词元，走通道②并附 evidence。"
-  },
-  {
-    "word": "symphony",
-    "gloss_zh": "交响乐；交响曲",
-    "status": "ANALYZED",
-    "split": "sym(一起／共同，syn- 在 p 前同化) + phon(声音) + -y(名词尾／…的状态)",
-    "morphemes": [
-      {"form": "sym", "type": "prefix", "table_form": "syn-", "meaning": "一起；共同；同时", "source": "前缀"},
-      {"form": "phon", "type": "root", "table_form": "phon", "meaning": "声音", "source": "字根-中文含义"},
-      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "…的状态／性质；名词词尾", "source": "后缀"}
-    ],
-    "reason": "syn-（表内前缀「一起；共同」）在 p 前同化为 sym-，＋ phon（表内字根「声音」）＋ -y（表内后缀，对应希腊 -ia＞拉丁 -ia＞法语 -ie＞英语 -y）；拼写 sym+phon+y 拼回 symphony。Etymonline『symphony』：late 14c. ← 拉丁 symphonia ← 希腊 symphōnia『和声』（syn- + phōnē『声音』）。"
-  },
-  {
-    "word": "tuition",
-    "gloss_zh": "学费；讲授",
-    "status": "ANALYZED",
-    "split": "tuit(看护→讲授) + -ion(…的动作／结果)",
-    "morphemes": [
-      {"form": "tuit", "type": "stem", "table_form": "tuit", "meaning": "看护；照料（引申为讲授）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "tuition", "note": "early 15c., from Latin tuitio 'protection,' from tuitus, past participle of tueri 'to look after'"}},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
-    ],
-    "reason": "tuit＋-ion；拼写 tuit+ion 拼回 tuition。Etymonline『tuition』：early 15c. ← 拉丁 tuitio『照料、保护』← tuitus（tueri『看护』的过去分词）；1580s 起转义「教学」，1828 起指「学费」。tuit 为词典明确给出的拉丁词干，走通道②，-ion 为表内后缀。"
-  },
-  {
-    "word": "destructive",
-    "gloss_zh": "毁灭性的；破坏的；有害的",
-    "status": "ANALYZED",
-    "split": "de-(向下／完全) + struct(建造→破坏) + -ive(…的)",
-    "morphemes": [
-      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "①向下 ②分开；离开 ③去除；完全", "source": "前缀"},
-      {"form": "struct", "type": "stem", "table_form": "struct", "meaning": "建造；堆建（在 de- 下取拆毁义）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "destructive", "note": "early 15c., from Latin destructivus, from destructus, pp. of destruere 'to tear down,' from de- + struere 'to build'"}},
-      {"form": "ive", "type": "suffix", "table_form": "-ive", "meaning": "有…性质的；…的", "source": "后缀"}
-    ],
-    "reason": "de-（表内前缀）＋ struct（拉丁词干 struere『建造』，在 de- 下取「拆毁」义）＋ -ive（表内后缀）；拼写 de+struct+ive 拼回 destructive。Etymonline『destructive』：early 15c. ← 拉丁 destructivus ← destructus（destruere 的过去分词）；struct 非表内词元，走通道②并附 evidence。"
-  },
-  {
-    "word": "gregory",
-    "gloss_zh": "格雷戈里（男子名，古代罗马教皇之名）",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "专有名词（男子名／教皇名）。Etymonline『Gregory』：← 拉丁 Gregorius ← 希腊 Grēgōrios『警醒的、守夜的』（grēgorein『保持警醒』）；与表内字根 greg『聚集；群』仅拼写相似而非同源，按同形异源排除，专名不拆。"
-  },
-  {
-    "word": "absorption",
-    "gloss_zh": "吸收；专心；全神贯注",
-    "status": "ANALYZED",
-    "split": "ab-(离开／去除) + sorpt(吸) + -ion(…的动作／结果)",
-    "morphemes": [
-      {"form": "ab", "type": "prefix", "table_form": "ab-", "meaning": "从；离开；脱离", "source": "前缀"},
-      {"form": "sorpt", "type": "stem", "table_form": "sorpt", "meaning": "吸吮；吸收", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "absorption", "note": "1610s, from Latin absorptionem, from absorptus, pp. of absorbere 'to swallow up,' from ab- + sorbere 'to suck up'"}},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
-    ],
-    "reason": "ab-（表内前缀「从；离开；脱离」）＋ sorpt（拉丁 sorbere『吸吮』的过去分词词干）＋ -ion（表内后缀）；拼写 ab+sorpt+ion 拼回 absorption。Etymonline『absorption』：1610s ← 拉丁 absorptionem ← absorptus（absorbere 的过去分词）。sorpt 非表内词元，走通道②。"
-  },
-  {
-    "word": "governmental",
-    "gloss_zh": "政治的；统治上的；政府的",
-    "status": "ANALYZED",
-    "split": "government(政府) + -al(…的)",
-    "morphemes": [
-      {"form": "government", "type": "stem", "table_form": "government", "meaning": "政府；治理", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "government", "note": "late 14c., from Old French governement, from governer 'to govern' + -ment"}},
-      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
-    ],
-    "reason": "government（英语自由词干）＋ -al（表内后缀「与…有关的」）；拼写 government+al 拼回 governmental。Etymonline『government』：late 14c. ← 古法语 governement ← governer『治理』；government 非表内词元，走通道②并附 evidence。"
-  },
-  {
-    "word": "inhibition",
-    "gloss_zh": "禁止；抑制；压抑",
-    "status": "ANALYZED",
-    "split": "inhibit(抑制) + -ion(…的动作／结果)",
-    "morphemes": [
-      {"form": "inhibit", "type": "stem", "table_form": "inhibit", "meaning": "抑制；阻止", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "inhibit", "note": "early 15c., from Latin inhibitus, pp. of inhibere 'to hold back,' from in- + habere 'to hold'"}},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
-    ],
-    "reason": "inhibit＋-ion；拼写 inhibit+ion 拼回 inhibition。Etymonline『inhibit』：early 15c. ← 拉丁 inhibitus（inhibere 的过去分词，in-『向后』+ habere『持有』，与表内 hab『有』同源）；inhibit 作自由词干走通道②，-ion 为表内后缀。"
-  },
-  {
-    "word": "accumulation",
-    "gloss_zh": "积聚；累积；积聚物",
-    "status": "ANALYZED",
-    "split": "ac-(ad- 在 c 前同化，朝向) + cumul(堆积) + -ation(…的动作／结果)",
-    "morphemes": [
-      {"form": "ac", "type": "prefix", "table_form": "ac-", "meaning": "朝向；使一致（ad- 在 c 前同化形）", "source": "前缀"},
-      {"form": "cumul", "type": "stem", "table_form": "cumul", "meaning": "堆积；堆", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "accumulate", "note": "1520s, from Latin accumulatus, pp. of accumulare 'to heap up,' from ad- + cumulare, from cumulus 'a heap'"}},
-      {"form": "ation", "type": "suffix", "table_form": "-ation", "meaning": "…的动作／结果／状态", "source": "后缀"}
-    ],
-    "reason": "ac-（表内 v3.4 补录前缀，ad- 在 c 前的同化形「朝向；使一致」）＋ cumul（拉丁 cumulus『堆』的词干）＋ -ation（表内 v3.4 补录后缀）；拼写 ac+cumul+ation 拼回 accumulation。Etymonline『accumulate』：1520s ← 拉丁 accumulatus（accumulare：ad- + cumulare ← cumulus）。cumul 走通道②并附 evidence。"
-  },
-  {
-    "word": "niche",
-    "gloss_zh": "壁龛；放入壁龛；安顿",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词。Etymonline『niche』：1610s『墙上的浅凹处』← 法语 niche ← 古法语 niche『巢、栖身处』（12c.）← 拉丁 nidus『巢』；借入英语后为单语素，无英语构词成分可拆。"
-  },
-  {
-    "word": "inexpensive",
-    "gloss_zh": "便宜的；不贵重的",
-    "status": "ANALYZED",
-    "split": "in-(不) + ex-(完全／出) + pens(付钱／衡量) + -ive(…的)",
-    "morphemes": [
-      {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "不；非；相反", "source": "前缀"},
-      {"form": "ex", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "前缀"},
-      {"form": "pens", "type": "root", "table_form": "pens", "meaning": "悬挂；衡量；付钱", "source": "字根-中文含义"},
-      {"form": "ive", "type": "suffix", "table_form": "-ive", "meaning": "有…性质的；…的", "source": "后缀"}
-    ],
-    "reason": "in-（表内前缀「不；非」）＋ ex-（表内前缀「出；完全」，此处加强义）＋ pens（表内字根「悬挂；衡量；付钱」）＋ -ive（表内后缀）；拼写 in+ex+pens+ive 拼回 inexpensive。Etymonline『expense』：← 拉丁 expensus（expendere：ex- + pendere『称量、支付』），与构词链一致；各词元均表内。"
-  },
-  {
-    "word": "sleeping",
-    "gloss_zh": "睡眠；睡着的",
-    "status": "ANALYZED",
-    "split": "sleep(睡觉) + -ing(现在分词／形容词尾)",
-    "morphemes": [
-      {"form": "sleep", "type": "stem", "table_form": "sleep", "meaning": "睡觉；睡眠", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "sleep", "note": "Old English slæpan 'to sleep,' from Proto-Germanic *slepan"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "sleep（英语自由词干，非表内词元，走通道②）＋ -ing（表内后缀，v3.3 必须拆出）；拼写 sleep+ing 拼回 sleeping。Etymonline『sleep』：古英语 slæpan/slepan ← 原始日耳曼语 *slepan。"
-  },
-  {
-    "word": "ellis",
-    "gloss_zh": "埃利斯（男子名，等于 Elias）",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "专有名词（男子名，Elias／Elijah 的英语变体），无英语构词成分可拆，按专名固化整词。"
-  },
-  {
-    "word": "minimise",
-    "gloss_zh": "使减到最少／最小；极度轻视",
-    "status": "ANALYZED",
-    "split": "minim(最小) + -ise(使…化，英式)",
-    "morphemes": [
-      {"form": "minim", "type": "stem", "table_form": "minim", "meaning": "最小；最少", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "minimize", "note": "1640s, from Latin minimus 'smallest' + -ize; British spelling -ise"}},
-      {"form": "ise", "type": "suffix", "table_form": "-ise", "meaning": "使…化（英式）", "source": "后缀"}
-    ],
-    "reason": "minim＋-ise；拼写 minim+ise 拼回 minimise。Etymonline『minimize』：1640s ← 拉丁 minimus『最小的』（minus『较少』的最高级）+ -ize；英式拼法用 -ise（表内后缀「使…化（英式）」）。minim 非表内词元，走通道②。"
-  },
-  {
-    "word": "supplementary",
-    "gloss_zh": "补足的；补充的；追加的",
-    "status": "ANALYZED",
-    "split": "supplement(补充) + -ary(…的)",
-    "morphemes": [
-      {"form": "supplement", "type": "stem", "table_form": "supplement", "meaning": "补充；补足物", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "supplement", "note": "late 14c., from Latin supplementum 'a filling up,' from supplere 'to fill up,' from sub- + plere 'to fill'"}},
-      {"form": "ary", "type": "suffix", "table_form": "-ary", "meaning": "与…有关的；…的", "source": "后缀"}
-    ],
-    "reason": "supplement（英语自由词干）＋ -ary（表内后缀「与…有关的」）；拼写 supplement+ary 拼回 supplementary。Etymonline『supplement』：late 14c. ← 拉丁 supplementum『填满、补足』（supplere：sub- + plere『填满』）；supplement 走通道②。"
-  },
-  {
-    "word": "terrify",
-    "gloss_zh": "使恐惧；恐吓",
-    "status": "ANALYZED",
-    "split": "terri(使害怕) + -fy(使…化)",
-    "morphemes": [
-      {"form": "terri", "type": "stem", "table_form": "terri", "meaning": "使恐惧；惊吓", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "terrify", "note": "1570s, from Latin terrere 'to frighten, alarm, terrify' + -fy"}},
-      {"form": "fy", "type": "suffix", "table_form": "-fy", "meaning": "使…化", "source": "后缀"}
-    ],
-    "reason": "terri＋-fy；拼写 terri+fy 拼回 terrify。Etymonline『terrify』：1570s ← 拉丁 terrere『使恐惧、惊吓』+ -fy；-fy 为表内后缀「使…化」。terri 非表内词元，走通道②（与表示「土地」的 terr- 无涉，取词典「恐惧」义）。"
-  },
-  {
-    "word": "vegetation",
-    "gloss_zh": "植物；生长；增殖",
-    "status": "ANALYZED",
-    "split": "veget(生长／使活跃) + -ation(…的动作／结果／状态)",
-    "morphemes": [
-      {"form": "veget", "type": "stem", "table_form": "veget", "meaning": "使活跃；生长", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "vegetation", "note": "1530s, from Latin vegetationem, from vegetatus, pp. of vegetare 'to quicken, animate, grow'"}},
-      {"form": "ation", "type": "suffix", "table_form": "-ation", "meaning": "…的动作／结果／状态", "source": "后缀"}
-    ],
-    "reason": "veget＋-ation；拼写 veget+ation 拼回 vegetation。Etymonline『vegetation』：1530s ← 拉丁 vegetationem/vegetatio ← vegetatus（vegetare『使活跃、生长』的过去分词）；-ation 为表内 v3.4 补录后缀。veget 非表内词元，走通道②。"
-  },
-  {
-    "word": "monarchy",
-    "gloss_zh": "君主政体；君主国；君主政治",
-    "status": "ANALYZED",
-    "split": "monarch(君主) + -y(…的状态／政体)",
-    "morphemes": [
-      {"form": "monarch", "type": "stem", "table_form": "monarch", "meaning": "君主；统治者", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "monarch", "note": "late 14c., from Latin monarchia, from Greek monarchia 'rule by one,' from monos 'one' + archein 'to rule'"}},
-      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "…的状态／性质；名词词尾", "source": "后缀"}
-    ],
-    "reason": "monarch（英语自由词干）＋ -y（表内后缀「…的状态／性质」）；拼写 monarch+y 拼回 monarchy。Etymonline『monarch』：late 14c. ← 拉丁 monarchia ← 希腊 monarchia『一人统治』（monos『一』+ archein『统治』，参见表内 mono- 与 arch 词元）；monarch 走通道②。"
-  },
-  {
-    "word": "bark",
-    "gloss_zh": "树皮；吠声；吠叫；剥树皮",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "单纯词（两组同形异源）。Etymonline『bark』：树皮义 ← 古英语 beorc『桦树』；吠叫义 ← 古英语 beorcan『吠』；均为单语素，无英语构词成分可拆。"
-  },
-  {
-    "word": "fascinate",
-    "gloss_zh": "令人入神；使着迷；入迷",
-    "status": "ANALYZED",
-    "split": "fascin(迷惑／施魔法) + -ate(使…)",
-    "morphemes": [
-      {"form": "fascin", "type": "stem", "table_form": "fascin", "meaning": "施咒；迷惑", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "fascinate", "note": "1590s 'to cast a spell over,' from Latin fascinare 'to bewitch, charm,' from fascinum 'charm, spell'"}},
-      {"form": "ate", "type": "suffix", "table_form": "-ate", "meaning": "使…；有…的", "source": "后缀"}
-    ],
-    "reason": "fascin＋-ate；拼写 fascin+ate 拼回 fascinate。Etymonline『fascinate』：1590s『施魔法』← 拉丁 fascinatus（fascinare 的过去分词，← fascinum『咒符、魔法』）；-ate 为表内后缀「使…」。fascin 走通道②。"
-  },
-  {
-    "word": "bowler",
-    "gloss_zh": "玩滚球的人；投球手",
-    "status": "ANALYZED",
-    "split": "bowl(滚球／投球) + -er(…的人或物)",
-    "morphemes": [
-      {"form": "bowl", "type": "stem", "table_form": "bowl", "meaning": "滚球；碗状物", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "bowl", "note": "Old English bolla 'bowl, cup,' from Proto-Germanic *bullon-; 'to roll a ball' sense from the game of bowls"}},
-      {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "…的人或物", "source": "后缀"}
-    ],
-    "reason": "bowl（英语自由词干，取「滚球／投球」义）＋ -er（表内后缀「…的人或物」）；拼写 bowl+er 拼回 bowler。Etymonline『bowl』：古英语 bolla『碗、杯』← 原始日耳曼语 *bullon-；体育义「滚球」1890s 起。bowl 走通道②。"
-  },
-  {
-    "word": "default",
-    "gloss_zh": "违约；不履行责任；缺席；默认值",
-    "status": "ANALYZED",
-    "split": "de-(离开／去除) + fault(过失／缺失)",
-    "morphemes": [
-      {"form": "de", "type": "prefix", "table_form": "de-", "meaning": "从；离开；脱离", "source": "前缀"},
-      {"form": "fault", "type": "stem", "table_form": "fault", "meaning": "过失；缺失；故障", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "default", "note": "early 14c., from Old French defaut, from defaillir 'to fail,' from de- 'away' + faillir 'to fail'"}}
-    ],
-    "reason": "de-（表内前缀「从；离开；脱离」）＋ fault（英语自由词干「过失、缺失」）；拼写 de+fault 拼回 default。Etymonline『default』：early 14c. ← 古法语 defaut ← defaillir『缺失、失败』（de- + faillir『失败』，见 fail）；fault 走通道②。"
-  },
-  {
-    "word": "generator",
-    "gloss_zh": "产生器；发电机；生产者",
-    "status": "ANALYZED",
-    "split": "generat(产生) + -or(…的人或物)",
-    "morphemes": [
-      {"form": "generat", "type": "stem", "table_form": "generate", "meaning": "产生；生成", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "generate", "note": "1530s, from Latin generatus, pp. of generare 'to produce,' from genus 'birth, race'; silent -e of generate drops before -or"}},
-      {"form": "or", "type": "suffix", "table_form": "-or", "meaning": "…的人或物；…的行为或结果", "source": "后缀"}
-    ],
-    "reason": "generate（英语自由词干）＋ -or（表内后缀「…的人或物」）；词尾不发音 -e 脱落，实际拼写 generat+or 拼回 generator。Etymonline『generate』：1530s ← 拉丁 generatus（generare『生产』的过去分词，← genus『出生、种族』，与表内 gen 字根同源）；generat 走通道②。"
-  },
-  {
-    "word": "cafe",
-    "gloss_zh": "咖啡馆；酒店",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词／音译词。Etymonline『cafe』：19c. ← 法语 café『咖啡；咖啡馆』← 阿拉伯语 qahwa『咖啡』；借入英语后为单语素词，词尾 -e 不发音非词元，无英语构词成分可拆。"
-  },
-  {
-    "word": "licensing",
-    "gloss_zh": "许可；批准（license 的 -ing 形式）",
-    "status": "ANALYZED",
-    "split": "licens(许可) + -ing(现在分词／动名词)",
-    "morphemes": [
-      {"form": "licens", "type": "stem", "table_form": "license", "meaning": "许可；批准", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "license", "note": "late 14c., from Latin licentia 'freedom, liberty, permission,' from licere 'to be allowed'"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "license（英语自由词干，走通道②）＋ -ing（表内后缀，v3.3 必须拆出）；词尾不发音 -e 脱落，实际拼写 licens+ing 拼回 licensing。Etymonline『license』：late 14c. ← 拉丁 licentia『自由、许可』（licere『被允许』）。"
-  },
-  {
-    "word": "adjective",
-    "gloss_zh": "形容词；形容词的；从属的",
-    "status": "ANALYZED",
-    "split": "ad-(朝向／附加) + ject(投掷) + -ive(…的)",
-    "morphemes": [
-      {"form": "ad", "type": "prefix", "table_form": "ad-", "meaning": "朝向；至；为", "source": "前缀"},
-      {"form": "ject", "type": "root", "table_form": "ject", "meaning": "投掷", "source": "字根-中文含义"},
-      {"form": "ive", "type": "suffix", "table_form": "-ive", "meaning": "有…性质的；…的", "source": "后缀"}
-    ],
-    "reason": "ad-（表内前缀「朝向；至；为」）＋ ject（表内字根「投掷」，对应拉丁 jacere『投』）＋ -ive（表内后缀）；拼写 ad+ject+ive 拼回 adjective。Etymonline『adjective』：late 14c. ← 拉丁 adjectivum ← adjectus（adjicere 的过去分词，ad- + jacere『投、添加』）。"
-  },
-  {
-    "word": "failed",
-    "gloss_zh": "已失败的；失败的",
-    "status": "ANALYZED",
-    "split": "fail(失败) + -ed(已…的／过去式／过去分词)",
-    "morphemes": [
-      {"form": "fail", "type": "stem", "table_form": "fail", "meaning": "失败；未能", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "fail", "note": "early 13c., from Old French faillir, from Vulgar Latin *fallire, from Latin fallere 'to deceive, disappoint'"}},
-      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
-    ],
-    "reason": "fail（英语自由词干，走通道②）＋ -ed（表内后缀「已…的；过去式／过去分词」，v3.3 必须拆出）；拼写 fail+ed 拼回 failed。Etymonline『fail』：early 13c. ← 古法语 faillir ← 通俗拉丁 *fallire ← 拉丁 fallere『欺骗、使失望』。"
-  },
-  {
-    "word": "allan",
-    "gloss_zh": "艾伦（男子名，等于 Alan）",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "专有名词（男子名，Alan 的异体拼写），无英语构词成分可拆，按专名固化整词。"
-  },
-  {
-    "word": "underscore",
-    "gloss_zh": "划线于…下；下划线",
-    "status": "ANALYZED",
-    "split": "under-(在下) + score(刻痕／记号)",
-    "morphemes": [
-      {"form": "under", "type": "prefix", "table_form": "under-", "meaning": "在下；不足", "source": "前缀"},
-      {"form": "score", "type": "stem", "table_form": "score", "meaning": "刻痕；记号；线条", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "underscore", "note": "1886 'to mark with an underline,' from under + score (n.) 'a mark, line'; score from Old Norse skor 'mark, notch'"}}
-    ],
-    "reason": "under-（表内前缀「在下；不足」）＋ score（英语自由词干「刻痕、记号」）；拼写 under+score 拼回 underscore。Etymonline『underscore』：1886『加下划线』← under + score（n.『记号、线条』）；score 走通道②。"
-  },
-  {
-    "word": "prop",
-    "gloss_zh": "支柱；支持者；道具；螺旋桨；支撑",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "单语素／截短词。Etymonline：支柱义 ← 中古英语 proppe『支撑物』；「道具」为 property 的截短；「螺旋桨」为 propeller 的截短。截短后英语拼写不构成可拼回的复合词元，三重门槛第①条受阻，按截短词固化整词。",
-    "rule_gap": {"why_cannot_split": "prop 分别为 property／propeller 的截短形式，截短后无完整词干可逐段拼回", "suggestion": "按截短词/单纯词固化整词，不拆字母片段"}
-  }
+ {
+  "word": "brandy",
+  "gloss_zh": "白兰地酒",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词（缩合）。Etymonline『brandy』：1650s，为 brandy-wine（1620s）的缩写，源自荷兰语 brandewijn『burnt wine』（brand 烧灼 + wijn 酒），因蒸馏得名。荷兰语复合词经缩合后整体借入英语，现代拼写 brandy 无法按英语词元逐段拼回（wijn→y 缩合），三重门槛第①条受阻，按整体借词固化整词。"
+ },
+ {
+  "word": "mosque",
+  "gloss_zh": "清真寺",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline『mosque』：源自法语 mosquée ← 阿拉伯语 masjid『礼拜场所』（词根 s-j-d『崇拜』），借入英语后为单语素词，无英语构词成分可拆，按整体借词处理。"
+ },
+ {
+  "word": "closing",
+  "gloss_zh": "结束；结束的",
+  "status": "ANALYZED",
+  "split": "clos(关闭) + -ing(现在分词／形容词尾)",
+  "morphemes": [
+   {
+    "form": "clos",
+    "type": "root",
+    "table_form": "close",
+    "meaning": "关闭",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "close（关闭，表内字根，与 claus/clud 组同源）＋ -ing（表内后缀，v3.3 要求屈折后缀必须拆出）；词尾不发音 -e 脱落，实际拼写 clos+ing 拼回 closing；三重门槛全过，均通道①。"
+ },
+ {
+  "word": "excellence",
+  "gloss_zh": "优秀；卓越；优点",
+  "status": "ANALYZED",
+  "split": "excell(优秀／出众) + -ence(…的状态／性质)",
+  "morphemes": [
+   {
+    "form": "excell",
+    "type": "stem",
+    "table_form": "excell",
+    "meaning": "优秀；出众",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "excellence",
+     "note": "late 14c., from Latin excellentia, from excellere 'to rise up, be eminent,' from ex- 'out' + -cellere 'to rise, project'"
+    }
+   },
+   {
+    "form": "ence",
+    "type": "suffix",
+    "table_form": "-ence",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "excell（词典词干，对应拉丁 excellere 的双 l 词干）＋ -ence（表内后缀，v3.4 补录）；拼写 excell+ence 拼回 excellence。Etymonline『excellence』：late 14c. ← 拉丁 excellentia ← excellere（ex- + -cellere『升起、突出』）；表内 cel『天国/天空』与之同形异源，未套用其义。"
+ },
+ {
+  "word": "counsellor",
+  "gloss_zh": "顾问；辅导员；律师",
+  "status": "ANALYZED",
+  "split": "counsell(建议／商议) + -or(…的人)",
+  "morphemes": [
+   {
+    "form": "counsell",
+    "type": "stem",
+    "table_form": "counsel",
+    "meaning": "建议；商议",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "counsel",
+     "note": "early 13c., from Old French conseil, from Latin consilium 'advice, judgment,' from consulere 'to consult'; British spelling counsellor doubles the stem-final l"
+    }
+   },
+   {
+    "form": "or",
+    "type": "suffix",
+    "table_form": "-or",
+    "meaning": "①…的人或物 ②…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "counsell＋-or；英式拼写词干词尾 l 双写，实际拼写 counsell+or 拼回 counsellor。Etymonline『counsel』：early 13c. ← 古法语 conseil ← 拉丁 consilium『建议、判断』（consulere『商议』）；-or 为表内后缀「…的人」。"
+ },
+ {
+  "word": "recycle",
+  "gloss_zh": "使再循环；重新利用；再循环",
+  "status": "ANALYZED",
+  "split": "re-(再／回) + cycle(循环／周期)",
+  "morphemes": [
+   {
+    "form": "re",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；向后",
+    "source": "前缀"
+   },
+   {
+    "form": "cycle",
+    "type": "stem",
+    "table_form": "cycle",
+    "meaning": "循环；周期",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "cycle",
+     "note": "late 14c., from Latin cyclus, from Greek kyklos 'circle, wheel, ring'"
+    }
+   }
+  ],
+  "reason": "re-（表内前缀「再；回」）＋ cycle（英语自由词干，词典词源）；拼写 re+cycle 拼回 recycle。Etymonline『cycle』：late 14c. ← 拉丁 cyclus ← 希腊 kyklos『圆圈、轮子』；表内 cycl『圆；环』为同源词根，cycle 作自由词干走通道②并附 evidence。"
+ },
+ {
+  "word": "par",
+  "gloss_zh": "标准；票面价值；平均数量；同等水平",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。该词义源自拉丁语 par『相等』（对应表内字根 par『相等的』），借入英语后为单语素词，无前后缀可分；按单纯词口径处理（同 arc/sway），不与表内多义 par 词元强行叠加构词成分。"
+ },
+ {
+  "word": "harmful",
+  "gloss_zh": "有害的；伤害的",
+  "status": "ANALYZED",
+  "split": "harm(伤害) + -ful(充满…的／有…性质的)",
+  "morphemes": [
+   {
+    "form": "harm",
+    "type": "stem",
+    "table_form": "harm",
+    "meaning": "伤害；痛苦",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "harm",
+     "note": "Old English hearm 'hurt, evil, pain,' from Proto-Germanic *harmon"
+    }
+   },
+   {
+    "form": "ful",
+    "type": "suffix",
+    "table_form": "-ful",
+    "meaning": "充满…的；有…性质的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "harm＋-ful；拼写 harm+ful 拼回 harmful。Etymonline『harm』：古英语 hearm『伤害、痛苦』← 原始日耳曼语 *harmon；-ful 为表内后缀（v3.4 补录，源古英语 full）。harm 非表内词元，走通道②。"
+ },
+ {
+  "word": "ant",
+  "gloss_zh": "蚂蚁",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词。Etymonline『ant』：源自中古英语 amte／古英语 æmette『蚂蚁』，单语素；与表内后缀 -ant『…的人』仅字母同形而非同源，按同形异源排除，不作后缀拆分。"
+ },
+ {
+  "word": "ministerial",
+  "gloss_zh": "部长的；内阁的；执政的",
+  "status": "ANALYZED",
+  "split": "minister(服务→部长／阁员) + -ial(…的)",
+  "morphemes": [
+   {
+    "form": "minister",
+    "type": "root",
+    "table_form": "minister",
+    "meaning": "服务",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ial",
+    "type": "suffix",
+    "table_form": "-ial",
+    "meaning": "与…有关的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "minister（表内字根「服务」，语义引申为「部长／阁员」）＋ -ial（表内后缀「与…有关的」）；拼写 minister+ial 拼回 ministerial。Etymonline『minister』：late 14c. ← 拉丁 minister『仆人、侍者』（含「服务」义），与表内词元对应。"
+ },
+ {
+  "word": "feminine",
+  "gloss_zh": "女性的；阴性的；柔弱的",
+  "status": "ANALYZED",
+  "split": "femin(女性) + -ine(…的)",
+  "morphemes": [
+   {
+    "form": "femin",
+    "type": "stem",
+    "table_form": "femin",
+    "meaning": "女性；女人",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "feminine",
+     "note": "late 14c., from Latin femininus 'of women,' from femina 'woman'"
+    }
+   },
+   {
+    "form": "ine",
+    "type": "suffix",
+    "table_form": "-ine",
+    "meaning": "…的；…的物质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "femin＋-ine；拼写 femin+ine 拼回 feminine。Etymonline『feminine』：late 14c. ← 古法语 feminin ← 拉丁 femininus『女性的』← femina『女人』；-ine 为表内后缀。femin 非表内词元，走通道②并附 evidence。"
+ },
+ {
+  "word": "symphony",
+  "gloss_zh": "交响乐；交响曲",
+  "status": "ANALYZED",
+  "split": "sym(一起／共同，syn- 在 p 前同化) + phon(声音) + -y(名词尾／…的状态)",
+  "morphemes": [
+   {
+    "form": "sym",
+    "type": "prefix",
+    "table_form": "syn-",
+    "meaning": "一起；共同；同时",
+    "source": "前缀"
+   },
+   {
+    "form": "phon",
+    "type": "root",
+    "table_form": "phon",
+    "meaning": "声音",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态／性质；名词词尾",
+    "source": "后缀"
+   }
+  ],
+  "reason": "syn-（表内前缀「一起；共同」）在 p 前同化为 sym-，＋ phon（表内字根「声音」）＋ -y（表内后缀，对应希腊 -ia＞拉丁 -ia＞法语 -ie＞英语 -y）；拼写 sym+phon+y 拼回 symphony。Etymonline『symphony』：late 14c. ← 拉丁 symphonia ← 希腊 symphōnia『和声』（syn- + phōnē『声音』）。"
+ },
+ {
+  "word": "tuition",
+  "gloss_zh": "学费；讲授",
+  "status": "ANALYZED",
+  "split": "tuit(看护→讲授) + -ion(…的动作／结果)",
+  "morphemes": [
+   {
+    "form": "tuit",
+    "type": "stem",
+    "table_form": "tuit",
+    "meaning": "看护；照料（引申为讲授）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "tuition",
+     "note": "early 15c., from Latin tuitio 'protection,' from tuitus, past participle of tueri 'to look after'"
+    }
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "tuit＋-ion；拼写 tuit+ion 拼回 tuition。Etymonline『tuition』：early 15c. ← 拉丁 tuitio『照料、保护』← tuitus（tueri『看护』的过去分词）；1580s 起转义「教学」，1828 起指「学费」。tuit 为词典明确给出的拉丁词干，走通道②，-ion 为表内后缀。"
+ },
+ {
+  "word": "destructive",
+  "gloss_zh": "毁灭性的；破坏的；有害的",
+  "status": "ANALYZED",
+  "split": "de-(向下／完全) + struct(建造→破坏) + -ive(…的)",
+  "morphemes": [
+   {
+    "form": "de",
+    "type": "prefix",
+    "table_form": "de-",
+    "meaning": "①向下 ②分开；离开 ③去除；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "struct",
+    "type": "stem",
+    "table_form": "struct",
+    "meaning": "建造；堆建（在 de- 下取拆毁义）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "destructive",
+     "note": "early 15c., from Latin destructivus, from destructus, pp. of destruere 'to tear down,' from de- + struere 'to build'"
+    }
+   },
+   {
+    "form": "ive",
+    "type": "suffix",
+    "table_form": "-ive",
+    "meaning": "有…性质的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "de-（表内前缀）＋ struct（拉丁词干 struere『建造』，在 de- 下取「拆毁」义）＋ -ive（表内后缀）；拼写 de+struct+ive 拼回 destructive。Etymonline『destructive』：early 15c. ← 拉丁 destructivus ← destructus（destruere 的过去分词）；struct 非表内词元，走通道②并附 evidence。"
+ },
+ {
+  "word": "gregory",
+  "gloss_zh": "格雷戈里（男子名，古代罗马教皇之名）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（男子名／教皇名）。Etymonline『Gregory』：← 拉丁 Gregorius ← 希腊 Grēgōrios『警醒的、守夜的』（grēgorein『保持警醒』）；与表内字根 greg『聚集；群』仅拼写相似而非同源，按同形异源排除，专名不拆。"
+ },
+ {
+  "word": "absorption",
+  "gloss_zh": "吸收；专心；全神贯注",
+  "status": "ANALYZED",
+  "split": "ab-(离开／去除) + sorpt(吸) + -ion(…的动作／结果)",
+  "morphemes": [
+   {
+    "form": "ab",
+    "type": "prefix",
+    "table_form": "ab-",
+    "meaning": "从；离开；脱离",
+    "source": "前缀"
+   },
+   {
+    "form": "sorpt",
+    "type": "stem",
+    "table_form": "sorpt",
+    "meaning": "吸吮；吸收",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "absorption",
+     "note": "1610s, from Latin absorptionem, from absorptus, pp. of absorbere 'to swallow up,' from ab- + sorbere 'to suck up'"
+    }
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "ab-（表内前缀「从；离开；脱离」）＋ sorpt（拉丁 sorbere『吸吮』的过去分词词干）＋ -ion（表内后缀）；拼写 ab+sorpt+ion 拼回 absorption。Etymonline『absorption』：1610s ← 拉丁 absorptionem ← absorptus（absorbere 的过去分词）。sorpt 非表内词元，走通道②。"
+ },
+ {
+  "word": "governmental",
+  "gloss_zh": "政治的；统治上的；政府的",
+  "status": "ANALYZED",
+  "split": "government(政府) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "government",
+    "type": "stem",
+    "table_form": "government",
+    "meaning": "政府；治理",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "government",
+     "note": "late 14c., from Old French governement, from governer 'to govern' + -ment"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "government（英语自由词干）＋ -al（表内后缀「与…有关的」）；拼写 government+al 拼回 governmental。Etymonline『government』：late 14c. ← 古法语 governement ← governer『治理』；government 非表内词元，走通道②并附 evidence。"
+ },
+ {
+  "word": "inhibition",
+  "gloss_zh": "禁止；抑制；压抑",
+  "status": "ANALYZED",
+  "split": "inhibit(抑制) + -ion(…的动作／结果)",
+  "morphemes": [
+   {
+    "form": "inhibit",
+    "type": "stem",
+    "table_form": "inhibit",
+    "meaning": "抑制；阻止",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "inhibit",
+     "note": "early 15c., from Latin inhibitus, pp. of inhibere 'to hold back,' from in- + habere 'to hold'"
+    }
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "inhibit＋-ion；拼写 inhibit+ion 拼回 inhibition。Etymonline『inhibit』：early 15c. ← 拉丁 inhibitus（inhibere 的过去分词，in-『向后』+ habere『持有』，与表内 hab『有』同源）；inhibit 作自由词干走通道②，-ion 为表内后缀。"
+ },
+ {
+  "word": "accumulation",
+  "gloss_zh": "积聚；累积；积聚物",
+  "status": "ANALYZED",
+  "split": "ac-(ad- 在 c 前同化，朝向) + cumul(堆积) + -ation(…的动作／结果)",
+  "morphemes": [
+   {
+    "form": "ac",
+    "type": "prefix",
+    "table_form": "ac-",
+    "meaning": "朝向；使一致（ad- 在 c 前同化形）",
+    "source": "前缀"
+   },
+   {
+    "form": "cumul",
+    "type": "stem",
+    "table_form": "cumul",
+    "meaning": "堆积；堆",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "accumulate",
+     "note": "1520s, from Latin accumulatus, pp. of accumulare 'to heap up,' from ad- + cumulare, from cumulus 'a heap'"
+    }
+   },
+   {
+    "form": "ation",
+    "type": "suffix",
+    "table_form": "-ation",
+    "meaning": "…的动作／结果／状态",
+    "source": "后缀"
+   }
+  ],
+  "reason": "ac-（表内 v3.4 补录前缀，ad- 在 c 前的同化形「朝向；使一致」）＋ cumul（拉丁 cumulus『堆』的词干）＋ -ation（表内 v3.4 补录后缀）；拼写 ac+cumul+ation 拼回 accumulation。Etymonline『accumulate』：1520s ← 拉丁 accumulatus（accumulare：ad- + cumulare ← cumulus）。cumul 走通道②并附 evidence。"
+ },
+ {
+  "word": "niche",
+  "gloss_zh": "壁龛；放入壁龛；安顿",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词。Etymonline『niche』：1610s『墙上的浅凹处』← 法语 niche ← 古法语 niche『巢、栖身处』（12c.）← 拉丁 nidus『巢』；借入英语后为单语素，无英语构词成分可拆。"
+ },
+ {
+  "word": "inexpensive",
+  "gloss_zh": "便宜的；不贵重的",
+  "status": "ANALYZED",
+  "split": "in-(不) + ex-(完全／出) + pens(付钱／衡量) + -ive(…的)",
+  "morphemes": [
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "不；非；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "ex",
+    "type": "prefix",
+    "table_form": "ex-",
+    "meaning": "出；向外；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "pens",
+    "type": "root",
+    "table_form": "pens",
+    "meaning": "悬挂；衡量；付钱",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ive",
+    "type": "suffix",
+    "table_form": "-ive",
+    "meaning": "有…性质的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "in-（表内前缀「不；非」）＋ ex-（表内前缀「出；完全」，此处加强义）＋ pens（表内字根「悬挂；衡量；付钱」）＋ -ive（表内后缀）；拼写 in+ex+pens+ive 拼回 inexpensive。Etymonline『expense』：← 拉丁 expensus（expendere：ex- + pendere『称量、支付』），与构词链一致；各词元均表内。"
+ },
+ {
+  "word": "sleeping",
+  "gloss_zh": "睡眠；睡着的",
+  "status": "ANALYZED",
+  "split": "sleep(睡觉) + -ing(现在分词／形容词尾)",
+  "morphemes": [
+   {
+    "form": "sleep",
+    "type": "stem",
+    "table_form": "sleep",
+    "meaning": "睡觉；睡眠",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sleep",
+     "note": "Old English slæpan 'to sleep,' from Proto-Germanic *slepan"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "sleep（英语自由词干，非表内词元，走通道②）＋ -ing（表内后缀，v3.3 必须拆出）；拼写 sleep+ing 拼回 sleeping。Etymonline『sleep』：古英语 slæpan/slepan ← 原始日耳曼语 *slepan。"
+ },
+ {
+  "word": "ellis",
+  "gloss_zh": "埃利斯（男子名，等于 Elias）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（男子名，Elias／Elijah 的英语变体），无英语构词成分可拆，按专名固化整词。"
+ },
+ {
+  "word": "minimise",
+  "gloss_zh": "使减到最少／最小；极度轻视",
+  "status": "ANALYZED",
+  "split": "minim(最小) + -ise(使…化，英式)",
+  "morphemes": [
+   {
+    "form": "minim",
+    "type": "stem",
+    "table_form": "minim",
+    "meaning": "最小；最少",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "minimize",
+     "note": "1640s, from Latin minimus 'smallest' + -ize; British spelling -ise"
+    }
+   },
+   {
+    "form": "ise",
+    "type": "suffix",
+    "table_form": "-ise",
+    "meaning": "使…化（英式）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "minim＋-ise；拼写 minim+ise 拼回 minimise。Etymonline『minimize』：1640s ← 拉丁 minimus『最小的』（minus『较少』的最高级）+ -ize；英式拼法用 -ise（表内后缀「使…化（英式）」）。minim 非表内词元，走通道②。"
+ },
+ {
+  "word": "supplementary",
+  "gloss_zh": "补足的；补充的；追加的",
+  "status": "ANALYZED",
+  "split": "supplement(补充) + -ary(…的)",
+  "morphemes": [
+   {
+    "form": "supplement",
+    "type": "stem",
+    "table_form": "supplement",
+    "meaning": "补充；补足物",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "supplement",
+     "note": "late 14c., from Latin supplementum 'a filling up,' from supplere 'to fill up,' from sub- + plere 'to fill'"
+    }
+   },
+   {
+    "form": "ary",
+    "type": "suffix",
+    "table_form": "-ary",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "supplement（英语自由词干）＋ -ary（表内后缀「与…有关的」）；拼写 supplement+ary 拼回 supplementary。Etymonline『supplement』：late 14c. ← 拉丁 supplementum『填满、补足』（supplere：sub- + plere『填满』）；supplement 走通道②。"
+ },
+ {
+  "word": "terrify",
+  "gloss_zh": "使恐惧；恐吓",
+  "status": "ANALYZED",
+  "split": "terri(使害怕) + -fy(使…化)",
+  "morphemes": [
+   {
+    "form": "terri",
+    "type": "stem",
+    "table_form": "terri",
+    "meaning": "使恐惧；惊吓",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "terrify",
+     "note": "1570s, from Latin terrere 'to frighten, alarm, terrify' + -fy"
+    }
+   },
+   {
+    "form": "fy",
+    "type": "suffix",
+    "table_form": "-fy",
+    "meaning": "使…化",
+    "source": "后缀"
+   }
+  ],
+  "reason": "terri＋-fy；拼写 terri+fy 拼回 terrify。Etymonline『terrify』：1570s ← 拉丁 terrere『使恐惧、惊吓』+ -fy；-fy 为表内后缀「使…化」。terri 非表内词元，走通道②（与表示「土地」的 terr- 无涉，取词典「恐惧」义）。"
+ },
+ {
+  "word": "vegetation",
+  "gloss_zh": "植物；生长；增殖",
+  "status": "ANALYZED",
+  "split": "veget(生长／使活跃) + -ation(…的动作／结果／状态)",
+  "morphemes": [
+   {
+    "form": "veget",
+    "type": "stem",
+    "table_form": "veget",
+    "meaning": "使活跃；生长",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "vegetation",
+     "note": "1530s, from Latin vegetationem, from vegetatus, pp. of vegetare 'to quicken, animate, grow'"
+    }
+   },
+   {
+    "form": "ation",
+    "type": "suffix",
+    "table_form": "-ation",
+    "meaning": "…的动作／结果／状态",
+    "source": "后缀"
+   }
+  ],
+  "reason": "veget＋-ation；拼写 veget+ation 拼回 vegetation。Etymonline『vegetation』：1530s ← 拉丁 vegetationem/vegetatio ← vegetatus（vegetare『使活跃、生长』的过去分词）；-ation 为表内 v3.4 补录后缀。veget 非表内词元，走通道②。"
+ },
+ {
+  "word": "monarchy",
+  "gloss_zh": "君主政体；君主国；君主政治",
+  "status": "ANALYZED",
+  "split": "monarch(君主) + -y(…的状态／政体)",
+  "morphemes": [
+   {
+    "form": "monarch",
+    "type": "stem",
+    "table_form": "monarch",
+    "meaning": "君主；统治者",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "monarch",
+     "note": "late 14c., from Latin monarchia, from Greek monarchia 'rule by one,' from monos 'one' + archein 'to rule'"
+    }
+   },
+   {
+    "form": "y",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态／性质；名词词尾",
+    "source": "后缀"
+   }
+  ],
+  "reason": "monarch（英语自由词干）＋ -y（表内后缀「…的状态／性质」）；拼写 monarch+y 拼回 monarchy。Etymonline『monarch』：late 14c. ← 拉丁 monarchia ← 希腊 monarchia『一人统治』（monos『一』+ archein『统治』，参见表内 mono- 与 arch 词元）；monarch 走通道②。"
+ },
+ {
+  "word": "bark",
+  "gloss_zh": "树皮；吠声；吠叫；剥树皮",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单纯词（两组同形异源）。Etymonline『bark』：树皮义 ← 古英语 beorc『桦树』；吠叫义 ← 古英语 beorcan『吠』；均为单语素，无英语构词成分可拆。"
+ },
+ {
+  "word": "fascinate",
+  "gloss_zh": "令人入神；使着迷；入迷",
+  "status": "ANALYZED",
+  "split": "fascin(迷惑／施魔法) + -ate(使…)",
+  "morphemes": [
+   {
+    "form": "fascin",
+    "type": "stem",
+    "table_form": "fascin",
+    "meaning": "施咒；迷惑",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fascinate",
+     "note": "1590s 'to cast a spell over,' from Latin fascinare 'to bewitch, charm,' from fascinum 'charm, spell'"
+    }
+   },
+   {
+    "form": "ate",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "使…；有…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "fascin＋-ate；拼写 fascin+ate 拼回 fascinate。Etymonline『fascinate』：1590s『施魔法』← 拉丁 fascinatus（fascinare 的过去分词，← fascinum『咒符、魔法』）；-ate 为表内后缀「使…」。fascin 走通道②。"
+ },
+ {
+  "word": "bowler",
+  "gloss_zh": "玩滚球的人；投球手",
+  "status": "ANALYZED",
+  "split": "bowl(滚球／投球) + -er(…的人或物)",
+  "morphemes": [
+   {
+    "form": "bowl",
+    "type": "stem",
+    "table_form": "bowl",
+    "meaning": "滚球；碗状物",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "bowl",
+     "note": "Old English bolla 'bowl, cup,' from Proto-Germanic *bullon-; 'to roll a ball' sense from the game of bowls"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "bowl（英语自由词干，取「滚球／投球」义）＋ -er（表内后缀「…的人或物」）；拼写 bowl+er 拼回 bowler。Etymonline『bowl』：古英语 bolla『碗、杯』← 原始日耳曼语 *bullon-；体育义「滚球」1890s 起。bowl 走通道②。"
+ },
+ {
+  "word": "default",
+  "gloss_zh": "违约；不履行责任；缺席；默认值",
+  "status": "ANALYZED",
+  "split": "de-(离开／去除) + fault(过失／缺失)",
+  "morphemes": [
+   {
+    "form": "de",
+    "type": "prefix",
+    "table_form": "de-",
+    "meaning": "从；离开；脱离",
+    "source": "前缀"
+   },
+   {
+    "form": "fault",
+    "type": "stem",
+    "table_form": "fault",
+    "meaning": "过失；缺失；故障",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "default",
+     "note": "early 14c., from Old French defaut, from defaillir 'to fail,' from de- 'away' + faillir 'to fail'"
+    }
+   }
+  ],
+  "reason": "de-（表内前缀「从；离开；脱离」）＋ fault（英语自由词干「过失、缺失」）；拼写 de+fault 拼回 default。Etymonline『default』：early 14c. ← 古法语 defaut ← defaillir『缺失、失败』（de- + faillir『失败』，见 fail）；fault 走通道②。"
+ },
+ {
+  "word": "generator",
+  "gloss_zh": "产生器；发电机；生产者",
+  "status": "ANALYZED",
+  "split": "generat(产生) + -or(…的人或物)",
+  "morphemes": [
+   {
+    "form": "generat",
+    "type": "stem",
+    "table_form": "generate",
+    "meaning": "产生；生成",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "generate",
+     "note": "1530s, from Latin generatus, pp. of generare 'to produce,' from genus 'birth, race'; silent -e of generate drops before -or"
+    }
+   },
+   {
+    "form": "or",
+    "type": "suffix",
+    "table_form": "-or",
+    "meaning": "…的人或物；…的行为或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "generate（英语自由词干）＋ -or（表内后缀「…的人或物」）；词尾不发音 -e 脱落，实际拼写 generat+or 拼回 generator。Etymonline『generate』：1530s ← 拉丁 generatus（generare『生产』的过去分词，← genus『出生、种族』，与表内 gen 字根同源）；generat 走通道②。"
+ },
+ {
+  "word": "cafe",
+  "gloss_zh": "咖啡馆；酒店",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词／音译词。Etymonline『cafe』：19c. ← 法语 café『咖啡；咖啡馆』← 阿拉伯语 qahwa『咖啡』；借入英语后为单语素词，词尾 -e 不发音非词元，无英语构词成分可拆。"
+ },
+ {
+  "word": "licensing",
+  "gloss_zh": "许可；批准（license 的 -ing 形式）",
+  "status": "ANALYZED",
+  "split": "licens(许可) + -ing(现在分词／动名词)",
+  "morphemes": [
+   {
+    "form": "licens",
+    "type": "stem",
+    "table_form": "license",
+    "meaning": "许可；批准",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "license",
+     "note": "late 14c., from Latin licentia 'freedom, liberty, permission,' from licere 'to be allowed'"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "license（英语自由词干，走通道②）＋ -ing（表内后缀，v3.3 必须拆出）；词尾不发音 -e 脱落，实际拼写 licens+ing 拼回 licensing。Etymonline『license』：late 14c. ← 拉丁 licentia『自由、许可』（licere『被允许』）。"
+ },
+ {
+  "word": "adjective",
+  "gloss_zh": "形容词；形容词的；从属的",
+  "status": "ANALYZED",
+  "split": "ad-(朝向／附加) + ject(投掷) + -ive(…的)",
+  "morphemes": [
+   {
+    "form": "ad",
+    "type": "prefix",
+    "table_form": "ad-",
+    "meaning": "朝向；至；为",
+    "source": "前缀"
+   },
+   {
+    "form": "ject",
+    "type": "root",
+    "table_form": "ject",
+    "meaning": "投掷",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ive",
+    "type": "suffix",
+    "table_form": "-ive",
+    "meaning": "有…性质的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "ad-（表内前缀「朝向；至；为」）＋ ject（表内字根「投掷」，对应拉丁 jacere『投』）＋ -ive（表内后缀）；拼写 ad+ject+ive 拼回 adjective。Etymonline『adjective』：late 14c. ← 拉丁 adjectivum ← adjectus（adjicere 的过去分词，ad- + jacere『投、添加』）。"
+ },
+ {
+  "word": "failed",
+  "gloss_zh": "已失败的；失败的",
+  "status": "ANALYZED",
+  "split": "fail(失败) + -ed(已…的／过去式／过去分词)",
+  "morphemes": [
+   {
+    "form": "fail",
+    "type": "stem",
+    "table_form": "fail",
+    "meaning": "失败；未能",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fail",
+     "note": "early 13c., from Old French faillir, from Vulgar Latin *fallire, from Latin fallere 'to deceive, disappoint'"
+    }
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "fail（英语自由词干，走通道②）＋ -ed（表内后缀「已…的；过去式／过去分词」，v3.3 必须拆出）；拼写 fail+ed 拼回 failed。Etymonline『fail』：early 13c. ← 古法语 faillir ← 通俗拉丁 *fallire ← 拉丁 fallere『欺骗、使失望』。"
+ },
+ {
+  "word": "allan",
+  "gloss_zh": "艾伦（男子名，等于 Alan）",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "专有名词（男子名，Alan 的异体拼写），无英语构词成分可拆，按专名固化整词。"
+ },
+ {
+  "word": "underscore",
+  "gloss_zh": "划线于…下；下划线",
+  "status": "ANALYZED",
+  "split": "under-(在下) + score(刻痕／记号)",
+  "morphemes": [
+   {
+    "form": "under",
+    "type": "prefix",
+    "table_form": "under-",
+    "meaning": "在下；不足",
+    "source": "前缀"
+   },
+   {
+    "form": "score",
+    "type": "stem",
+    "table_form": "score",
+    "meaning": "刻痕；记号；线条",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "underscore",
+     "note": "1886 'to mark with an underline,' from under + score (n.) 'a mark, line'; score from Old Norse skor 'mark, notch'"
+    }
+   }
+  ],
+  "reason": "under-（表内前缀「在下；不足」）＋ score（英语自由词干「刻痕、记号」）；拼写 under+score 拼回 underscore。Etymonline『underscore』：1886『加下划线』← under + score（n.『记号、线条』）；score 走通道②。"
+ },
+ {
+  "word": "prop",
+  "gloss_zh": "支柱；支持者；道具；螺旋桨；支撑",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单语素／截短词。Etymonline：支柱义 ← 中古英语 proppe『支撑物』；「道具」为 property 的截短；「螺旋桨」为 propeller 的截短。截短后英语拼写不构成可拼回的复合词元，三重门槛第①条受阻，按截短词固化整词。"
+ }
 ]

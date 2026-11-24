@@ -5,9 +5,27 @@
   "status": "ANALYZED",
   "split": "inter-(相互) + sect(切) + -ion(名词后缀)",
   "morphemes": [
-   {"form": "inter", "type": "prefix", "table_form": "inter-", "meaning": "之间；相互", "source": "前缀"},
-   {"form": "sect", "type": "root", "table_form": "sect", "meaning": "切割", "source": "字根-中文含义"},
-   {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
+   {
+    "form": "inter",
+    "type": "prefix",
+    "table_form": "inter-",
+    "meaning": "之间；相互",
+    "source": "前缀"
+   },
+   {
+    "form": "sect",
+    "type": "root",
+    "table_form": "sect",
+    "meaning": "切割",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
   ],
   "reason": "inter-（表内前缀，之间/相互）+ sect（表内字根，切割）+ -ion（表内后缀）。拉丁 intersectio = inter- + secare(切) 的过去分词 sectus + -io；按实际拼写 inter+sect+ion 拼回吻合，三门槛全过。"
  },
@@ -33,10 +51,34 @@
   "status": "ANALYZED",
   "split": "cult(耕种→文化) + -ur(e)(-ure 名词后缀) + -al(形容词后缀) + -ly(副词后缀)",
   "morphemes": [
-   {"form": "cult", "type": "root", "table_form": "cult", "meaning": "耕种（引申文化）", "source": "字根-中文含义"},
-   {"form": "ur", "type": "suffix", "table_form": "-ure", "meaning": "…的行为或结果", "source": "后缀"},
-   {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的", "source": "后缀"},
-   {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
+   {
+    "form": "cult",
+    "type": "root",
+    "table_form": "cult",
+    "meaning": "耕种（引申文化）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ur",
+    "type": "suffix",
+    "table_form": "-ure",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的",
+    "source": "后缀"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
   ],
   "reason": "culture = cult（表内字根，耕种引申文化）+ -ure（表内后缀）；cultural = cultur + -al；culturally = cultural + -ly。词尾不发音 -e 在接 -al 时脱落，实际拼写 cult+ur+al+ly 拼回 culturally 吻合。三门槛全过。"
  },
@@ -46,8 +88,7 @@
   "status": "HISTORICAL",
   "split": "暂不拆分",
   "morphemes": [],
-  "reason": "整体借词。拉丁 asylum ← 希腊 asylon（避难所）= a-（无）+ sylon（掠夺权）。词典虽给出希腊构词成分，但 sylon/syle 非英语自由词干、不在字根表，且经借入后无法按现代英语拼写干净拼回（asylum 中 a- 后为 syl-，不可拆为表内词元）。属词典成分不可按现代构词拼回的整体借词，判 HISTORICAL。",
-  "rule_gap": {"why_cannot_split": "希腊 asylon=a-+sylon 的 sylon 经拉丁/法语借入后英语拼写为 asylum，syl- 无对应表内词元也非英语自由词干，无法按实际拼写干净拼回", "suggestion": "维持整体借词口径；若需补词元须权威词典明确 asyl- 在英语中承担独立语义，暂不补"}
+  "reason": "整体借词。拉丁 asylum ← 希腊 asylon（避难所）= a-（无）+ sylon（掠夺权）。词典虽给出希腊构词成分，但 sylon/syle 非英语自由词干、不在字根表，且经借入后无法按现代英语拼写干净拼回（asylum 中 a- 后为 syl-，不可拆为表内词元）。属词典成分不可按现代构词拼回的整体借词，判 HISTORICAL。"
  },
  {
   "word": "injunction",
@@ -55,9 +96,27 @@
   "status": "ANALYZED",
   "split": "in-(在内；使) + junct(加入；连接) + -ion(名词后缀)",
   "morphemes": [
-   {"form": "in", "type": "prefix", "table_form": "in-", "meaning": "进入；在内；使…", "source": "前缀"},
-   {"form": "junct", "type": "root", "table_form": "junct", "meaning": "加入；连接", "source": "字根-中文含义"},
-   {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
+   {
+    "form": "in",
+    "type": "prefix",
+    "table_form": "in-",
+    "meaning": "进入；在内；使…",
+    "source": "前缀"
+   },
+   {
+    "form": "junct",
+    "type": "root",
+    "table_form": "junct",
+    "meaning": "加入；连接",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
   ],
   "reason": "in-（表内前缀）+ junct（表内字根，加入；为 join 的登记变体）+ -ion（表内后缀）。拉丁 injunctio = in- + junctus(jungere 的过去分词) + -io；按拼写 in+junct+ion 拼回吻合。"
  },
@@ -67,10 +126,39 @@
   "status": "ANALYZED",
   "split": "re-(再) + con-(共同) + cili(召集→和解) + -ation(名词后缀)",
   "morphemes": [
-   {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回", "source": "前缀"},
-   {"form": "con", "type": "prefix", "table_form": "con-", "meaning": "一起；共同", "source": "前缀"},
-   {"form": "cili", "type": "stem", "table_form": "conciliare", "meaning": "召集；使和解", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "reconcile", "note": "late 14c., from Latin reconciliare 'bring together again' = re- + conciliare, from concilium 'assembly/meeting'"}},
-   {"form": "ation", "type": "suffix", "table_form": "-ation", "meaning": "…的动作／结果／状态", "source": "后缀"}
+   {
+    "form": "re",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回",
+    "source": "前缀"
+   },
+   {
+    "form": "con",
+    "type": "prefix",
+    "table_form": "con-",
+    "meaning": "一起；共同",
+    "source": "前缀"
+   },
+   {
+    "form": "cili",
+    "type": "stem",
+    "table_form": "conciliare",
+    "meaning": "召集；使和解",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "reconcile",
+     "note": "late 14c., from Latin reconciliare 'bring together again' = re- + conciliare, from concilium 'assembly/meeting'"
+    }
+   },
+   {
+    "form": "ation",
+    "type": "suffix",
+    "table_form": "-ation",
+    "meaning": "…的动作／结果／状态",
+    "source": "后缀"
+   }
   ],
   "reason": "Etymonline reconcile：拉丁 reconciliare = re-(再) + conciliare（使和解，源 concilium 集会，con-+calare 召集）；reconciliation 为其 -ation 名词。re-、con- 为表内前缀同化形，-ation 为表内 v3.4 补录后缀，cili 走通道②词典词干。按拼写 re+con+cili+ation 拼回吻合。"
  },
@@ -80,8 +168,30 @@
   "status": "ANALYZED",
   "split": "arm(手臂) + chair(椅子)",
   "morphemes": [
-   {"form": "arm", "type": "stem", "table_form": "arm", "meaning": "手臂", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "armchair", "note": "1530s, 'chair with arms,' from arm (n.) + chair (n.); arm here = upper limb, not the root arm 'weapons'"}},
-   {"form": "chair", "type": "stem", "table_form": "chair", "meaning": "椅子", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "chair", "note": "c.1300, from Old French chaiere, from Latin cathedra 'seat'"}}
+   {
+    "form": "arm",
+    "type": "stem",
+    "table_form": "arm",
+    "meaning": "手臂",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "armchair",
+     "note": "1530s, 'chair with arms,' from arm (n.) + chair (n.); arm here = upper limb, not the root arm 'weapons'"
+    }
+   },
+   {
+    "form": "chair",
+    "type": "stem",
+    "table_form": "chair",
+    "meaning": "椅子",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "chair",
+     "note": "c.1300, from Old French chaiere, from Latin cathedra 'seat'"
+    }
+   }
   ],
   "reason": "复合词。Etymonline armchair：1530s from arm + chair。此处 arm 取『手臂』义（自由词干，非表内字根 arm『武器』，避免同形异源），chair 为自由词干，均走通道②。按拼写 arm+chair 拼回吻合。"
  },
@@ -91,9 +201,32 @@
   "status": "ANALYZED",
   "split": "im-(使…；不) + pair(使变差←拉丁 peior) + -ment(名词后缀)",
   "morphemes": [
-   {"form": "im", "type": "prefix", "table_form": "im-", "meaning": "进入；使…（in- 在 p 前同化）", "source": "前缀"},
-   {"form": "pair", "type": "stem", "table_form": "peior", "meaning": "更差；使变差", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "impair", "note": "c.1300, from Old French empeirer 'to make worse,' from Vulgar Latin *impeiorare = im- + peior 'worse'"}},
-   {"form": "ment", "type": "suffix", "table_form": "-ment", "meaning": "…的行为或结果", "source": "后缀"}
+   {
+    "form": "im",
+    "type": "prefix",
+    "table_form": "im-",
+    "meaning": "进入；使…（in- 在 p 前同化）",
+    "source": "前缀"
+   },
+   {
+    "form": "pair",
+    "type": "stem",
+    "table_form": "peior",
+    "meaning": "更差；使变差",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "impair",
+     "note": "c.1300, from Old French empeirer 'to make worse,' from Vulgar Latin *impeiorare = im- + peior 'worse'"
+    }
+   },
+   {
+    "form": "ment",
+    "type": "suffix",
+    "table_form": "-ment",
+    "meaning": "…的行为或结果",
+    "source": "后缀"
+   }
   ],
   "reason": "im- 为表内前缀 in- 在 p 前的登记同化形，-ment 为表内后缀。impair 来自通俗拉丁 *impeiorare = im- + peior（更差），经古法语 empeirer 音变为英语 impair；pair 在此是 peior 的音变结果、非『一对』，走通道②词典词干。按拼写 im+pair+ment 拼回吻合。"
  },
@@ -103,8 +236,25 @@
   "status": "ANALYZED",
   "split": "treasure(财富；珍藏) + -er(…的人)",
   "morphemes": [
-   {"form": "treasure", "type": "stem", "table_form": "treasure", "meaning": "财富；珍藏", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "treasurer", "note": "c.1300, from Old French tresorier, from tresor 'treasure,' from Latin thesaurus, from Greek thesauros 'treasure, hoard'"}},
-   {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "…的人或物", "source": "后缀"}
+   {
+    "form": "treasur",
+    "type": "stem",
+    "table_form": "treasure",
+    "meaning": "财富；珍藏",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "treasurer",
+     "note": "c.1300, from Old French tresorier, from tresor 'treasure,' from Latin thesaurus, from Greek thesauros 'treasure, hoard'"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
   ],
   "reason": "treasure（自由词干，源希腊 thesauros）+ -er（表内施事名词后缀）。Etymonline treasurer：from tresorier + -er。按拼写 treasure+er 拼回吻合。词干 treasure 不在字根表，作自由词干走通道②。"
  },
@@ -130,8 +280,25 @@
   "status": "ANALYZED",
   "split": "author(作者→授权) + -ise(使…化)",
   "morphemes": [
-   {"form": "author", "type": "stem", "table_form": "author", "meaning": "作者；发起人（引申授权）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "authorize", "note": "late 14c., from Old French autoriser, from Latin auctor 'author, originator' + -iser; auctor from augere 'to increase'"}},
-   {"form": "ise", "type": "suffix", "table_form": "-ise", "meaning": "使…化（英式）", "source": "后缀"}
+   {
+    "form": "author",
+    "type": "stem",
+    "table_form": "author",
+    "meaning": "作者；发起人（引申授权）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "authorize",
+     "note": "late 14c., from Old French autoriser, from Latin auctor 'author, originator' + -iser; auctor from augere 'to increase'"
+    }
+   },
+   {
+    "form": "ise",
+    "type": "suffix",
+    "table_form": "-ise",
+    "meaning": "使…化（英式）",
+    "source": "后缀"
+   }
   ],
   "reason": "author（自由词干，源拉丁 auctor ← augere 增加）+ -ise（表内英式动词后缀）。按拼写 author+ise 拼回 authorise 吻合。author 不在字根表，作自由词干走通道②。"
  },
@@ -141,8 +308,20 @@
   "status": "ANALYZED",
   "split": "e-(出；向外) + ras(刮掉；擦去) + 词尾不发音-e",
   "morphemes": [
-   {"form": "e", "type": "prefix", "table_form": "e-", "meaning": "出；向外（ex- 辅音前同化形）", "source": "前缀"},
-   {"form": "ras", "type": "root", "table_form": "ras", "meaning": "刮掉；擦去", "source": "字根-中文含义"}
+   {
+    "form": "e",
+    "type": "prefix",
+    "table_form": "e-",
+    "meaning": "出；向外（ex- 辅音前同化形）",
+    "source": "前缀"
+   },
+   {
+    "form": "rase",
+    "type": "root",
+    "table_form": "ras",
+    "meaning": "刮掉；擦去",
+    "source": "字根-中文含义"
+   }
   ],
   "reason": "e-（表内 v3.4 补录前缀，ex- 同化形）+ ras（表内字根，刮掉；擦去）。拉丁 eradere = ex-(e-) + radere(刮擦)，Etymonline erase：from Latin erasus, pp. of eradere；表内 ras 为 rad 的登记变体，正对应 radere。词尾不发音 -e 非词元；拼写 e+ras+e 拼回吻合。"
  },
@@ -152,8 +331,25 @@
   "status": "ANALYZED",
   "split": "sock(犁铧→插窝) + -et(小的…)",
   "morphemes": [
-   {"form": "sock", "type": "stem", "table_form": "socquet", "meaning": "小犁铧（引申承窝、插座）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "socket", "note": "early 15c., from Old French socquet 'small ploughshare,' diminutive of soc 'ploughshare'"}},
-   {"form": "et", "type": "suffix", "table_form": "-et", "meaning": "小的…", "source": "后缀"}
+   {
+    "form": "sock",
+    "type": "stem",
+    "table_form": "socquet",
+    "meaning": "小犁铧（引申承窝、插座）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "socket",
+     "note": "early 15c., from Old French socquet 'small ploughshare,' diminutive of soc 'ploughshare'"
+    }
+   },
+   {
+    "form": "et",
+    "type": "suffix",
+    "table_form": "-et",
+    "meaning": "小的…",
+    "source": "后缀"
+   }
   ],
   "reason": "Etymonline socket：古法语 socquet = soc（犁铧）+ -et（小称）→ 英语 socket。socquet 词干按英语拼写对接为 sock，-et 为表内小称后缀。按拼写 sock+et 拼回 socket 吻合，词干走通道②。"
  },
@@ -187,8 +383,25 @@
   "status": "ANALYZED",
   "split": "spell(拼写) + -ing(现在分词/动名词后缀)",
   "morphemes": [
-   {"form": "spell", "type": "stem", "table_form": "spell", "meaning": "拼写；拼写（动词）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "spell", "note": "c.1200, 'to spell,' from Old French espeler, from Frankish *spellon; related to spell 'story, saying'"}},
-   {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+   {
+    "form": "spell",
+    "type": "stem",
+    "table_form": "spell",
+    "meaning": "拼写；拼写（动词）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "spell",
+     "note": "c.1200, 'to spell,' from Old French espeler, from Frankish *spellon; related to spell 'story, saying'"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
   ],
   "reason": "spell（自由词干）+ -ing（表内后缀，v3.3 屈折后缀必须拆出）。按拼写 spell+ing 拼回 spelling 吻合。spell 不在字根表，作自由词干走通道②。"
  },
@@ -206,8 +419,25 @@
   "status": "ANALYZED",
   "split": "brew(酿造) + -ery(场所；行为集合)",
   "morphemes": [
-   {"form": "brew", "type": "stem", "table_form": "brew", "meaning": "酿造", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "brewery", "note": "1720s, from brew + -ery 'place for brewing'; brew from Old English breowan"}},
-   {"form": "ery", "type": "suffix", "table_form": "-ery", "meaning": "…的行为、场所或集合", "source": "后缀"}
+   {
+    "form": "brew",
+    "type": "stem",
+    "table_form": "brew",
+    "meaning": "酿造",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "brewery",
+     "note": "1720s, from brew + -ery 'place for brewing'; brew from Old English breowan"
+    }
+   },
+   {
+    "form": "ery",
+    "type": "suffix",
+    "table_form": "-ery",
+    "meaning": "…的行为、场所或集合",
+    "source": "后缀"
+   }
   ],
   "reason": "brew（自由词干，古英语 breowan）+ -ery（表内后缀）。按拼写 brew+ery 拼回 brewery 吻合。brew 不在字根表，走通道②。"
  },
@@ -217,8 +447,25 @@
   "status": "ANALYZED",
   "split": "coach(教练；马车) + -ing(动名词后缀)",
   "morphemes": [
-   {"form": "coach", "type": "stem", "table_form": "coach", "meaning": "教练；辅导；马车", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "coach", "note": "1550s, 'traveling carriage,' from French coche, from Latin carruca; verb 'to tutor' 1840s"}},
-   {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+   {
+    "form": "coach",
+    "type": "stem",
+    "table_form": "coach",
+    "meaning": "教练；辅导；马车",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "coach",
+     "note": "1550s, 'traveling carriage,' from French coche, from Latin carruca; verb 'to tutor' 1840s"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
   ],
   "reason": "coach（自由词干，源法语 coche 马车，引申教练）+ -ing（表内后缀，v3.3 必须拆出）。按拼写 coach+ing 拼回 coaching 吻合。"
  },
@@ -252,8 +499,20 @@
   "status": "ANALYZED",
   "split": "arm(武器) + -or(名词后缀)",
   "morphemes": [
-   {"form": "arm", "type": "root", "table_form": "arm", "meaning": "武器", "source": "字根-中文含义"},
-   {"form": "or", "type": "suffix", "table_form": "-or", "meaning": "…的人或物；…的行为或结果", "source": "后缀"}
+   {
+    "form": "arm",
+    "type": "root",
+    "table_form": "arm",
+    "meaning": "武器",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "or",
+    "type": "suffix",
+    "table_form": "-or",
+    "meaning": "…的人或物；…的行为或结果",
+    "source": "后缀"
+   }
   ],
   "reason": "arm（表内字根，武器）+ -or（表内名词后缀）。拉丁 armatura（武装）= arma（武器）+ -tura，经古法语 armure → 英语 armor；arm 取『武器』义与 armor 语义吻合。按实际拼写 arm+or 拼回吻合。"
  },
@@ -263,9 +522,37 @@
   "status": "ANALYZED",
   "split": "six(六) + -teen(十几) + -th(序数后缀)",
   "morphemes": [
-   {"form": "six", "type": "stem", "table_form": "six", "meaning": "六（数词）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "sixteen", "note": "Old English sixtiene = six + -tiene (teen, 'ten'); six from PIE *s(w)eks"}},
-   {"form": "teen", "type": "suffix", "table_form": "-teen", "meaning": "十几（…+10）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "-teen", "note": "Old English -tiene, 'ten,' used to form numbers 13-19"}},
-   {"form": "th", "type": "suffix", "table_form": "-th", "meaning": "序数后缀；构成抽象名词", "source": "后缀"}
+   {
+    "form": "six",
+    "type": "stem",
+    "table_form": "six",
+    "meaning": "六（数词）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sixteen",
+     "note": "Old English sixtiene = six + -tiene (teen, 'ten'); six from PIE *s(w)eks"
+    }
+   },
+   {
+    "form": "teen",
+    "type": "suffix",
+    "table_form": "-teen",
+    "meaning": "十几（…+10）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "-teen",
+     "note": "Old English -tiene, 'ten,' used to form numbers 13-19"
+    }
+   },
+   {
+    "form": "th",
+    "type": "suffix",
+    "table_form": "-th",
+    "meaning": "序数后缀；构成抽象名词",
+    "source": "后缀"
+   }
   ],
   "reason": "sixteen（six + -teen，见 Etymonline sixteen/-teen）+ -th（表内后缀，构成序数词）。six 与 -teen 非表内词元，走通道②附证据；-th 表内。按拼写 six+teen+th 拼回 sixteenth 吻合。"
  },
@@ -275,9 +562,27 @@
   "status": "ANALYZED",
   "split": "ap-(ad- 在 p 前同化) + prov(e)(证明；试验) + -ed(过去分词后缀)",
   "morphemes": [
-   {"form": "ap", "type": "prefix", "table_form": "ad-", "meaning": "朝向；至；加强", "source": "前缀"},
-   {"form": "prov", "type": "root", "table_form": "prob", "meaning": "试验；检验", "source": "字根-中文含义"},
-   {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+   {
+    "form": "ap",
+    "type": "prefix",
+    "table_form": "ad-",
+    "meaning": "朝向；至；加强",
+    "source": "前缀"
+   },
+   {
+    "form": "prov",
+    "type": "root",
+    "table_form": "prob",
+    "meaning": "试验；检验",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
   ],
   "reason": "ad-（表内前缀）在 p 前同化为 ap-（拼写 ap）；prob（表内字根，试验）在动词 prove/approve 中拼写为 prov；-ed 表内后缀（v3.3 必须拆出）。拉丁 approbare = ad- + probare（试验/认可）；按实际拼写 ap+prov+ed 拼回 approved 吻合（词尾不发音 -e 脱落）。"
  },
@@ -295,8 +600,30 @@
   "status": "ANALYZED",
   "split": "wet(湿的) + land(土地)",
   "morphemes": [
-   {"form": "wet", "type": "stem", "table_form": "wet", "meaning": "湿的；潮湿的", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "wetland", "note": "from wet (adj.) + land (n.); a wet or swampy area"}},
-   {"form": "land", "type": "stem", "table_form": "land", "meaning": "土地；陆地", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "land", "note": "Old English land 'ground, soil,' from Proto-Germanic *landam"}}
+   {
+    "form": "wet",
+    "type": "stem",
+    "table_form": "wet",
+    "meaning": "湿的；潮湿的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "wetland",
+     "note": "from wet (adj.) + land (n.); a wet or swampy area"
+    }
+   },
+   {
+    "form": "land",
+    "type": "stem",
+    "table_form": "land",
+    "meaning": "土地；陆地",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "land",
+     "note": "Old English land 'ground, soil,' from Proto-Germanic *landam"
+    }
+   }
   ],
   "reason": "复合词。wet（湿的）+ land（土地），两个英语自由词干，词典词义明确。按拼写 wet+land 拼回吻合，走通道②。"
  },
@@ -306,8 +633,25 @@
   "status": "ANALYZED",
   "split": "govern(统治；管理) + -ing(现在分词/动名词后缀)",
   "morphemes": [
-   {"form": "govern", "type": "stem", "table_form": "govern", "meaning": "统治；管理；控制", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "govern", "note": "late 13c., from Old French governer, from Latin gubernare 'to steer, direct, rule,' from Greek kybernan"}},
-   {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
+   {
+    "form": "govern",
+    "type": "stem",
+    "table_form": "govern",
+    "meaning": "统治；管理；控制",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "govern",
+     "note": "late 13c., from Old French governer, from Latin gubernare 'to steer, direct, rule,' from Greek kybernan"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
   ],
   "reason": "govern（自由词干，源拉丁 gubernare）+ -ing（表内后缀，v3.3 必须拆出）。按拼写 govern+ing 拼回 governing 吻合。govern 不在字根表，走通道②。"
  },
@@ -317,8 +661,25 @@
   "status": "ANALYZED",
   "split": "ski(滑雪) + -er(…的人)",
   "morphemes": [
-   {"form": "ski", "type": "stem", "table_form": "ski", "meaning": "滑雪；滑雪板", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "ski", "note": "1880s, from Norwegian ski, Old Norse skidh 'stick, ski'"}},
-   {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "…的人或物", "source": "后缀"}
+   {
+    "form": "ski",
+    "type": "stem",
+    "table_form": "ski",
+    "meaning": "滑雪；滑雪板",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "ski",
+     "note": "1880s, from Norwegian ski, Old Norse skidh 'stick, ski'"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
   ],
   "reason": "ski（自由词干，源古诺尔斯语 ski）+ -er（表内施事名词后缀）。按拼写 ski+er 拼回 skier 吻合。ski 不在字根表，走通道②。"
  },
@@ -328,8 +689,7 @@
   "status": "HISTORICAL",
   "split": "暂不拆分",
   "morphemes": [],
-  "reason": "整体借词。拉丁 reverendus（应受尊敬的）= re- + vereri（敬畏）的将来被动分词（动形容词），经古法语借入为英语 reverend。词典词源成分为拉丁语形 vereri/-endus，非英语自由词干、无法按现代拼写干净拼回（re+ver+end 中 ver 若取表内 v3.4 词根 ver『真实』属同形异源——此处源 vereri『敬畏』，非 verus『真实』）。判 HISTORICAL。",
-  "rule_gap": {"why_cannot_split": "拉丁 reverendus 的 vereri（敬畏）与表内 ver（真实，源 verus）同形异源；-endus 拉丁动形容词后缀无对应英语后缀词元，无法按实际拼写干净拼回", "suggestion": "维持整体借词口径；不得用 ver(真实) 硬拆，勿补词元"}
+  "reason": "整体借词。拉丁 reverendus（应受尊敬的）= re- + vereri（敬畏）的将来被动分词（动形容词），经古法语借入为英语 reverend。词典词源成分为拉丁语形 vereri/-endus，非英语自由词干、无法按现代拼写干净拼回（re+ver+end 中 ver 若取表内 v3.4 词根 ver『真实』属同形异源——此处源 vereri『敬畏』，非 verus『真实』）。判 HISTORICAL。"
  },
  {
   "word": "coral",
@@ -345,8 +705,30 @@
   "status": "ANALYZED",
   "split": "play(玩耍) + ground(地面；场地)",
   "morphemes": [
-   {"form": "play", "type": "stem", "table_form": "play", "meaning": "玩耍；游戏", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "playground", "note": "from play (n./v.) + ground (n.); a place for play"}},
-   {"form": "ground", "type": "stem", "table_form": "ground", "meaning": "地面；场地", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "ground", "note": "Old English grund 'ground, bottom'"}}
+   {
+    "form": "play",
+    "type": "stem",
+    "table_form": "play",
+    "meaning": "玩耍；游戏",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "playground",
+     "note": "from play (n./v.) + ground (n.); a place for play"
+    }
+   },
+   {
+    "form": "ground",
+    "type": "stem",
+    "table_form": "ground",
+    "meaning": "地面；场地",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "ground",
+     "note": "Old English grund 'ground, bottom'"
+    }
+   }
   ],
   "reason": "复合词。play（玩耍）+ ground（地面/场地），两个英语自由词干，词典词义明确。按拼写 play+ground 拼回吻合，走通道②。"
  },
@@ -356,8 +738,7 @@
   "status": "HISTORICAL",
   "split": "暂不拆分",
   "morphemes": [],
-  "reason": "整体借词。拉丁 delere（消灭；擦掉）的过去分词 deletus，词典或分析为 de- + linere（涂抹）等，但成分经历史音变凝固，英语 delete 按现代拼写仅剩 de- 可辨、lete 无对应英语自由词干或表内词元，无法干净拼回。判 HISTORICAL。",
-  "rule_gap": {"why_cannot_split": "拉丁 delere/deletus 的构词成分经音变后英语拼写为 delete，lete 非英语自由词干也非表内词元，仅 de- 可辨，无法拼回", "suggestion": "维持整体借词口径；不为匹配字根表硬拆 de+lete"}
+  "reason": "整体借词。拉丁 delere（消灭；擦掉）的过去分词 deletus，词典或分析为 de- + linere（涂抹）等，但成分经历史音变凝固，英语 delete 按现代拼写仅剩 de- 可辨、lete 无对应英语自由词干或表内词元，无法干净拼回。判 HISTORICAL。"
  },
  {
   "word": "cellular",
@@ -365,9 +746,27 @@
   "status": "ANALYZED",
   "split": "cell(小房间→细胞) + -ul(-ule 小称) + -ar(形容词后缀)",
   "morphemes": [
-   {"form": "cell", "type": "root", "table_form": "cell", "meaning": "小房间；细胞", "source": "字根-中文含义"},
-   {"form": "ul", "type": "suffix", "table_form": "-ule", "meaning": "小的…", "source": "后缀"},
-   {"form": "ar", "type": "suffix", "table_form": "-ar", "meaning": "与…有关的；…的", "source": "后缀"}
+   {
+    "form": "cell",
+    "type": "root",
+    "table_form": "cell",
+    "meaning": "小房间；细胞",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ul",
+    "type": "suffix",
+    "table_form": "-ule",
+    "meaning": "小的…",
+    "source": "后缀"
+   },
+   {
+    "form": "ar",
+    "type": "suffix",
+    "table_form": "-ar",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
   ],
   "reason": "cell（表内字根，小房间；细胞）+ -ule（表内小称后缀，实际拼写取 -ul）+ -ar（表内形容词后缀）。拉丁 cellularis = cellula(cella + -ula) + -aris；按拼写 cell+ul+ar 拼回 cellular 吻合。"
  },
@@ -377,12 +776,39 @@
   "status": "ANALYZED",
   "split": "hand(手) + i(连接音) + cap(帽→持) + -ed(过去分词后缀)",
   "morphemes": [
-   {"form": "hand", "type": "stem", "table_form": "hand", "meaning": "手", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "handicap", "note": "1670s, 'hand-in-cap,' a game where forfeits were put in a cap; from hand + in + cap"}},
-   {"form": "cap", "type": "stem", "table_form": "cap", "meaning": "帽子；抓取", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "handicap", "note": "from hand + in + cap; cap = hat into which lots were put"}},
-   {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
+   {
+    "form": "handi",
+    "type": "stem",
+    "table_form": "hand",
+    "meaning": "手",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "handicap",
+     "note": "1670s, 'hand-in-cap,' a game where forfeits were put in a cap; from hand + in + cap"
+    }
+   },
+   {
+    "form": "capp",
+    "type": "stem",
+    "table_form": "cap",
+    "meaning": "帽子；抓取",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "handicap",
+     "note": "from hand + in + cap; cap = hat into which lots were put"
+    }
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
   ],
-  "reason": "Etymonline handicap：源自 17 世纪 hand-in-cap 游戏（hand + in + cap），后引申『障碍/不利条件』。hand、cap 为英语自由词干走通道②，中间的 -i- 为 in 弱化连接音（v3.3 连接 vowel 不作独立词元，不列入 morphemes 但 split 中标注来源），-ed 表内后缀。按拼写 hand+i+cap+ed 拼回 handicapped 吻合（cap 末尾 p 双写）。",
-  "rule_gap": {"why_cannot_split": "", "suggestion": ""}
+  "reason": "Etymonline handicap：源自 17 世纪 hand-in-cap 游戏（hand + in + cap），后引申『障碍/不利条件』。hand、cap 为英语自由词干走通道②，中间的 -i- 为 in 弱化连接音（v3.3 连接 vowel 不作独立词元，不列入 morphemes 但 split 中标注来源），-ed 表内后缀。按拼写 hand+i+cap+ed 拼回 handicapped 吻合（cap 末尾 p 双写）。"
  },
  {
   "word": "underlie",
@@ -390,8 +816,25 @@
   "status": "ANALYZED",
   "split": "under-(在下) + lie(躺；位于)",
   "morphemes": [
-   {"form": "under", "type": "prefix", "table_form": "under-", "meaning": "在下；不足", "source": "前缀"},
-   {"form": "lie", "type": "stem", "table_form": "lie", "meaning": "躺；位于", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "underlie", "note": "Old English underlicgan 'to lie under' = under + licgan (lie)"}}
+   {
+    "form": "under",
+    "type": "prefix",
+    "table_form": "under-",
+    "meaning": "在下；不足",
+    "source": "前缀"
+   },
+   {
+    "form": "lie",
+    "type": "stem",
+    "table_form": "lie",
+    "meaning": "躺；位于",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "underlie",
+     "note": "Old English underlicgan 'to lie under' = under + licgan (lie)"
+    }
+   }
   ],
   "reason": "under-（表内前缀，在下）+ lie（自由词干，古英语 licgan 躺/位于）。按拼写 under+lie 拼回 underlie 吻合。lie 不在字根表，作自由词干走通道②。"
  },

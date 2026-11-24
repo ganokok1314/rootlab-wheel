@@ -1,426 +1,986 @@
 [
-  {
-    "word": "travelling",
-    "gloss_zh": "旅行的, 旅行用的, 移动的",
-    "status": "ANALYZED",
-    "split": "travel(旅行) + -ing(现在分词/形容词尾)",
-    "morphemes": [
-      {"form": "travell", "type": "stem", "table_form": "travel", "meaning": "旅行", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "travel", "note": "travel < 古法语 travailler '劳作、跋涉'；英式 travelling 为 travel 双写 l 后接 -ing"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "v3.3 §12.1：travel(词典词干) + -ing(表内后缀)，屈折后缀必须拆出。按实际拼写 travel 辅音双写 l 后接 -ing，拼回 travelling 吻合；词源见 Etymonline travel 词条。"
-  },
-  {
-    "word": "continuously",
-    "gloss_zh": "不断地, 连续地",
-    "status": "NEEDS_REVIEW",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "按 v3.4 §10 既定口径：continue + -ous 中连接元音 u 非词元，-uous 形态待复核，词元门槛与切分门槛未过，维持 NEEDS_REVIEW；-ly 虽为表内后缀，词干部分存疑故不拆分。"
-  },
-  {
-    "word": "manifest",
-    "gloss_zh": "显然的, 明白的；显示, 表明",
-    "status": "ANALYZED",
-    "split": "mani-(手) + -fest(抓/击)",
-    "morphemes": [
-      {"form": "mani", "type": "prefix", "table_form": "man", "meaning": "手", "source": "字根-中文含义"},
-      {"form": "fest", "type": "root", "table_form": "-fest", "meaning": "抓/击（词典词干 -festus）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "manifest", "note": "late 14c., from Latin manifestus 'clear, apparent', probably from manus 'hand' + -festus（与 infest 同成分）；De Vaan 认为可能须分离"}}
-    ],
-    "reason": "v3.2 §0.2／§12：Etymonline manifest 词条明确给出 probably from manus 'hand' + -festus，词典标 probably 且 De Vaan 存疑，如实注明。-fest 取词典「抓/击」义，不用表中「节日」义（同形异源已排除）。拼写 mani+fest 吻合。"
-  },
-  {
-    "word": "overtake",
-    "gloss_zh": "赶上, 突然降临于, 压倒",
-    "status": "ANALYZED",
-    "split": "over-(在上；越过) + take(拿；捕捉)",
-    "morphemes": [
-      {"form": "over", "type": "prefix", "table_form": "over-", "meaning": "在上；越过；过度", "source": "前缀"},
-      {"form": "take", "type": "stem", "table_form": "take", "meaning": "拿；捕捉", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "overtake", "note": "early 13c., from over- + take；OED 1989 原义为追捕逃犯/猎物，over- 义 'not so clear'"}}
-    ],
-    "reason": "v3 §10／§11：Etymonline overtake = over- + take，OED 指出 over- 义不甚明确但不妨碍拆分，已在 reason 如实注明不编造精确义。over- 为表内前缀，take 为词典自由词干，拼写 over+take 吻合。"
-  },
-  {
-    "word": "distort",
-    "gloss_zh": "扭曲, 歪曲",
-    "status": "ANALYZED",
-    "split": "dis-(分开；相反) + tort(扭；拧)",
-    "morphemes": [
-      {"form": "dis", "type": "prefix", "table_form": "dis-", "meaning": "不；分开；相反", "source": "前缀"},
-      {"form": "tort", "type": "root", "table_form": "tort", "meaning": "扭；拧", "source": "字根-中文含义"}
-    ],
-    "reason": "dis- 为表内前缀，tort 为表内字根「扭；拧」；Etymonline distort = Latin distorquere（dis- + torquere 'to twist'），词源构词成分与表内词元一致，拼写 dis+tort 拼回吻合。"
-  },
-  {
-    "word": "sophomore",
-    "gloss_zh": "(大学)二年级生",
-    "status": "HISTORICAL",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "纯民间词源（希腊 moros '愚蠢' 附会之说无可靠依据）；权威词典仅给来源语言与民间传说，未写出可辨认构词成分，按 v3.4 §5.5／§4 判 HISTORICAL。"
-  },
-  {
-    "word": "recreational",
-    "gloss_zh": "消遣的, 娱乐的",
-    "status": "HISTORICAL",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "源自 Latin recreare（re- + creare）整体借词，权威词典未写出可辨认的现代英语构词成分；B 类禁令 cre/creat 仍禁止进 split，按 §5.4／§5.5 判 HISTORICAL。"
-  },
-  {
-    "word": "ruine",
-    "gloss_zh": "[医]路因碱",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "音译药名（专名／音译名类），非英语语素构词，无词源成分可拆，按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "entertaining",
-    "gloss_zh": "使人愉快的, 有趣的",
-    "status": "ANALYZED",
-    "split": "enter(进入) + -tain(持有) + -ing(现在分词/形容词尾)",
-    "morphemes": [
-      {"form": "enter", "type": "stem", "table_form": "enter", "meaning": "进入", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "entertain", "note": "early 15c., from Old French entretenir = entre 'between, in' + tenir 'to hold'；表中 enter(肠) 与 entre-(inter-) 异源，已排除"}},
-      {"form": "tain", "type": "root", "table_form": "ten", "meaning": "持有；保持", "source": "字根-变体"},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "v3.3 §10／§12.1：enter + -tain(ten 的登记变体) + -ing，-ing 必须拆出。enter 取词典「进入」义，与表中 enter「肠」及 entre-(inter-) 异源已排除（§3.4）。拼写 enter+tain+ing 吻合。"
-  },
-  {
-    "word": "lick",
-    "gloss_zh": "舔, 少许；鞭打",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "源自 Old English liccian（PIE *leigh- 'to lick'），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "educated",
-    "gloss_zh": "受过教育的, 有教养的",
-    "status": "ANALYZED",
-    "split": "e-(出；向外) + duc(引导) + -ate(使…) + -ed(过去式/过去分词)",
-    "morphemes": [
-      {"form": "e", "type": "prefix", "table_form": "e-", "meaning": "出；向外（ex- 在辅音前同化形）", "source": "前缀"},
-      {"form": "duc", "type": "root", "table_form": "duc", "meaning": "引导", "source": "字根-中文含义"},
-      {"form": "at", "type": "suffix", "table_form": "-ate", "meaning": "①使… ②有…的", "source": "后缀"},
-      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
-    ],
-    "reason": "Etymonline educate: from Latin educatus, pp. of educare 'to bring up' = e- 'out' + ducere 'to lead'（duc/duct 登记变体）。educated = educate + -ed，-ate 词尾不发音 -e 在 -ed 前脱落，实际 form 写 at，拼回 e+duc+at+ed = educated 吻合。e-（v3.4 补录）、duc、-ate、-ed 均为表内词元。"
-  },
-  {
-    "word": "revert",
-    "gloss_zh": "恢复, 复归, 回复, 还原",
-    "status": "ANALYZED",
-    "split": "re-(回；再) + vert(转)",
-    "morphemes": [
-      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后", "source": "前缀"},
-      {"form": "vert", "type": "root", "table_form": "vert", "meaning": "转（源 Latin vertere 'to turn'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "revert", "note": "late 14c., from Latin revertere 'to turn back' = re- 'back' + vertere 'to turn'"}}
-    ],
-    "reason": "re- 为表内前缀；vert 不在 v2 表内，按第 0 条铁律走通道②：Etymonline revert 词条明确给出 Latin revertere = re- + vertere 'to turn'，词典词干 vert「转」。拼写 re+vert 拼回吻合。"
-  },
-  {
-    "word": "align",
-    "gloss_zh": "排列, 排成一行；使结盟, 校正",
-    "status": "ANALYZED",
-    "split": "a-(朝向；使) + lign(线)",
-    "morphemes": [
-      {"form": "a", "type": "prefix", "table_form": "a-", "meaning": "①在…；处于…状态 ②加强语气", "source": "前缀"},
-      {"form": "lign", "type": "stem", "table_form": "lign", "meaning": "线（源 Old French ligne / Latin linea）", "source": "权威词典词源", "evidence": {"dictionary": "AHD 5th（经 YourDictionary 收录）", "entry": "align", "note": "French aligner < Old French a- 'to' (from Latin ad-) + ligne 'line' (from Latin linea)；1680s 'to bring into line'"}}
-    ],
-    "reason": "AHD 5th align 词条明确给出 Old French a-（源 Latin ad-）+ ligne 'line' 的构词成分；a- 为表内前缀，lign 为词典自由词干「线」。拼写 a+lign = align 吻合。"
-  },
-  {
-    "word": "doing",
-    "gloss_zh": "行为, 活动",
-    "status": "ANALYZED",
-    "split": "do(做) + -ing(现在分词/动名词)",
-    "morphemes": [
-      {"form": "do", "type": "stem", "table_form": "do", "meaning": "做；干", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "do", "note": "Old English dōn 'to do, make, act'（PIE *dhe- 'to set, put'）"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "v3.3：do（Old English dōn，词典词干）+ -ing（表内后缀），屈折后缀必须拆出；拼写 do+ing = doing 吻合。"
-  },
-  {
-    "word": "trivial",
-    "gloss_zh": "琐碎的, 不重要的, 轻微的",
-    "status": "ANALYZED",
-    "split": "tri-(三) + vi(路) + -al(…的)",
-    "morphemes": [
-      {"form": "tri", "type": "prefix", "table_form": "tri-", "meaning": "三；三倍", "source": "前缀"},
-      {"form": "vi", "type": "root", "table_form": "vi", "meaning": "路（源 Latin via 'road'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "trivial", "note": "1520s, from Latin trivialis 'common, ordinary', from trivium 'place where three roads meet' = tri- 'three' + via 'road'"}},
-      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"}
-    ],
-    "reason": "Etymonline trivial 词条给出 Latin tri- 'three' + via 'road' + -alis；tri- 与 -al 为表内词元，vi 走通道②并附 evidence。拼写 tri+vi+al = trivial 吻合。"
-  },
-  {
-    "word": "idiot",
-    "gloss_zh": "白痴, 极蠢之人",
-    "status": "ANALYZED",
-    "split": "idi-(个人的；独特的) + -ot(…的人)",
-    "morphemes": [
-      {"form": "idi", "type": "root", "table_form": "idio", "meaning": "个人的；独特的", "source": "字根-中文含义"},
-      {"form": "ot", "type": "suffix", "table_form": "-ot", "meaning": "…的人（源 Greek -ōtēs）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "idiot", "note": "from Greek idiōtēs 'private person, layman' = idios 'one's own, private' + -ōtēs 'one who'"}}
-    ],
-    "reason": "Etymonline idiot 词条明确给出 Greek idiōtēs = idios（个人的）+ -ōtēs（表人的后缀）；idio 为表内字根，-ot 走通道②。拼写 idi+ot = idiot 吻合（结合元音 o 在后缀前脱落）。"
-  },
-  {
-    "word": "resent",
-    "gloss_zh": "愤恨, 憎恶, 怨恨",
-    "status": "ANALYZED",
-    "split": "re-(再；加强) + sent(感觉到)",
-    "morphemes": [
-      {"form": "re", "type": "prefix", "table_form": "re-", "meaning": "再；回；向后（此处含加强义）", "source": "前缀"},
-      {"form": "sent", "type": "root", "table_form": "sent", "meaning": "感觉到", "source": "字根-中文含义"}
-    ],
-    "reason": "re- 与 sent 均为表内词元；Etymonline resent = Old French ressentir = re- + sentir 'to feel'（源 Latin sentire），现代义「愤恨」由「深切感受」引申而来。拼写 re+sent 吻合。"
-  },
-  {
-    "word": "courthouse",
-    "gloss_zh": "法院, 郡政府所在地",
-    "status": "ANALYZED",
-    "split": "court(法庭) + house(房屋)",
-    "morphemes": [
-      {"form": "court", "type": "stem", "table_form": "court", "meaning": "法院；法庭", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "courthouse", "note": "compound of court + house；court < Old French cort < Latin curia 'court'"}},
-      {"form": "house", "type": "stem", "table_form": "house", "meaning": "房屋；建筑", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "courthouse", "note": "house < Old English hūs 'dwelling, building'"}}
-    ],
-    "reason": "courthouse 为 court + house 的复合词，权威词典（Merriam-Webster）按两自由词干处理；按 §5.1 有明确词源的复合词必须拆，拼写 court+house 吻合。"
-  },
-  {
-    "word": "precaution",
-    "gloss_zh": "预防, 留心, 警戒",
-    "status": "ANALYZED",
-    "split": "pre-(预先) + caution(小心；警告)",
-    "morphemes": [
-      {"form": "pre", "type": "prefix", "table_form": "pre-", "meaning": "在前；预先", "source": "前缀"},
-      {"form": "caution", "type": "stem", "table_form": "caution", "meaning": "小心；警告（源 Latin cavere 'be on guard'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "precaution", "note": "1600s, from Latin praecautio = prae 'before' + cavere 'to be on guard against'（see caution）"}}
-    ],
-    "reason": "pre- 为表内前缀；caution 走通道②——表中 caut「燃烧」（cauterize）与本词 cavere「警戒」属同形异源，严禁套用（§3.4）。拼写 pre+caution = precaution 吻合。"
-  },
-  {
-    "word": "additionally",
-    "gloss_zh": "另外, 此外",
-    "status": "ANALYZED",
-    "split": "ad-(朝向；至) + dit(给) + -ion(…的动作/结果) + -al(…的) + -ly(…地)",
-    "morphemes": [
-      {"form": "ad", "type": "prefix", "table_form": "ad-", "meaning": "朝向；至；为", "source": "前缀"},
-      {"form": "dit", "type": "root", "table_form": "dit", "meaning": "给（源 Latin dare 'to give'，addere = ad- + dare）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "addition", "note": "from Latin additio, from addere 'to add' = ad- 'to' + dare 'to give'"}},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"},
-      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"},
-      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
-    ],
-    "reason": "Etymonline addition 给出 addere = ad- + dare，dit 为词典词干「给」走通道②；其余 ad-／-ion／-al／-ly 均为表内词元。拼写 ad+dit+ion+al+ly = additionally 吻合。"
-  },
-  {
-    "word": "freezing",
-    "gloss_zh": "冰冻的, 冷冻用的, 严寒的",
-    "status": "ANALYZED",
-    "split": "freeze(冻结) + -ing(现在分词/形容词尾)",
-    "morphemes": [
-      {"form": "freez", "type": "stem", "table_form": "freeze", "meaning": "冻结", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "freeze", "note": "Old English freosan 'to freeze'（PIE *preus-）"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "v3.3 §12.1 指定规格：freeze + -ing。词尾不发音 -e 脱落，实际 form 写 freez+ing，拼回 freezing 吻合；-ing 为表内后缀必须拆出。"
-  },
-  {
-    "word": "sitting",
-    "gloss_zh": "入席, 就坐, 开庭；坐着的",
-    "status": "ANALYZED",
-    "split": "sit(坐) + -ing(现在分词/形容词尾)",
-    "morphemes": [
-      {"form": "sitt", "type": "stem", "table_form": "sit", "meaning": "坐", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "sit", "note": "Old English sittan 'to sit'（PIE *sed-）"}},
-      {"form": "ing", "type": "suffix", "table_form": "-ing", "meaning": "现在分词、动名词；…的", "source": "后缀"}
-    ],
-    "reason": "v3.3 §12.1 指定规格：sit + -ing。辅音双写体现在 form：sitt+ing，拼回 sitting 吻合；-ing 为表内后缀必须拆出。"
-  },
-  {
-    "word": "vulnerability",
-    "gloss_zh": "易受伤, 易受责难；易损性",
-    "status": "ANALYZED",
-    "split": "vulner(伤害) + -able(能…的) + -ity(…的状态)",
-    "morphemes": [
-      {"form": "vulner", "type": "root", "table_form": "vulner", "meaning": "伤害；伤口（源 Latin vulnus 'wound'）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "vulnerable", "note": "1590s, from Late Latin vulnerabilis 'wounding, injuring', from Latin vulnus (gen. vulneris) 'wound'"}},
-      {"form": "abil", "type": "suffix", "table_form": "-able", "meaning": "能…的；可…的", "source": "后缀"},
-      {"form": "ity", "type": "suffix", "table_form": "-ity", "meaning": "…的状态／性质", "source": "后缀"}
-    ],
-    "reason": "vulner 为词典词干（Latin vulnus），走通道②；-able 与 -ity（v3.4 补录）为表内后缀。-able + -ity 中词尾 -e 脱落为 -ability，实际 form 写 abil，拼回 vulner+abil+ity = vulnerability 吻合。"
-  },
-  {
-    "word": "fairness",
-    "gloss_zh": "公正, 适当；晴朗, 美丽",
-    "status": "ANALYZED",
-    "split": "fair(公正的；美丽的) + -ness(…的性质)",
-    "morphemes": [
-      {"form": "fair", "type": "stem", "table_form": "fair", "meaning": "公正的；美好的", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "fair", "note": "Old English fæger 'beautiful, pleasing'；'just, equitable' 义后起"}},
-      {"form": "ness", "type": "suffix", "table_form": "-ness", "meaning": "…的性质或状态", "source": "后缀"}
-    ],
-    "reason": "fair 为词典自由词干（Old English fæger），走通道②；-ness 为表内后缀。拼写 fair+ness = fairness 吻合。"
-  },
-  {
-    "word": "skeleton",
-    "gloss_zh": "骨骼, 梗概, 骨干",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词：源自 Greek skeletos 'dried up, withered'（字面「干枯的躯体」，源 skelein 'to dry'），经语义转指「骨骼」。词典成分 skelet- 为单一希腊词干，-on 为中性词尾，无英语自由词干可与「骨骼」义对应，按 §5.2 单纯词／整体借词判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "slash",
-    "gloss_zh": "猛砍, 乱砍；删减；斜线",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "词源存疑：Etymonline 记为 1580s 'to cut with a sweeping blow'，probably from Middle Dutch/Low German，或拟声，无可辨认构词成分，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "swap",
-    "gloss_zh": "交换, 交易；以货易货",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "词源存疑：Etymonline 记为 early 14c. 'to strike, hit'，后引申「交换」，probably imitative（拟声），无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "diner",
-    "gloss_zh": "用餐者",
-    "status": "ANALYZED",
-    "split": "dine(用餐) + -er(…的人)",
-    "morphemes": [
-      {"form": "din", "type": "stem", "table_form": "dine", "meaning": "用餐；进餐", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "dine", "note": "Old French disner 'to dine' < Vulgar Latin *disjunare 'to break fast' = dis- + jejunare 'to fast'"}},
-      {"form": "er", "type": "suffix", "table_form": "-er", "meaning": "…的人或物", "source": "后缀"}
-    ],
-    "reason": "dine 为词典词干，走通道②；-er（施事名词）为表内后缀。dine 词尾不发音 -e 在 -er 前脱落，实际 form 写 din+er，拼回 diner 吻合。"
-  },
-  {
-    "word": "exceptionally",
-    "gloss_zh": "特殊地；异常地；例外地",
-    "status": "ANALYZED",
-    "split": "ex-(出；完全) + cept(拿；捉住) + -ion(…的动作/结果) + -al(…的) + -ly(…地)",
-    "morphemes": [
-      {"form": "ex", "type": "prefix", "table_form": "ex-", "meaning": "出；向外；完全", "source": "前缀"},
-      {"form": "cept", "type": "root", "table_form": "cept", "meaning": "拿；捉住", "source": "字根-中文含义"},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"},
-      {"form": "al", "type": "suffix", "table_form": "-al", "meaning": "与…有关的；…的", "source": "后缀"},
-      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
-    ],
-    "reason": "ex-／cept／-ion／-al／-ly 均为表内词元（cept 为 cap 的登记变体）。Etymonline exception = Latin exceptio, from excipere 'to take out'（ex- + capere）；拼写 ex+cept+ion+al+ly = exceptionally 吻合。"
-  },
-  {
-    "word": "urgency",
-    "gloss_zh": "紧急, 催促",
-    "status": "ANALYZED",
-    "split": "urg(衡量；催促) + -ent(…的) + -y(…的状态)",
-    "morphemes": [
-      {"form": "urg", "type": "root", "table_form": "urg", "meaning": "工作；功（引申为「催促、加压」）", "source": "字根-中文含义"},
-      {"form": "ent", "type": "suffix", "table_form": "-ent", "meaning": "…的人；处于…状态的", "source": "后缀"},
-      {"form": "y", "type": "suffix", "table_form": "-y", "meaning": "…的状态／性质", "source": "后缀"}
-    ],
-    "reason": "urg 为表内字根（与 erg 互登记变体，源 PIE *werg- 'to do/work'）；Etymonline urgent = Latin urgere 'to press, drive, urge'（同源），-ent 与 -y 为表内后缀。拼写 urg+ent+y = urgency 吻合；词义由「加压、衡量」引申为「紧急」。"
-  },
-  {
-    "word": "finely",
-    "gloss_zh": "雅致地, 仔细地, 敏锐地",
-    "status": "ANALYZED",
-    "split": "fine(精细的；美好的) + -ly(…地)",
-    "morphemes": [
-      {"form": "fine", "type": "root", "table_form": "fin", "meaning": "结束；限制（引申为「精细、美好」）", "source": "字根-中文含义"},
-      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
-    ],
-    "reason": "fin 为表内字根「结束；限制」，Etymonline fine 'of high quality' 源自 Latin finis 'end, boundary'（经「精炼完成」引申），语义链一致；-ly 为表内后缀。拼写 fine+ly = finely 吻合（词尾 -e 在辅音 -l 前保留）。"
-  },
-  {
-    "word": "comfortably",
-    "gloss_zh": "安乐地, 舒服地, 宽裕地",
-    "status": "ANALYZED",
-    "split": "com-(一起；完全) + fort(强壮的) + -able(能…的) + -ly(…地)",
-    "morphemes": [
-      {"form": "com", "type": "prefix", "table_form": "com-", "meaning": "一起；共同；完全", "source": "前缀"},
-      {"form": "fort", "type": "root", "table_form": "fort", "meaning": "强壮的", "source": "字根-中文含义"},
-      {"form": "able", "type": "suffix", "table_form": "-able", "meaning": "能…的；可…的", "source": "后缀"},
-      {"form": "ly", "type": "suffix", "table_form": "-ly", "meaning": "以…方式（副词）", "source": "后缀"}
-    ],
-    "reason": "com-／fort／-able／-ly 均为表内词元；Etymonline comfort < Old French confort < Latin confortare 'to strengthen greatly' = com- + fortis 'strong'。拼写 com+fort+able+ly = comfortably 吻合。"
-  },
-  {
-    "word": "bleak",
-    "gloss_zh": "萧瑟的, 荒凉的, 阴冷的",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "源自 Old Norse bleikr 'pale, white'（PIE *bhleg- 'to shine'），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "amazed",
-    "gloss_zh": "吃惊的, 惊奇的",
-    "status": "ANALYZED",
-    "split": "a-(加强) + maze(迷惑) + -ed(…的/过去分词)",
-    "morphemes": [
-      {"form": "a", "type": "prefix", "table_form": "a-", "meaning": "加强语气", "source": "前缀"},
-      {"form": "maz", "type": "stem", "table_form": "maze", "meaning": "迷惑；使困惑", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "amaze", "note": "Old English amasian 'to bewilder, confound' = a- 'utterly' + maze 'bewilderment'"}},
-      {"form": "ed", "type": "suffix", "table_form": "-ed", "meaning": "已…的；过去式／过去分词", "source": "后缀"}
-    ],
-    "reason": "Etymonline amaze 明确给出 a- 'utterly' + maze 'bewilderment'；a- 与 -ed 为表内词元，maze 走通道②。maze 词尾不发音 -e 在 -ed 前脱落，实际 form 写 maz，拼回 a+maz+ed = amazed 吻合。"
-  },
-  {
-    "word": "artery",
-    "gloss_zh": "动脉, 干道, 要道",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "整体借词：源自 Greek artēria（原义「气管、气囊」），单一希腊词干 artēr- 加词尾 -ia/-y，无英语自由词干可与「动脉」义对应，且与表中 aer「空气」非直接构词关系（不同形异源），按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "tense",
-    "gloss_zh": "紧张的, 拉紧的；时态",
-    "status": "NOT_ANALYZABLE",
-    "split": "暂不拆分",
-    "morphemes": [],
-    "reason": "单词词根：形容词义源自 Latin tensus 'stretched, taut'（对应表内 tens「拉伸」，经不发音 -e 拼写），名词「时态」义另源自 Latin tempus 'time'，属同形异源；两义均仅单一词根、无可拆前后缀（不发音 -e 非词元），按 §5.2 判 NOT_ANALYZABLE。"
-  },
-  {
-    "word": "curator",
-    "gloss_zh": "管理者, 馆长, 监护人",
-    "status": "ANALYZED",
-    "split": "cur(小心；注意→照料) + -ate(…的人) + -or(…的人)",
-    "morphemes": [
-      {"form": "cur", "type": "root", "table_form": "cur", "meaning": "小心；注意（照料）", "source": "字根-中文含义"},
-      {"form": "ate", "type": "suffix", "table_form": "-ate", "meaning": "…的人或物；使…", "source": "后缀"},
-      {"form": "or", "type": "suffix", "table_form": "-or", "meaning": "…的人或物", "source": "后缀"}
-    ],
-    "reason": "cur 为表内字根「小心；注意」（源 Latin cura 'care'）；Etymonline curator = Latin curator 'guardian, overseer' < curare 'to take care of'。-ate 与 -or 为表内后缀，拼写 cur+ate+or = curator 吻合。"
-  },
-  {
-    "word": "postcard",
-    "gloss_zh": "明信片",
-    "status": "ANALYZED",
-    "split": "post(邮政) + card(卡片)",
-    "morphemes": [
-      {"form": "post", "type": "stem", "table_form": "post", "meaning": "邮政；邮寄", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "postcard", "note": "compound of post (n., mail) + card；此处 post 为名词「邮政」，非表内前缀 post-「在后」"}},
-      {"form": "card", "type": "stem", "table_form": "card", "meaning": "卡片", "source": "权威词典词源", "evidence": {"dictionary": "Merriam-Webster", "entry": "postcard", "note": "card < Latin charta 'paper, card'"}}
-    ],
-    "reason": "postcard 为 post + card 的复合词，权威词典（Merriam-Webster）按复合词处理。注意此处 post 为「邮政」名词，与表内前缀 post-「在后」同形异源，已排除套用（§3.4）。拼写 post+card 吻合。"
-  },
-  {
-    "word": "correction",
-    "gloss_zh": "订正, 改正, 校正",
-    "status": "ANALYZED",
-    "split": "cor-(一起；完全) + rect(正确的；直的) + -ion(…的动作/结果)",
-    "morphemes": [
-      {"form": "cor", "type": "prefix", "table_form": "cor-", "meaning": "（com- 在 r 前的同化变体）一起；共同；完全", "source": "前缀"},
-      {"form": "rect", "type": "root", "table_form": "rect", "meaning": "正确的；直的", "source": "字根-中文含义"},
-      {"form": "ion", "type": "suffix", "table_form": "-ion", "meaning": "…的动作或结果", "source": "后缀"}
-    ],
-    "reason": "cor- 为表内登记的同化前缀（com- 在 r 前），rect 与 -ion 为表内词元；Etymonline correct = Latin corrigere 'to set right' = com- + regere 'to lead straight'（rect-）。拼写 cor+rect+ion = correction 吻合。"
-  },
-  {
-    "word": "inferior",
-    "gloss_zh": "次等的, 较差的, 下方的",
-    "status": "ANALYZED",
-    "split": "infer(下面的) + -ior(较…的)",
-    "morphemes": [
-      {"form": "infer", "type": "stem", "table_form": "infer", "meaning": "下面的；在下（源 Latin inferus，与 infra 'below' 同源）", "source": "权威词典词源", "evidence": {"dictionary": "Etymonline", "entry": "inferior", "note": "late 14c., from Latin inferior 'lower', comparative of inferus 'that which is below', from infra 'below'"}},
-      {"form": "ior", "type": "suffix", "table_form": "-ior", "meaning": "较…的；属于…的", "source": "后缀"}
-    ],
-    "reason": "infer 为词典词干（Latin inferus），走通道②；-ior 为表内后缀（比较级）。拼写 infer+ior = inferior 吻合。"
-  }
+ {
+  "word": "travelling",
+  "gloss_zh": "旅行的, 旅行用的, 移动的",
+  "status": "ANALYZED",
+  "split": "travel(旅行) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "travell",
+    "type": "stem",
+    "table_form": "travel",
+    "meaning": "旅行",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "travel",
+     "note": "travel < 古法语 travailler '劳作、跋涉'；英式 travelling 为 travel 双写 l 后接 -ing"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.3 §12.1：travel(词典词干) + -ing(表内后缀)，屈折后缀必须拆出。按实际拼写 travel 辅音双写 l 后接 -ing，拼回 travelling 吻合；词源见 Etymonline travel 词条。"
+ },
+ {
+  "word": "continuously",
+  "gloss_zh": "不断地, 连续地",
+  "status": "NEEDS_REVIEW",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "按 v3.4 §10 既定口径：continue + -ous 中连接元音 u 非词元，-uous 形态待复核，词元门槛与切分门槛未过，维持 NEEDS_REVIEW；-ly 虽为表内后缀，词干部分存疑故不拆分。"
+ },
+ {
+  "word": "manifest",
+  "gloss_zh": "显然的, 明白的；显示, 表明",
+  "status": "ANALYZED",
+  "split": "mani-(手) + -fest(抓/击)",
+  "morphemes": [
+   {
+    "form": "mani",
+    "type": "prefix",
+    "table_form": "man",
+    "meaning": "手",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "fest",
+    "type": "root",
+    "table_form": "-fest",
+    "meaning": "抓/击（词典词干 -festus）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "manifest",
+     "note": "late 14c., from Latin manifestus 'clear, apparent', probably from manus 'hand' + -festus（与 infest 同成分）；De Vaan 认为可能须分离"
+    }
+   }
+  ],
+  "reason": "v3.2 §0.2／§12：Etymonline manifest 词条明确给出 probably from manus 'hand' + -festus，词典标 probably 且 De Vaan 存疑，如实注明。-fest 取词典「抓/击」义，不用表中「节日」义（同形异源已排除）。拼写 mani+fest 吻合。"
+ },
+ {
+  "word": "overtake",
+  "gloss_zh": "赶上, 突然降临于, 压倒",
+  "status": "ANALYZED",
+  "split": "over-(在上；越过) + take(拿；捕捉)",
+  "morphemes": [
+   {
+    "form": "over",
+    "type": "prefix",
+    "table_form": "over-",
+    "meaning": "在上；越过；过度",
+    "source": "前缀"
+   },
+   {
+    "form": "take",
+    "type": "stem",
+    "table_form": "take",
+    "meaning": "拿；捕捉",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "overtake",
+     "note": "early 13c., from over- + take；OED 1989 原义为追捕逃犯/猎物，over- 义 'not so clear'"
+    }
+   }
+  ],
+  "reason": "v3 §10／§11：Etymonline overtake = over- + take，OED 指出 over- 义不甚明确但不妨碍拆分，已在 reason 如实注明不编造精确义。over- 为表内前缀，take 为词典自由词干，拼写 over+take 吻合。"
+ },
+ {
+  "word": "distort",
+  "gloss_zh": "扭曲, 歪曲",
+  "status": "ANALYZED",
+  "split": "dis-(分开；相反) + tort(扭；拧)",
+  "morphemes": [
+   {
+    "form": "dis",
+    "type": "prefix",
+    "table_form": "dis-",
+    "meaning": "不；分开；相反",
+    "source": "前缀"
+   },
+   {
+    "form": "tort",
+    "type": "root",
+    "table_form": "tort",
+    "meaning": "扭；拧",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "dis- 为表内前缀，tort 为表内字根「扭；拧」；Etymonline distort = Latin distorquere（dis- + torquere 'to twist'），词源构词成分与表内词元一致，拼写 dis+tort 拼回吻合。"
+ },
+ {
+  "word": "sophomore",
+  "gloss_zh": "(大学)二年级生",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "纯民间词源（希腊 moros '愚蠢' 附会之说无可靠依据）；权威词典仅给来源语言与民间传说，未写出可辨认构词成分，按 v3.4 §5.5／§4 判 HISTORICAL。"
+ },
+ {
+  "word": "recreational",
+  "gloss_zh": "消遣的, 娱乐的",
+  "status": "HISTORICAL",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "源自 Latin recreare（re- + creare）整体借词，权威词典未写出可辨认的现代英语构词成分；B 类禁令 cre/creat 仍禁止进 split，按 §5.4／§5.5 判 HISTORICAL。"
+ },
+ {
+  "word": "ruine",
+  "gloss_zh": "[医]路因碱",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "音译药名（专名／音译名类），非英语语素构词，无词源成分可拆，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "entertaining",
+  "gloss_zh": "使人愉快的, 有趣的",
+  "status": "ANALYZED",
+  "split": "enter(进入) + -tain(持有) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "enter",
+    "type": "stem",
+    "table_form": "enter",
+    "meaning": "进入",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "entertain",
+     "note": "early 15c., from Old French entretenir = entre 'between, in' + tenir 'to hold'；表中 enter(肠) 与 entre-(inter-) 异源，已排除"
+    }
+   },
+   {
+    "form": "tain",
+    "type": "root",
+    "table_form": "ten",
+    "meaning": "持有；保持",
+    "source": "字根-变体"
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.3 §10／§12.1：enter + -tain(ten 的登记变体) + -ing，-ing 必须拆出。enter 取词典「进入」义，与表中 enter「肠」及 entre-(inter-) 异源已排除（§3.4）。拼写 enter+tain+ing 吻合。"
+ },
+ {
+  "word": "lick",
+  "gloss_zh": "舔, 少许；鞭打",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "源自 Old English liccian（PIE *leigh- 'to lick'），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "educated",
+  "gloss_zh": "受过教育的, 有教养的",
+  "status": "ANALYZED",
+  "split": "e-(出；向外) + duc(引导) + -ate(使…) + -ed(过去式/过去分词)",
+  "morphemes": [
+   {
+    "form": "e",
+    "type": "prefix",
+    "table_form": "e-",
+    "meaning": "出；向外（ex- 在辅音前同化形）",
+    "source": "前缀"
+   },
+   {
+    "form": "duc",
+    "type": "root",
+    "table_form": "duc",
+    "meaning": "引导",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "at",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "①使… ②有…的",
+    "source": "后缀"
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline educate: from Latin educatus, pp. of educare 'to bring up' = e- 'out' + ducere 'to lead'（duc/duct 登记变体）。educated = educate + -ed，-ate 词尾不发音 -e 在 -ed 前脱落，实际 form 写 at，拼回 e+duc+at+ed = educated 吻合。e-（v3.4 补录）、duc、-ate、-ed 均为表内词元。"
+ },
+ {
+  "word": "revert",
+  "gloss_zh": "恢复, 复归, 回复, 还原",
+  "status": "ANALYZED",
+  "split": "re-(回；再) + vert(转)",
+  "morphemes": [
+   {
+    "form": "re",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；向后",
+    "source": "前缀"
+   },
+   {
+    "form": "vert",
+    "type": "root",
+    "table_form": "vert",
+    "meaning": "转（源 Latin vertere 'to turn'）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "revert",
+     "note": "late 14c., from Latin revertere 'to turn back' = re- 'back' + vertere 'to turn'"
+    }
+   }
+  ],
+  "reason": "re- 为表内前缀；vert 不在 v2 表内，按第 0 条铁律走通道②：Etymonline revert 词条明确给出 Latin revertere = re- + vertere 'to turn'，词典词干 vert「转」。拼写 re+vert 拼回吻合。"
+ },
+ {
+  "word": "align",
+  "gloss_zh": "排列, 排成一行；使结盟, 校正",
+  "status": "ANALYZED",
+  "split": "a-(朝向；使) + lign(线)",
+  "morphemes": [
+   {
+    "form": "a",
+    "type": "prefix",
+    "table_form": "a-",
+    "meaning": "①在…；处于…状态 ②加强语气",
+    "source": "前缀"
+   },
+   {
+    "form": "lign",
+    "type": "stem",
+    "table_form": "lign",
+    "meaning": "线（源 Old French ligne / Latin linea）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "AHD 5th（经 YourDictionary 收录）",
+     "entry": "align",
+     "note": "French aligner < Old French a- 'to' (from Latin ad-) + ligne 'line' (from Latin linea)；1680s 'to bring into line'"
+    }
+   }
+  ],
+  "reason": "AHD 5th align 词条明确给出 Old French a-（源 Latin ad-）+ ligne 'line' 的构词成分；a- 为表内前缀，lign 为词典自由词干「线」。拼写 a+lign = align 吻合。"
+ },
+ {
+  "word": "doing",
+  "gloss_zh": "行为, 活动",
+  "status": "ANALYZED",
+  "split": "do(做) + -ing(现在分词/动名词)",
+  "morphemes": [
+   {
+    "form": "do",
+    "type": "stem",
+    "table_form": "do",
+    "meaning": "做；干",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "do",
+     "note": "Old English dōn 'to do, make, act'（PIE *dhe- 'to set, put'）"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.3：do（Old English dōn，词典词干）+ -ing（表内后缀），屈折后缀必须拆出；拼写 do+ing = doing 吻合。"
+ },
+ {
+  "word": "trivial",
+  "gloss_zh": "琐碎的, 不重要的, 轻微的",
+  "status": "ANALYZED",
+  "split": "tri-(三) + vi(路) + -al(…的)",
+  "morphemes": [
+   {
+    "form": "tri",
+    "type": "prefix",
+    "table_form": "tri-",
+    "meaning": "三；三倍",
+    "source": "前缀"
+   },
+   {
+    "form": "vi",
+    "type": "root",
+    "table_form": "vi",
+    "meaning": "路（源 Latin via 'road'）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "trivial",
+     "note": "1520s, from Latin trivialis 'common, ordinary', from trivium 'place where three roads meet' = tri- 'three' + via 'road'"
+    }
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline trivial 词条给出 Latin tri- 'three' + via 'road' + -alis；tri- 与 -al 为表内词元，vi 走通道②并附 evidence。拼写 tri+vi+al = trivial 吻合。"
+ },
+ {
+  "word": "idiot",
+  "gloss_zh": "白痴, 极蠢之人",
+  "status": "ANALYZED",
+  "split": "idi-(个人的；独特的) + -ot(…的人)",
+  "morphemes": [
+   {
+    "form": "idi",
+    "type": "root",
+    "table_form": "idio",
+    "meaning": "个人的；独特的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ot",
+    "type": "suffix",
+    "table_form": "-ot",
+    "meaning": "…的人（源 Greek -ōtēs）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "idiot",
+     "note": "from Greek idiōtēs 'private person, layman' = idios 'one's own, private' + -ōtēs 'one who'"
+    }
+   }
+  ],
+  "reason": "Etymonline idiot 词条明确给出 Greek idiōtēs = idios（个人的）+ -ōtēs（表人的后缀）；idio 为表内字根，-ot 走通道②。拼写 idi+ot = idiot 吻合（结合元音 o 在后缀前脱落）。"
+ },
+ {
+  "word": "resent",
+  "gloss_zh": "愤恨, 憎恶, 怨恨",
+  "status": "ANALYZED",
+  "split": "re-(再；加强) + sent(感觉到)",
+  "morphemes": [
+   {
+    "form": "re",
+    "type": "prefix",
+    "table_form": "re-",
+    "meaning": "再；回；向后（此处含加强义）",
+    "source": "前缀"
+   },
+   {
+    "form": "sent",
+    "type": "root",
+    "table_form": "sent",
+    "meaning": "感觉到",
+    "source": "字根-中文含义"
+   }
+  ],
+  "reason": "re- 与 sent 均为表内词元；Etymonline resent = Old French ressentir = re- + sentir 'to feel'（源 Latin sentire），现代义「愤恨」由「深切感受」引申而来。拼写 re+sent 吻合。"
+ },
+ {
+  "word": "courthouse",
+  "gloss_zh": "法院, 郡政府所在地",
+  "status": "ANALYZED",
+  "split": "court(法庭) + house(房屋)",
+  "morphemes": [
+   {
+    "form": "court",
+    "type": "stem",
+    "table_form": "court",
+    "meaning": "法院；法庭",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "courthouse",
+     "note": "compound of court + house；court < Old French cort < Latin curia 'court'"
+    }
+   },
+   {
+    "form": "house",
+    "type": "stem",
+    "table_form": "house",
+    "meaning": "房屋；建筑",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "courthouse",
+     "note": "house < Old English hūs 'dwelling, building'"
+    }
+   }
+  ],
+  "reason": "courthouse 为 court + house 的复合词，权威词典（Merriam-Webster）按两自由词干处理；按 §5.1 有明确词源的复合词必须拆，拼写 court+house 吻合。"
+ },
+ {
+  "word": "precaution",
+  "gloss_zh": "预防, 留心, 警戒",
+  "status": "ANALYZED",
+  "split": "pre-(预先) + caution(小心；警告)",
+  "morphemes": [
+   {
+    "form": "pre",
+    "type": "prefix",
+    "table_form": "pre-",
+    "meaning": "在前；预先",
+    "source": "前缀"
+   },
+   {
+    "form": "caution",
+    "type": "stem",
+    "table_form": "caution",
+    "meaning": "小心；警告（源 Latin cavere 'be on guard'）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "precaution",
+     "note": "1600s, from Latin praecautio = prae 'before' + cavere 'to be on guard against'（see caution）"
+    }
+   }
+  ],
+  "reason": "pre- 为表内前缀；caution 走通道②——表中 caut「燃烧」（cauterize）与本词 cavere「警戒」属同形异源，严禁套用（§3.4）。拼写 pre+caution = precaution 吻合。"
+ },
+ {
+  "word": "additionally",
+  "gloss_zh": "另外, 此外",
+  "status": "ANALYZED",
+  "split": "ad-(朝向；至) + dit(给) + -ion(…的动作/结果) + -al(…的) + -ly(…地)",
+  "morphemes": [
+   {
+    "form": "ad",
+    "type": "prefix",
+    "table_form": "ad-",
+    "meaning": "朝向；至；为",
+    "source": "前缀"
+   },
+   {
+    "form": "dit",
+    "type": "root",
+    "table_form": "dit",
+    "meaning": "给（源 Latin dare 'to give'，addere = ad- + dare）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "addition",
+     "note": "from Latin additio, from addere 'to add' = ad- 'to' + dare 'to give'"
+    }
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline addition 给出 addere = ad- + dare，dit 为词典词干「给」走通道②；其余 ad-／-ion／-al／-ly 均为表内词元。拼写 ad+dit+ion+al+ly = additionally 吻合。"
+ },
+ {
+  "word": "freezing",
+  "gloss_zh": "冰冻的, 冷冻用的, 严寒的",
+  "status": "ANALYZED",
+  "split": "freeze(冻结) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "freez",
+    "type": "stem",
+    "table_form": "freeze",
+    "meaning": "冻结",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "freeze",
+     "note": "Old English freosan 'to freeze'（PIE *preus-）"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.3 §12.1 指定规格：freeze + -ing。词尾不发音 -e 脱落，实际 form 写 freez+ing，拼回 freezing 吻合；-ing 为表内后缀必须拆出。"
+ },
+ {
+  "word": "sitting",
+  "gloss_zh": "入席, 就坐, 开庭；坐着的",
+  "status": "ANALYZED",
+  "split": "sit(坐) + -ing(现在分词/形容词尾)",
+  "morphemes": [
+   {
+    "form": "sitt",
+    "type": "stem",
+    "table_form": "sit",
+    "meaning": "坐",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "sit",
+     "note": "Old English sittan 'to sit'（PIE *sed-）"
+    }
+   },
+   {
+    "form": "ing",
+    "type": "suffix",
+    "table_form": "-ing",
+    "meaning": "现在分词、动名词；…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "v3.3 §12.1 指定规格：sit + -ing。辅音双写体现在 form：sitt+ing，拼回 sitting 吻合；-ing 为表内后缀必须拆出。"
+ },
+ {
+  "word": "vulnerability",
+  "gloss_zh": "易受伤, 易受责难；易损性",
+  "status": "ANALYZED",
+  "split": "vulner(伤害) + -able(能…的) + -ity(…的状态)",
+  "morphemes": [
+   {
+    "form": "vulner",
+    "type": "root",
+    "table_form": "vulner",
+    "meaning": "伤害；伤口（源 Latin vulnus 'wound'）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "vulnerable",
+     "note": "1590s, from Late Latin vulnerabilis 'wounding, injuring', from Latin vulnus (gen. vulneris) 'wound'"
+    }
+   },
+   {
+    "form": "abil",
+    "type": "suffix",
+    "table_form": "-able",
+    "meaning": "能…的；可…的",
+    "source": "后缀"
+   },
+   {
+    "form": "ity",
+    "type": "suffix",
+    "table_form": "-ity",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "vulner 为词典词干（Latin vulnus），走通道②；-able 与 -ity（v3.4 补录）为表内后缀。-able + -ity 中词尾 -e 脱落为 -ability，实际 form 写 abil，拼回 vulner+abil+ity = vulnerability 吻合。"
+ },
+ {
+  "word": "fairness",
+  "gloss_zh": "公正, 适当；晴朗, 美丽",
+  "status": "ANALYZED",
+  "split": "fair(公正的；美丽的) + -ness(…的性质)",
+  "morphemes": [
+   {
+    "form": "fair",
+    "type": "stem",
+    "table_form": "fair",
+    "meaning": "公正的；美好的",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "fair",
+     "note": "Old English fæger 'beautiful, pleasing'；'just, equitable' 义后起"
+    }
+   },
+   {
+    "form": "ness",
+    "type": "suffix",
+    "table_form": "-ness",
+    "meaning": "…的性质或状态",
+    "source": "后缀"
+   }
+  ],
+  "reason": "fair 为词典自由词干（Old English fæger），走通道②；-ness 为表内后缀。拼写 fair+ness = fairness 吻合。"
+ },
+ {
+  "word": "skeleton",
+  "gloss_zh": "骨骼, 梗概, 骨干",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词：源自 Greek skeletos 'dried up, withered'（字面「干枯的躯体」，源 skelein 'to dry'），经语义转指「骨骼」。词典成分 skelet- 为单一希腊词干，-on 为中性词尾，无英语自由词干可与「骨骼」义对应，按 §5.2 单纯词／整体借词判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "slash",
+  "gloss_zh": "猛砍, 乱砍；删减；斜线",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词源存疑：Etymonline 记为 1580s 'to cut with a sweeping blow'，probably from Middle Dutch/Low German，或拟声，无可辨认构词成分，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "swap",
+  "gloss_zh": "交换, 交易；以货易货",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "词源存疑：Etymonline 记为 early 14c. 'to strike, hit'，后引申「交换」，probably imitative（拟声），无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "diner",
+  "gloss_zh": "用餐者",
+  "status": "ANALYZED",
+  "split": "dine(用餐) + -er(…的人)",
+  "morphemes": [
+   {
+    "form": "din",
+    "type": "stem",
+    "table_form": "dine",
+    "meaning": "用餐；进餐",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "dine",
+     "note": "Old French disner 'to dine' < Vulgar Latin *disjunare 'to break fast' = dis- + jejunare 'to fast'"
+    }
+   },
+   {
+    "form": "er",
+    "type": "suffix",
+    "table_form": "-er",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "dine 为词典词干，走通道②；-er（施事名词）为表内后缀。dine 词尾不发音 -e 在 -er 前脱落，实际 form 写 din+er，拼回 diner 吻合。"
+ },
+ {
+  "word": "exceptionally",
+  "gloss_zh": "特殊地；异常地；例外地",
+  "status": "ANALYZED",
+  "split": "ex-(出；完全) + cept(拿；捉住) + -ion(…的动作/结果) + -al(…的) + -ly(…地)",
+  "morphemes": [
+   {
+    "form": "ex",
+    "type": "prefix",
+    "table_form": "ex-",
+    "meaning": "出；向外；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "cept",
+    "type": "root",
+    "table_form": "cept",
+    "meaning": "拿；捉住",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   },
+   {
+    "form": "al",
+    "type": "suffix",
+    "table_form": "-al",
+    "meaning": "与…有关的；…的",
+    "source": "后缀"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "ex-／cept／-ion／-al／-ly 均为表内词元（cept 为 cap 的登记变体）。Etymonline exception = Latin exceptio, from excipere 'to take out'（ex- + capere）；拼写 ex+cept+ion+al+ly = exceptionally 吻合。"
+ },
+ {
+  "word": "urgency",
+  "gloss_zh": "紧急, 催促",
+  "status": "ANALYZED",
+  "split": "urg(衡量；催促) + -ent(…的) + -y(…的状态)",
+  "morphemes": [
+   {
+    "form": "urg",
+    "type": "root",
+    "table_form": "urg",
+    "meaning": "工作；功（引申为「催促、加压」）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "en",
+    "type": "suffix",
+    "table_form": "-ent",
+    "meaning": "…的人；处于…状态的",
+    "source": "后缀"
+   },
+   {
+    "form": "cy",
+    "type": "suffix",
+    "table_form": "-y",
+    "meaning": "…的状态／性质",
+    "source": "后缀"
+   }
+  ],
+  "reason": "urg 为表内字根（与 erg 互登记变体，源 PIE *werg- 'to do/work'）；Etymonline urgent = Latin urgere 'to press, drive, urge'（同源），-ent 与 -y 为表内后缀。拼写 urg+ent+y = urgency 吻合；词义由「加压、衡量」引申为「紧急」。"
+ },
+ {
+  "word": "finely",
+  "gloss_zh": "雅致地, 仔细地, 敏锐地",
+  "status": "ANALYZED",
+  "split": "fine(精细的；美好的) + -ly(…地)",
+  "morphemes": [
+   {
+    "form": "fine",
+    "type": "root",
+    "table_form": "fin",
+    "meaning": "结束；限制（引申为「精细、美好」）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "fin 为表内字根「结束；限制」，Etymonline fine 'of high quality' 源自 Latin finis 'end, boundary'（经「精炼完成」引申），语义链一致；-ly 为表内后缀。拼写 fine+ly = finely 吻合（词尾 -e 在辅音 -l 前保留）。"
+ },
+ {
+  "word": "comfortably",
+  "gloss_zh": "安乐地, 舒服地, 宽裕地",
+  "status": "ANALYZED",
+  "split": "com-(一起；完全) + fort(强壮的) + -able(能…的) + -ly(…地)",
+  "morphemes": [
+   {
+    "form": "com",
+    "type": "prefix",
+    "table_form": "com-",
+    "meaning": "一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "fort",
+    "type": "root",
+    "table_form": "fort",
+    "meaning": "强壮的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "abl",
+    "type": "suffix",
+    "table_form": "-able",
+    "meaning": "能…的；可…的",
+    "source": "后缀"
+   },
+   {
+    "form": "ly",
+    "type": "suffix",
+    "table_form": "-ly",
+    "meaning": "以…方式（副词）",
+    "source": "后缀"
+   }
+  ],
+  "reason": "com-／fort／-able／-ly 均为表内词元；Etymonline comfort < Old French confort < Latin confortare 'to strengthen greatly' = com- + fortis 'strong'。拼写 com+fort+able+ly = comfortably 吻合。"
+ },
+ {
+  "word": "bleak",
+  "gloss_zh": "萧瑟的, 荒凉的, 阴冷的",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "源自 Old Norse bleikr 'pale, white'（PIE *bhleg- 'to shine'），单一自由词干，无可辨认前后缀，属单纯词，按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "amazed",
+  "gloss_zh": "吃惊的, 惊奇的",
+  "status": "ANALYZED",
+  "split": "a-(加强) + maze(迷惑) + -ed(…的/过去分词)",
+  "morphemes": [
+   {
+    "form": "a",
+    "type": "prefix",
+    "table_form": "a-",
+    "meaning": "加强语气",
+    "source": "前缀"
+   },
+   {
+    "form": "maz",
+    "type": "stem",
+    "table_form": "maze",
+    "meaning": "迷惑；使困惑",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "amaze",
+     "note": "Old English amasian 'to bewilder, confound' = a- 'utterly' + maze 'bewilderment'"
+    }
+   },
+   {
+    "form": "ed",
+    "type": "suffix",
+    "table_form": "-ed",
+    "meaning": "已…的；过去式／过去分词",
+    "source": "后缀"
+   }
+  ],
+  "reason": "Etymonline amaze 明确给出 a- 'utterly' + maze 'bewilderment'；a- 与 -ed 为表内词元，maze 走通道②。maze 词尾不发音 -e 在 -ed 前脱落，实际 form 写 maz，拼回 a+maz+ed = amazed 吻合。"
+ },
+ {
+  "word": "artery",
+  "gloss_zh": "动脉, 干道, 要道",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "整体借词：源自 Greek artēria（原义「气管、气囊」），单一希腊词干 artēr- 加词尾 -ia/-y，无英语自由词干可与「动脉」义对应，且与表中 aer「空气」非直接构词关系（不同形异源），按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "tense",
+  "gloss_zh": "紧张的, 拉紧的；时态",
+  "status": "NOT_ANALYZABLE",
+  "split": "暂不拆分",
+  "morphemes": [],
+  "reason": "单词词根：形容词义源自 Latin tensus 'stretched, taut'（对应表内 tens「拉伸」，经不发音 -e 拼写），名词「时态」义另源自 Latin tempus 'time'，属同形异源；两义均仅单一词根、无可拆前后缀（不发音 -e 非词元），按 §5.2 判 NOT_ANALYZABLE。"
+ },
+ {
+  "word": "curator",
+  "gloss_zh": "管理者, 馆长, 监护人",
+  "status": "ANALYZED",
+  "split": "cur(小心；注意→照料) + -ate(…的人) + -or(…的人)",
+  "morphemes": [
+   {
+    "form": "cur",
+    "type": "root",
+    "table_form": "cur",
+    "meaning": "小心；注意（照料）",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "at",
+    "type": "suffix",
+    "table_form": "-ate",
+    "meaning": "…的人或物；使…",
+    "source": "后缀"
+   },
+   {
+    "form": "or",
+    "type": "suffix",
+    "table_form": "-or",
+    "meaning": "…的人或物",
+    "source": "后缀"
+   }
+  ],
+  "reason": "cur 为表内字根「小心；注意」（源 Latin cura 'care'）；Etymonline curator = Latin curator 'guardian, overseer' < curare 'to take care of'。-ate 与 -or 为表内后缀，拼写 cur+ate+or = curator 吻合。"
+ },
+ {
+  "word": "postcard",
+  "gloss_zh": "明信片",
+  "status": "ANALYZED",
+  "split": "post(邮政) + card(卡片)",
+  "morphemes": [
+   {
+    "form": "post",
+    "type": "stem",
+    "table_form": "post",
+    "meaning": "邮政；邮寄",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "postcard",
+     "note": "compound of post (n., mail) + card；此处 post 为名词「邮政」，非表内前缀 post-「在后」"
+    }
+   },
+   {
+    "form": "card",
+    "type": "stem",
+    "table_form": "card",
+    "meaning": "卡片",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Merriam-Webster",
+     "entry": "postcard",
+     "note": "card < Latin charta 'paper, card'"
+    }
+   }
+  ],
+  "reason": "postcard 为 post + card 的复合词，权威词典（Merriam-Webster）按复合词处理。注意此处 post 为「邮政」名词，与表内前缀 post-「在后」同形异源，已排除套用（§3.4）。拼写 post+card 吻合。"
+ },
+ {
+  "word": "correction",
+  "gloss_zh": "订正, 改正, 校正",
+  "status": "ANALYZED",
+  "split": "cor-(一起；完全) + rect(正确的；直的) + -ion(…的动作/结果)",
+  "morphemes": [
+   {
+    "form": "cor",
+    "type": "prefix",
+    "table_form": "cor-",
+    "meaning": "（com- 在 r 前的同化变体）一起；共同；完全",
+    "source": "前缀"
+   },
+   {
+    "form": "rect",
+    "type": "root",
+    "table_form": "rect",
+    "meaning": "正确的；直的",
+    "source": "字根-中文含义"
+   },
+   {
+    "form": "ion",
+    "type": "suffix",
+    "table_form": "-ion",
+    "meaning": "…的动作或结果",
+    "source": "后缀"
+   }
+  ],
+  "reason": "cor- 为表内登记的同化前缀（com- 在 r 前），rect 与 -ion 为表内词元；Etymonline correct = Latin corrigere 'to set right' = com- + regere 'to lead straight'（rect-）。拼写 cor+rect+ion = correction 吻合。"
+ },
+ {
+  "word": "inferior",
+  "gloss_zh": "次等的, 较差的, 下方的",
+  "status": "ANALYZED",
+  "split": "infer(下面的) + -ior(较…的)",
+  "morphemes": [
+   {
+    "form": "infer",
+    "type": "stem",
+    "table_form": "infer",
+    "meaning": "下面的；在下（源 Latin inferus，与 infra 'below' 同源）",
+    "source": "权威词典词源",
+    "evidence": {
+     "dictionary": "Etymonline",
+     "entry": "inferior",
+     "note": "late 14c., from Latin inferior 'lower', comparative of inferus 'that which is below', from infra 'below'"
+    }
+   },
+   {
+    "form": "ior",
+    "type": "suffix",
+    "table_form": "-ior",
+    "meaning": "较…的；属于…的",
+    "source": "后缀"
+   }
+  ],
+  "reason": "infer 为词典词干（Latin inferus），走通道②；-ior 为表内后缀（比较级）。拼写 infer+ior = inferior 吻合。"
+ }
 ]
