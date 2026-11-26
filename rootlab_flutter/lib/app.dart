@@ -6,6 +6,7 @@ import 'design_system/components/aura_scaffold.dart';
 import 'screens/library_screen.dart';
 import 'screens/stats_screen.dart';
 import 'screens/study_screen.dart';
+import 'screens/universe_screen.dart';
 import 'theme.dart';
 import 'widgets/settings_sheet.dart';
 
@@ -63,12 +64,12 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _tab = 0;
 
-  void _goStudy() => setState(() => _tab = 0);
+  void _goStudy() => setState(() => _tab = 1);
 
-  void _goLibrary([String filter = 'all']) {
+  void _goLibrary([String filter = 'all', String query = '']) {
     StudyScope.of(context).setLibraryFilter(filter);
-    StudyScope.of(context).setLibraryQuery('');
-    setState(() => _tab = 1);
+    StudyScope.of(context).setLibraryQuery(query);
+    setState(() => _tab = 2);
   }
 
   @override
@@ -79,6 +80,11 @@ class _HomeShellState extends State<HomeShell> {
         currentIndex: _tab,
         onTap: (int index) => setState(() => _tab = index),
         items: const <AuraNavItem>[
+          AuraNavItem(
+            icon: Icons.public_outlined,
+            activeIcon: Icons.public_rounded,
+            label: '宇宙星空',
+          ),
           AuraNavItem(
             icon: Icons.blur_circular_outlined,
             activeIcon: Icons.blur_circular,
@@ -99,6 +105,7 @@ class _HomeShellState extends State<HomeShell> {
       child: IndexedStack(
         index: _tab,
         children: <Widget>[
+          UniverseScreen(onSelectRoot: (String form) => _goLibrary('all', form)),
           StudyScreen(
             onOpenLibrary: () => _goLibrary(),
             onOpenSettings: () => showAppSettingsSheet(

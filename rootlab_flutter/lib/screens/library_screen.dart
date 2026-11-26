@@ -65,6 +65,21 @@ class LibraryScreen extends StatelessWidget {
             ),
           ),
         ),
+        if (c.libraryQuery.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+            child: Row(
+              children: <Widget>[
+                Expanded(
+                  child: Text('字根筛选：${c.libraryQuery}', style: LabText.caption),
+                ),
+                TextButton(
+                  onPressed: () => c.setLibraryQuery(''),
+                  child: const Text('清除'),
+                ),
+              ],
+            ),
+          ),
         const SizedBox(height: 10),
         SizedBox(
           height: 34,
