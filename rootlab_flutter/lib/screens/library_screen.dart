@@ -9,6 +9,7 @@ import '../design_system/twilight_amber_colors.dart';
 import '../design_system/twilight_amber_theme.dart';
 import '../theme.dart';
 import '../widgets/settings_sheet.dart';
+import 'word_card_screen.dart';
 
 class LibraryScreen extends StatelessWidget {
   const LibraryScreen({super.key, required this.onGoStudy});
@@ -38,12 +39,18 @@ class LibraryScreen extends StatelessWidget {
           child: Row(
             children: <Widget>[
               const Expanded(
-                child: Text('词表 · 100 词', style: TwilightAmberText.title),
+                child: Text('单词列表', style: TwilightAmberText.title),
+              ),
+              IconButton(
+                onPressed: onGoStudy,
+                icon: const Icon(Icons.blur_circular_rounded, size: 20),
+                color: TwilightAmberColors.textMuted,
+                tooltip: '回到转盘',
               ),
               IconButton(
                 onPressed: () => showAppSettingsSheet(context, c),
                 icon: const Icon(Icons.tune_rounded, size: 20),
-                color: LabColors.dim,
+                color: TwilightAmberColors.textMuted,
                 tooltip: '设置',
               ),
             ],
@@ -115,8 +122,14 @@ class LibraryScreen extends StatelessWidget {
                       starred: c.isStarred(words[i].wordId),
                       onStar: () => c.toggleStar(words[i].wordId),
                       onTap: () {
-                        c.jumpTo(words[i].seq - 1);
-                        onGoStudy();
+                        final int index = c.words.indexOf(words[i]);
+                        Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => WordCardScreen(
+                              initialIndex: index < 0 ? 0 : index,
+                            ),
+                          ),
+                        );
                       },
                     );
                   },

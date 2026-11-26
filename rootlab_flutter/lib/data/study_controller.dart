@@ -23,6 +23,8 @@ class StudyController extends ChangeNotifier {
     recentDays: <int>[0, 0, 0, 0, 0, 0, 0],
   );
 
+  Set<String> _checkInDates = <String>{};
+
   int _index = 0;
   bool _loading = true;
   String? _error;
@@ -45,6 +47,29 @@ class StudyController extends ChangeNotifier {
       : _words[_index.clamp(0, _words.length - 1).toInt()];
   String get lexiconVersion => lexicon.version;
 
+  Set<String> get checkInDates => _checkInDates;
+
+  static String dateKey(DateTime date) =>
+      '${date.year.toString().padLeft(4, '0')}-'
+      '${date.month.toString().padLeft(2, '0')}-'
+      '${date.day.toString().padLeft(2, '0')}';
+
+  bool get checkedInToday => _checkInDates.contains(dateKey(DateTime.now()));
+
+  /// 连续打卡天数：今天未打卡时从昨天往前数，避免凌晨断签显示 0。
+  int get checkInStreak {
+    int streak = 0;
+    DateTime cursor = DateTime.now();
+    if (!_checkInDates.contains(dateKey(cursor))) {
+      cursor = cursor.subtract(const Duration(days: 1));
+    }
+    while (_checkInDates.contains(dateKey(cursor))) {
+      streak++;
+      cursor = cursor.subtract(const Duration(days: 1));
+    }
+    return streak;
+  }
+
   WordProgress? progressOf(String wordId) => _progress[wordId];
 
   int masteryOf(String wordId) => _progress[wordId]?.mastery ?? Mastery.none;
@@ -60,6 +85,7 @@ class StudyController extends ChangeNotifier {
       await user.open();
       _words = await lexicon.loadAllWords();
       _progress = await user.allProgress();
+      _checkInDates = await user.checkInDates();
       voiceEnabled = (await user.setting('voice')) != '0';
       autoAdvance = (await user.setting('auto_advance')) != '0';
       autoPlayAnimation = (await user.setting('auto_play')) != '0';
@@ -139,6 +165,25 @@ class StudyController extends ChangeNotifier {
     if (autoAdvance) {
       next();
     }
+  }
+
+  /// 按 wordId 标记掌握度，不影响当前转盘词（供卡片页 / 练习页使用）。
+  Future<void> setMasteryOf(String wordId, int mastery) async {
+    await user.setMastery(wordId, mastery);
+    _progress = await user.allProgress();
+    await refreshStats();
+  }
+
+  Future<void> checkInToday() async {
+    await user.checkIn();
+    _checkInDates = await user.checkInDates();
+    notifyListeners();
+  }
+
+  /// 随机取词（练习 / 卡片抽词用）。
+  List<WordEntry> randomWords(int count) {
+    final List<WordEntry> pool = List<WordEntry>.from(_words)..shuffle();
+    return pool.take(count).toList();
   }
 
   Future<void> toggleStar(String wordId) async {

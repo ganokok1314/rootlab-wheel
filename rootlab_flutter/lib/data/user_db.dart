@@ -241,6 +241,52 @@ class UserDatabase {
     );
   }
 
+  /// 指定日期（yyyy-MM-dd）是否已打卡。
+  Future<bool> hasCheckedIn(String dateKey) async {
+    final Database db = await database;
+    final List<Map<String, Object?>> rows = await db.query(
+      'user_events',
+      columns: <String>['id'],
+      where: "action = 'checkin' AND created_at LIKE ?",
+      whereArgs: <Object?>['$dateKey%'],
+      limit: 1,
+    );
+    return rows.isNotEmpty;
+  }
+
+  /// 打卡：同一天重复调用不会重复写入。返回是否新写入。
+  Future<bool> checkIn() async {
+    final String now = DateTime.now().toIso8601String();
+    if (await hasCheckedIn(now.substring(0, 10))) {
+      return false;
+    }
+    final Database db = await database;
+    await db.insert('user_events', <String, Object?>{
+      'word_id': '__daily__',
+      'action': 'checkin',
+      'created_at': now,
+    });
+    return true;
+  }
+
+  /// 全部打卡日期集合（yyyy-MM-dd）。
+  Future<Set<String>> checkInDates() async {
+    final Database db = await database;
+    final List<Map<String, Object?>> rows = await db.query(
+      'user_events',
+      columns: <String>['created_at'],
+      where: "action = 'checkin'",
+    );
+    final Set<String> out = <String>{};
+    for (final Map<String, Object?> row in rows) {
+      final String value = (row['created_at'] as String?) ?? '';
+      if (value.length >= 10) {
+        out.add(value.substring(0, 10));
+      }
+    }
+    return out;
+  }
+
   Future<void> resetAll() async {
     final Database db = await database;
     await db.delete('user_progress');

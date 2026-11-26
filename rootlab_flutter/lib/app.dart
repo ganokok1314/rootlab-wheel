@@ -3,9 +3,12 @@ import 'package:flutter/material.dart';
 import 'data/study_controller.dart';
 import 'design_system/components/aura_bottom_nav.dart';
 import 'design_system/components/aura_scaffold.dart';
+import 'screens/checkin_screen.dart';
 import 'screens/library_screen.dart';
-import 'screens/stats_screen.dart';
+import 'screens/profile_screen.dart';
+import 'screens/quiz_screen.dart';
 import 'screens/study_screen.dart';
+import 'screens/word_card_screen.dart';
 import 'theme.dart';
 import 'widgets/settings_sheet.dart';
 
@@ -71,6 +74,12 @@ class _HomeShellState extends State<HomeShell> {
     setState(() => _tab = 1);
   }
 
+  void _openCards() {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => const WordCardScreen()),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return AuraScaffold(
@@ -82,17 +91,27 @@ class _HomeShellState extends State<HomeShell> {
           AuraNavItem(
             icon: Icons.blur_circular_outlined,
             activeIcon: Icons.blur_circular,
-            label: '转盘背词',
+            label: '转盘',
           ),
           AuraNavItem(
             icon: Icons.list_alt_outlined,
             activeIcon: Icons.list_alt_rounded,
-            label: '词表',
+            label: '单词',
           ),
           AuraNavItem(
-            icon: Icons.insights_outlined,
-            activeIcon: Icons.insights_rounded,
-            label: '进度',
+            icon: Icons.quiz_outlined,
+            activeIcon: Icons.quiz_rounded,
+            label: '练习',
+          ),
+          AuraNavItem(
+            icon: Icons.event_available_outlined,
+            activeIcon: Icons.event_available_rounded,
+            label: '打卡',
+          ),
+          AuraNavItem(
+            icon: Icons.person_outline_rounded,
+            activeIcon: Icons.person_rounded,
+            label: '我的',
           ),
         ],
       ),
@@ -107,7 +126,16 @@ class _HomeShellState extends State<HomeShell> {
             ),
           ),
           LibraryScreen(onGoStudy: _goStudy),
-          StatsScreen(onOpenReview: () => _goLibrary('review')),
+          const QuizScreen(),
+          const CheckInScreen(),
+          ProfileScreen(
+            onOpenCheckIn: () => setState(() => _tab = 3),
+            onOpenSettings: () => showAppSettingsSheet(
+              context,
+              StudyScope.of(context),
+            ),
+            onOpenCards: _openCards,
+          ),
         ],
       ),
     );

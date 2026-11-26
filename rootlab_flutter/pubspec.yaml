@@ -1,7 +1,7 @@
 name: rootlab_wheel
 description: "词根实验室 · 转盘背词（100 词精修词库 / 本地 SQLite / iOS + Android）"
 publish_to: "none"
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: ">=3.4.0 <4.0.0"
