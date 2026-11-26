@@ -1,4 +1,8 @@
-"""生成 Android 启动图标（普通图标 + Android 8+ 自适应图标前景）。
+"""【已废弃】早期程序绘制版图标生成器，勿运行（会覆盖当前品牌图标）。
+
+现行方案：python tool/gen_app_icons.py（从 assets/icon_source.png 生成）。
+
+生成 Android 启动图标（普通图标 + Android 8+ 自适应图标前景）。
 
 纯标准库实现，不依赖 Pillow。配色与 lib/theme.dart 的 LabColors 保持一致：
 深蓝底 #0B1220，三段圆环分别对应 前缀 / 词根 / 后缀 的蓝 / 白 / 橙。

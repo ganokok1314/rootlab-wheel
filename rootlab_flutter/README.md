@@ -62,8 +62,9 @@ rootlab_flutter/
 │       └── settings_sheet.dart  # 设置面板
 ├── tool/
 │   ├── build_lexicon.py         # 从 端侧词库/out/lexicon.db 重建内容库
-│   ├── gen_android_icons.py     # Android 五档 mipmap + 自适应图标
-│   ├── gen_ios_icons.py         # iOS 15 张不透明 RGB AppIcon（无 alpha）
+│   ├── gen_app_icons.py         # 从 assets/icon_source.png 生成双端全套图标
+│   ├── gen_android_icons.py     # 旧版程序绘制图标（已废弃，勿运行）
+│   ├── gen_ios_icons.py         # 旧版程序绘制图标（已废弃，勿运行）
 │   └── build_ios.sh             # macOS 一键打 IPA（校验 Xcode / 注入 Team ID / 导出）
 ├── ios/
 │   ├── Runner/Info.plist        # 应用名、本地化、加密合规声明
@@ -242,7 +243,7 @@ python tool/build_lexicon.py
 ### 6.3 工程里已经提前做好的 iOS 配置
 
 - **标识**：应用名「词根实验室」、`CFBundleDisplayName` / `CFBundleName` 中文、`CFBundleDevelopmentRegion=zh-Hans`；bundle id `com.rootlab.rootlabWheel`；`TARGETED_DEVICE_FAMILY = 1,2`（iPhone + iPad）。
-- **图标**：`tool/gen_ios_icons.py` 生成 15 张全套 AppIcon（含 1024 marketing），**不透明 RGB、无 alpha 通道**，避免上传时报 ITMS-90717；方形无圆角，交给系统遮罩。
+- **图标**：品牌图「词根 + 蓝色独眼怪物」存于 `assets/icon_source.png`（圆角外透明），`tool/gen_app_icons.py` 从中生成双端全套图标：Android 五档 mipmap + 自适应前景；iOS 15 张 AppIcon（含 1024 marketing），**不透明 RGB、无 alpha 通道**，避免上传时报 ITMS-90717。旧的 `gen_android_icons.py` / `gen_ios_icons.py` 是早期程序绘制版本，已废弃勿运行。
 - **启动页**：`LaunchScreen.storyboard` / `Main.storyboard` 背景改成 `#05080F`，与 App 深色主题一致，消除冷启动白闪。
 - **隐私清单**：`ios/Runner/PrivacyInfo.xcprivacy` 声明不追踪、不采集任何数据，仅保留 Flutter 引擎读写本 App 偏好设置所需的 `UserDefaults`（原因码 `CA92.1`），并已加入 Xcode 的 Copy Bundle Resources（Apple 自 2024-05-01 起要求）。
 - **出口合规**：`Info.plist` 里 `ITSAppUsesNonExemptEncryption=false`，纯离线不加密，免每次提交重复填问卷。

@@ -1,4 +1,8 @@
-"""生成 iOS AppIcon 全套（不透明 RGB PNG）。
+"""【已废弃】早期程序绘制版图标生成器，勿运行（会覆盖当前品牌图标）。
+
+现行方案：python tool/gen_app_icons.py（从 assets/icon_source.png 生成）。
+
+生成 iOS AppIcon 全套（不透明 RGB PNG）。
 
 与 tool/gen_android_icons.py 共用同一套配色与三段圆环几何，保持双端品牌一致：
 深蓝底，外圈三段分别对应 前缀 / 词根 / 后缀。
