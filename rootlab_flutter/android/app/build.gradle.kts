@@ -19,6 +19,9 @@ val hasReleaseKeystore = keystoreProperties.getProperty("storeFile") != null
 android {
     namespace = "com.rootlab.rootlab_wheel"
     compileSdk = flutter.compileSdkVersion
+    // release 构建会用 NDK 里的 llvm-strip 剥离 native 符号，因此本机必须装有完整的
+    // NDK（目录内需存在 source.properties）。若该目录只剩一个 .installer 空壳，
+    // AGP 会以 [CXX1101] 报错，删除该目录后重新安装 NDK 即可。
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
