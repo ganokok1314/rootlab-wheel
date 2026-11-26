@@ -1,13 +1,33 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../data/models.dart';
 import '../data/study_controller.dart';
+import '../design_system/components/aura_buttons.dart';
+import '../design_system/components/aura_milestone_card.dart';
+import '../design_system/components/aura_streak_badge.dart';
+import '../design_system/components/aura_word_card.dart';
+import '../design_system/twilight_amber_colors.dart';
+import '../design_system/twilight_amber_theme.dart';
 import '../theme.dart';
 
 class StatsScreen extends StatelessWidget {
   const StatsScreen({super.key, required this.onOpenReview});
 
   final VoidCallback onOpenReview;
+
+  int _streak(List<int> days) {
+    int streak = 0;
+    for (int i = days.length - 1; i >= 0; i--) {
+      if (days[i] > 0) {
+        streak++;
+      } else {
+        break;
+      }
+    }
+    return streak;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -16,52 +36,43 @@ class StatsScreen extends StatelessWidget {
     final double ratio =
         s.total == 0 ? 0 : (s.learned / s.total).clamp(0.0, 1.0).toDouble();
     final int reviewCount = s.unknown + s.fuzzy;
+    final int streak = _streak(s.recentDays);
 
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 28),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
-          const Text(
-            '学习进度',
-            style: TextStyle(
-              fontSize: 17,
-              fontWeight: FontWeight.w700,
-              color: LabColors.ink,
-            ),
+          Row(
+            children: <Widget>[
+              const Expanded(
+                child: Text('学习进度', style: TwilightAmberText.title),
+              ),
+              AuraStreakBadge(label: '$streak Day Streak 🔥'),
+            ],
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 24),
           Center(
             child: SizedBox(
-              width: 172,
-              height: 172,
-              child: Stack(
-                alignment: Alignment.center,
-                children: <Widget>[
-                  SizedBox.expand(
-                    child: CircularProgressIndicator(
-                      value: ratio,
-                      strokeWidth: 10,
-                      backgroundColor: LabColors.line,
-                      valueColor: const AlwaysStoppedAnimation<Color>(
-                        LabColors.accent,
-                      ),
-                    ),
-                  ),
-                  Column(
+              width: 176,
+              height: 176,
+              child: CustomPaint(
+                painter: _RingProgressPainter(value: ratio),
+                child: Center(
+                  child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: <Widget>[
                       Text(
                         '${s.learned}',
-                        style: LabText.wordLarge.copyWith(fontSize: 38),
+                        style: TwilightAmberText.headword.copyWith(
+                          fontSize: 38,
+                          fontFamily: TwilightAmberText.sansFamily,
+                        ),
                       ),
-                      Text(
-                        '/ ${s.total} 词已学',
-                        style: LabText.caption,
-                      ),
+                      Text('/ ${s.total} 词已学', style: LabText.caption),
                     ],
                   ),
-                ],
+                ),
               ),
             ),
           ),
@@ -74,52 +85,35 @@ class StatsScreen extends StatelessWidget {
             mainAxisSpacing: 10,
             crossAxisSpacing: 10,
             children: <Widget>[
-              _StatCard('认识', s.known, LabColors.known),
-              _StatCard('模糊', s.fuzzy, LabColors.fuzzy),
-              _StatCard('不认识', s.unknown, LabColors.unknown),
-              _StatCard('收藏', s.starred, LabColors.accent),
+              _StatCard('认识', s.known, TwilightAmberColors.success),
+              _StatCard('模糊', s.fuzzy, TwilightAmberColors.warning),
+              _StatCard('不认识', s.unknown, TwilightAmberColors.error),
+              _StatCard('收藏', s.starred, TwilightAmberColors.amberPrimary),
             ],
           ),
-          const SizedBox(height: 22),
-          const Text(
-            '最近 7 天 · 标记次数',
-            style: TextStyle(
-              fontSize: 12,
-              letterSpacing: 1.4,
-              color: LabColors.dim,
-            ),
-          ),
+          const SizedBox(height: 24),
+          const Text('最近 7 天 · 标记次数', style: TwilightAmberText.eyebrow),
           const SizedBox(height: 12),
           _WeekChart(values: s.recentDays),
           const SizedBox(height: 24),
-          SizedBox(
-            height: 44,
-            child: FilledButton.icon(
-              style: FilledButton.styleFrom(
-                backgroundColor: LabColors.accent.withOpacity(0.14),
-                foregroundColor: LabColors.accent,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(12),
-                  side: BorderSide(color: LabColors.accent.withOpacity(0.4)),
-                ),
-              ),
-              onPressed: reviewCount == 0 ? null : onOpenReview,
-              icon: const Icon(Icons.repeat_rounded, size: 18),
-              label: Text(
-                reviewCount == 0
-                    ? '暂无待复习词'
-                    : '开始复习 · $reviewCount 词（不认识 + 模糊）',
-              ),
-            ),
+          AuraPrimaryButton(
+            label: reviewCount == 0
+                ? '暂无待复习词'
+                : '开始复习 · $reviewCount 词',
+            trailingIcon: reviewCount == 0 ? null : Icons.repeat_rounded,
+            onPressed: reviewCount == 0 ? null : onOpenReview,
           ),
           const SizedBox(height: 22),
-          Container(
-            padding: const EdgeInsets.all(14),
-            decoration: BoxDecoration(
-              color: LabColors.panel.withOpacity(0.6),
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: LabColors.line),
-            ),
+          AuraMilestoneCard(
+            title: '累计标记 ${s.reviews} 次',
+            primaryValue: '${s.learned}',
+            primaryLabel: '已学单词',
+            secondaryTitle: '${s.starred}',
+            secondaryLabel: '收藏单词',
+          ),
+          const SizedBox(height: 22),
+          AuraWordCard(
+            padding: const EdgeInsets.all(16),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
@@ -144,6 +138,54 @@ class StatsScreen extends StatelessWidget {
   }
 }
 
+class _RingProgressPainter extends CustomPainter {
+  const _RingProgressPainter({required this.value});
+
+  final double value;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const double stroke = 10;
+    final Rect rect = Rect.fromLTWH(
+      stroke / 2,
+      stroke / 2,
+      size.width - stroke,
+      size.height - stroke,
+    );
+    canvas.drawArc(
+      rect,
+      0,
+      2 * math.pi,
+      false,
+      Paint()
+        ..color = TwilightAmberColors.surfaceElevated
+        ..strokeWidth = stroke
+        ..style = PaintingStyle.stroke,
+    );
+    if (value <= 0) {
+      return;
+    }
+    final Paint progress = Paint()
+      ..shader = const SweepGradient(
+        startAngle: -math.pi / 2,
+        endAngle: 3 * math.pi / 2,
+        colors: <Color>[
+          TwilightAmberColors.mistyRose,
+          TwilightAmberColors.amberPrimary,
+          TwilightAmberColors.amberLight,
+        ],
+      ).createShader(rect)
+      ..strokeWidth = stroke
+      ..strokeCap = StrokeCap.round
+      ..style = PaintingStyle.stroke;
+    canvas.drawArc(rect, -math.pi / 2, 2 * math.pi * value, false, progress);
+  }
+
+  @override
+  bool shouldRepaint(covariant _RingProgressPainter oldDelegate) =>
+      oldDelegate.value != value;
+}
+
 class _StatCard extends StatelessWidget {
   const _StatCard(this.label, this.value, this.color);
 
@@ -156,9 +198,8 @@ class _StatCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.08),
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withOpacity(0.28)),
+        color: TwilightAmberColors.surfaceElevated,
+        borderRadius: BorderRadius.circular(16),
       ),
       child: Row(
         children: <Widget>[
@@ -201,9 +242,7 @@ class _WeekChart extends StatelessWidget {
             now.day - (6 - i),
           );
           final int v = i < values.length ? values[i] : 0;
-          final double height = v == 0
-              ? 4
-              : 16 + 68 * (v / maxValue);
+          final double height = v == 0 ? 4 : 16 + 68 * (v / maxValue);
           return Expanded(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 7),
@@ -223,8 +262,8 @@ class _WeekChart extends StatelessWidget {
                         begin: Alignment.bottomCenter,
                         end: Alignment.topCenter,
                         colors: <Color>[
-                          LabColors.prefix.withOpacity(0.35),
-                          LabColors.accent.withOpacity(0.9),
+                          TwilightAmberColors.mistyRose.withValues(alpha: 0.45),
+                          TwilightAmberColors.amberPrimary,
                         ],
                       ),
                     ),

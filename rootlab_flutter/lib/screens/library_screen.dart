@@ -2,6 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../data/models.dart';
 import '../data/study_controller.dart';
+import '../design_system/components/aura_streak_badge.dart';
+import '../design_system/components/aura_tag_pill.dart';
+import '../design_system/components/aura_word_card.dart';
+import '../design_system/twilight_amber_colors.dart';
+import '../design_system/twilight_amber_theme.dart';
 import '../theme.dart';
 import '../widgets/settings_sheet.dart';
 
@@ -33,14 +38,7 @@ class LibraryScreen extends StatelessWidget {
           child: Row(
             children: <Widget>[
               const Expanded(
-                child: Text(
-                  '词表 · 100 词',
-                  style: TextStyle(
-                    fontSize: 17,
-                    fontWeight: FontWeight.w700,
-                    color: LabColors.ink,
-                  ),
-                ),
+                child: Text('词表 · 100 词', style: TwilightAmberText.title),
               ),
               IconButton(
                 onPressed: () => showAppSettingsSheet(context, c),
@@ -56,31 +54,20 @@ class LibraryScreen extends StatelessWidget {
           child: TextField(
             onChanged: c.setLibraryQuery,
             style: LabText.body,
-            decoration: InputDecoration(
+            decoration: const InputDecoration(
               hintText: '搜索单词 / 词元 / 释义',
-              hintStyle: LabText.caption,
-              prefixIcon: const Icon(
+              prefixIcon: Icon(
                 Icons.search_rounded,
                 size: 19,
-                color: LabColors.dim,
+                color: TwilightAmberColors.textMuted,
               ),
-              filled: true,
-              fillColor: LabColors.panel.withOpacity(0.75),
-              contentPadding: const EdgeInsets.symmetric(vertical: 10),
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: const BorderSide(color: LabColors.line),
-              ),
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-                borderSide: const BorderSide(color: LabColors.line),
-              ),
+              contentPadding: EdgeInsets.symmetric(vertical: 10),
             ),
           ),
         ),
         const SizedBox(height: 10),
         SizedBox(
-          height: 38,
+          height: 34,
           child: ListView.separated(
             padding: const EdgeInsets.symmetric(horizontal: 16),
             scrollDirection: Axis.horizontal,
@@ -88,23 +75,13 @@ class LibraryScreen extends StatelessWidget {
             separatorBuilder: (_, __) => const SizedBox(width: 8),
             itemBuilder: (BuildContext context, int i) {
               final (String key, String label) = _filters[i];
-              final bool selected = c.libraryFilter == key;
-              return ChoiceChip(
-                label: Text(label),
-                selected: selected,
-                showCheckmark: false,
-                backgroundColor: LabColors.panel.withOpacity(0.6),
-                selectedColor: LabColors.accent.withOpacity(0.22),
-                side: BorderSide(
-                  color: selected
-                      ? LabColors.accent.withOpacity(0.6)
-                      : LabColors.line,
+              return Center(
+                child: AuraTagPill(
+                  label: label,
+                  variant: AuraTagVariant.topic,
+                  selected: c.libraryFilter == key,
+                  onTap: () => c.setLibraryFilter(key),
                 ),
-                labelStyle: TextStyle(
-                  fontSize: 12,
-                  color: selected ? LabColors.accent : LabColors.dim,
-                ),
-                onSelected: (_) => c.setLibraryFilter(key),
               );
             },
           ),
@@ -119,9 +96,13 @@ class LibraryScreen extends StatelessWidget {
         Expanded(
           child: words.isEmpty
               ? Center(
-                  child: Text(
-                    '没有符合条件的词',
-                    style: LabText.caption,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: <Widget>[
+                      const AuraMascot(size: 56),
+                      const SizedBox(height: 12),
+                      Text('没有符合条件的词', style: LabText.caption),
+                    ],
                   ),
                 )
               : ListView.builder(
@@ -178,90 +159,77 @@ class _WordTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
-      child: Material(
-        color: LabColors.panel.withOpacity(0.62),
-        borderRadius: BorderRadius.circular(14),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(14),
-          onTap: onTap,
-          child: Container(
-            padding: const EdgeInsets.fromLTRB(14, 12, 8, 12),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: LabColors.line),
+      child: AuraWordCard(
+        onTap: onTap,
+        padding: const EdgeInsets.fromLTRB(14, 12, 8, 12),
+        child: Row(
+          children: <Widget>[
+            SizedBox(
+              width: 28,
+              child: Text(
+                word.seq.toString().padLeft(2, '0'),
+                style: LabText.caption.copyWith(fontSize: 11),
+              ),
             ),
-            child: Row(
-              children: <Widget>[
-                SizedBox(
-                  width: 28,
-                  child: Text(
-                    word.seq.toString().padLeft(2, '0'),
-                    style: LabText.caption.copyWith(fontSize: 11),
-                  ),
-                ),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Row(
                     children: <Widget>[
-                      Row(
-                        children: <Widget>[
-                          Flexible(
-                            child: Text(
-                              word.lemma,
-                              style: LabText.body.copyWith(
-                                fontSize: 17,
-                                fontWeight: FontWeight.w700,
-                                color: LabColors.root,
-                              ),
-                            ),
-                          ),
-                          const SizedBox(width: 8),
-                          Container(
-                            width: 6,
-                            height: 6,
-                            decoration: BoxDecoration(
-                              color: _statusColor.withOpacity(0.9),
-                              shape: BoxShape.circle,
-                            ),
-                          ),
-                          const SizedBox(width: 5),
-                          Text(
-                            Mastery.label(mastery),
-                            style: LabText.caption.copyWith(fontSize: 10),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        word.splitLabel,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: LabText.caption.copyWith(
-                          color: LabColors.accent,
+                      Flexible(
+                        child: Text(
+                          word.lemma,
+                          style: LabText.wordMedium.copyWith(fontSize: 18),
                         ),
                       ),
-                      const SizedBox(height: 3),
+                      const SizedBox(width: 8),
+                      Container(
+                        width: 6,
+                        height: 6,
+                        decoration: BoxDecoration(
+                          color: _statusColor.withValues(alpha: 0.9),
+                          shape: BoxShape.circle,
+                        ),
+                      ),
+                      const SizedBox(width: 5),
                       Text(
-                        word.synthesis,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: LabText.caption,
+                        Mastery.label(mastery),
+                        style: LabText.caption.copyWith(fontSize: 10),
                       ),
                     ],
                   ),
-                ),
-                IconButton(
-                  onPressed: onStar,
-                  icon: Icon(
-                    starred ? Icons.star_rounded : Icons.star_border_rounded,
-                    size: 19,
-                    color: starred ? LabColors.fuzzy : LabColors.dim,
+                  const SizedBox(height: 4),
+                  Text(
+                    word.splitLabel,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: LabText.caption.copyWith(
+                      color: TwilightAmberColors.amberPrimary,
+                    ),
                   ),
-                  splashRadius: 20,
-                ),
-              ],
+                  const SizedBox(height: 3),
+                  Text(
+                    word.synthesis,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: LabText.caption,
+                  ),
+                ],
+              ),
             ),
-          ),
+            IconButton(
+              onPressed: onStar,
+              icon: Icon(
+                starred ? Icons.star_rounded : Icons.star_border_rounded,
+                size: 19,
+                color: starred
+                    ? TwilightAmberColors.amberPrimary
+                    : TwilightAmberColors.textMuted,
+              ),
+              splashRadius: 20,
+            ),
+          ],
         ),
       ),
     );

@@ -3,6 +3,9 @@ import 'package:flutter/material.dart';
 import '../data/models.dart';
 import '../data/speech_service.dart';
 import '../data/study_controller.dart';
+import '../design_system/components/aura_buttons.dart';
+import '../design_system/components/aura_progress_bar.dart';
+import '../design_system/twilight_amber_colors.dart';
 import '../theme.dart';
 import '../widgets/wheel_dial.dart';
 import '../widgets/word_story.dart';
@@ -59,9 +62,9 @@ class _StudyScreenState extends State<StudyScreen> {
     await showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
-      backgroundColor: LabColors.bgSoft,
+      backgroundColor: TwilightAmberColors.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
       ),
       builder: (BuildContext sheetContext) {
         return DraggableScrollableSheet(
@@ -79,7 +82,7 @@ class _StudyScreenState extends State<StudyScreen> {
                     width: 38,
                     height: 4,
                     decoration: BoxDecoration(
-                      color: LabColors.dim.withOpacity(0.5),
+                      color: TwilightAmberColors.textMuted.withValues(alpha: 0.5),
                       borderRadius: BorderRadius.circular(2),
                     ),
                   ),
@@ -313,27 +316,17 @@ class _BottomBar extends StatelessWidget {
         ? 0
         : controller.stats.learned / controller.total;
     return Container(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+      padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
       decoration: const BoxDecoration(
-        color: Color(0xE60B1220),
-        border: Border(top: BorderSide(color: LabColors.line)),
+        color: TwilightAmberColors.surface,
+        border: Border(top: BorderSide(color: TwilightAmberColors.borderSubtle)),
       ),
       child: SafeArea(
         top: false,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: <Widget>[
-            ClipRRect(
-              borderRadius: BorderRadius.circular(2),
-              child: LinearProgressIndicator(
-                value: learnedRatio.clamp(0.0, 1.0).toDouble(),
-                minHeight: 3,
-                backgroundColor: LabColors.line,
-                valueColor: const AlwaysStoppedAnimation<Color>(
-                  LabColors.accent,
-                ),
-              ),
-            ),
+            AuraProgressBar(value: learnedRatio),
             const SizedBox(height: 12),
             Row(
               children: <Widget>[
@@ -368,7 +361,12 @@ class _BottomBar extends StatelessWidget {
             const SizedBox(height: 10),
             Row(
               children: <Widget>[
-                IconButton(
+                AuraAudioButton(
+                  size: 40,
+                  playing: controller.voiceEnabled,
+                  icon: controller.voiceEnabled
+                      ? Icons.volume_up_rounded
+                      : Icons.volume_off_rounded,
                   onPressed: () async {
                     final bool next = !controller.voiceEnabled;
                     await controller.setVoice(next);
@@ -378,55 +376,23 @@ class _BottomBar extends StatelessWidget {
                       await speech.stop();
                     }
                   },
-                  icon: Icon(
-                    controller.voiceEnabled
-                        ? Icons.volume_up_rounded
-                        : Icons.volume_off_rounded,
-                    size: 20,
-                  ),
-                  color: controller.voiceEnabled
-                      ? LabColors.accent
-                      : LabColors.dim,
-                  tooltip: controller.voiceEnabled ? '关闭语音' : '开启语音',
                 ),
-                IconButton(
+                const SizedBox(width: 8),
+                AuraAudioButton(
+                  size: 40,
+                  playing: controller.isStarred(word.wordId),
+                  icon: controller.isStarred(word.wordId)
+                      ? Icons.star_rounded
+                      : Icons.star_border_rounded,
                   onPressed: () => controller.toggleStar(word.wordId),
-                  icon: Icon(
-                    controller.isStarred(word.wordId)
-                        ? Icons.star_rounded
-                        : Icons.star_border_rounded,
-                    size: 20,
-                  ),
-                  color: controller.isStarred(word.wordId)
-                      ? LabColors.fuzzy
-                      : LabColors.dim,
-                  tooltip: '收藏',
                 ),
-                const SizedBox(width: 4),
+                const SizedBox(width: 10),
                 Expanded(
-                  child: SizedBox(
-                    height: 42,
-                    child: FilledButton(
-                      style: FilledButton.styleFrom(
-                        backgroundColor: LabColors.accent.withOpacity(0.14),
-                        foregroundColor: LabColors.accent,
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
-                          side: BorderSide(
-                            color: LabColors.accent.withOpacity(0.42),
-                          ),
-                        ),
-                      ),
-                      onPressed: controller.next,
-                      child: const Text(
-                        '下一个 →',
-                        style: TextStyle(
-                          fontSize: 14,
-                          letterSpacing: 1.2,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ),
+                  child: AuraPrimaryButton(
+                    label: '下一个',
+                    height: 44,
+                    trailingIcon: Icons.arrow_forward_rounded,
+                    onPressed: controller.next,
                   ),
                 ),
               ],
@@ -453,23 +419,30 @@ class _MasteryButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 38,
-      child: OutlinedButton(
-        style: OutlinedButton.styleFrom(
-          foregroundColor: selected ? LabColors.bg : color,
-          backgroundColor:
-              selected ? color : color.withOpacity(0.07),
-          side: BorderSide(color: color.withOpacity(selected ? 1 : 0.42)),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(10),
+    return GestureDetector(
+      onTap: onTap,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 160),
+        height: 40,
+        decoration: BoxDecoration(
+          color: selected
+              ? color.withValues(alpha: 0.16)
+              : TwilightAmberColors.surfaceElevated,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(
+            color: selected ? color : TwilightAmberColors.borderSubtle,
+            width: selected ? 1.5 : 1,
           ),
-          padding: EdgeInsets.zero,
         ),
-        onPressed: onTap,
-        child: Text(
-          label,
-          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
+        child: Center(
+          child: Text(
+            label,
+            style: TextStyle(
+              fontSize: 13,
+              fontWeight: FontWeight.w600,
+              color: selected ? color : TwilightAmberColors.textSecondary,
+            ),
+          ),
         ),
       ),
     );

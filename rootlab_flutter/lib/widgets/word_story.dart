@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../data/models.dart';
+import '../design_system/components/aura_word_card.dart';
 import '../theme.dart';
 
 /// 复刻网页版 Runner 时间轴的合词动画：
@@ -161,7 +162,7 @@ class _WordStoryState extends State<WordStory>
                   gradient: LinearGradient(
                     colors: <Color>[
                       Colors.transparent,
-                      LabColors.accent.withOpacity(0.6),
+                      LabColors.accent.withValues(alpha: 0.6),
                       Colors.transparent,
                     ],
                   ),
@@ -173,11 +174,10 @@ class _WordStoryState extends State<WordStory>
                 child: Text(
                   word.synthesis,
                   textAlign: TextAlign.center,
-                  style: LabText.body.copyWith(
-                    fontSize: 22,
-                    fontWeight: FontWeight.w600,
+                  style: LabText.wordMedium.copyWith(
+                    fontSize: 24,
                     color: LabColors.root,
-                    height: 1.45,
+                    height: 1.35,
                   ),
                 ),
               ),
@@ -276,9 +276,9 @@ class _PartChip extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 9),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.12),
+        color: color.withValues(alpha: 0.12),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: color.withOpacity(0.36)),
+        border: Border.all(color: color.withValues(alpha: 0.36)),
       ),
       child: Text(
         part.surface,
@@ -308,13 +308,8 @@ class _StoryCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return AuraWordCard(
       padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: LabColors.panel.withOpacity(0.72),
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: LabColors.line),
-      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[

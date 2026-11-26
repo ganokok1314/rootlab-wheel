@@ -1,0 +1,67 @@
+{
+  "$schema": "https://design-tokens.org/schema.json",
+  "system": "Twilight & Amber",
+  "version": "1.0.0",
+  "colors": {
+    "bg": {
+      "canvas": "#121024",
+      "canvasDeep": "#0D0B1A",
+      "surface": "#1C1936",
+      "surfaceElevated": "#252147"
+    },
+    "text": {
+      "primary": "#F4F3FA",
+      "secondary": "#9B97B8",
+      "muted": "#6E6A8A",
+      "inverse": "#121024"
+    },
+    "brand": {
+      "amberPrimary": "#F5B747",
+      "amberLight": "#FAD074",
+      "amberDeep": "#D98A2B",
+      "mistyRose": "#F2A7B3",
+      "mistyRoseLight": "#FAD2D8",
+      "periwinkleCool": "#7E8CE0",
+      "periwinkleDeep": "#4E5BB5",
+      "terracottaWarm": "#D96B43"
+    },
+    "border": {
+      "subtle": "rgba(244, 243, 250, 0.08)",
+      "strong": "rgba(244, 243, 250, 0.16)",
+      "amberGlow": "rgba(245, 183, 71, 0.45)",
+      "periwinkleGlow": "rgba(126, 140, 224, 0.45)"
+    },
+    "semantic": {
+      "success": "#34D399",
+      "successBg": "rgba(52, 211, 153, 0.14)",
+      "warning": "#FBBF24",
+      "warningBg": "rgba(251, 191, 36, 0.14)",
+      "error": "#FB7185",
+      "errorBg": "rgba(251, 113, 133, 0.14)"
+    }
+  },
+  "gradients": {
+    "amberButton": ["#FAD074", "#F5B747", "#E09632"],
+    "periwinkleButton": ["#94A1F2", "#7E8CE0", "#5E6CC4"],
+    "mistyRoseBanner": ["#FAD2D8", "#F2A7B3", "#E38B9B"],
+    "twilightCardBackdrop": ["#2A1F4D", "#1C1936", "#141129"],
+    "amberSelectedOption": ["rgba(245, 183, 71, 0.24)", "rgba(217, 138, 43, 0.08)"]
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 20,
+    "xxl": 24,
+    "section": 32
+  },
+  "radius": {
+    "tag": 8,
+    "button": 14,
+    "option": 16,
+    "card": 22,
+    "heroCard": 28,
+    "pill": 999
+  }
+}

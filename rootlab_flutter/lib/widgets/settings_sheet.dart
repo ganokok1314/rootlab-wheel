@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../data/study_controller.dart';
+import '../design_system/twilight_amber_colors.dart';
+import '../design_system/twilight_amber_theme.dart';
 import '../theme.dart';
 
 Future<void> showAppSettingsSheet(
@@ -9,10 +11,10 @@ Future<void> showAppSettingsSheet(
 ) async {
   await showModalBottomSheet<void>(
     context: context,
-    backgroundColor: LabColors.bgSoft,
+    backgroundColor: TwilightAmberColors.surface,
     isScrollControlled: true,
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+      borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
     ),
     builder: (BuildContext sheetContext) {
       // 开关改动会 notifyListeners，这里显式订阅以便弹层内即时刷新
@@ -29,20 +31,13 @@ Future<void> showAppSettingsSheet(
                 width: 38,
                 height: 4,
                 decoration: BoxDecoration(
-                  color: LabColors.dim.withOpacity(0.5),
+                  color: TwilightAmberColors.textMuted.withValues(alpha: 0.5),
                   borderRadius: BorderRadius.circular(2),
                 ),
               ),
             ),
             const SizedBox(height: 18),
-            const Text(
-              '学习设置',
-              style: TextStyle(
-                fontSize: 17,
-                fontWeight: FontWeight.w700,
-                color: LabColors.ink,
-              ),
-            ),
+            const Text('学习设置', style: TwilightAmberText.title),
             const SizedBox(height: 10),
             _SettingSwitch(
               title: '中文语音解说',
@@ -138,7 +133,6 @@ class _SettingSwitch extends StatelessWidget {
       title: Text(title, style: LabText.body),
       subtitle: Text(subtitle, style: LabText.caption),
       value: value,
-      activeColor: LabColors.accent,
       onChanged: onChanged,
     );
   }

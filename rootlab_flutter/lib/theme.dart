@@ -1,29 +1,36 @@
 import 'package:flutter/material.dart';
 
-/// 复刻「词根实验室」网页的深蓝夜色视觉。
-/// 原页面：--bg #05080f / --deep #f7faff / --light #6f95d8 / --accent #9ec4ff
+import 'design_system/twilight_amber_colors.dart';
+import 'design_system/twilight_amber_theme.dart';
+
+/// 兼容门面：把旧版 `LabColors` / `LabText` 映射到 Twilight & Amber tokens。
+/// 新代码请直接用 `TwilightAmberColors` / `TwilightAmberText` / `VocabBrandExtension`。
 class LabColors {
-  static const Color bg = Color(0xFF05080F);
-  static const Color bgSoft = Color(0xFF0B1220);
-  static const Color panel = Color(0xFF101C31);
-  static const Color ink = Color(0xFFE9EFFB);
-  static const Color dim = Color(0xFF8496B4);
-  static const Color line = Color(0x297AA0E0);
-  static const Color accent = Color(0xFF9EC4FF);
+  static const Color bg = TwilightAmberColors.canvasDeep;
+  static const Color bgSoft = TwilightAmberColors.canvas;
+  static const Color panel = TwilightAmberColors.surface;
+  static const Color ink = TwilightAmberColors.textPrimary;
+  static const Color dim = TwilightAmberColors.textSecondary;
+  static const Color muted = TwilightAmberColors.textMuted;
+  static const Color line = TwilightAmberColors.borderSubtle;
+  static const Color accent = TwilightAmberColors.amberPrimary;
+  static const Color accentSoft = TwilightAmberColors.amberLight;
+  static const Color rose = TwilightAmberColors.mistyRose;
+  static const Color surfaceElevated = TwilightAmberColors.surfaceElevated;
 
   /// 词根：最亮，视觉焦点
-  static const Color root = Color(0xFFF7FAFF);
+  static const Color root = TwilightAmberColors.textPrimary;
 
-  /// 前缀：同色系压低明度
-  static const Color prefix = Color(0xFF6F95D8);
+  /// 前缀：长春花蓝
+  static const Color prefix = TwilightAmberColors.periwinkleCool;
 
-  /// 后缀：转轮页的暖橙，用来区分第三段
-  static const Color suffix = Color(0xFFE3B77A);
+  /// 后缀：陶土橙
+  static const Color suffix = TwilightAmberColors.terracottaWarm;
 
-  static const Color glow = Color(0x4D3A64B4);
-  static const Color known = Color(0xFF67D6B0);
-  static const Color fuzzy = Color(0xFFE3B77A);
-  static const Color unknown = Color(0xFFE0828E);
+  static const Color glow = Color(0x33F5B747);
+  static const Color known = TwilightAmberColors.success;
+  static const Color fuzzy = TwilightAmberColors.warning;
+  static const Color unknown = TwilightAmberColors.error;
 
   static Color forRole(String role) {
     switch (role) {
@@ -40,9 +47,12 @@ class LabColors {
 }
 
 class LabText {
-  static const String fontFamily = 'PingFang SC';
+  static const String fontFamily = TwilightAmberText.sansFamily;
+  static const String serifFamily = TwilightAmberText.serifFamily;
 
   static const TextStyle wordLarge = TextStyle(
+    fontFamily: serifFamily,
+    fontFamilyFallback: TwilightAmberText.serifFallback,
     fontSize: 42,
     fontWeight: FontWeight.w700,
     letterSpacing: -0.8,
@@ -51,72 +61,24 @@ class LabText {
   );
 
   static const TextStyle wordMedium = TextStyle(
+    fontFamily: serifFamily,
+    fontFamilyFallback: TwilightAmberText.serifFallback,
     fontSize: 30,
     fontWeight: FontWeight.w700,
     letterSpacing: -0.5,
     color: LabColors.root,
   );
 
-  static const TextStyle body = TextStyle(
-    fontSize: 15,
-    height: 1.65,
-    color: LabColors.ink,
-  );
+  static const TextStyle body = TwilightAmberText.body;
 
-  static const TextStyle caption = TextStyle(
-    fontSize: 12,
-    height: 1.5,
-    color: LabColors.dim,
-  );
+  static const TextStyle caption = TwilightAmberText.caption;
 
-  static const TextStyle label = TextStyle(
-    fontSize: 11,
-    letterSpacing: 2.2,
-    color: Color(0x8098AFD6),
-  );
+  static const TextStyle label = TwilightAmberText.label;
 }
 
-ThemeData buildLabTheme() {
-  const base = ColorScheme.dark(
-    primary: LabColors.accent,
-    secondary: LabColors.prefix,
-    surface: LabColors.panel,
-    onPrimary: LabColors.bg,
-    onSurface: LabColors.ink,
-    error: LabColors.unknown,
-  );
+ThemeData buildLabTheme() => buildTwilightAmberTheme();
 
-  return ThemeData(
-    useMaterial3: true,
-    brightness: Brightness.dark,
-    colorScheme: base,
-    scaffoldBackgroundColor: LabColors.bg,
-    canvasColor: LabColors.bg,
-    fontFamily: LabText.fontFamily,
-    textTheme: const TextTheme(
-      bodyMedium: LabText.body,
-      bodySmall: LabText.caption,
-      titleLarge: LabText.wordMedium,
-    ),
-    appBarTheme: const AppBarTheme(
-      backgroundColor: Colors.transparent,
-      elevation: 0,
-      centerTitle: true,
-      foregroundColor: LabColors.ink,
-    ),
-    bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-      backgroundColor: LabColors.bgSoft,
-      selectedItemColor: LabColors.accent,
-      unselectedItemColor: LabColors.dim,
-      type: BottomNavigationBarType.fixed,
-      elevation: 0,
-    ),
-    dividerColor: LabColors.line,
-    splashFactory: InkSparkle.splashFactory,
-  );
-}
-
-/// 页面背景：中央蓝色径向光晕 + 四周压暗，和网页版一致。
+/// 页面背景：午夜画布 + 极淡琥珀光晕，保持旧 API 兼容。
 class LabBackground extends StatelessWidget {
   const LabBackground({super.key, this.child});
 
@@ -125,37 +87,20 @@ class LabBackground extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DecoratedBox(
-      decoration: const BoxDecoration(color: LabColors.bg),
+      decoration: const BoxDecoration(color: TwilightAmberColors.canvas),
       child: Stack(
         children: <Widget>[
           Positioned.fill(
             child: DecoratedBox(
               decoration: BoxDecoration(
                 gradient: RadialGradient(
-                  center: const Alignment(0, -0.32),
-                  radius: 1.05,
+                  center: const Alignment(0, -0.42),
+                  radius: 1.15,
                   colors: <Color>[
-                    LabColors.glow,
-                    const Color(0x22162442),
-                    Colors.transparent,
+                    TwilightAmberColors.amberPrimary.withValues(alpha: 0.05),
+                    TwilightAmberColors.canvas.withValues(alpha: 0.0),
                   ],
-                  stops: const <double>[0.0, 0.48, 0.82],
-                ),
-              ),
-            ),
-          ),
-          Positioned.fill(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: RadialGradient(
-                  center: const Alignment(0, -0.1),
-                  radius: 1.1,
-                  colors: <Color>[
-                    Colors.transparent,
-                    Colors.transparent,
-                    const Color(0x94000000),
-                  ],
-                  stops: const <double>[0.0, 0.5, 1.0],
+                  stops: const <double>[0.0, 0.72],
                 ),
               ),
             ),

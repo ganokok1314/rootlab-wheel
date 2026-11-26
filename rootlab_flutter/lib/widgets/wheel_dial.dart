@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../data/models.dart';
+import '../design_system/twilight_amber_colors.dart';
 import '../theme.dart';
 
 /// 背词转盘：外圈 100 个刻度表示词库进度，内圈扇区是当前词的词元分段。
@@ -295,10 +296,10 @@ class _DialPainter extends CustomPainter {
       final Color color = isCurrent
           ? LabColors.accent
           : mastery == Mastery.known
-              ? LabColors.known.withOpacity(0.72)
+              ? LabColors.known.withValues(alpha: 0.72)
               : mastery > Mastery.none
-                  ? LabColors.fuzzy.withOpacity(0.6)
-                  : LabColors.dim.withOpacity(0.3);
+                  ? LabColors.fuzzy.withValues(alpha: 0.6)
+                  : LabColors.dim.withValues(alpha: 0.3);
       tickPaint
         ..color = color
         ..strokeWidth = isCurrent ? 3.2 : 1.6;
@@ -318,7 +319,7 @@ class _DialPainter extends CustomPainter {
       0.24,
       false,
       Paint()
-        ..color = LabColors.accent.withOpacity(0.85)
+        ..color = LabColors.accent.withValues(alpha: 0.85)
         ..strokeWidth = 2.4
         ..strokeCap = StrokeCap.round
         ..style = PaintingStyle.stroke,
@@ -336,7 +337,7 @@ class _DialPainter extends CustomPainter {
         start + 0.012,
         sweep - 0.024,
         true,
-        Paint()..color = color.withOpacity(active ? 0.14 : 0.05),
+        Paint()..color = color.withValues(alpha: active ? 0.14 : 0.05),
       );
       canvas.drawArc(
         Rect.fromCircle(center: c, radius: inner),
@@ -344,7 +345,7 @@ class _DialPainter extends CustomPainter {
         sweep - 0.024,
         false,
         Paint()
-          ..color = color.withOpacity(active ? 0.5 : 0.16)
+          ..color = color.withValues(alpha: active ? 0.5 : 0.16)
           ..strokeWidth = 1.2
           ..style = PaintingStyle.stroke,
       );
@@ -367,10 +368,10 @@ class _DialPainter extends CustomPainter {
       c,
       coreRadius,
       Paint()
-        ..shader = RadialGradient(
+        ..shader = const RadialGradient(
           colors: <Color>[
-            const Color(0xFF172C50).withOpacity(0.95),
-            const Color(0xFF0A1325).withOpacity(0.98),
+            TwilightAmberColors.surfaceElevated,
+            TwilightAmberColors.canvasDeep,
           ],
         ).createShader(
           Rect.fromCircle(center: c, radius: coreRadius),

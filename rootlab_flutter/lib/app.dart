@@ -1,8 +1,8 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 import 'data/study_controller.dart';
+import 'design_system/components/aura_bottom_nav.dart';
+import 'design_system/components/aura_scaffold.dart';
 import 'screens/library_screen.dart';
 import 'screens/stats_screen.dart';
 import 'screens/study_screen.dart';
@@ -39,6 +39,7 @@ class _RootLabAppState extends State<RootLabApp> {
         title: '词根实验室 · 转盘背词',
         debugShowCheckedModeBanner: false,
         theme: buildLabTheme(),
+        themeMode: ThemeMode.dark,
         // 跟随系统字号，但钳制在 0.85~1.3 倍，避免超大字号撑破转盘与按钮。
         builder: (BuildContext context, Widget? child) =>
             MediaQuery.withClampedTextScaling(
@@ -72,57 +73,41 @@ class _HomeShellState extends State<HomeShell> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      resizeToAvoidBottomInset: true,
-      body: LabBackground(
-        child: SafeArea(
-          child: LayoutBuilder(
-            builder: (BuildContext context, BoxConstraints constraints) {
-              // 平板 / 折叠屏展开态 / 横屏：正文限宽居中，背景仍铺满全屏。
-              final double contentWidth = math.min(constraints.maxWidth, 640.0);
-              return Center(
-                child: SizedBox(
-                  width: contentWidth,
-                  height: constraints.maxHeight,
-                  child: IndexedStack(
-                    index: _tab,
-                    children: <Widget>[
-                      StudyScreen(
-                        onOpenLibrary: () => _goLibrary(),
-                        onOpenSettings: () => showAppSettingsSheet(
-                          context,
-                          StudyScope.of(context),
-                        ),
-                      ),
-                      LibraryScreen(onGoStudy: _goStudy),
-                      StatsScreen(onOpenReview: () => _goLibrary('review')),
-                    ],
-                  ),
-                ),
-              );
-            },
-          ),
-        ),
-      ),
-      bottomNavigationBar: BottomNavigationBar(
+    return AuraScaffold(
+      showAmbient: true,
+      bottomNavigationBar: AuraBottomNav(
         currentIndex: _tab,
         onTap: (int index) => setState(() => _tab = index),
-        items: const <BottomNavigationBarItem>[
-          BottomNavigationBarItem(
-            icon: Icon(Icons.blur_circular_outlined),
-            activeIcon: Icon(Icons.blur_circular),
+        items: const <AuraNavItem>[
+          AuraNavItem(
+            icon: Icons.blur_circular_outlined,
+            activeIcon: Icons.blur_circular,
             label: '转盘背词',
           ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.list_alt_outlined),
-            activeIcon: Icon(Icons.list_alt_rounded),
+          AuraNavItem(
+            icon: Icons.list_alt_outlined,
+            activeIcon: Icons.list_alt_rounded,
             label: '词表',
           ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.insights_outlined),
-            activeIcon: Icon(Icons.insights_rounded),
+          AuraNavItem(
+            icon: Icons.insights_outlined,
+            activeIcon: Icons.insights_rounded,
             label: '进度',
           ),
+        ],
+      ),
+      child: IndexedStack(
+        index: _tab,
+        children: <Widget>[
+          StudyScreen(
+            onOpenLibrary: () => _goLibrary(),
+            onOpenSettings: () => showAppSettingsSheet(
+              context,
+              StudyScope.of(context),
+            ),
+          ),
+          LibraryScreen(onGoStudy: _goStudy),
+          StatsScreen(onOpenReview: () => _goLibrary('review')),
         ],
       ),
     );
