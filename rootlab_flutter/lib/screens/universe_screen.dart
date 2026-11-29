@@ -110,7 +110,7 @@ class UniverseScreen extends StatelessWidget {
   }
 
   void _openMap(BuildContext context) {
-    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => RootMapScreen(onSelectRoot: onRootSelected)));
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => RootMapScreen(onSelectRoot: onSelectRoot)));
   }
 }
 
@@ -196,9 +196,16 @@ class _RootMapScreenState extends State<RootMapScreen> {
                 return SingleChildScrollView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 22),
                   child: Wrap(spacing: 0, runSpacing: 0, children: <Widget>[
                     for (int i = 0; i < visible.length; i++)
-                      SizedBox(width: (constraints.maxWidth - 32) / (constraints.maxWidth > 520 ? 4 : 3),
-                        height: 112, child: _MapCell(info: visible[i], index: i,
-                          onTap: () => _openWords(context, visible[i])),
+                      SizedBox(
+                        width: (constraints.maxWidth - 32) /
+                            (constraints.maxWidth > 520 ? 4 : 3),
+                        height: 112,
+                        child: _MapCell(
+                          info: visible[i],
+                          index: i,
+                          onTap: () => _openWords(context, visible[i]),
+                        ),
+                      ),
                     ]));
               },
             )),
