@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "receive-reception-recipient same root",
+      "ok": true,
+      "detail": "word_count=80; receive=True, reception=True, recipient=True; variants=['cap', '-cept', '-ceive', 'capt', 'ceptor', 'cipate', 'cipient', 'incipi']"
+    },
+    {
+      "name": "contain-retain-maintain-retention same root",
+      "ok": true,
+      "detail": "word_count=50; missing=[]; variants=['ten', 'tain', 'tent', 'tenu']"
+    },
+    {
+      "name": "inspect in spect, inspire not in spect",
+      "ok": true,
+      "detail": "inspect=True, inspire=False; inspire source=[('in-', '向内'), ('spire', '(教堂等建筑物顶部的)尖塔，尖顶')]"
+    },
+    {
+      "name": "import/impossible im- split into vs not",
+      "ok": true,
+      "detail": "import=['in-|向内、入|pref:in-into']; impossible=['in-|不、无|pref:in-neg']"
+    },
+    {
+      "name": "affix examples <=10 (exactly 10 if word_count>10, else all)",
+      "ok": true,
+      "detail": "violations=0; sample=[]"
+    },
+    {
+      "name": "root word_count equals all unique derivatives",
+      "ok": true,
+      "detail": "violations=0; sample=[]"
+    },
+    {
+      "name": "global morpheme sort by word_count desc",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "affix export sort",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "root export sort",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "sqlite3 opens and queries",
+      "ok": true,
+      "detail": "morphemes=15260, word_rows=75427, in- rows=[('in-', 'prefix', '不、无', 261, 'in-；im-；ir-；il-'), ('in-', 'prefix', '向内、入', 567, 'in-；im-；il-；ir-')]"
+    }
+  ],
+  "ok": true,
+  "stats": {
+    "morpheme_total": 15260,
+    "by_type": {
+      "suffix": 412,
+      "prefix": 106,
+      "root": 14674,
+      "combining": 68
+    },
+    "variant_groups_gt1": 107,
+    "curated_families_with_gt1_variants": 82,
+    "curated_families_present": 121,
+    "source_rows_words": 38309,
+    "source_occurrences": 75427
+  }
+}
