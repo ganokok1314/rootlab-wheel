@@ -214,9 +214,6 @@ class StudyController extends ChangeNotifier {
         .toList();
   }
 
-  Future<List<MorphemeInfo>> morphemes({int limit = 200}) =>
-      lexicon.morphemes(limit: limit);
-
   Future<MorphemeInfo?> morphemeInfo(String form) => lexicon.morpheme(form);
 
   Future<void> resetProgress() async {

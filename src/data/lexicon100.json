@@ -1,0 +1,7798 @@
+{
+  "version": "1",
+  "meta": {
+    "db_version": "1",
+    "word_count": "100",
+    "generated_at": "2026-11-23T00:50:45+00:00",
+    "source": "端侧词库/out/lexicon.db · word_audit + word_explanation",
+    "morpheme_source": "词素关联库/morpheme-relations.sqlite"
+  },
+  "words": [
+    {
+      "seq": 1,
+      "wordId": "W000088",
+      "lemma": "even",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 107,
+      "meaningZh": "平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的 | 使平坦, 使相等 | 变平, 成为相等",
+      "auditSeg": "even",
+      "verdict": "whole",
+      "reason": "even 源自古英语 efne（平坦），与 ex+ven 无关，假朋友整词保留。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "平的；相等的；甚至",
+      "derivation": "",
+      "narrative": "平的；相等的；甚至",
+      "example": "",
+      "parts": [
+        {
+          "surface": "even",
+          "gloss": "甚至",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "745",
+          "canonical": "even"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 2,
+      "wordId": "W000103",
+      "lemma": "become",
+      "pos": "vi.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 122,
+      "meaningZh": "变成, 变得 | 适合",
+      "auditSeg": "become",
+      "verdict": "pass",
+      "reason": "be-(使/加强) + come(来) 为古英语 becuman 的直接继承。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "朝某状态走来→变成",
+      "derivation": "变得；适合（与身份相称）",
+      "narrative": "使、加强＋来→朝某状态走来→变成；变得、适合（与身份相称）",
+      "example": "",
+      "parts": [
+        {
+          "surface": "become",
+          "gloss": "变成",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "4566",
+          "canonical": "become"
+        }
+      ],
+      "extensions": [
+        "变得",
+        "适合（与身份相称）"
+      ]
+    },
+    {
+      "seq": 3,
+      "wordId": "W000106",
+      "lemma": "government",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 124,
+      "meaningZh": "政府, 内阁 | [经] 政府, 政治, 政体",
+      "auditSeg": "govern + -ment",
+      "verdict": "pass",
+      "reason": "govern(掌舵→统治) + -ment(名词后缀)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "掌舵这件事→治理",
+      "derivation": "政府；政体",
+      "narrative": "掌舵、统治＋行为或结果→掌舵这件事→治理；政府、政体",
+      "example": "",
+      "parts": [
+        {
+          "surface": "govern",
+          "gloss": "治理",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "640",
+          "canonical": "govern"
+        },
+        {
+          "surface": "-ment",
+          "gloss": "行为、结果、状态、机构",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "23",
+          "canonical": "-ment"
+        }
+      ],
+      "extensions": [
+        "政府",
+        "政体"
+      ]
+    },
+    {
+      "seq": 4,
+      "wordId": "W000128",
+      "lemma": "really",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 143,
+      "meaningZh": "实际上, 真实地, 实在",
+      "auditSeg": "real + -y",
+      "verdict": "fix",
+      "reason": "really = real + -ly；原切 re-+ally 词元错配。",
+      "principles": "0,2",
+      "kind": "split",
+      "synthesis": "以真实的方式→真实地",
+      "derivation": "实际上；确实（加强语气）",
+      "narrative": "真的＋以…方式→以真实的方式→真实地；实际上",
+      "example": "",
+      "parts": [
+        {
+          "surface": "real",
+          "gloss": "真的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "349",
+          "canonical": "real"
+        },
+        {
+          "surface": "-y",
+          "gloss": "有…的、带…的；或名词/小称",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "6",
+          "canonical": "-y"
+        }
+      ],
+      "extensions": [
+        "实际上",
+        "确实（加强语气）"
+      ]
+    },
+    {
+      "seq": 5,
+      "wordId": "W000142",
+      "lemma": "again",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 156,
+      "meaningZh": "再一次, 又, 到原处",
+      "auditSeg": "again",
+      "verdict": "whole",
+      "reason": "again < ongean(on+gean 反向)；gean≠gain(获得)，假朋友。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "再一次；回到原处",
+      "derivation": "",
+      "narrative": "再一次；回到原处",
+      "example": "",
+      "parts": [
+        {
+          "surface": "again",
+          "gloss": "又一次",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3223",
+          "canonical": "again"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 6,
+      "wordId": "W000165",
+      "lemma": "different",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 177,
+      "meaningZh": "不同的 | [机] 差动, 微分的, 差速器",
+      "auditSeg": "differ + -ant",
+      "verdict": "pass",
+      "reason": "differ(dis-+ferre 分开带) + -ent。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "走向不同→不同的",
+      "derivation": "有差异的；各种的",
+      "narrative": "分开、不一致＋…的→走向不同→不同的；有差异的、各种的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "differ",
+          "gloss": "相异",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3522",
+          "canonical": "differ"
+        },
+        {
+          "surface": "-ant",
+          "gloss": "…的人/物；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "24",
+          "canonical": "-ant"
+        }
+      ],
+      "extensions": [
+        "有差异的",
+        "各种的"
+      ]
+    },
+    {
+      "seq": 7,
+      "wordId": "W000171",
+      "lemma": "always",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 185,
+      "meaningZh": "总是, 始终",
+      "auditSeg": "always",
+      "verdict": "pass",
+      "reason": "always < all + way + -s（所有路途）。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "所有的路上→始终",
+      "derivation": "总是；永远",
+      "narrative": "全部＋路＋复数→所有的路上→始终；总是、永远",
+      "example": "",
+      "parts": [
+        {
+          "surface": "always",
+          "gloss": "总是",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "7199",
+          "canonical": "always"
+        }
+      ],
+      "extensions": [
+        "总是",
+        "永远"
+      ]
+    },
+    {
+      "seq": 8,
+      "wordId": "W000185",
+      "lemma": "question",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 197,
+      "meaningZh": "问题, 询问 | 询问, 审问, 怀疑 | [计] 询问",
+      "auditSeg": "question",
+      "verdict": "pass",
+      "reason": "quest(寻求) + -ion(名词后缀)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "追问这件事→询问",
+      "derivation": "问题；怀疑",
+      "narrative": "寻求、追问＋动作或结果→追问这件事→询问；问题、怀疑",
+      "example": "",
+      "parts": [
+        {
+          "surface": "question",
+          "gloss": "问题",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "704",
+          "canonical": "question"
+        }
+      ],
+      "extensions": [
+        "问题",
+        "怀疑"
+      ]
+    },
+    {
+      "seq": 9,
+      "wordId": "W000191",
+      "lemma": "social",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 202,
+      "meaningZh": "社会的, 群居的, 社交的 | 联欢会",
+      "auditSeg": "social",
+      "verdict": "pass",
+      "reason": "-soci-(同伴) + -al(形容词后缀)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "与同伴有关的→社会的",
+      "derivation": "社交的；群居的",
+      "narrative": "同伴＋与…有关的→与同伴有关的→社会的；社交的、群居的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "social",
+          "gloss": "社会的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "241",
+          "canonical": "social"
+        }
+      ],
+      "extensions": [
+        "社交的",
+        "群居的"
+      ]
+    },
+    {
+      "seq": 10,
+      "wordId": "W000208",
+      "lemma": "important",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 218,
+      "meaningZh": "重要的, 有地位的, 大量的, 显要的, 自负的 | [计] 要点",
+      "auditSeg": "im- + port + -ant",
+      "verdict": "pass",
+      "reason": "im-(in- 进入) + -port-(带) + -ant。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "被带进来的→有分量的",
+      "derivation": "重要的；显要的",
+      "narrative": "进入＋带、运＋…的→被带进来的→有分量的；重要的、显要的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "im-",
+          "gloss": "向内、入",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "11",
+          "canonical": "in-"
+        },
+        {
+          "surface": "port",
+          "gloss": "运、带",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "134",
+          "canonical": "port"
+        },
+        {
+          "surface": "-ant",
+          "gloss": "…的人/物；或…的",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "24",
+          "canonical": "-ant"
+        }
+      ],
+      "extensions": [
+        "重要的",
+        "显要的"
+      ]
+    },
+    {
+      "seq": 11,
+      "wordId": "W000211",
+      "lemma": "million",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 222,
+      "meaningZh": "百万, 无数 | 百万",
+      "auditSeg": "million",
+      "verdict": "whole",
+      "reason": "million < 拉丁 mil(千)，与 mill(磨坊) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "百万；无数",
+      "derivation": "",
+      "narrative": "百万；无数",
+      "example": "",
+      "parts": [
+        {
+          "surface": "million",
+          "gloss": "百万",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2891",
+          "canonical": "million"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 12,
+      "wordId": "W000212",
+      "lemma": "information",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 223,
+      "meaningZh": "消息, 知识, 通知, 情报, 信息, 问讯处, 起诉 | [计] 信息",
+      "auditSeg": "inform + -ation",
+      "verdict": "fix",
+      "reason": "formation 可再拆：in- + form + -ation。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "使成形→给心灵定形",
+      "derivation": "信息；通知",
+      "narrative": "使进入＋形状＋过程或结果→使成形→给心灵定形；信息、通知",
+      "example": "",
+      "parts": [
+        {
+          "surface": "inform",
+          "gloss": "告知",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "828",
+          "canonical": "inform"
+        },
+        {
+          "surface": "-ation",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "信息",
+        "通知"
+      ]
+    },
+    {
+      "seq": 13,
+      "wordId": "W000221",
+      "lemma": "often",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 230,
+      "meaningZh": "时常, 常常",
+      "auditSeg": "often",
+      "verdict": "whole",
+      "reason": "often < oft(频繁)+-en；与 of+ten 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "时常；常常",
+      "derivation": "",
+      "narrative": "时常；常常",
+      "example": "",
+      "parts": [
+        {
+          "surface": "often",
+          "gloss": "常常",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "5745",
+          "canonical": "often"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 14,
+      "wordId": "W000223",
+      "lemma": "national",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 231,
+      "meaningZh": "国家的, 国立的, 全国性的, 民族的 | [经] 全国性的, 国家的, 国民的",
+      "auditSeg": "nation + -al",
+      "verdict": "pass",
+      "reason": "nation(国家) + -al。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "国家的",
+      "derivation": "全国性的；民族的",
+      "narrative": "国家、民族＋…的→国家的；全国性的、民族的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "nation",
+          "gloss": "国家",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "144",
+          "canonical": "nation"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "全国性的",
+        "民族的"
+      ]
+    },
+    {
+      "seq": 15,
+      "wordId": "W000226",
+      "lemma": "development",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 234,
+      "meaningZh": "发展 | [化] 展开",
+      "auditSeg": "develop + -ment",
+      "verdict": "pass",
+      "reason": "develop(展开) + -ment。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "展开的过程→发展",
+      "derivation": "成长；显影",
+      "narrative": "展开＋行为或结果→展开的过程→发展；成长、显影",
+      "example": "",
+      "parts": [
+        {
+          "surface": "develop",
+          "gloss": "发展",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1080",
+          "canonical": "develop"
+        },
+        {
+          "surface": "-ment",
+          "gloss": "行为、结果、状态、机构",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "23",
+          "canonical": "-ment"
+        }
+      ],
+      "extensions": [
+        "成长",
+        "显影"
+      ]
+    },
+    {
+      "seq": 16,
+      "wordId": "W000228",
+      "lemma": "away",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 237,
+      "meaningZh": "离去",
+      "auditSeg": "away",
+      "verdict": "pass",
+      "reason": "away < on + way（上路去了）。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "上路、离开原地→离去",
+      "derivation": "远离；不在",
+      "narrative": "在＋路→上路、离开原地→离去；远离、不在",
+      "example": "",
+      "parts": [
+        {
+          "surface": "away",
+          "gloss": "离",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "381",
+          "canonical": "away"
+        }
+      ],
+      "extensions": [
+        "远离",
+        "不在"
+      ]
+    },
+    {
+      "seq": 17,
+      "wordId": "W000235",
+      "lemma": "early",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 245,
+      "meaningZh": "早的, 早熟的 | 很早, 初",
+      "auditSeg": "early",
+      "verdict": "whole",
+      "reason": "early < 古英语 ær(早)，与 ear(耳朵) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "早的；很早",
+      "derivation": "",
+      "narrative": "早的；很早",
+      "example": "",
+      "parts": [
+        {
+          "surface": "early",
+          "gloss": "（指在通常的时间之前）早,提早,提前",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1821",
+          "canonical": "early"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 18,
+      "wordId": "W000240",
+      "lemma": "perhaps",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 249,
+      "meaningZh": "也许, 大概",
+      "auditSeg": "perhaps",
+      "verdict": "pass",
+      "reason": "per-(凭) + hap(机会) + -s。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "凭机会→说不定",
+      "derivation": "也许；大概",
+      "narrative": "凭借＋机会＋副词尾→凭机会→说不定；也许、大概",
+      "example": "",
+      "parts": [
+        {
+          "surface": "perhaps",
+          "gloss": "可能",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "12375",
+          "canonical": "perhaps"
+        }
+      ],
+      "extensions": [
+        "也许",
+        "大概"
+      ]
+    },
+    {
+      "seq": 19,
+      "wordId": "W000248",
+      "lemma": "already",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 255,
+      "meaningZh": "已经, 早已",
+      "auditSeg": "already",
+      "verdict": "pass",
+      "reason": "already < all + ready（全都备好）。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "全都备好了→已经",
+      "derivation": "早已",
+      "narrative": "完全＋准备好→全都备好了→已经；早已",
+      "example": "",
+      "parts": [
+        {
+          "surface": "already",
+          "gloss": "已经（使用时",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "7185",
+          "canonical": "already"
+        }
+      ],
+      "extensions": [
+        "早已"
+      ]
+    },
+    {
+      "seq": 20,
+      "wordId": "W000251",
+      "lemma": "allow",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 257,
+      "meaningZh": "允许, 同意给予, 承认 | 容许, 猜想 | [计] 允许命令",
+      "auditSeg": "allow",
+      "verdict": "whole",
+      "reason": "allow < 拉丁 ad+laudare(称赞)，与 low(低) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "允许；同意给予",
+      "derivation": "",
+      "narrative": "允许；同意给予",
+      "example": "",
+      "parts": [
+        {
+          "surface": "allow",
+          "gloss": "允许",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2522",
+          "canonical": "allow"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 21,
+      "wordId": "W000256",
+      "lemma": "effect",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 262,
+      "meaningZh": "结果, 影响, 效果, 印象 | 实行, 引起, 完成 | [计] 效果",
+      "auditSeg": "e- + fect",
+      "verdict": "pass",
+      "reason": "ef-(ex- 出) + -fect-(做)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "做出来的→结果",
+      "derivation": "效果；影响",
+      "narrative": "出＋做→做出来的→结果；效果、影响",
+      "example": "",
+      "parts": [
+        {
+          "surface": "e-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "fect",
+          "gloss": "做、制作",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "54",
+          "canonical": "fac/fact/fic/fect"
+        }
+      ],
+      "extensions": [
+        "效果",
+        "影响"
+      ]
+    },
+    {
+      "seq": 22,
+      "wordId": "W000273",
+      "lemma": "report",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 276,
+      "meaningZh": "报告, 报道, 传说, 案情报告, 爆炸声, 成绩单 | 报告, 汇报, 转述, 报道, 揭发, 使报到 | 报告, 写报道, 报到",
+      "auditSeg": "re- + port",
+      "verdict": "pass",
+      "reason": "re-(回) + -port-(带)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "把消息带回来→报告",
+      "derivation": "报道；成绩单",
+      "narrative": "回＋带、运→把消息带回来→报告；报道、成绩单",
+      "example": "",
+      "parts": [
+        {
+          "surface": "re-",
+          "gloss": "再、重新",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "10",
+          "canonical": "re-"
+        },
+        {
+          "surface": "port",
+          "gloss": "运、带",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "134",
+          "canonical": "port"
+        }
+      ],
+      "extensions": [
+        "报道",
+        "成绩单"
+      ]
+    },
+    {
+      "seq": 23,
+      "wordId": "W000274",
+      "lemma": "political",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "高中",
+      "freqRank": 277,
+      "meaningZh": "政治的, 政治上的, 政党的, 从事政治的 | [法] 政治的, 政治上的, 党派政治的",
+      "auditSeg": "politic + -al",
+      "verdict": "pass",
+      "reason": "politic(城邦事务) + -al。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "管城邦事务的→政治的",
+      "derivation": "党派的",
+      "narrative": "城邦事务＋…的→管城邦事务的→政治的；党派的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "politic",
+          "gloss": "明智的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "373",
+          "canonical": "politic"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "党派的"
+      ]
+    },
+    {
+      "seq": 24,
+      "wordId": "W000277",
+      "lemma": "later",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 279,
+      "meaningZh": "以后, 随后",
+      "auditSeg": "late + -er",
+      "verdict": "pass",
+      "reason": "late(晚) + -er(比较级)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "更晚一点→以后",
+      "derivation": "随后",
+      "narrative": "晚＋更…→更晚一点→以后；随后",
+      "example": "",
+      "parts": [
+        {
+          "surface": "late",
+          "gloss": "（时间上）接近终了，临近末了",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "757",
+          "canonical": "late"
+        },
+        {
+          "surface": "-er",
+          "gloss": "比较级（更…）",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "78",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "随后"
+      ]
+    },
+    {
+      "seq": 25,
+      "wordId": "W000285",
+      "lemma": "authority",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "高中",
+      "freqRank": 285,
+      "meaningZh": "权力, 当权者, 当局, 权威, 专家 | [经] 代理权, 授权, 权威",
+      "auditSeg": "author + -ity",
+      "verdict": "pass",
+      "reason": "author(发起者、作者) + -ity。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "发起者的身份→权威",
+      "derivation": "权力；当局",
+      "narrative": "发起者、作者＋性质、身份→发起者的身份→权威；权力、当局",
+      "example": "",
+      "parts": [
+        {
+          "surface": "author",
+          "gloss": "作者",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "865",
+          "canonical": "author"
+        },
+        {
+          "surface": "-ity",
+          "gloss": "性质、状态",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "18",
+          "canonical": "-ity"
+        }
+      ],
+      "extensions": [
+        "权力",
+        "当局"
+      ]
+    },
+    {
+      "seq": 26,
+      "wordId": "W000295",
+      "lemma": "produce",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 296,
+      "meaningZh": "生产品, 物产, 后代 | 产生, 生产, 提出, 出示 | 生产, 制造",
+      "auditSeg": "pro- + duce",
+      "verdict": "pass",
+      "reason": "pro-(向前) + -duce-(引导)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "向前引出来→生产",
+      "derivation": "产出；产品",
+      "narrative": "向前＋引导→向前引出来→生产；产出、产品",
+      "example": "",
+      "parts": [
+        {
+          "surface": "pro-",
+          "gloss": "向前、赞成、代理",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "37",
+          "canonical": "pro-"
+        },
+        {
+          "surface": "duce",
+          "gloss": "引导",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "62",
+          "canonical": "duc/duct"
+        }
+      ],
+      "extensions": [
+        "产出",
+        "产品"
+      ]
+    },
+    {
+      "seq": 27,
+      "wordId": "W000300",
+      "lemma": "general",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 301,
+      "meaningZh": "一般, 将军, 大体 | 全面的, 大体的, 总的, 一般的, 普遍的 | 常规",
+      "auditSeg": "general",
+      "verdict": "pass",
+      "reason": "-gener-(种类) + -al。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "涵盖全类的→普遍的",
+      "derivation": "总的；将军",
+      "narrative": "种类、全体＋…的→涵盖全类的→普遍的；总的、将军",
+      "example": "",
+      "parts": [
+        {
+          "surface": "general",
+          "gloss": "gener",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "10067",
+          "canonical": "general"
+        }
+      ],
+      "extensions": [
+        "总的",
+        "将军"
+      ]
+    },
+    {
+      "seq": 28,
+      "wordId": "W000303",
+      "lemma": "office",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 303,
+      "meaningZh": "办公室, 部, 公职, 职责 | [化] 办公室",
+      "auditSeg": "office",
+      "verdict": "whole",
+      "reason": "office < officium(opus+facere)，与 off+ice 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "职责；办公室；公职",
+      "derivation": "",
+      "narrative": "职责；办公室；公职",
+      "example": "",
+      "parts": [
+        {
+          "surface": "office",
+          "gloss": "办公室",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "277",
+          "canonical": "office"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 29,
+      "wordId": "W000311",
+      "lemma": "person",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 308,
+      "meaningZh": "人, 人身, 人称 | [法] 人, 法人, 人身",
+      "auditSeg": "person",
+      "verdict": "whole",
+      "reason": "person < persona(面具、角色)，per+son 不可靠。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "人；人身",
+      "derivation": "",
+      "narrative": "人；人身",
+      "example": "",
+      "parts": [
+        {
+          "surface": "person",
+          "gloss": "人",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "152",
+          "canonical": "person"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 30,
+      "wordId": "W000315",
+      "lemma": "several",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 310,
+      "meaningZh": "几个的, 一些的, 各自的 | 几个",
+      "auditSeg": "several",
+      "verdict": "pass",
+      "reason": "sever(分开) + -al。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "分开的→各自的",
+      "derivation": "几个；一些",
+      "narrative": "分开＋…的→分开的→各自的；几个、一些",
+      "example": "",
+      "parts": [
+        {
+          "surface": "several",
+          "gloss": "几个",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "13590",
+          "canonical": "several"
+        }
+      ],
+      "extensions": [
+        "几个",
+        "一些"
+      ]
+    },
+    {
+      "seq": 31,
+      "wordId": "W000327",
+      "lemma": "understand",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 320,
+      "meaningZh": "理解, 了解, 领会, 听说, 懂 | 懂得, 认为",
+      "auditSeg": "under + stand",
+      "verdict": "pass",
+      "reason": "under-(在下) + stand(站)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "站到下面细看→懂",
+      "derivation": "理解；领会",
+      "narrative": "在下面＋站→站到下面细看→懂；理解、领会",
+      "example": "",
+      "parts": [
+        {
+          "surface": "under",
+          "gloss": "在…之下、不足",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1152",
+          "canonical": "under"
+        },
+        {
+          "surface": "stand",
+          "gloss": "站立",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "174",
+          "canonical": "stand"
+        }
+      ],
+      "extensions": [
+        "理解",
+        "领会"
+      ]
+    },
+    {
+      "seq": 32,
+      "wordId": "W000333",
+      "lemma": "society",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 326,
+      "meaningZh": "社会；社交界；交往；社团",
+      "auditSeg": "societe + -y",
+      "verdict": "pass",
+      "reason": "-soci-(同伴) + -ety(状态)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "结伴而居的状态→社会",
+      "derivation": "社团；交往",
+      "narrative": "同伴＋状态→结伴而居的状态→社会；社团、交往",
+      "example": "",
+      "parts": [
+        {
+          "surface": "societe",
+          "gloss": "societe",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1684",
+          "canonical": "societe"
+        },
+        {
+          "surface": "-y",
+          "gloss": "有…的、带…的；或名词/小称",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "6",
+          "canonical": "-y"
+        }
+      ],
+      "extensions": [
+        "社团",
+        "交往"
+      ]
+    },
+    {
+      "seq": 33,
+      "wordId": "W000350",
+      "lemma": "process",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 343,
+      "meaningZh": "程序, 进行, 过程 | 加工, 使...接受处理, 对...处置, 对...起诉 | 经加工的, 有特殊光效的",
+      "auditSeg": "pro- + cess",
+      "verdict": "pass",
+      "reason": "pro-(向前) + -cess-(走)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "一路向前走→过程",
+      "derivation": "程序；加工",
+      "narrative": "向前＋走→一路向前走→过程；程序、加工",
+      "example": "",
+      "parts": [
+        {
+          "surface": "pro-",
+          "gloss": "向前、赞成、代理",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "37",
+          "canonical": "pro-"
+        },
+        {
+          "surface": "cess",
+          "gloss": "走、进",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "112",
+          "canonical": "ceed/cede/cess"
+        }
+      ],
+      "extensions": [
+        "程序",
+        "加工"
+      ]
+    },
+    {
+      "seq": 34,
+      "wordId": "W000352",
+      "lemma": "remain",
+      "pos": "vi.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 344,
+      "meaningZh": "保持, 逗留, 剩余 | [法] 停留, 居住, 继续",
+      "auditSeg": "remain",
+      "verdict": "pass",
+      "reason": "re-(仍) + main(停留)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "还停在那儿→留下",
+      "derivation": "保持；剩余",
+      "narrative": "仍然＋停留→还停在那儿→留下；保持、剩余",
+      "example": "",
+      "parts": [
+        {
+          "surface": "remain",
+          "gloss": "保持",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2990",
+          "canonical": "remain"
+        }
+      ],
+      "extensions": [
+        "保持",
+        "剩余"
+      ]
+    },
+    {
+      "seq": 35,
+      "wordId": "W000353",
+      "lemma": "position",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 345,
+      "meaningZh": "位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地 | 安置, 决定...的位置 | [计] 位置",
+      "auditSeg": "position",
+      "verdict": "pass",
+      "reason": "posit(放) + -ion。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "被放置之处→位置",
+      "derivation": "立场；职位",
+      "narrative": "放置＋状态→被放置之处→位置；立场、职位",
+      "example": "",
+      "parts": [
+        {
+          "surface": "position",
+          "gloss": "假定",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "5897",
+          "canonical": "position"
+        }
+      ],
+      "extensions": [
+        "立场",
+        "职位"
+      ]
+    },
+    {
+      "seq": 36,
+      "wordId": "W000355",
+      "lemma": "remember",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 346,
+      "meaningZh": "记得, 回忆起, 记住, 铭记, 纪念 | 记得",
+      "auditSeg": "remember",
+      "verdict": "pass",
+      "reason": "re-(再) + member(记忆，拉丁 memor)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "再放进记忆→记得",
+      "derivation": "回忆；纪念",
+      "narrative": "再＋记忆→再放进记忆→记得；回忆、纪念",
+      "example": "",
+      "parts": [
+        {
+          "surface": "remember",
+          "gloss": "记得",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "6031",
+          "canonical": "remember"
+        }
+      ],
+      "extensions": [
+        "回忆",
+        "纪念"
+      ]
+    },
+    {
+      "seq": 37,
+      "wordId": "W000360",
+      "lemma": "education",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 353,
+      "meaningZh": "教育, 训练, 教育学 | [医] 教育, 训练",
+      "auditSeg": "e- + duc + -ate + -ion",
+      "verdict": "pass",
+      "reason": "educate(引出) + -ion；duc 不在库，educate 作词基。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "把潜能引出来→教育",
+      "derivation": "训练；培养",
+      "narrative": "引出（潜能）＋过程→把潜能引出来→教育；训练、培养",
+      "example": "",
+      "parts": [
+        {
+          "surface": "e-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "duc",
+          "gloss": "引导",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "62",
+          "canonical": "duc/duct"
+        },
+        {
+          "surface": "-ate",
+          "gloss": "使成为；或…的、人、职位",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "12",
+          "canonical": "-ate"
+        },
+        {
+          "surface": "-ion",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 3,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "训练",
+        "培养"
+      ]
+    },
+    {
+      "seq": 38,
+      "wordId": "W000362",
+      "lemma": "actually",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "大学",
+      "freqRank": 354,
+      "meaningZh": "事实上, 竟然, 如今, 现在",
+      "auditSeg": "actual + -ly",
+      "verdict": "pass",
+      "reason": "act + -ual + -ly，已拆到最小。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "按做成的事实说→实际上",
+      "derivation": "竟然；如今",
+      "narrative": "做＋…的＋以…方式→按做成的事实说→实际上；竟然、如今",
+      "example": "",
+      "parts": [
+        {
+          "surface": "actual",
+          "gloss": "真实的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2511",
+          "canonical": "actual"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "竟然",
+        "如今"
+      ]
+    },
+    {
+      "seq": 39,
+      "wordId": "W000367",
+      "lemma": "subject",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 358,
+      "meaningZh": "科目, 主题, 臣民, 主语, 题目, (事物的)经受者, 学科, 受治疗者, 原因, 理由 | 服从的, 易患...的, 隶属的, 受支配的 | 在...条件下",
+      "auditSeg": "sub- + -ject",
+      "verdict": "pass",
+      "reason": "sub-(在下) + -ject-(投)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "被投到下面→置于其下",
+      "derivation": "主题；科目；臣民",
+      "narrative": "在下面＋投、掷→被投到下面→置于其下；主题、科目、臣民",
+      "example": "",
+      "parts": [
+        {
+          "surface": "sub-",
+          "gloss": "在下、次、亚",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "40",
+          "canonical": "sub-"
+        },
+        {
+          "surface": "-ject",
+          "gloss": "投、掷",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "138",
+          "canonical": "ject"
+        }
+      ],
+      "extensions": [
+        "主题",
+        "科目",
+        "臣民"
+      ]
+    },
+    {
+      "seq": 40,
+      "wordId": "W000383",
+      "lemma": "teacher",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 371,
+      "meaningZh": "教师, 老师, 导师",
+      "auditSeg": "teach + -er",
+      "verdict": "pass",
+      "reason": "teach(教) + -er。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "教书的人→教师",
+      "derivation": "老师",
+      "narrative": "教＋…的人→教书的人→教师；老师",
+      "example": "",
+      "parts": [
+        {
+          "surface": "teach",
+          "gloss": "教",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "938",
+          "canonical": "teach"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "老师"
+      ]
+    },
+    {
+      "seq": 41,
+      "wordId": "W000384",
+      "lemma": "receive",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 372,
+      "meaningZh": "收到, 接到, 得到, 接待, 迎接, 承受 | 收到, 会客 | [计] 接收",
+      "auditSeg": "re- + -ceive",
+      "verdict": "pass",
+      "reason": "re-(回) + -ceive-(取)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "接回手里→收到",
+      "derivation": "接待；承受",
+      "narrative": "回＋取→接回手里→收到；接待、承受",
+      "example": "",
+      "parts": [
+        {
+          "surface": "re-",
+          "gloss": "再、重新",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "10",
+          "canonical": "re-"
+        },
+        {
+          "surface": "-ceive",
+          "gloss": "拿、取",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "71",
+          "canonical": "cap/cept/ceive"
+        }
+      ],
+      "extensions": [
+        "接待",
+        "承受"
+      ]
+    },
+    {
+      "seq": 42,
+      "wordId": "W000392",
+      "lemma": "decision",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 381,
+      "meaningZh": "决定, 决心, 决断 | [计] 判定",
+      "auditSeg": "decide + -ion",
+      "verdict": "pass",
+      "reason": "-deci-(切断) + -sion。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "切断纠葛→决定",
+      "derivation": "决心；决断",
+      "narrative": "切断＋动作或结果→切断纠葛→决定；决心、决断",
+      "example": "",
+      "parts": [
+        {
+          "surface": "decide",
+          "gloss": "决定，拿定主意（做）",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "741",
+          "canonical": "decide"
+        },
+        {
+          "surface": "-ion",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "决心",
+        "决断"
+      ]
+    },
+    {
+      "seq": 43,
+      "wordId": "W000396",
+      "lemma": "patient",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 384,
+      "meaningZh": "病人, 承受者 | 忍耐的, 容忍的, 有耐性的, 坚忍的",
+      "auditSeg": "patient",
+      "verdict": "pass",
+      "reason": "-pati-(承受) + -ent。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "承受的人→病人",
+      "derivation": "忍耐的；有耐性的",
+      "narrative": "承受＋…的人/…的→承受的人→病人；忍耐的、有耐性的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "patient",
+          "gloss": "患者",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1647",
+          "canonical": "patient"
+        }
+      ],
+      "extensions": [
+        "忍耐的",
+        "有耐性的"
+      ]
+    },
+    {
+      "seq": 44,
+      "wordId": "W000410",
+      "lemma": "describe",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 398,
+      "meaningZh": "描述, 描绘, 画",
+      "auditSeg": "de- + scribe",
+      "verdict": "pass",
+      "reason": "de-(写下) + -scribe-(写)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "写下来讲清→描述",
+      "derivation": "描绘；形容",
+      "narrative": "写下来＋写→写下来讲清→描述；描绘、形容",
+      "example": "",
+      "parts": [
+        {
+          "surface": "de-",
+          "gloss": "离开、除去",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "26",
+          "canonical": "de-"
+        },
+        {
+          "surface": "scribe",
+          "gloss": "写",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "239",
+          "canonical": "scrib/script"
+        }
+      ],
+      "extensions": [
+        "描绘",
+        "形容"
+      ]
+    },
+    {
+      "seq": 45,
+      "wordId": "W000429",
+      "lemma": "activity",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 412,
+      "meaningZh": "活动, 行动, 活跃, 活力 | [计] 活动",
+      "auditSeg": "act + -ive + -ity",
+      "verdict": "pass",
+      "reason": "act + -ive + -ity，已拆到最小。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "做事的状态→活动",
+      "derivation": "活力；行动",
+      "narrative": "做＋…的＋状态→做事的状态→活动；活力、行动",
+      "example": "",
+      "parts": [
+        {
+          "surface": "act",
+          "gloss": "行动",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "86",
+          "canonical": "act"
+        },
+        {
+          "surface": "-ive",
+          "gloss": "有…倾向的、…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "16",
+          "canonical": "-ive"
+        },
+        {
+          "surface": "-ity",
+          "gloss": "性质、状态",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "18",
+          "canonical": "-ity"
+        }
+      ],
+      "extensions": [
+        "活力",
+        "行动"
+      ]
+    },
+    {
+      "seq": 46,
+      "wordId": "W000438",
+      "lemma": "building",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 420,
+      "meaningZh": "建筑物, 建筑 | [法] 营造, 建筑, 建筑物",
+      "auditSeg": "build + -ing",
+      "verdict": "pass",
+      "reason": "build(建) + -ing。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "建造这件事/其产物→建筑",
+      "derivation": "建筑物",
+      "narrative": "建造＋行为或产物→建造这件事/其产物→建筑；建筑物",
+      "example": "",
+      "parts": [
+        {
+          "surface": "build",
+          "gloss": "建筑",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "663",
+          "canonical": "build"
+        },
+        {
+          "surface": "-ing",
+          "gloss": "进行、行为、产物、材料",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "1",
+          "canonical": "-ing"
+        }
+      ],
+      "extensions": [
+        "建筑物"
+      ]
+    },
+    {
+      "seq": 47,
+      "wordId": "W000442",
+      "lemma": "likely",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 422,
+      "meaningZh": "有可能的, 合适的, 前途有望的 | 或许, 可能",
+      "auditSeg": "like + -ly",
+      "verdict": "pass",
+      "reason": "like(像) + -ly(有…样子的)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "看上去像要发生→可能的",
+      "derivation": "合适的；或许",
+      "narrative": "像＋有…样子的→看上去像要发生→可能的；合适的、或许",
+      "example": "",
+      "parts": [
+        {
+          "surface": "like",
+          "gloss": "喜欢；或像",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "256",
+          "canonical": "like"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "合适的",
+        "或许"
+      ]
+    },
+    {
+      "seq": 48,
+      "wordId": "W000445",
+      "lemma": "return",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 428,
+      "meaningZh": "回来, 返回, 来回票, 归还, 报答, 利润率, 报告书 | 返回的, 回程的, 报答的, 反向的, 重现的, 复原的 | 返回, 归还, 回来",
+      "auditSeg": "re- + turn",
+      "verdict": "pass",
+      "reason": "re-(回) + turn(转)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "转回去→返回",
+      "derivation": "归还；回报",
+      "narrative": "回＋转→转回去→返回；归还、回报",
+      "example": "",
+      "parts": [
+        {
+          "surface": "re-",
+          "gloss": "再、重新",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "10",
+          "canonical": "re-"
+        },
+        {
+          "surface": "turn",
+          "gloss": "转动",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "302",
+          "canonical": "turn"
+        }
+      ],
+      "extensions": [
+        "归还",
+        "回报"
+      ]
+    },
+    {
+      "seq": 49,
+      "wordId": "W000447",
+      "lemma": "particular",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "高中",
+      "freqRank": 431,
+      "meaningZh": "一项(或条、点), 个别项目, 详细说明 | 特别的, 独有的, 挑剔的, 详尽的",
+      "auditSeg": "particular",
+      "verdict": "pass",
+      "reason": "-icul-/-ar 补入后已拆到最小：part + -icul- + -ar。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "小部分的→个别的",
+      "derivation": "特定的；讲究的",
+      "narrative": "部分＋小＋…的→小部分的→个别的；特定的、讲究的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "particular",
+          "gloss": "特定的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2314",
+          "canonical": "particular"
+        }
+      ],
+      "extensions": [
+        "特定的",
+        "讲究的"
+      ]
+    },
+    {
+      "seq": 50,
+      "wordId": "W000451",
+      "lemma": "international",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 5,
+      "gradeBand": "初中",
+      "freqRank": 435,
+      "meaningZh": "国际的 | 国别设定 | [计] 国别设定",
+      "auditSeg": "inter- + nation + -al",
+      "verdict": "fix",
+      "reason": "national 可拆：inter- + nation + -al。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "国家之间的→国际的",
+      "derivation": "世界的",
+      "narrative": "之间＋国家＋…的→国家之间的→国际的；世界的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "inter-",
+          "gloss": "在…之间",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "66",
+          "canonical": "inter-"
+        },
+        {
+          "surface": "nation",
+          "gloss": "国家",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "144",
+          "canonical": "nation"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "世界的"
+      ]
+    },
+    {
+      "seq": 51,
+      "wordId": "W000455",
+      "lemma": "special",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 438,
+      "meaningZh": "专辑, 专车, 号外, 特别的东西, 负有特别任务的人员 | 特别的, 专门的, 特殊的, 额外的, 附加的, 特别亲密的",
+      "auditSeg": "special",
+      "verdict": "pass",
+      "reason": "-spec-(看/种类) + -ial。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "单独成类的→特别的",
+      "derivation": "专门的；专辑",
+      "narrative": "看、种类＋…的→单独成类的→特别的；专门的、专辑",
+      "example": "",
+      "parts": [
+        {
+          "surface": "special",
+          "gloss": "特别的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "546",
+          "canonical": "special"
+        }
+      ],
+      "extensions": [
+        "专门的",
+        "专辑"
+      ]
+    },
+    {
+      "seq": 52,
+      "wordId": "W000460",
+      "lemma": "particularly",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 5,
+      "gradeBand": "大学",
+      "freqRank": 441,
+      "meaningZh": "特别, 格外, 尤其, 详细地, 细致地",
+      "auditSeg": "particular + -ly",
+      "verdict": "fix",
+      "reason": "particular 已可拆：part + -icul- + -ar + -ly。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "就那一小部分而言→尤其",
+      "derivation": "特别；格外",
+      "narrative": "部分＋小＋…的＋以…方式→就那一小部分而言→尤其；特别、格外",
+      "example": "",
+      "parts": [
+        {
+          "surface": "particular",
+          "gloss": "特定的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2314",
+          "canonical": "particular"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "特别",
+        "格外"
+      ]
+    },
+    {
+      "seq": 53,
+      "wordId": "W000462",
+      "lemma": "former",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 442,
+      "meaningZh": "从前的, 前者的 | 起形成作用的人(或物), 模型, 样板",
+      "auditSeg": "former",
+      "verdict": "whole",
+      "reason": "former < 古英语 forma(最先)+比较级 -er，与 form(形状) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "从前的；前者",
+      "derivation": "",
+      "narrative": "从前的；前者",
+      "example": "",
+      "parts": [
+        {
+          "surface": "former",
+          "gloss": "前任的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2763",
+          "canonical": "former"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 54,
+      "wordId": "W000465",
+      "lemma": "sometimes",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 445,
+      "meaningZh": "有时, 时常, 往往",
+      "auditSeg": "some + time + -es",
+      "verdict": "pass",
+      "reason": "sometime(某个时候) + -s。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "在某些时候→有时",
+      "derivation": "时常",
+      "narrative": "某个时候＋副词尾→在某些时候→有时；时常",
+      "example": "",
+      "parts": [
+        {
+          "surface": "some",
+          "gloss": "引起…的、有…倾向的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "710",
+          "canonical": "some"
+        },
+        {
+          "surface": "time",
+          "gloss": "时间",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "51",
+          "canonical": "time"
+        },
+        {
+          "surface": "-es",
+          "gloss": "复数或第三人称单数",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "8",
+          "canonical": "-s"
+        }
+      ],
+      "extensions": [
+        "时常"
+      ]
+    },
+    {
+      "seq": 55,
+      "wordId": "W000466",
+      "lemma": "management",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "大学",
+      "freqRank": 446,
+      "meaningZh": "经营, 支配, 管理 | [化] 管理处",
+      "auditSeg": "manage + -ment",
+      "verdict": "pass",
+      "reason": "man(手) + -age + -ment。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "用手操持→管理",
+      "derivation": "经营；管理部门",
+      "narrative": "手＋行为＋行为或结果→用手操持→管理；经营、管理部门",
+      "example": "",
+      "parts": [
+        {
+          "surface": "manage",
+          "gloss": "管理",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "345",
+          "canonical": "manage"
+        },
+        {
+          "surface": "-ment",
+          "gloss": "行为、结果、状态、机构",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "23",
+          "canonical": "-ment"
+        }
+      ],
+      "extensions": [
+        "经营",
+        "管理部门"
+      ]
+    },
+    {
+      "seq": 56,
+      "wordId": "W000467",
+      "lemma": "along",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 447,
+      "meaningZh": "平行地, 向前 | 沿着",
+      "auditSeg": "along",
+      "verdict": "pass",
+      "reason": "a-(on) + long(长)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "顺着长的方向→沿着",
+      "derivation": "向前；一起",
+      "narrative": "在＋长→顺着长的方向→沿着；向前、一起",
+      "example": "",
+      "parts": [
+        {
+          "surface": "along",
+          "gloss": "沿着",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3233",
+          "canonical": "along"
+        }
+      ],
+      "extensions": [
+        "向前",
+        "一起"
+      ]
+    },
+    {
+      "seq": 57,
+      "wordId": "W000468",
+      "lemma": "department",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 447,
+      "meaningZh": "部门, 系, 机关 | [医] 部, 科",
+      "auditSeg": "de- + part + -ment",
+      "verdict": "fix",
+      "reason": "depart 可拆：de- + part + -ment。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "分出来的一块→部门",
+      "derivation": "系；机关",
+      "narrative": "分开＋部分＋结果→分出来的一块→部门；系、机关",
+      "example": "",
+      "parts": [
+        {
+          "surface": "de-",
+          "gloss": "离开、除去",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "26",
+          "canonical": "de-"
+        },
+        {
+          "surface": "part",
+          "gloss": "部分",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "511",
+          "canonical": "part"
+        },
+        {
+          "surface": "-ment",
+          "gloss": "行为、结果、状态、机构",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "23",
+          "canonical": "-ment"
+        }
+      ],
+      "extensions": [
+        "系",
+        "机关"
+      ]
+    },
+    {
+      "seq": 58,
+      "wordId": "W000469",
+      "lemma": "committee",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 450,
+      "meaningZh": "委员会 | [经] 委员会",
+      "auditSeg": "com- + mitt + -ee",
+      "verdict": "fix",
+      "reason": "commit 可拆：com- + -mit- + -ee。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "被一起送(委派)的人→委员会",
+      "derivation": "受托的一群人",
+      "narrative": "一起＋送＋被…的人→被一起送(委派)的人→委员会",
+      "example": "",
+      "parts": [
+        {
+          "surface": "com-",
+          "gloss": "共同、一起",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "15",
+          "canonical": "con-"
+        },
+        {
+          "surface": "mitt",
+          "gloss": "送、发",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "257",
+          "canonical": "mit/miss"
+        },
+        {
+          "surface": "-ee",
+          "gloss": "受动者、人",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "220",
+          "canonical": "-ee"
+        }
+      ],
+      "extensions": [
+        "受托的一群人"
+      ]
+    },
+    {
+      "seq": 59,
+      "wordId": "W000470",
+      "lemma": "product",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 451,
+      "meaningZh": "产品, 结果, 乘积 | [化] 生产物",
+      "auditSeg": "pro- + duct",
+      "verdict": "pass",
+      "reason": "pro-(向前) + -duct-(引导)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "引出来的东西→产品",
+      "derivation": "产物；乘积",
+      "narrative": "向前＋引导→引出来的东西→产品；产物、乘积",
+      "example": "",
+      "parts": [
+        {
+          "surface": "pro-",
+          "gloss": "向前、赞成、代理",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "37",
+          "canonical": "pro-"
+        },
+        {
+          "surface": "duct",
+          "gloss": "引导",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "62",
+          "canonical": "duc/duct"
+        }
+      ],
+      "extensions": [
+        "产物",
+        "乘积"
+      ]
+    },
+    {
+      "seq": 60,
+      "wordId": "W000475",
+      "lemma": "effort",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 454,
+      "meaningZh": "努力, 成就",
+      "auditSeg": "ef- + ort",
+      "verdict": "pass",
+      "reason": "ef-(出) + -fort-(力)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "把力气使出来→努力",
+      "derivation": "成就",
+      "narrative": "使出来＋力气→把力气使出来→努力；成就",
+      "example": "",
+      "parts": [
+        {
+          "surface": "ef-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "ort",
+          "gloss": "升起、起源",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "5762",
+          "canonical": "ort"
+        }
+      ],
+      "extensions": [
+        "成就"
+      ]
+    },
+    {
+      "seq": 61,
+      "wordId": "W000476",
+      "lemma": "letter",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 454,
+      "meaningZh": "信, 字母, 证书, 字面意义, 铅字, 学问, 出租人 | 写字母于, 在...上刻字母, 用字母标明 | 写印刷体字",
+      "auditSeg": "letter",
+      "verdict": "whole",
+      "reason": "letter < 拉丁 littera(字母)，与 let+-er 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "字母；书信",
+      "derivation": "",
+      "narrative": "字母；书信",
+      "example": "",
+      "parts": [
+        {
+          "surface": "letter",
+          "gloss": "信",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "509",
+          "canonical": "letter"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 62,
+      "wordId": "W000479",
+      "lemma": "meeting",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 457,
+      "meaningZh": "会议, 会面 | [法] 会议, 会谈, 集会",
+      "auditSeg": "meet + -ing",
+      "verdict": "pass",
+      "reason": "meet(相遇) + -ing。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "相遇这件事→会面",
+      "derivation": "会议",
+      "narrative": "相遇＋行为→相遇这件事→会面；会议",
+      "example": "",
+      "parts": [
+        {
+          "surface": "meet",
+          "gloss": "碰到",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1898",
+          "canonical": "meet"
+        },
+        {
+          "surface": "-ing",
+          "gloss": "进行、行为、产物、材料",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "1",
+          "canonical": "-ing"
+        }
+      ],
+      "extensions": [
+        "会议"
+      ]
+    },
+    {
+      "seq": 63,
+      "wordId": "W000491",
+      "lemma": "finally",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "大学",
+      "freqRank": 470,
+      "meaningZh": "最后, 终于",
+      "auditSeg": "final + -ly",
+      "verdict": "pass",
+      "reason": "final(最终的) + -ly。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "到终点那一刻→最后",
+      "derivation": "终于",
+      "narrative": "最终的＋在…时→到终点那一刻→最后；终于",
+      "example": "",
+      "parts": [
+        {
+          "surface": "final",
+          "gloss": "(出现次序)最后的，末尾的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "983",
+          "canonical": "final"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "终于"
+      ]
+    },
+    {
+      "seq": 64,
+      "wordId": "W000495",
+      "lemma": "event",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 473,
+      "meaningZh": "事件, 结果, 事情的进程, 竞赛项目 | [计] 事件",
+      "auditSeg": "e- + vent",
+      "verdict": "pass",
+      "reason": "e-(ex- 出) + -vent-(来)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "冒出来的事→事件",
+      "derivation": "结果；比赛项目",
+      "narrative": "出＋来→冒出来的事→事件；结果、比赛项目",
+      "example": "",
+      "parts": [
+        {
+          "surface": "e-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "vent",
+          "gloss": "来",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "356",
+          "canonical": "ven/vent"
+        }
+      ],
+      "extensions": [
+        "结果",
+        "比赛项目"
+      ]
+    },
+    {
+      "seq": 65,
+      "wordId": "W000500",
+      "lemma": "according",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "",
+      "freqRank": 478,
+      "meaningZh": "相符的, 根据...而定的 | 相应地",
+      "auditSeg": "accord + -ing",
+      "verdict": "pass",
+      "reason": "accord(一致，ad-+cor 心) + -ing。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "与…相合→根据…而定",
+      "derivation": "相应地",
+      "narrative": "心意一致＋…的→与…相合→根据…而定；相应地",
+      "example": "",
+      "parts": [
+        {
+          "surface": "accord",
+          "gloss": "（国家、团体之间的正式）协定，协议，条约",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "2509",
+          "canonical": "accord"
+        },
+        {
+          "surface": "-ing",
+          "gloss": "进行、行为、产物、材料",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "1",
+          "canonical": "-ing"
+        }
+      ],
+      "extensions": [
+        "相应地"
+      ]
+    },
+    {
+      "seq": 66,
+      "wordId": "W000502",
+      "lemma": "explain",
+      "pos": "v.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 480,
+      "meaningZh": "解释, 说明",
+      "auditSeg": "ex- + plain",
+      "verdict": "whole",
+      "reason": "explain < 拉丁 explicare(展开)，与 plain(平原) 无关。",
+      "principles": "0,2",
+      "kind": "split",
+      "synthesis": "解释；说明",
+      "derivation": "",
+      "narrative": "解释；说明",
+      "example": "",
+      "parts": [
+        {
+          "surface": "ex-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "plain",
+          "gloss": "单色的",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "1249",
+          "canonical": "plain"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 67,
+      "wordId": "W000504",
+      "lemma": "support",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 481,
+      "meaningZh": "支持, 支撑, 援助, 供养, 支撑物 | 支援, 支撑, 帮助, 支持, 忍受, 供养, 证实 | [计] 后援; 支持",
+      "auditSeg": "sup- + port",
+      "verdict": "pass",
+      "reason": "sup-(在下) + -port-(带)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "从下面托住→支撑",
+      "derivation": "支持；供养",
+      "narrative": "在下面＋带、托→从下面托住→支撑；支持、供养",
+      "example": "",
+      "parts": [
+        {
+          "surface": "sup-",
+          "gloss": "在下、次、亚",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "40",
+          "canonical": "sub-"
+        },
+        {
+          "surface": "port",
+          "gloss": "运、带",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "134",
+          "canonical": "port"
+        }
+      ],
+      "extensions": [
+        "支持",
+        "供养"
+      ]
+    },
+    {
+      "seq": 68,
+      "wordId": "W000509",
+      "lemma": "relationship",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "高中",
+      "freqRank": 486,
+      "meaningZh": "关系, 关联 | [医] 关系",
+      "auditSeg": "relate + -ion + -ship",
+      "verdict": "fix",
+      "reason": "relation 可拆：relate + -ion + -ship。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "关联的状态→关系",
+      "derivation": "关联",
+      "narrative": "使关联＋名词＋状态→关联的状态→关系；关联",
+      "example": "",
+      "parts": [
+        {
+          "surface": "relate",
+          "gloss": "涉及",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "297",
+          "canonical": "relate"
+        },
+        {
+          "surface": "-ion",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        },
+        {
+          "surface": "-ship",
+          "gloss": "身份、关系、技能、状态",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "98",
+          "canonical": "-ship"
+        }
+      ],
+      "extensions": [
+        "关联"
+      ]
+    },
+    {
+      "seq": 69,
+      "wordId": "W000510",
+      "lemma": "accept",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 488,
+      "meaningZh": "接受, 承认, 同意, 相信, 赞成, 承担, 承兑, 采纳, 接纳, 容忍 | 同意",
+      "auditSeg": "ac- + -cept",
+      "verdict": "pass",
+      "reason": "ac-(向) + -cept-(取)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "伸手接过来→接受",
+      "derivation": "承认；承兑",
+      "narrative": "朝向＋取→伸手接过来→接受；承认、承兑",
+      "example": "",
+      "parts": [
+        {
+          "surface": "ac-",
+          "gloss": "向、靠近",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "32",
+          "canonical": "ad-"
+        },
+        {
+          "surface": "-cept",
+          "gloss": "拿、取",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "71",
+          "canonical": "cap/cept/ceive"
+        }
+      ],
+      "extensions": [
+        "承认",
+        "承兑"
+      ]
+    },
+    {
+      "seq": 70,
+      "wordId": "W000517",
+      "lemma": "difference",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 496,
+      "meaningZh": "不同, 差异 | [计] 差分",
+      "auditSeg": "differ + -ence",
+      "verdict": "pass",
+      "reason": "differ + -ence。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "不同的状态→差异",
+      "derivation": "差别",
+      "narrative": "不同＋状态→不同的状态→差异；差别",
+      "example": "",
+      "parts": [
+        {
+          "surface": "differ",
+          "gloss": "相异",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3522",
+          "canonical": "differ"
+        },
+        {
+          "surface": "-ence",
+          "gloss": "行为、状态、性质",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "28",
+          "canonical": "-ance"
+        }
+      ],
+      "extensions": [
+        "差别"
+      ]
+    },
+    {
+      "seq": 71,
+      "wordId": "W000518",
+      "lemma": "account",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 498,
+      "meaningZh": "报告, 解释, 估价, 理由, 利润, 算账, 帐目 | 报帐, 解释, 导致, 报偿, 占, 杀死 | 认为",
+      "auditSeg": "account",
+      "verdict": "pass",
+      "reason": "ac-(向) + count(计算)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "算到一起→账目",
+      "derivation": "报告；解释；占比",
+      "narrative": "朝向＋计算→算到一起→账目；报告、解释、占比",
+      "example": "",
+      "parts": [
+        {
+          "surface": "account",
+          "gloss": "（银行等的）账户",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "590",
+          "canonical": "account"
+        }
+      ],
+      "extensions": [
+        "报告",
+        "解释",
+        "占比"
+      ]
+    },
+    {
+      "seq": 72,
+      "wordId": "W000524",
+      "lemma": "situation",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 503,
+      "meaningZh": "情形, 境遇, 位置 | [医] 情境, 处境",
+      "auditSeg": "situate + -ion",
+      "verdict": "pass",
+      "reason": "situate(使就位) + -ion。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "被放置成的样子→处境",
+      "derivation": "局面；位置",
+      "narrative": "使就位＋状态→被放置成的样子→处境；局面、位置",
+      "example": "",
+      "parts": [
+        {
+          "surface": "situate",
+          "gloss": "(尤指为了更好地理解某事)把…放在(特殊的环境中)，把…",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3051",
+          "canonical": "situate"
+        },
+        {
+          "surface": "-ion",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "局面",
+        "位置"
+      ]
+    },
+    {
+      "seq": 73,
+      "wordId": "W000528",
+      "lemma": "record",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 507,
+      "meaningZh": "记录, 履历, 档案, 审判记录, 最高纪录, 唱片 | 记录, 记载, 标明, 将...录音 | 记录, 录音, 可被录音",
+      "auditSeg": "record",
+      "verdict": "pass",
+      "reason": "re-(回) + -cord-(心，记起)。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "记在心里→记录",
+      "derivation": "档案；唱片；纪录",
+      "narrative": "回＋心、记→记在心里→记录；档案、唱片、纪录",
+      "example": "",
+      "parts": [
+        {
+          "surface": "record",
+          "gloss": "（文字或影像）记录，记载",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "483",
+          "canonical": "record"
+        }
+      ],
+      "extensions": [
+        "档案",
+        "唱片",
+        "纪录"
+      ]
+    },
+    {
+      "seq": 74,
+      "wordId": "W000529",
+      "lemma": "manager",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 508,
+      "meaningZh": "经理, 管理员, 管理器 | [计] 管理器",
+      "auditSeg": "manage + -er",
+      "verdict": "fix",
+      "reason": "原切把 age 误挂「年龄」；应为 man(手) + -age + -er。",
+      "principles": "0,2",
+      "kind": "split",
+      "synthesis": "用手操持的人→经理",
+      "derivation": "管理员；管理器",
+      "narrative": "手＋行为＋…的人→用手操持的人→经理；管理员、管理器",
+      "example": "",
+      "parts": [
+        {
+          "surface": "manage",
+          "gloss": "管理",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "345",
+          "canonical": "manage"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "管理员",
+        "管理器"
+      ]
+    },
+    {
+      "seq": 75,
+      "wordId": "W000530",
+      "lemma": "project",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 509,
+      "meaningZh": "计划, 设计, 事业 | 计划, 设计, 投掷, 发射, 使凸出, 放映 | 凸出",
+      "auditSeg": "pro- + -ject",
+      "verdict": "pass",
+      "reason": "pro-(向前) + -ject-(投)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "投到未来→计划",
+      "derivation": "工程；放映；凸出",
+      "narrative": "向前＋投、掷→投到未来→计划；工程、放映、凸出",
+      "example": "",
+      "parts": [
+        {
+          "surface": "pro-",
+          "gloss": "向前、赞成、代理",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "37",
+          "canonical": "pro-"
+        },
+        {
+          "surface": "-ject",
+          "gloss": "投、掷",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "138",
+          "canonical": "ject"
+        }
+      ],
+      "extensions": [
+        "工程",
+        "放映",
+        "凸出"
+      ]
+    },
+    {
+      "seq": 76,
+      "wordId": "W000532",
+      "lemma": "director",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 510,
+      "meaningZh": "主管, 导演, 董事 | [计] 寻向偶极子; 指挥仪",
+      "auditSeg": "direct + -or",
+      "verdict": "pass",
+      "reason": "direct(指直) + -or。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "指方向的人→导演",
+      "derivation": "主管；董事",
+      "narrative": "指直、引导＋…的人→指方向的人→导演；主管、董事",
+      "example": "",
+      "parts": [
+        {
+          "surface": "direct",
+          "gloss": "径直的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "131",
+          "canonical": "direct"
+        },
+        {
+          "surface": "-or",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "主管",
+        "董事"
+      ]
+    },
+    {
+      "seq": 77,
+      "wordId": "W000533",
+      "lemma": "example",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 511,
+      "meaningZh": "例子, 样本, 实例 | [化] 实例",
+      "auditSeg": "example",
+      "verdict": "whole",
+      "reason": "example < exemplum(ex+emere 取出)，与 ample(充足) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "例子；样本",
+      "derivation": "",
+      "narrative": "例子；样本",
+      "example": "",
+      "parts": [
+        {
+          "surface": "example",
+          "gloss": "例子",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "9579",
+          "canonical": "example"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 78,
+      "wordId": "W000534",
+      "lemma": "player",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 1,
+      "gradeBand": "高中",
+      "freqRank": 513,
+      "meaningZh": "竞赛者, 上场队员, 游戏者, 演员 | [经] 交易者",
+      "auditSeg": "play + -er",
+      "verdict": "pass",
+      "reason": "play(玩) + -er。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "玩的人→选手",
+      "derivation": "演员；交易者",
+      "narrative": "玩、演奏＋…的人→玩的人→选手；演员、交易者",
+      "example": "",
+      "parts": [
+        {
+          "surface": "play",
+          "gloss": "玩",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "87",
+          "canonical": "play"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "演员",
+        "交易者"
+      ]
+    },
+    {
+      "seq": 79,
+      "wordId": "W000537",
+      "lemma": "especially",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "初中",
+      "freqRank": 515,
+      "meaningZh": "尤其, 特别, 格外",
+      "auditSeg": "e- + special + -ly",
+      "verdict": "pass",
+      "reason": "e-(ex-) + special + -ly。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "特别地挑出来→尤其",
+      "derivation": "格外",
+      "narrative": "特别地＋特别的＋…地→特别地挑出来→尤其；格外",
+      "example": "",
+      "parts": [
+        {
+          "surface": "e-",
+          "gloss": "出、向外",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "22",
+          "canonical": "ex-"
+        },
+        {
+          "surface": "special",
+          "gloss": "特别的",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "546",
+          "canonical": "special"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "格外"
+      ]
+    },
+    {
+      "seq": 80,
+      "wordId": "W000538",
+      "lemma": "training",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 516,
+      "meaningZh": "训练, 培养 | [医] 训练",
+      "auditSeg": "train + -ing",
+      "verdict": "pass",
+      "reason": "train(牵引) + -ing。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "牵着练→训练",
+      "derivation": "培养",
+      "narrative": "牵引、操练＋行为→牵着练→训练；培养",
+      "example": "",
+      "parts": [
+        {
+          "surface": "train",
+          "gloss": "火车",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "491",
+          "canonical": "train"
+        },
+        {
+          "surface": "-ing",
+          "gloss": "进行、行为、产物、材料",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "1",
+          "canonical": "-ing"
+        }
+      ],
+      "extensions": [
+        "培养"
+      ]
+    },
+    {
+      "seq": 81,
+      "wordId": "W000542",
+      "lemma": "central",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 521,
+      "meaningZh": "中央的, 重要的 | [医] 中央的, 中心的, 中枢的",
+      "auditSeg": "centre + -al",
+      "verdict": "pass",
+      "reason": "centre(中心) + -al。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "中心的→中央的",
+      "derivation": "最重要的；中枢的",
+      "narrative": "中心＋…的→中心的→中央的；最重要的、中枢的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "centre",
+          "gloss": "(会议、活动、服务等的)中心",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "213",
+          "canonical": "centre"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "最重要的",
+        "中枢的"
+      ]
+    },
+    {
+      "seq": 82,
+      "wordId": "W000544",
+      "lemma": "apply",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 522,
+      "meaningZh": "涂, 应用 | 申请, 适用",
+      "auditSeg": "ap- + ply",
+      "verdict": "pass",
+      "reason": "ap-(向) + -ply-(折、贴)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "往上贴→应用",
+      "derivation": "涂；申请；适用",
+      "narrative": "朝向＋折、贴→往上贴→应用；涂、申请、适用",
+      "example": "",
+      "parts": [
+        {
+          "surface": "ap-",
+          "gloss": "向、靠近",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "32",
+          "canonical": "ad-"
+        },
+        {
+          "surface": "ply",
+          "gloss": "折、重叠",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "145",
+          "canonical": "plic/plex/ply"
+        }
+      ],
+      "extensions": [
+        "涂",
+        "申请",
+        "适用"
+      ]
+    },
+    {
+      "seq": 83,
+      "wordId": "W000547",
+      "lemma": "official",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 526,
+      "meaningZh": "官员, 公务员, 职员 | 公务的, 官方的, 正式的",
+      "auditSeg": "office + -al",
+      "verdict": "pass",
+      "reason": "of-(ob-) + -fic-(做) + -ial。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "履行职务的→官方的",
+      "derivation": "公务的；官员",
+      "narrative": "朝向＋做＋…的→履行职务的→官方的；公务的、官员",
+      "example": "",
+      "parts": [
+        {
+          "surface": "office",
+          "gloss": "办公室",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "277",
+          "canonical": "office"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "公务的",
+        "官员"
+      ]
+    },
+    {
+      "seq": 84,
+      "wordId": "W000548",
+      "lemma": "usually",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 526,
+      "meaningZh": "通常, 大抵",
+      "auditSeg": "usual + -y",
+      "verdict": "pass",
+      "reason": "usual(惯常) + -ly。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "按惯常→通常",
+      "derivation": "大抵",
+      "narrative": "惯常的＋…地→按惯常→通常；大抵",
+      "example": "",
+      "parts": [
+        {
+          "surface": "usual",
+          "gloss": "通常的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "3143",
+          "canonical": "usual"
+        },
+        {
+          "surface": "-y",
+          "gloss": "有…的、带…的；或名词/小称",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "6",
+          "canonical": "-y"
+        }
+      ],
+      "extensions": [
+        "大抵"
+      ]
+    },
+    {
+      "seq": 85,
+      "wordId": "W000551",
+      "lemma": "university",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 5,
+      "gradeBand": "初中",
+      "freqRank": 530,
+      "meaningZh": "大学",
+      "auditSeg": "univers- + -ity",
+      "verdict": "pass",
+      "reason": "uni-(一) + -vers-(转/整体) + -ity。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "合为一体→大学",
+      "derivation": "学者共同体",
+      "narrative": "一＋转、整体＋状态→合为一体→大学；学者共同体",
+      "example": "",
+      "parts": [
+        {
+          "surface": "univers-",
+          "gloss": "整体、普遍",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "6544",
+          "canonical": "univers"
+        },
+        {
+          "surface": "-ity",
+          "gloss": "性质、状态",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "18",
+          "canonical": "-ity"
+        }
+      ],
+      "extensions": [
+        "学者共同体"
+      ]
+    },
+    {
+      "seq": 86,
+      "wordId": "W000561",
+      "lemma": "certainly",
+      "pos": "adv.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 540,
+      "meaningZh": "确定地",
+      "auditSeg": "certain + -ly",
+      "verdict": "pass",
+      "reason": "certain(确定) + -ly。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "确定地→无疑",
+      "derivation": "当然",
+      "narrative": "确定的＋…地→确定地→无疑；当然",
+      "example": "",
+      "parts": [
+        {
+          "surface": "certain",
+          "gloss": "肯定的",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1330",
+          "canonical": "certain"
+        },
+        {
+          "surface": "-ly",
+          "gloss": "以…的方式；或…的",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "5",
+          "canonical": "-ly"
+        }
+      ],
+      "extensions": [
+        "当然"
+      ]
+    },
+    {
+      "seq": 87,
+      "wordId": "W000564",
+      "lemma": "worker",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 544,
+      "meaningZh": "工人, 劳动者 | [经] 工人, 劳工, 劳动者",
+      "auditSeg": "work + -er",
+      "verdict": "pass",
+      "reason": "work(工作) + -er。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "干活的人→工人",
+      "derivation": "劳动者",
+      "narrative": "工作＋…的人→干活的人→工人；劳动者",
+      "example": "",
+      "parts": [
+        {
+          "surface": "work",
+          "gloss": "工作",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "49",
+          "canonical": "work"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "劳动者"
+      ]
+    },
+    {
+      "seq": 88,
+      "wordId": "W000571",
+      "lemma": "image",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "大学",
+      "freqRank": 555,
+      "meaningZh": "影像, 肖像, 想象, 图像, 形象, 翻版 | 作...的像, 反映, 想象, 象征 | 图像",
+      "auditSeg": "image",
+      "verdict": "whole",
+      "reason": "image < 拉丁 imago(影像)，与 age(年龄) 无关。",
+      "principles": "0,2",
+      "kind": "whole",
+      "synthesis": "影像；形象",
+      "derivation": "",
+      "narrative": "影像；形象",
+      "example": "",
+      "parts": [
+        {
+          "surface": "image",
+          "gloss": "(头脑中的)形象,概念",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1594",
+          "canonical": "image"
+        }
+      ],
+      "extensions": []
+    },
+    {
+      "seq": 89,
+      "wordId": "W000573",
+      "lemma": "officer",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 556,
+      "meaningZh": "军官, 主管, 官员, 公务员 | 指挥",
+      "auditSeg": "office + -er",
+      "verdict": "pass",
+      "reason": "office(公职) + -er。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "履职的人→官员",
+      "derivation": "军官；主管",
+      "narrative": "公职＋…的人→履职的人→官员；军官、主管",
+      "example": "",
+      "parts": [
+        {
+          "surface": "office",
+          "gloss": "办公室",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "277",
+          "canonical": "office"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "军官",
+        "主管"
+      ]
+    },
+    {
+      "seq": 90,
+      "wordId": "W000575",
+      "lemma": "structure",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "大学",
+      "freqRank": 557,
+      "meaningZh": "结构, 构造, 建筑物 | 构成, 组织",
+      "auditSeg": "struct + -ure",
+      "verdict": "pass",
+      "reason": "-struct-(建造) + -ure。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "造出来的架构→结构",
+      "derivation": "建筑物；组织",
+      "narrative": "建造＋结果→造出来的架构→结构；建筑物、组织",
+      "example": "",
+      "parts": [
+        {
+          "surface": "struct",
+          "gloss": "建造、结构",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "157",
+          "canonical": "stru/struct"
+        },
+        {
+          "surface": "-ure",
+          "gloss": "行为、结果、状态",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "53",
+          "canonical": "-ure"
+        }
+      ],
+      "extensions": [
+        "建筑物",
+        "组织"
+      ]
+    },
+    {
+      "seq": 91,
+      "wordId": "W000580",
+      "lemma": "picture",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 562,
+      "meaningZh": "图画, 照片, 景色, 美丽如画的人(或物), 化身, 生动的描述, 想像, 形象思维 | 画, 拍摄, 用图说明, 描写, 想像 | [计] 图象; 形象; 字形",
+      "auditSeg": "picture",
+      "verdict": "pass",
+      "reason": "-pict-(画) + -ure。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "画出来的→图画",
+      "derivation": "照片；想象",
+      "narrative": "画＋结果→画出来的→图画；照片、想象",
+      "example": "",
+      "parts": [
+        {
+          "surface": "picture",
+          "gloss": "图画",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "1009",
+          "canonical": "picture"
+        }
+      ],
+      "extensions": [
+        "照片",
+        "想象"
+      ]
+    },
+    {
+      "seq": 92,
+      "wordId": "W000582",
+      "lemma": "movement",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "高中",
+      "freqRank": 564,
+      "meaningZh": "运动, 动作, 运转, 移动, 倾向, 变化, 活动, 乐章 | [医] 运动",
+      "auditSeg": "move + -ment",
+      "verdict": "pass",
+      "reason": "move(动) + -ment。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "动的过程→运动",
+      "derivation": "动作；乐章",
+      "narrative": "动＋行为或结果→动的过程→运动；动作、乐章",
+      "example": "",
+      "parts": [
+        {
+          "surface": "move",
+          "gloss": "（使）移动",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "258",
+          "canonical": "move"
+        },
+        {
+          "surface": "-ment",
+          "gloss": "行为、结果、状态、机构",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "23",
+          "canonical": "-ment"
+        }
+      ],
+      "extensions": [
+        "动作",
+        "乐章"
+      ]
+    },
+    {
+      "seq": 93,
+      "wordId": "W000586",
+      "lemma": "reduce",
+      "pos": "vt.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 567,
+      "meaningZh": "减少, 分解, 降低, 使衰退, 把...分解, 把...归纳 | 减少, 减肥, 缩小 | [计] 缩小",
+      "auditSeg": "re- + duce",
+      "verdict": "pass",
+      "reason": "re-(回) + -duce-(引)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "引回去→减少",
+      "derivation": "降低；简化",
+      "narrative": "回＋引→引回去→减少；降低、简化",
+      "example": "",
+      "parts": [
+        {
+          "surface": "re-",
+          "gloss": "再、重新",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "10",
+          "canonical": "re-"
+        },
+        {
+          "surface": "duce",
+          "gloss": "引导",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "62",
+          "canonical": "duc/duct"
+        }
+      ],
+      "extensions": [
+        "降低",
+        "简化"
+      ]
+    },
+    {
+      "seq": 94,
+      "wordId": "W000589",
+      "lemma": "doctor",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "初中",
+      "freqRank": 570,
+      "meaningZh": "医生, 博士 | 授以博士学位, 诊断, 修改 | 行医",
+      "auditSeg": "doctor",
+      "verdict": "pass",
+      "reason": "-doct-(教) + -or。",
+      "principles": "0-4",
+      "kind": "whole",
+      "synthesis": "有学问的人→博士",
+      "derivation": "医生；篡改",
+      "narrative": "教＋…的人→有学问的人→博士；医生、篡改",
+      "example": "",
+      "parts": [
+        {
+          "surface": "doctor",
+          "gloss": "医生",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "977",
+          "canonical": "doctor"
+        }
+      ],
+      "extensions": [
+        "医生",
+        "篡改"
+      ]
+    },
+    {
+      "seq": 95,
+      "wordId": "W000593",
+      "lemma": "personal",
+      "pos": "adj.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 574,
+      "meaningZh": "私人的, 涉及隐私的, 有人性的, 人称的, 亲自的, 身体的 | [医] 人的; 个人的, 自身的",
+      "auditSeg": "person + -al",
+      "verdict": "pass",
+      "reason": "person(人) + -al。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "与人有关的→个人的",
+      "derivation": "私人的；亲自的",
+      "narrative": "人＋…的→与人有关的→个人的；私人的、亲自的",
+      "example": "",
+      "parts": [
+        {
+          "surface": "person",
+          "gloss": "人",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "152",
+          "canonical": "person"
+        },
+        {
+          "surface": "-al",
+          "gloss": "…的；或行为、结果",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "7",
+          "canonical": "-al"
+        }
+      ],
+      "extensions": [
+        "私人的",
+        "亲自的"
+      ]
+    },
+    {
+      "seq": 96,
+      "wordId": "W000599",
+      "lemma": "computer",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 580,
+      "meaningZh": "电脑, 电子计算机 | [计] 计算机",
+      "auditSeg": "compute + -er",
+      "verdict": "pass",
+      "reason": "compute(计算) + -er。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "做计算的装置→计算机",
+      "derivation": "电脑",
+      "narrative": "计算＋…的物→做计算的装置→计算机；电脑",
+      "example": "",
+      "parts": [
+        {
+          "surface": "compute",
+          "gloss": "计算",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "630",
+          "canonical": "compute"
+        },
+        {
+          "surface": "-er",
+          "gloss": "施事者、人或物",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "2",
+          "canonical": "-er"
+        }
+      ],
+      "extensions": [
+        "电脑"
+      ]
+    },
+    {
+      "seq": 97,
+      "wordId": "W000603",
+      "lemma": "amount",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 2,
+      "gradeBand": "高中",
+      "freqRank": 584,
+      "meaningZh": "总数, 总额 | 总计, 等同",
+      "auditSeg": "a- + mount",
+      "verdict": "pass",
+      "reason": "a-(向) + mount(登)。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "攀升到的量→总数",
+      "derivation": "总额；等同于",
+      "narrative": "朝向＋登、升→攀升到的量→总数；总额、等同于",
+      "example": "",
+      "parts": [
+        {
+          "surface": "a-",
+          "gloss": "非、无",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "102",
+          "canonical": "a-"
+        },
+        {
+          "surface": "mount",
+          "gloss": "组织",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "764",
+          "canonical": "mount"
+        }
+      ],
+      "extensions": [
+        "总额",
+        "等同于"
+      ]
+    },
+    {
+      "seq": 98,
+      "wordId": "W000612",
+      "lemma": "attention",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 3,
+      "gradeBand": "初中",
+      "freqRank": 591,
+      "meaningZh": "注意, 注意力 | [计] 引起注意信号",
+      "auditSeg": "at- + tend + -ion",
+      "verdict": "pass",
+      "reason": "at-(向) + tent(伸展) + -ion。",
+      "principles": "0-4",
+      "kind": "split",
+      "synthesis": "心伸向某处→注意",
+      "derivation": "关注；注意力",
+      "narrative": "朝向＋伸展＋状态→心伸向某处→注意；关注、注意力",
+      "example": "",
+      "parts": [
+        {
+          "surface": "at-",
+          "gloss": "向、靠近",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "32",
+          "canonical": "ad-"
+        },
+        {
+          "surface": "tend",
+          "gloss": "伸、张",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "301",
+          "canonical": "tend/tens"
+        },
+        {
+          "surface": "-ion",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "关注",
+        "注意力"
+      ]
+    },
+    {
+      "seq": 99,
+      "wordId": "W000618",
+      "lemma": "republican",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 4,
+      "gradeBand": "大学",
+      "freqRank": 594,
+      "meaningZh": "共和主义者, 共和党员 | 共和政体的, 共和国的, 共和主义的",
+      "auditSeg": "re- + publican",
+      "verdict": "fix",
+      "reason": "原切误认 publican(酒馆老板)；应为 re- + public + -an。",
+      "principles": "0,2",
+      "kind": "split",
+      "synthesis": "关于公共事务的→共和的",
+      "derivation": "共和党人",
+      "narrative": "公共＋公众＋…的/…人→关于公共事务的→共和的；共和党人",
+      "example": "",
+      "parts": [
+        {
+          "surface": "re-",
+          "gloss": "再、重新",
+          "role": "prefix",
+          "partIndex": 0,
+          "morphemeId": "10",
+          "canonical": "re-"
+        },
+        {
+          "surface": "publican",
+          "gloss": "酒馆老板（或经理）",
+          "role": "root",
+          "partIndex": 1,
+          "morphemeId": "4046",
+          "canonical": "publican"
+        }
+      ],
+      "extensions": [
+        "共和党人"
+      ]
+    },
+    {
+      "seq": 100,
+      "wordId": "W000620",
+      "lemma": "organization",
+      "pos": "n.",
+      "ipa": "",
+      "syllables": 5,
+      "gradeBand": "高中",
+      "freqRank": 595,
+      "meaningZh": "组织, 结构, 团体, 体制 | [医] 组织, 机构, 机化(血栓或坏死组织)",
+      "auditSeg": "organ + -ize + -ation",
+      "verdict": "fix",
+      "reason": "organize 可拆：organ + -ize + -ation。",
+      "principles": "1",
+      "kind": "split",
+      "synthesis": "使之成有机整体→组织",
+      "derivation": "机构；体制",
+      "narrative": "器官、机构＋使…化＋过程→使之成有机整体→组织；机构、体制",
+      "example": "",
+      "parts": [
+        {
+          "surface": "organ",
+          "gloss": "机构、器官",
+          "role": "root",
+          "partIndex": 0,
+          "morphemeId": "260",
+          "canonical": "organ"
+        },
+        {
+          "surface": "-ize",
+          "gloss": "使成为、使…化",
+          "role": "suffix",
+          "partIndex": 1,
+          "morphemeId": "19",
+          "canonical": "-ize"
+        },
+        {
+          "surface": "-ation",
+          "gloss": "行为、过程、结果",
+          "role": "suffix",
+          "partIndex": 2,
+          "morphemeId": "4",
+          "canonical": "-ion"
+        }
+      ],
+      "extensions": [
+        "机构",
+        "体制"
+      ]
+    }
+  ],
+  "morphemes": {
+    "1": {
+      "form": "1",
+      "display": "-ing",
+      "gloss": "进行、行为、产物、材料",
+      "role": "suffix",
+      "wordCount": 1895,
+      "variants": "-ing",
+      "externalExamples": [
+        "wrangling",
+        "wrapping",
+        "wrestling",
+        "writing",
+        "yachting",
+        "yearning",
+        "yielding",
+        "yodelling",
+        "yowling",
+        "zoning"
+      ]
+    },
+    "2": {
+      "form": "2",
+      "display": "-er",
+      "gloss": "施事者、人或物",
+      "role": "suffix",
+      "wordCount": 1644,
+      "variants": "-er；-or",
+      "externalExamples": [
+        "actor",
+        "teacher",
+        "wrapper",
+        "wrecker",
+        "wrestler",
+        "wringer",
+        "writer",
+        "wrongdoer",
+        "zinger",
+        "zipper"
+      ]
+    },
+    "4": {
+      "form": "4",
+      "display": "-ion",
+      "gloss": "行为、过程、结果",
+      "role": "suffix",
+      "wordCount": 1443,
+      "variants": "-ion；-ation；-ition；-ction；-tion；-ission；-sion；-ption；-ution",
+      "externalExamples": [
+        "adaption",
+        "addition",
+        "elocution",
+        "evasion",
+        "information",
+        "remission",
+        "retention",
+        "suction",
+        "tabulation",
+        "television"
+      ]
+    },
+    "5": {
+      "form": "5",
+      "display": "-ly",
+      "gloss": "以…的方式；或…的",
+      "role": "suffix",
+      "wordCount": 1421,
+      "variants": "-ly",
+      "externalExamples": [
+        "wonderfully",
+        "wondrously",
+        "wordlessly",
+        "worldly",
+        "worryingly",
+        "worthily",
+        "wrongfully",
+        "wrongly",
+        "wryly",
+        "yearly"
+      ]
+    },
+    "6": {
+      "form": "6",
+      "display": "-y",
+      "gloss": "有…的、带…的；或名词/小称",
+      "role": "suffix",
+      "wordCount": 1142,
+      "variants": "-y",
+      "externalExamples": [
+        "sympathy",
+        "wobbly",
+        "woody",
+        "woolly",
+        "wordy",
+        "worthily",
+        "worthy",
+        "wrinkly",
+        "yeasty",
+        "yellowy"
+      ]
+    },
+    "7": {
+      "form": "7",
+      "display": "-al",
+      "gloss": "…的；或行为、结果",
+      "role": "suffix",
+      "wordCount": 1044,
+      "variants": "-al",
+      "externalExamples": [
+        "urinal",
+        "verbal",
+        "vestigial",
+        "virginal",
+        "visual",
+        "vocal",
+        "vocational",
+        "wherewithal",
+        "withdrawal",
+        "zoological"
+      ]
+    },
+    "8": {
+      "form": "8",
+      "display": "-s",
+      "gloss": "复数或第三人称单数",
+      "role": "suffix",
+      "wordCount": 768,
+      "variants": "-s；-es",
+      "externalExamples": [
+        "wits",
+        "woes",
+        "woollens",
+        "words",
+        "workings",
+        "works",
+        "worms",
+        "writings",
+        "years",
+        "yous"
+      ]
+    },
+    "10": {
+      "form": "10",
+      "display": "re-",
+      "gloss": "再、重新",
+      "role": "prefix",
+      "wordCount": 606,
+      "variants": "re-",
+      "externalExamples": [
+        "irrelevant",
+        "rebuild",
+        "receive",
+        "reception",
+        "replace",
+        "retain",
+        "retention",
+        "return",
+        "review",
+        "rewrite"
+      ]
+    },
+    "11": {
+      "form": "11",
+      "display": "in-",
+      "gloss": "向内、入",
+      "role": "prefix",
+      "wordCount": 567,
+      "variants": "in-；im-；il-；ir-",
+      "externalExamples": [
+        "illumination",
+        "import",
+        "include",
+        "income",
+        "inside",
+        "inspect",
+        "inspire",
+        "irresolvable",
+        "irreverence",
+        "irrevocable"
+      ]
+    },
+    "12": {
+      "form": "12",
+      "display": "-ate",
+      "gloss": "使成为；或…的、人、职位",
+      "role": "suffix",
+      "wordCount": 544,
+      "variants": "-ate",
+      "externalExamples": [
+        "educate",
+        "education",
+        "vacate",
+        "vaccinate",
+        "validate",
+        "vegetate",
+        "venerate",
+        "vertebrate",
+        "vibrate",
+        "violate"
+      ]
+    },
+    "15": {
+      "form": "15",
+      "display": "con-",
+      "gloss": "共同、一起",
+      "role": "prefix",
+      "wordCount": 453,
+      "variants": "con-；co-；com-；col-；cor-",
+      "externalExamples": [
+        "colloquially",
+        "complete",
+        "concept",
+        "construct",
+        "contain",
+        "corruptly",
+        "covey",
+        "coward",
+        "coworker",
+        "cozen"
+      ]
+    },
+    "16": {
+      "form": "16",
+      "display": "-ive",
+      "gloss": "有…倾向的、…的",
+      "role": "suffix",
+      "wordCount": 413,
+      "variants": "-ive",
+      "externalExamples": [
+        "suggestive",
+        "supermassive",
+        "supportive",
+        "transitive",
+        "unattractive",
+        "unimpressive",
+        "unproductive",
+        "unresponsive",
+        "vegetative",
+        "vituperative"
+      ]
+    },
+    "18": {
+      "form": "18",
+      "display": "-ity",
+      "gloss": "性质、状态",
+      "role": "suffix",
+      "wordCount": 385,
+      "variants": "-ity",
+      "externalExamples": [
+        "veracity",
+        "verbosity",
+        "versatility",
+        "virginity",
+        "virility",
+        "viscosity",
+        "vitality",
+        "vivacity",
+        "volatility",
+        "vulgarity"
+      ]
+    },
+    "19": {
+      "form": "19",
+      "display": "-ize",
+      "gloss": "使成为、使…化",
+      "role": "suffix",
+      "wordCount": 365,
+      "variants": "-ize；-ise",
+      "externalExamples": [
+        "treatise",
+        "valorize",
+        "vandalize",
+        "vaporize",
+        "verbalize",
+        "victimize",
+        "visualize",
+        "vocalize",
+        "vulgarize",
+        "weaponize"
+      ]
+    },
+    "22": {
+      "form": "22",
+      "display": "ex-",
+      "gloss": "出、向外",
+      "role": "prefix",
+      "wordCount": 286,
+      "variants": "ex-；e-；ef-；ec-",
+      "externalExamples": [
+        "educate",
+        "education",
+        "effort",
+        "elect",
+        "exclude",
+        "export",
+        "extend",
+        "extrude",
+        "extrusion",
+        "vasectomy"
+      ]
+    },
+    "23": {
+      "form": "23",
+      "display": "-ment",
+      "gloss": "行为、结果、状态、机构",
+      "role": "suffix",
+      "wordCount": 283,
+      "variants": "-ment",
+      "externalExamples": [
+        "retrenchment",
+        "secondment",
+        "sentiment",
+        "settlement",
+        "shipment",
+        "statement",
+        "temperament",
+        "treatment",
+        "unemployment",
+        "wonderment"
+      ]
+    },
+    "24": {
+      "form": "24",
+      "display": "-ant",
+      "gloss": "…的人/物；或…的",
+      "role": "suffix",
+      "wordCount": 261,
+      "variants": "-ant；-ent",
+      "externalExamples": [
+        "irrelevant",
+        "subsequent",
+        "triumphant",
+        "truant",
+        "unimportant",
+        "unpleasant",
+        "unrepentant",
+        "variant",
+        "vibrant",
+        "vigilant"
+      ]
+    },
+    "26": {
+      "form": "26",
+      "display": "de-",
+      "gloss": "离开、除去",
+      "role": "prefix",
+      "wordCount": 247,
+      "variants": "de-",
+      "externalExamples": [
+        "decode",
+        "deflate",
+        "defrost",
+        "detract",
+        "devaluation",
+        "devalue",
+        "devalued",
+        "devise",
+        "devoid",
+        "devolution"
+      ]
+    },
+    "28": {
+      "form": "28",
+      "display": "-ance",
+      "gloss": "行为、状态、性质",
+      "role": "suffix",
+      "wordCount": 223,
+      "variants": "-ance；-ence",
+      "externalExamples": [
+        "sustenance",
+        "temperance",
+        "tolerance",
+        "transference",
+        "utterance",
+        "valance",
+        "variance",
+        "vengeance",
+        "vigilance",
+        "violence"
+      ]
+    },
+    "32": {
+      "form": "32",
+      "display": "ad-",
+      "gloss": "向、靠近",
+      "role": "prefix",
+      "wordCount": 214,
+      "variants": "ad-；ac-；ap-；at-；as-；al-；ar-；af-；ag-",
+      "externalExamples": [
+        "accept",
+        "advocate",
+        "affinity",
+        "aggregate",
+        "almighty",
+        "apposite",
+        "arrogate",
+        "assumption",
+        "attractive",
+        "attractively"
+      ]
+    },
+    "37": {
+      "form": "37",
+      "display": "pro-",
+      "gloss": "向前、赞成、代理",
+      "role": "prefix",
+      "wordCount": 154,
+      "variants": "pro-",
+      "externalExamples": [
+        "progress",
+        "protect",
+        "providing",
+        "provision",
+        "provisional",
+        "provisions",
+        "provisory",
+        "provocation",
+        "provocative",
+        "provoke"
+      ]
+    },
+    "40": {
+      "form": "40",
+      "display": "sub-",
+      "gloss": "在下、次、亚",
+      "role": "prefix",
+      "wordCount": 142,
+      "variants": "sub-；su-；sus-；suc-；sup-；sum-；suf-",
+      "externalExamples": [
+        "submarine",
+        "subtract",
+        "subway",
+        "succeed",
+        "suffer",
+        "summons",
+        "support",
+        "suppressor",
+        "sustainably",
+        "sustenance"
+      ]
+    },
+    "49": {
+      "form": "49",
+      "display": "work",
+      "gloss": "工作",
+      "role": "root",
+      "wordCount": 112,
+      "variants": "work",
+      "externalExamples": [
+        "artwork",
+        "bodywork",
+        "brickwork",
+        "brushwork",
+        "camerawork",
+        "care worker",
+        "casework",
+        "caseworker",
+        "clockwork",
+        "co-worker",
+        "course work",
+        "coworker",
+        "do homework",
+        "do one's homework",
+        "dock worker",
+        "donkey work",
+        "earthwork",
+        "fieldwork",
+        "firework",
+        "fireworks",
+        "footwork",
+        "framework",
+        "fretwork",
+        "go to work",
+        "groundwork",
+        "guesswork",
+        "guest worker",
+        "handiwork",
+        "hard-working",
+        "health care worker",
+        "homework",
+        "homeworker",
+        "housework",
+        "ironwork",
+        "keyworker",
+        "latticework",
+        "life's work",
+        "life('s) work",
+        "local area network",
+        "masterwork",
+        "metalwork",
+        "miracle worker",
+        "needlework",
+        "network",
+        "network card",
+        "networking",
+        "neural network",
+        "office worker",
+        "old-boy network",
+        "out of work",
+        "overwork",
+        "overworked",
+        "paintwork",
+        "paperwork",
+        "patchwork",
+        "piecework",
+        "pipework",
+        "public works",
+        "rework",
+        "schoolwork",
+        "social networking",
+        "social work",
+        "social worker",
+        "spadework",
+        "steelworker",
+        "stonework",
+        "teamwork",
+        "teleworker",
+        "unworkable",
+        "voluntary work",
+        "waxwork",
+        "wickerwork",
+        "woodwork",
+        "work",
+        "work as",
+        "work from home",
+        "work of art",
+        "work surface",
+        "work week",
+        "work-in-progress",
+        "work-life balance",
+        "work-shy",
+        "workable",
+        "workaday",
+        "workbench",
+        "workbook",
+        "workday",
+        "worked up",
+        "worker",
+        "workfare",
+        "workforce",
+        "workhorse",
+        "workhouse",
+        "working",
+        "working capital",
+        "working class",
+        "working group",
+        "working men's club",
+        "working party",
+        "workload",
+        "workman",
+        "workmanlike",
+        "workmanship",
+        "workmate",
+        "workout",
+        "workplace",
+        "workroom",
+        "works",
+        "worksheet",
+        "workshop",
+        "worktop",
+        "youth worker"
+      ]
+    },
+    "51": {
+      "form": "51",
+      "display": "time",
+      "gloss": "时间",
+      "role": "root",
+      "wordCount": 105,
+      "variants": "time",
+      "externalExamples": [
+        "British Summer Time",
+        "Daylight Saving Time",
+        "FaceTime",
+        "Greenwich Mean Time",
+        "Have a good time",
+        "a long time ago",
+        "access time",
+        "air time",
+        "all-time",
+        "another time",
+        "anytime",
+        "at that time",
+        "bedtime",
+        "big time",
+        "breakfast time",
+        "closing time",
+        "daytime",
+        "dinnertime",
+        "downtime",
+        "egg timer",
+        "extra time",
+        "face-time",
+        "first-timer",
+        "full-time",
+        "full-timer",
+        "half-time",
+        "in the daytime",
+        "injury time",
+        "lead time",
+        "lifetime",
+        "local time",
+        "long-time",
+        "lunchtime",
+        "mealtime",
+        "meantime",
+        "mistime",
+        "night-time",
+        "old-time",
+        "old-timer",
+        "one-time",
+        "opening time",
+        "overtime",
+        "part-time",
+        "part-timer",
+        "pastime",
+        "peacetime",
+        "peak time",
+        "playtime",
+        "prime time",
+        "quality time",
+        "ragtime",
+        "real time",
+        "real-time",
+        "response time",
+        "run time",
+        "running time",
+        "short-time",
+        "showtime",
+        "small-time",
+        "sometime",
+        "sometimes",
+        "spare time",
+        "spend time",
+        "spend time doing sth.",
+        "spend time on sth.",
+        "springtime",
+        "standard time",
+        "summer time",
+        "suppertime",
+        "teatime",
+        "time",
+        "time and motion",
+        "time bomb",
+        "time frame",
+        "time lag",
+        "time limit",
+        "time management",
+        "time out",
+        "time signal",
+        "time signature",
+        "time slot",
+        "time switch",
+        "time trial",
+        "time waster",
+        "time zone",
+        "time-consuming",
+        "time-honoured",
+        "time-server",
+        "time-share",
+        "time-worn",
+        "timekeeper",
+        "timekeeping",
+        "timeless",
+        "timelessness",
+        "timeline",
+        "timely",
+        "timepiece",
+        "timer",
+        "timescale",
+        "timetable",
+        "timetabling",
+        "timeworn",
+        "untimely",
+        "wartime",
+        "wintertime"
+      ]
+    },
+    "53": {
+      "form": "53",
+      "display": "-ure",
+      "gloss": "行为、结果、状态",
+      "role": "suffix",
+      "wordCount": 103,
+      "variants": "-ure",
+      "externalExamples": [
+        "scripture",
+        "sculpture",
+        "seizure",
+        "stature",
+        "stricture",
+        "structure",
+        "temperature",
+        "texture",
+        "torture",
+        "venture"
+      ]
+    },
+    "54": {
+      "form": "54",
+      "display": "fac/fact/fic/fect",
+      "gloss": "做、制作",
+      "role": "root",
+      "wordCount": 100,
+      "variants": "fect；fact；fic",
+      "externalExamples": [
+        "Rh factor",
+        "affect",
+        "affectation",
+        "affected",
+        "affecting",
+        "affection",
+        "affectionate",
+        "affectionately",
+        "affections",
+        "affective",
+        "after-effect",
+        "benefactor",
+        "beneficiary",
+        "confection",
+        "confectioner",
+        "confectioner's sugar",
+        "confectionery",
+        "cost-effective",
+        "cost-effectively",
+        "cost-effectiveness",
+        "customer satisfaction",
+        "defect",
+        "defection",
+        "defective",
+        "defector",
+        "deficiency",
+        "deficient",
+        "disaffected",
+        "disaffection",
+        "disinfect",
+        "disinfectant",
+        "dissatisfaction",
+        "domino effect",
+        "effect",
+        "effective",
+        "effectively",
+        "effectiveness",
+        "effector",
+        "effects",
+        "effectual",
+        "efficiency",
+        "efficient",
+        "fact",
+        "fact of life",
+        "fact sheet",
+        "fact-finding",
+        "faction",
+        "factional",
+        "factious",
+        "factor",
+        "factory farming",
+        "factory floor",
+        "factory outlet",
+        "factory ship",
+        "factual",
+        "greenhouse effect",
+        "ill effects",
+        "imperfect",
+        "imperfection",
+        "imperfectly",
+        "ineffective",
+        "ineffectiveness",
+        "infect",
+        "infected",
+        "infection",
+        "infectious",
+        "infective",
+        "job satisfaction",
+        "malefactor",
+        "maleficent",
+        "matter-of-fact",
+        "matter-of-factly",
+        "officious",
+        "past perfect",
+        "perfect",
+        "perfect pitch",
+        "perfection",
+        "perfectionism",
+        "perfectionist",
+        "perfectly",
+        "placebo effect",
+        "prefect",
+        "prefecture",
+        "present perfect",
+        "proficiency",
+        "putrefaction",
+        "refectory",
+        "rhesus factor",
+        "ripple effect",
+        "satisfaction",
+        "satisfactorily",
+        "satisfactory",
+        "self-satisfaction",
+        "side-effect",
+        "sound effect",
+        "special effect",
+        "stupefaction",
+        "sufficiency",
+        "unification",
+        "unsatisfactory"
+      ]
+    },
+    "62": {
+      "form": "62",
+      "display": "duc/duct",
+      "gloss": "引导",
+      "role": "root",
+      "wordCount": 90,
+      "variants": "duc；duct；duce",
+      "externalExamples": [
+        "abduct",
+        "abduction",
+        "abductor",
+        "adduce",
+        "adult education",
+        "by-product",
+        "byproduct",
+        "co-educational",
+        "code of conduct",
+        "conducive",
+        "conduct",
+        "conducted tour",
+        "conduction",
+        "conductive",
+        "conductivity",
+        "conductor",
+        "continuing education",
+        "counter-productive",
+        "counterproductive",
+        "dairy product",
+        "deduce",
+        "deduct",
+        "deduction",
+        "deductive",
+        "ducal",
+        "duct",
+        "duct tape",
+        "educate",
+        "educated",
+        "educated guess",
+        "education",
+        "educational",
+        "educational psychologist",
+        "educational psychology",
+        "educationalist",
+        "educationally",
+        "educationist",
+        "educative",
+        "educator",
+        "end product",
+        "further education",
+        "gross domestic product",
+        "gross national product",
+        "higher education",
+        "induce",
+        "induct",
+        "induction",
+        "inductive",
+        "introduce",
+        "introductory",
+        "lean production",
+        "lightning conductor",
+        "mass production",
+        "mass-produce",
+        "milk product",
+        "misconduct",
+        "physical education",
+        "post-production",
+        "produce",
+        "product",
+        "product line",
+        "product placement",
+        "production",
+        "production line",
+        "productive",
+        "productively",
+        "productivity",
+        "re-educate",
+        "re-education",
+        "reduce",
+        "reduction",
+        "reductionist",
+        "reproduction",
+        "reproductive",
+        "safe conduct",
+        "seduce",
+        "seduction",
+        "seductive",
+        "seductively",
+        "self-educated",
+        "semiconductor",
+        "sex education",
+        "special education",
+        "superconductivity",
+        "superconductor",
+        "tax-deductible",
+        "traduce",
+        "uneducated",
+        "unproductive",
+        "viaduct"
+      ]
+    },
+    "66": {
+      "form": "66",
+      "display": "inter-",
+      "gloss": "在…之间",
+      "role": "prefix",
+      "wordCount": 87,
+      "variants": "inter-",
+      "externalExamples": [
+        "interspersed",
+        "interstate",
+        "interstellar",
+        "intertwine",
+        "intervene",
+        "intervening",
+        "intervention",
+        "interview",
+        "interweave",
+        "interweb"
+      ]
+    },
+    "71": {
+      "form": "71",
+      "display": "cap/cept/ceive",
+      "gloss": "拿、取",
+      "role": "root",
+      "wordCount": 80,
+      "variants": "cap；-cept；-ceive；capt；ceptor；cipate；cipient；incipi",
+      "externalExamples": [
+        "Received Pronunciation",
+        "accept",
+        "anticipate",
+        "capability",
+        "captivate",
+        "captivating",
+        "captive",
+        "captive breeding",
+        "captivity",
+        "captor",
+        "capture",
+        "conceivable",
+        "conceivably",
+        "conceive",
+        "concept",
+        "conception",
+        "conceptual",
+        "contraception",
+        "contraceptive",
+        "deceive",
+        "deception",
+        "deceptive",
+        "deceptively",
+        "except",
+        "excepted",
+        "excepting",
+        "exception",
+        "exceptionable",
+        "exceptional",
+        "exceptionally",
+        "extra-sensory perception",
+        "ill-conceived",
+        "inception",
+        "incipient",
+        "inconceivable",
+        "intercept",
+        "interception",
+        "interceptor",
+        "knee-capping",
+        "kneecap",
+        "madcap",
+        "misconceived",
+        "misconception",
+        "nightcap",
+        "nuclear capability",
+        "perceive",
+        "perceptible",
+        "perception",
+        "perceptive",
+        "perceptively",
+        "perceptiveness",
+        "perceptual",
+        "precept",
+        "preconceived",
+        "preconception",
+        "rate-cap",
+        "rate-capping",
+        "recap",
+        "recapture",
+        "receive",
+        "received",
+        "receiver",
+        "receivership",
+        "receptacle",
+        "reception",
+        "reception centre",
+        "reception class",
+        "reception room",
+        "receptionist",
+        "receptive",
+        "receptiveness",
+        "receptivity",
+        "receptor",
+        "recipient",
+        "self-deception",
+        "snow-capped",
+        "susceptible",
+        "toecap",
+        "unexceptionable",
+        "unexceptional"
+      ]
+    },
+    "78": {
+      "form": "78",
+      "display": "-er",
+      "gloss": "比较级（更…）",
+      "role": "suffix",
+      "wordCount": 74,
+      "variants": "-er",
+      "externalExamples": [
+        "commoner",
+        "dimmer",
+        "earlier",
+        "freer",
+        "fresher",
+        "greater",
+        "higher",
+        "later",
+        "lower",
+        "slimmer"
+      ]
+    },
+    "86": {
+      "form": "86",
+      "display": "act",
+      "gloss": "行动",
+      "role": "root",
+      "wordCount": 70,
+      "variants": "act",
+      "externalExamples": [
+        "Trade Descriptions Act",
+        "act",
+        "act as",
+        "act of God",
+        "acting",
+        "action film",
+        "action movie",
+        "action replay",
+        "actionable",
+        "activate",
+        "activation",
+        "active",
+        "active duty",
+        "active service",
+        "actively",
+        "activism",
+        "activist",
+        "activities",
+        "activity",
+        "actor",
+        "affirmative action",
+        "attention deficit hyperactivity disorder",
+        "balancing act",
+        "chain reaction",
+        "character actor",
+        "class action",
+        "counteract",
+        "deactivate",
+        "delayed action",
+        "direct action",
+        "double act",
+        "enact",
+        "enactment",
+        "fast-breeder reactor",
+        "hyperactive",
+        "hyperactivity",
+        "inaction",
+        "inactive",
+        "inactivity",
+        "industrial action",
+        "interact",
+        "interaction",
+        "interactive",
+        "interactivity",
+        "juggling act",
+        "nuclear reactor",
+        "overact",
+        "overactive",
+        "overreact",
+        "play-act",
+        "play-acting",
+        "proactive",
+        "psychoactive",
+        "radioactive",
+        "radioactivity",
+        "re-enact",
+        "re-enactment",
+        "react",
+        "reaction",
+        "reactionary",
+        "reactions",
+        "reactivate",
+        "reactive",
+        "reactor",
+        "reenact",
+        "retroactive",
+        "retroactively",
+        "take action",
+        "transact",
+        "transaction"
+      ]
+    },
+    "87": {
+      "form": "87",
+      "display": "play",
+      "gloss": "玩",
+      "role": "root",
+      "wordCount": 70,
+      "variants": "play",
+      "externalExamples": [
+        "CD player",
+        "MP3 player",
+        "Play-Doh",
+        "action replay",
+        "adventure playground",
+        "airplay",
+        "ballplayer",
+        "cassette player",
+        "display",
+        "downplay",
+        "fair play",
+        "foreplay",
+        "foul play",
+        "gameplay",
+        "horseplay",
+        "instant replay",
+        "interplay",
+        "key player",
+        "match play",
+        "multiplayer",
+        "nativity play",
+        "outplay",
+        "overplay",
+        "play",
+        "play a role",
+        "play an important role",
+        "play chess",
+        "play on words",
+        "play park",
+        "play the drums",
+        "play the piano",
+        "play the role of",
+        "play the violin",
+        "play-act",
+        "play-acting",
+        "play-off",
+        "playback",
+        "playboy",
+        "player",
+        "player piano",
+        "player-manager",
+        "playful",
+        "playfully",
+        "playfulness",
+        "playground",
+        "playgroup",
+        "playhouse",
+        "playing card",
+        "playing field",
+        "playlist",
+        "playmate",
+        "playoff",
+        "playpen",
+        "playroom",
+        "playschool",
+        "plaything",
+        "playtime",
+        "playwright",
+        "plug-and-play",
+        "power play",
+        "record player",
+        "replay",
+        "role play",
+        "role playing",
+        "screenplay",
+        "tape player",
+        "team player",
+        "underplay",
+        "unplayable",
+        "wordplay"
+      ]
+    },
+    "98": {
+      "form": "98",
+      "display": "-ship",
+      "gloss": "身份、关系、技能、状态",
+      "role": "suffix",
+      "wordCount": 61,
+      "variants": "-ship",
+      "externalExamples": [
+        "relationship",
+        "salesmanship",
+        "scholarship",
+        "seamanship",
+        "showmanship",
+        "sponsorship",
+        "stewardship",
+        "township",
+        "troopship",
+        "workmanship"
+      ]
+    },
+    "102": {
+      "form": "102",
+      "display": "a-",
+      "gloss": "非、无",
+      "role": "prefix",
+      "wordCount": 59,
+      "variants": "a-",
+      "externalExamples": [
+        "available",
+        "avenge",
+        "avenger",
+        "avocation",
+        "avow",
+        "avowed",
+        "avowedly",
+        "await",
+        "awoke",
+        "awoken"
+      ]
+    },
+    "112": {
+      "form": "112",
+      "display": "ceed/cede/cess",
+      "gloss": "走、进",
+      "role": "root",
+      "wordCount": 55,
+      "variants": "ceed；cess；cede；ced",
+      "externalExamples": [
+        "accede",
+        "access",
+        "accessorize",
+        "accessory",
+        "antecedent",
+        "cede",
+        "cessation",
+        "cesspit",
+        "cesspool",
+        "concede",
+        "concession",
+        "concessionaire",
+        "concessionary",
+        "concessioner",
+        "concessive clause",
+        "data processing",
+        "exceed",
+        "excess",
+        "excess baggage",
+        "excessive",
+        "excessively",
+        "food processor",
+        "incessant",
+        "incessantly",
+        "intercede",
+        "intercession",
+        "microprocessor",
+        "parallel processing",
+        "peace process",
+        "precede",
+        "procedure",
+        "proceed",
+        "process",
+        "processed cheese",
+        "processing",
+        "procession",
+        "processional",
+        "processor",
+        "recede",
+        "recess",
+        "recessed",
+        "recession",
+        "recessional",
+        "recessionary",
+        "recessive",
+        "secede",
+        "secession",
+        "secessionist",
+        "succeed",
+        "success",
+        "succession",
+        "successive",
+        "successor",
+        "word processing",
+        "word processor"
+      ]
+    },
+    "131": {
+      "form": "131",
+      "display": "direct",
+      "gloss": "径直的",
+      "role": "root",
+      "wordCount": 48,
+      "variants": "direct",
+      "externalExamples": [
+        "board of directors",
+        "direct action",
+        "direct current",
+        "direct debit",
+        "direct discourse",
+        "direct hit",
+        "direct mail",
+        "direct marketing",
+        "direct object",
+        "direct rule",
+        "direct speech",
+        "direct tax",
+        "direct taxation",
+        "direction",
+        "directional",
+        "directionless",
+        "directions",
+        "directive",
+        "directly",
+        "directness",
+        "director",
+        "director general",
+        "directorate",
+        "directorial",
+        "directorship",
+        "directory",
+        "directory enquiries",
+        "ex-directory",
+        "funeral director",
+        "in all directions",
+        "indirect",
+        "indirect discourse",
+        "indirect object",
+        "indirect question",
+        "indirect speech",
+        "indirect tax",
+        "indirect taxation",
+        "indirectly",
+        "managing director",
+        "misdirect",
+        "misdirected",
+        "music director",
+        "musical director",
+        "redirect",
+        "redirection",
+        "sense of direction",
+        "stage direction",
+        "telephone directory"
+      ]
+    },
+    "134": {
+      "form": "134",
+      "display": "port",
+      "gloss": "运、带",
+      "role": "root",
+      "wordCount": 47,
+      "variants": "port",
+      "externalExamples": [
+        "airport",
+        "airport novel",
+        "airport tax",
+        "car port",
+        "comport",
+        "cub reporter",
+        "deport",
+        "deportation",
+        "deportee",
+        "deportment",
+        "disport",
+        "export",
+        "exportable",
+        "exporter",
+        "free port",
+        "import",
+        "importance",
+        "important",
+        "importation",
+        "importer",
+        "night porter",
+        "passport",
+        "port",
+        "port of call",
+        "portability",
+        "portable",
+        "porter",
+        "portfolio",
+        "porthole",
+        "portly",
+        "report",
+        "report card",
+        "report structure",
+        "reportage",
+        "reported clause",
+        "reported question",
+        "reported speech",
+        "reportedly",
+        "reporter",
+        "reporting",
+        "reporting clause",
+        "seaport",
+        "serial port",
+        "support",
+        "transport",
+        "transportation",
+        "transporter"
+      ]
+    },
+    "138": {
+      "form": "138",
+      "display": "ject",
+      "gloss": "投、掷",
+      "role": "root",
+      "wordCount": 45,
+      "variants": "-ject；ject",
+      "externalExamples": [
+        "abject",
+        "adjective",
+        "conjecture",
+        "conscientious objector",
+        "deject",
+        "dejected",
+        "dejectedly",
+        "dejection",
+        "direct object",
+        "eject",
+        "ejection",
+        "ejector seat",
+        "fuel injection",
+        "housing project",
+        "indirect object",
+        "inject",
+        "injection",
+        "interject",
+        "interjection",
+        "object",
+        "object lesson",
+        "object-oriented",
+        "objectify",
+        "objection",
+        "objectionable",
+        "objective",
+        "objectively",
+        "objectivity",
+        "objector",
+        "overhead projector",
+        "project",
+        "projectile",
+        "projection",
+        "projectionist",
+        "projector",
+        "reject",
+        "rejection",
+        "sex object",
+        "subject",
+        "subject matter",
+        "subjection",
+        "subjective",
+        "subjectively",
+        "subjectivity",
+        "trajectory"
+      ]
+    },
+    "144": {
+      "form": "144",
+      "display": "nation",
+      "gloss": "国家",
+      "role": "root",
+      "wordCount": 44,
+      "variants": "nation",
+      "externalExamples": [
+        "Hangzhou National Tea Museum",
+        "International Labor Day",
+        "International Museum of Toilets",
+        "National Basketball Association",
+        "National Curriculum",
+        "National Day",
+        "National Guard",
+        "National Guardsman",
+        "National Health Service",
+        "National Science Museum",
+        "United Nations",
+        "Yellowstone National Park",
+        "denationalization",
+        "denationalize",
+        "gross national product",
+        "international",
+        "international relations",
+        "international space station",
+        "internationalism",
+        "internationalist",
+        "internationalization",
+        "internationalize",
+        "internationally",
+        "multinational",
+        "nation",
+        "nation-building",
+        "nation-state",
+        "national",
+        "national anthem",
+        "national government",
+        "national insurance",
+        "national park",
+        "national service",
+        "nationalise",
+        "nationalism",
+        "nationalist",
+        "nationalistic",
+        "nationality",
+        "nationalization",
+        "nationalize",
+        "nationally",
+        "nationhood",
+        "nationwide",
+        "supranational"
+      ]
+    },
+    "145": {
+      "form": "145",
+      "display": "plic/plex/ply",
+      "gloss": "折、重叠",
+      "role": "root",
+      "wordCount": 44,
+      "variants": "plic；ply；plex；pli",
+      "externalExamples": [
+        "Oedipus complex",
+        "Wireless Application Protocol",
+        "accomplice",
+        "applicable",
+        "applicant",
+        "application",
+        "applicator",
+        "apply",
+        "complex",
+        "complexion",
+        "complexities",
+        "complexity",
+        "compliant",
+        "complicate",
+        "complicity",
+        "compliment",
+        "comply",
+        "duplicate",
+        "duplication",
+        "duplicity",
+        "explicable",
+        "explicate",
+        "explication",
+        "guilt complex",
+        "implicate",
+        "imply",
+        "inferiority complex",
+        "misapplication",
+        "multiplex",
+        "multiply",
+        "perplex",
+        "planning application",
+        "pliable",
+        "pliant",
+        "pliers",
+        "ply",
+        "replica",
+        "replicate",
+        "replication",
+        "reply",
+        "suppliant",
+        "supplicant",
+        "supplication",
+        "supply"
+      ]
+    },
+    "152": {
+      "form": "152",
+      "display": "person",
+      "gloss": "人",
+      "role": "root",
+      "wordCount": 43,
+      "variants": "person",
+      "externalExamples": [
+        "Congressperson",
+        "business person",
+        "chairperson",
+        "depersonalize",
+        "displaced person",
+        "dramatis personae",
+        "first person",
+        "impersonal",
+        "impersonally",
+        "impersonate",
+        "impersonation",
+        "impersonator",
+        "interpersonal",
+        "lay person",
+        "layperson",
+        "missing person",
+        "person",
+        "person-to-person",
+        "persona",
+        "persona non grata",
+        "personable",
+        "personage",
+        "personal",
+        "personal assistant",
+        "personal best",
+        "personal column",
+        "personal computer",
+        "personal digital assistant",
+        "personal organizer",
+        "personal pronoun",
+        "personal space",
+        "personal stereo",
+        "personality",
+        "personalize",
+        "personalized",
+        "personally",
+        "personals",
+        "personify",
+        "salesperson",
+        "second person",
+        "split personality",
+        "spokesperson",
+        "third person"
+      ]
+    },
+    "157": {
+      "form": "157",
+      "display": "stru/struct",
+      "gloss": "建造、结构",
+      "role": "root",
+      "wordCount": 42,
+      "variants": "stru；struct；stroy",
+      "externalExamples": [
+        "construct",
+        "construction",
+        "constructionist",
+        "constructive",
+        "constructive dismissal",
+        "constructively",
+        "constructor",
+        "deconstruct",
+        "destroy",
+        "destroyer",
+        "destruction",
+        "destructive",
+        "destructively",
+        "destructiveness",
+        "infrastructure",
+        "instruct",
+        "instruction",
+        "instructional",
+        "instructions",
+        "instructive",
+        "instructor",
+        "instrument",
+        "microstructure",
+        "obstruct",
+        "reconstruct",
+        "reconstruction",
+        "reconstructive",
+        "report structure",
+        "restructure",
+        "restructuring",
+        "self-destruct",
+        "self-destructive",
+        "soul-destroying",
+        "structural",
+        "structural engineer",
+        "structuralism",
+        "structuralist",
+        "structurally",
+        "structure",
+        "structured",
+        "superstructure",
+        "weapons of mass destruction"
+      ]
+    },
+    "174": {
+      "form": "174",
+      "display": "stand",
+      "gloss": "站立",
+      "role": "root",
+      "wordCount": 39,
+      "variants": "stand",
+      "externalExamples": [
+        "Mexican stand-off",
+        "bandstand",
+        "bystander",
+        "free-standing",
+        "grandstand",
+        "grandstanding",
+        "handstand",
+        "long-standing",
+        "music stand",
+        "newspaper stand",
+        "newsstand",
+        "night stand",
+        "one-night stand",
+        "reviewing stand",
+        "self-standing",
+        "stand",
+        "stand up",
+        "stand-alone",
+        "stand-in",
+        "stand-off",
+        "stand-offish",
+        "stand-up",
+        "standby",
+        "standing",
+        "standing joke",
+        "standing order",
+        "standing ovation",
+        "standing room",
+        "standout",
+        "standpipe",
+        "standpoint",
+        "standstill",
+        "taxi stand",
+        "understand",
+        "understanding",
+        "understood",
+        "washstand",
+        "withstand",
+        "witness stand"
+      ]
+    },
+    "213": {
+      "form": "213",
+      "display": "centre",
+      "gloss": "(会议、活动、服务等的)中心",
+      "role": "root",
+      "wordCount": 34,
+      "variants": "centre",
+      "externalExamples": [
+        "Central Park",
+        "call centre",
+        "central",
+        "central heating",
+        "central nervous system",
+        "central reservation",
+        "centrality",
+        "centrally",
+        "centrally heated",
+        "centre",
+        "centre of gravity",
+        "centre stage",
+        "centre-forward",
+        "centred",
+        "centrefold",
+        "centrepiece",
+        "centrist",
+        "city centre",
+        "community centre",
+        "detention centre",
+        "epicentre",
+        "garden centre",
+        "health centre",
+        "in the centre of",
+        "job centre",
+        "left-of-centre",
+        "leisure centre",
+        "nerve centre",
+        "off-centre",
+        "reception centre",
+        "remand centre",
+        "right-of-centre",
+        "self-centred",
+        "shopping centre"
+      ]
+    },
+    "220": {
+      "form": "220",
+      "display": "-ee",
+      "gloss": "受动者、人",
+      "role": "suffix",
+      "wordCount": 33,
+      "variants": "-ee",
+      "externalExamples": [
+        "interviewee",
+        "jubilee",
+        "licensee",
+        "nominee",
+        "payee",
+        "referee",
+        "refugee",
+        "subcommittee",
+        "trainee",
+        "trustee"
+      ]
+    },
+    "239": {
+      "form": "239",
+      "display": "scrib/script",
+      "gloss": "写",
+      "role": "root",
+      "wordCount": 32,
+      "variants": "script；scribe",
+      "externalExamples": [
+        "Trade Descriptions Act",
+        "ascribe",
+        "circumscribe",
+        "conscript",
+        "conscription",
+        "describe",
+        "description",
+        "descriptive",
+        "inscribe",
+        "inscription",
+        "job description",
+        "nondescript",
+        "oversubscribed",
+        "postscript",
+        "prescribe",
+        "prescription",
+        "prescriptive",
+        "proscribe",
+        "proscription",
+        "repeat prescription",
+        "scribe",
+        "script",
+        "scripted",
+        "scriptural",
+        "scripture",
+        "scriptwriter",
+        "subscribe",
+        "subscriber",
+        "subscription",
+        "transcript",
+        "typescript",
+        "unsubscribe"
+      ]
+    },
+    "241": {
+      "form": "241",
+      "display": "social",
+      "gloss": "社会的",
+      "role": "root",
+      "wordCount": 32,
+      "variants": "social",
+      "externalExamples": [
+        "anti-social",
+        "social",
+        "social chapter",
+        "social climber",
+        "social climbing",
+        "social club",
+        "social democracy",
+        "social democratic",
+        "social exclusion",
+        "social gaming",
+        "social housing",
+        "social inclusion",
+        "social life",
+        "social media",
+        "social networking",
+        "social order",
+        "social science",
+        "social scientist",
+        "social security",
+        "social services",
+        "social studies",
+        "social work",
+        "social worker",
+        "socialisation",
+        "socialise",
+        "socialism",
+        "socialist",
+        "socialite",
+        "socialization",
+        "socialize",
+        "socially",
+        "unsocial"
+      ]
+    },
+    "256": {
+      "form": "256",
+      "display": "like",
+      "gloss": "喜欢；或像",
+      "role": "root",
+      "wordCount": 31,
+      "variants": "like",
+      "externalExamples": [
+        "alike",
+        "birdlike",
+        "businesslike",
+        "childlike",
+        "dislike",
+        "dreamlike",
+        "feel like",
+        "godlike",
+        "just like",
+        "ladylike",
+        "lifelike",
+        "likable",
+        "like",
+        "like-minded",
+        "likeable",
+        "likelihood",
+        "likely",
+        "liken",
+        "likeness",
+        "likes",
+        "likewise",
+        "liking",
+        "lookalike",
+        "rock-like",
+        "soundalike",
+        "suchlike",
+        "unlike",
+        "unlikely",
+        "warlike",
+        "workmanlike",
+        "would like"
+      ]
+    },
+    "257": {
+      "form": "257",
+      "display": "mit/miss",
+      "gloss": "送、发",
+      "role": "root",
+      "wordCount": 31,
+      "variants": "mit；miss；mitt",
+      "externalExamples": [
+        "High Commission",
+        "High Commissioner",
+        "admit",
+        "commission",
+        "commissioner",
+        "commit",
+        "committee",
+        "constructive dismissal",
+        "decommission",
+        "dismiss",
+        "dismissal",
+        "dismissively",
+        "emissary",
+        "enmity",
+        "hit and miss",
+        "hit or miss",
+        "missing",
+        "missing link",
+        "missing person",
+        "missis",
+        "mitt",
+        "near miss",
+        "non-commissioned",
+        "permit",
+        "remiss",
+        "remit",
+        "select committee",
+        "subcommittee",
+        "summit",
+        "transmit",
+        "unfair dismissal"
+      ]
+    },
+    "258": {
+      "form": "258",
+      "display": "move",
+      "gloss": "（使）移动",
+      "role": "root",
+      "wordCount": 31,
+      "variants": "move",
+      "externalExamples": [
+        "B-movie",
+        "action movie",
+        "earth-moving",
+        "false move",
+        "go to the movies",
+        "immovable",
+        "movable",
+        "move",
+        "moveable",
+        "moved",
+        "movement",
+        "movements",
+        "mover",
+        "movie",
+        "movie house",
+        "movie star",
+        "movie theater",
+        "moviegoer",
+        "movies",
+        "moving",
+        "moving picture",
+        "people mover",
+        "pincer movement",
+        "prime mover",
+        "removable",
+        "removal",
+        "removal man",
+        "remove",
+        "removed",
+        "remover",
+        "women's movement"
+      ]
+    },
+    "260": {
+      "form": "260",
+      "display": "organ",
+      "gloss": "机构、器官",
+      "role": "root",
+      "wordCount": 31,
+      "variants": "organ",
+      "externalExamples": [
+        "World Trade Organization",
+        "barrel organ",
+        "disorganization",
+        "disorganize",
+        "disorganized",
+        "inorganic",
+        "micro-organism",
+        "microorganism",
+        "mouth organ",
+        "non-governmental organization",
+        "organ",
+        "organ grinder",
+        "organdie",
+        "organic",
+        "organically",
+        "organisation",
+        "organisational",
+        "organise",
+        "organiser",
+        "organism",
+        "organist",
+        "organization",
+        "organizational",
+        "organize",
+        "organized",
+        "organized crime",
+        "organizer",
+        "personal organizer",
+        "reorganization",
+        "reorganize",
+        "sense organ"
+      ]
+    },
+    "277": {
+      "form": "277",
+      "display": "office",
+      "gloss": "办公室",
+      "role": "root",
+      "wordCount": 30,
+      "variants": "office",
+      "externalExamples": [
+        "Foreign Office",
+        "Home Office",
+        "booking office",
+        "box office",
+        "chief executive officer",
+        "commanding officer",
+        "lost and found office",
+        "office",
+        "office boy",
+        "office hours",
+        "office worker",
+        "office-holder",
+        "officer",
+        "official",
+        "officialdom",
+        "officiate",
+        "petty officer",
+        "pilot officer",
+        "police officer",
+        "post office",
+        "post office box",
+        "press officer",
+        "probation officer",
+        "register office",
+        "registry office",
+        "returning officer",
+        "safety officer",
+        "sorting office",
+        "staff officer",
+        "warrant officer"
+      ]
+    },
+    "297": {
+      "form": "297",
+      "display": "relate",
+      "gloss": "涉及",
+      "role": "root",
+      "wordCount": 29,
+      "variants": "relate",
+      "externalExamples": [
+        "blood relation",
+        "correlate",
+        "correlation",
+        "correlative",
+        "customer relations",
+        "earnings-related",
+        "industrial relations",
+        "international relations",
+        "interrelate",
+        "interrelationship",
+        "labour relations",
+        "love-hate relationship",
+        "performance-related pay",
+        "poor relation",
+        "public relations",
+        "race relations",
+        "relate",
+        "related",
+        "related to",
+        "relation",
+        "relationship",
+        "relative",
+        "relative clause",
+        "relative pronoun",
+        "relatively",
+        "relativism",
+        "relativist",
+        "relativistic",
+        "relativity"
+      ]
+    },
+    "301": {
+      "form": "301",
+      "display": "tend/tens",
+      "gloss": "伸、张",
+      "role": "root",
+      "wordCount": 29,
+      "variants": "tend；tent；tens",
+      "externalExamples": [
+        "attend",
+        "attention",
+        "bartender",
+        "contend",
+        "distend",
+        "distended",
+        "distension",
+        "extend",
+        "extendable",
+        "extended",
+        "extended family",
+        "extension",
+        "extensive",
+        "extensively",
+        "intend",
+        "intended",
+        "intensification",
+        "intention",
+        "intentional",
+        "intentionally",
+        "pretend",
+        "superintend",
+        "superintendent",
+        "tend",
+        "tendency",
+        "tent",
+        "tented",
+        "unintentional",
+        "well-intentioned"
+      ]
+    },
+    "302": {
+      "form": "302",
+      "display": "turn",
+      "gloss": "转动",
+      "role": "root",
+      "wordCount": 29,
+      "variants": "turn",
+      "externalExamples": [
+        "U-turn",
+        "about-turn",
+        "downturn",
+        "overturn",
+        "return",
+        "star turn",
+        "three-point turn",
+        "turn",
+        "turn left",
+        "turn right",
+        "turn signal",
+        "turn-off",
+        "turn-on",
+        "turn-up",
+        "turnabout",
+        "turnaround",
+        "turncoat",
+        "turned out",
+        "turning",
+        "turning point",
+        "turnout",
+        "turnover",
+        "turnpike",
+        "turnround",
+        "turnstile",
+        "turntable",
+        "turn…into…",
+        "upturn",
+        "upturned"
+      ]
+    },
+    "345": {
+      "form": "345",
+      "display": "manage",
+      "gloss": "管理",
+      "role": "root",
+      "wordCount": 26,
+      "variants": "manage",
+      "externalExamples": [
+        "anger management",
+        "bank manager",
+        "change management",
+        "crisis management",
+        "line manager",
+        "man management",
+        "manage",
+        "manageable",
+        "management",
+        "management buyout",
+        "management consultant",
+        "manager",
+        "manageress",
+        "managerial",
+        "managing director",
+        "middle management",
+        "mismanage",
+        "mismanagement",
+        "player-manager",
+        "risk management",
+        "road manager",
+        "stage manager",
+        "stage-manage",
+        "time management",
+        "total quality management",
+        "unmanageable"
+      ]
+    },
+    "349": {
+      "form": "349",
+      "display": "real",
+      "gloss": "真的",
+      "role": "root",
+      "wordCount": 26,
+      "variants": "real",
+      "externalExamples": [
+        "magic realism",
+        "real",
+        "real ale",
+        "real estate",
+        "real life",
+        "real property",
+        "real time",
+        "real world",
+        "real-time",
+        "realism",
+        "realist",
+        "realistic",
+        "realistically",
+        "reality",
+        "reality TV",
+        "reality check",
+        "really",
+        "surreal",
+        "surrealism",
+        "surrealist",
+        "surrealistic",
+        "unreal",
+        "unrealistic",
+        "unrealistically",
+        "unreality",
+        "virtual reality"
+      ]
+    },
+    "356": {
+      "form": "356",
+      "display": "ven/vent",
+      "gloss": "来",
+      "role": "root",
+      "wordCount": 26,
+      "variants": "ven；vent",
+      "externalExamples": [
+        "Advent",
+        "advent",
+        "adventurous",
+        "circumvent",
+        "circumvention",
+        "convenience",
+        "convenient",
+        "convent",
+        "convention",
+        "coven",
+        "evening",
+        "event",
+        "invent",
+        "invention",
+        "inventive",
+        "inventiveness",
+        "inventor",
+        "inventory",
+        "prevent",
+        "provenance",
+        "reinvent",
+        "solvent",
+        "solvent abuse",
+        "vent",
+        "ventriloquist",
+        "venture"
+      ]
+    },
+    "373": {
+      "form": "373",
+      "display": "politic",
+      "gloss": "明智的",
+      "role": "root",
+      "wordCount": 25,
+      "variants": "politic",
+      "externalExamples": [
+        "apolitical",
+        "body politic",
+        "geopolitical",
+        "impolitic",
+        "party political",
+        "party political broadcast",
+        "politic",
+        "political",
+        "political asylum",
+        "political correctness",
+        "political economy",
+        "political incorrectness",
+        "political prisoner",
+        "political science",
+        "political scientist",
+        "politically",
+        "politically correct",
+        "politically incorrect",
+        "politician",
+        "politicization",
+        "politicize",
+        "politicized",
+        "politicking",
+        "politico",
+        "socio-political"
+      ]
+    },
+    "381": {
+      "form": "381",
+      "display": "away",
+      "gloss": "离",
+      "role": "root",
+      "wordCount": 24,
+      "variants": "away",
+      "externalExamples": [
+        "away",
+        "breakaway",
+        "castaway",
+        "cutaway",
+        "far away from",
+        "faraway",
+        "fire away",
+        "flyaway",
+        "getaway",
+        "giveaway",
+        "hideaway",
+        "keep away from",
+        "keep sb. away",
+        "keep sth. away",
+        "keep…away from",
+        "runaway",
+        "soaraway",
+        "stay away from",
+        "stowaway",
+        "straight away",
+        "sweep away",
+        "takeaway",
+        "tearaway",
+        "throwaway"
+      ]
+    },
+    "483": {
+      "form": "483",
+      "display": "record",
+      "gloss": "（文字或影像）记录，记载",
+      "role": "root",
+      "wordCount": 21,
+      "variants": "record",
+      "externalExamples": [
+        "break the record",
+        "cassette recorder",
+        "digital recording",
+        "flight recorder",
+        "off-the-record",
+        "pre-recorded",
+        "prerecorded",
+        "record",
+        "record holder",
+        "record player",
+        "record-breaker",
+        "record-breaking",
+        "recordable",
+        "recorded delivery",
+        "recorder",
+        "recording",
+        "tape recorder",
+        "tape recording",
+        "tape-record",
+        "track record",
+        "video recorder"
+      ]
+    },
+    "491": {
+      "form": "491",
+      "display": "train",
+      "gloss": "火车",
+      "role": "root",
+      "wordCount": 21,
+      "variants": "train",
+      "externalExamples": [
+        "basic training",
+        "boat train",
+        "by train",
+        "circuit training",
+        "entrain",
+        "freight train",
+        "goods train",
+        "gravy train",
+        "potty trained",
+        "potty training",
+        "retrain",
+        "tilting train",
+        "toilet trained",
+        "toilet training",
+        "train",
+        "trainee",
+        "trainer",
+        "training",
+        "training camp",
+        "training shoe",
+        "weight training"
+      ]
+    },
+    "509": {
+      "form": "509",
+      "display": "letter",
+      "gloss": "信",
+      "role": "root",
+      "wordCount": 20,
+      "variants": "letter",
+      "externalExamples": [
+        "begging letter",
+        "block letters",
+        "capital letter",
+        "chain letter",
+        "cover letter",
+        "covering letter",
+        "dead letter",
+        "four-letter word",
+        "letter",
+        "letter bomb",
+        "letter of credit",
+        "letterbox",
+        "lettered",
+        "letterhead",
+        "lettering",
+        "love letter",
+        "newsletter",
+        "open letter",
+        "poison-pen letter",
+        "red-letter day"
+      ]
+    },
+    "511": {
+      "form": "511",
+      "display": "part",
+      "gloss": "部分",
+      "role": "root",
+      "wordCount": 20,
+      "variants": "part；part-",
+      "externalExamples": [
+        "bit part",
+        "compartment",
+        "counterpart",
+        "depart",
+        "department",
+        "impart",
+        "part",
+        "part exchange",
+        "part of speech",
+        "part way",
+        "part-",
+        "part-time",
+        "part-timer",
+        "parting",
+        "parting shot",
+        "partition",
+        "partly",
+        "private parts",
+        "spare part",
+        "tripartite"
+      ]
+    },
+    "546": {
+      "form": "546",
+      "display": "special",
+      "gloss": "特别的",
+      "role": "root",
+      "wordCount": 19,
+      "variants": "special",
+      "externalExamples": [
+        "Special Branch",
+        "especial",
+        "especially",
+        "special",
+        "special education",
+        "special effect",
+        "special needs",
+        "special offer",
+        "special pleading",
+        "special school",
+        "specialise",
+        "specialism",
+        "specialist",
+        "speciality",
+        "specialization",
+        "specialize",
+        "specialized",
+        "specially",
+        "specialty"
+      ]
+    },
+    "590": {
+      "form": "590",
+      "display": "account",
+      "gloss": "（银行等的）账户",
+      "role": "root",
+      "wordCount": 17,
+      "variants": "account",
+      "externalExamples": [
+        "account",
+        "accountability",
+        "accountable",
+        "accountancy",
+        "accountant",
+        "accounting",
+        "bank account",
+        "capital account",
+        "checking account",
+        "cost accounting",
+        "creative accounting",
+        "current account",
+        "deposit account",
+        "expense account",
+        "no-account",
+        "unaccountable",
+        "unaccountably"
+      ]
+    },
+    "630": {
+      "form": "630",
+      "display": "compute",
+      "gloss": "计算",
+      "role": "root",
+      "wordCount": 16,
+      "variants": "compute",
+      "externalExamples": [
+        "cloud computing",
+        "computation",
+        "computational",
+        "compute",
+        "computer",
+        "computer game",
+        "computer programmer",
+        "computer-literate",
+        "computerate",
+        "computerization",
+        "computerize",
+        "computerized",
+        "computing",
+        "microcomputer",
+        "personal computer",
+        "supercomputer"
+      ]
+    },
+    "640": {
+      "form": "640",
+      "display": "govern",
+      "gloss": "治理",
+      "role": "root",
+      "wordCount": 16,
+      "variants": "govern",
+      "externalExamples": [
+        "Governor-General",
+        "govern",
+        "governance",
+        "governess",
+        "governing",
+        "government",
+        "governmental",
+        "governor",
+        "governorship",
+        "lieutenant governor",
+        "local government",
+        "national government",
+        "non-governmental organization",
+        "self-governing",
+        "self-government",
+        "ungovernable"
+      ]
+    },
+    "663": {
+      "form": "663",
+      "display": "build",
+      "gloss": "建筑",
+      "role": "root",
+      "wordCount": 15,
+      "variants": "build",
+      "externalExamples": [
+        "apartment building",
+        "boatbuilder",
+        "bodybuilder",
+        "build",
+        "build-up",
+        "builder",
+        "building",
+        "building block",
+        "building site",
+        "building society",
+        "nation-building",
+        "of medium build",
+        "rebuild",
+        "shipbuilder",
+        "sick building syndrome"
+      ]
+    },
+    "704": {
+      "form": "704",
+      "display": "question",
+      "gloss": "问题",
+      "role": "root",
+      "wordCount": 15,
+      "variants": "question",
+      "externalExamples": [
+        "cross-question",
+        "indirect question",
+        "leading question",
+        "open question",
+        "question",
+        "question mark",
+        "question tag",
+        "questionable",
+        "questioner",
+        "questioning",
+        "questionnaire",
+        "reported question",
+        "trick question",
+        "unquestionable",
+        "unquestionably"
+      ]
+    },
+    "710": {
+      "form": "710",
+      "display": "some",
+      "gloss": "引起…的、有…倾向的",
+      "role": "root",
+      "wordCount": 15,
+      "variants": "some",
+      "externalExamples": [
+        "be of someone's age",
+        "do some cleaning",
+        "do some research",
+        "do some shopping",
+        "flavoursome",
+        "in some ways",
+        "some",
+        "some day",
+        "somebody",
+        "somehow",
+        "someone",
+        "someplace",
+        "sometime",
+        "sometimes",
+        "somewhat"
+      ]
+    },
+    "741": {
+      "form": "741",
+      "display": "decide",
+      "gloss": "决定，拿定主意（做）",
+      "role": "root",
+      "wordCount": 14,
+      "variants": "decide",
+      "externalExamples": [
+        "decide",
+        "decided",
+        "decidedly",
+        "decider",
+        "decision",
+        "decision-making",
+        "decisive",
+        "decisively",
+        "decisiveness",
+        "indecision",
+        "indecisive",
+        "indecisiveness",
+        "make a decision",
+        "make one's own decision"
+      ]
+    },
+    "745": {
+      "form": "745",
+      "display": "even",
+      "gloss": "甚至",
+      "role": "root",
+      "wordCount": 14,
+      "variants": "even",
+      "externalExamples": [
+        "break-even point",
+        "even",
+        "even if",
+        "even though",
+        "even-handed",
+        "even-handedly",
+        "even-handedness",
+        "even-tempered",
+        "evenhanded",
+        "evenly",
+        "evens",
+        "evensong",
+        "uneven",
+        "unevenly"
+      ]
+    },
+    "757": {
+      "form": "757",
+      "display": "late",
+      "gloss": "（时间上）接近终了，临近末了",
+      "role": "root",
+      "wordCount": 14,
+      "variants": "late",
+      "externalExamples": [
+        "be late for",
+        "isolate",
+        "late",
+        "late-night",
+        "latecomer",
+        "lately",
+        "lateness",
+        "later",
+        "later on",
+        "laterality",
+        "latest",
+        "prelate",
+        "stay up late",
+        "translate"
+      ]
+    },
+    "764": {
+      "form": "764",
+      "display": "mount",
+      "gloss": "组织",
+      "role": "root",
+      "wordCount": 14,
+      "variants": "mount",
+      "externalExamples": [
+        "Mount Huangshan",
+        "Mount Qomolangma",
+        "Mount Taishan",
+        "amount",
+        "cover-mounted",
+        "covermount",
+        "dismount",
+        "insurmountable",
+        "mount",
+        "mounted",
+        "paramount",
+        "remount",
+        "seamount",
+        "surmount"
+      ]
+    },
+    "828": {
+      "form": "828",
+      "display": "inform",
+      "gloss": "告知",
+      "role": "root",
+      "wordCount": 13,
+      "variants": "inform",
+      "externalExamples": [
+        "disinformation",
+        "inform",
+        "informant",
+        "information",
+        "information technology",
+        "informational",
+        "informative",
+        "informed",
+        "informer",
+        "misinform",
+        "misinformation",
+        "uninformed",
+        "well-informed"
+      ]
+    },
+    "865": {
+      "form": "865",
+      "display": "author",
+      "gloss": "作者",
+      "role": "root",
+      "wordCount": 12,
+      "variants": "author",
+      "externalExamples": [
+        "author",
+        "authorial",
+        "authoring",
+        "authorise",
+        "authorities",
+        "authority",
+        "authorization",
+        "authorize",
+        "authorship",
+        "co-author",
+        "coauthor",
+        "local authority"
+      ]
+    },
+    "938": {
+      "form": "938",
+      "display": "teach",
+      "gloss": "教",
+      "role": "root",
+      "wordCount": 12,
+      "variants": "teach",
+      "externalExamples": [
+        "head teacher",
+        "parent-teacher association",
+        "school teaching",
+        "schoolteacher",
+        "substitute teacher",
+        "supply teacher",
+        "teach",
+        "teach-in",
+        "teacher",
+        "teaching",
+        "teaching hospital",
+        "teaching practice"
+      ]
+    },
+    "977": {
+      "form": "977",
+      "display": "doctor",
+      "gloss": "医生",
+      "role": "root",
+      "wordCount": 11,
+      "variants": "doctor",
+      "externalExamples": [
+        "Doctor of Philosophy",
+        "doctor",
+        "doctoral",
+        "doctorate",
+        "doctoring",
+        "family doctor",
+        "flying doctor",
+        "go to the doctor",
+        "spin doctor",
+        "the doctor's",
+        "witch doctor"
+      ]
+    },
+    "983": {
+      "form": "983",
+      "display": "final",
+      "gloss": "(出现次序)最后的，末尾的",
+      "role": "root",
+      "wordCount": 11,
+      "variants": "final",
+      "externalExamples": [
+        "final",
+        "finalise",
+        "finalist",
+        "finality",
+        "finalize",
+        "finally",
+        "finals",
+        "quarter-final",
+        "quarter-finalist",
+        "semi-final",
+        "semi-finalist"
+      ]
+    },
+    "1009": {
+      "form": "1009",
+      "display": "picture",
+      "gloss": "图画",
+      "role": "root",
+      "wordCount": 11,
+      "variants": "picture",
+      "externalExamples": [
+        "motion picture",
+        "moving picture",
+        "picture",
+        "picture book",
+        "picture library",
+        "picture messaging",
+        "picture postcard",
+        "picture rail",
+        "picture show",
+        "picture window",
+        "pictures"
+      ]
+    },
+    "1080": {
+      "form": "1080",
+      "display": "develop",
+      "gloss": "发展",
+      "role": "root",
+      "wordCount": 10,
+      "variants": "develop",
+      "externalExamples": [
+        "develop",
+        "developed",
+        "developer",
+        "developing",
+        "development",
+        "development bank",
+        "developmental",
+        "housing development",
+        "redevelop",
+        "redevelopment"
+      ]
+    },
+    "1152": {
+      "form": "1152",
+      "display": "under",
+      "gloss": "在…之下、不足",
+      "role": "root",
+      "wordCount": 10,
+      "variants": "under",
+      "externalExamples": [
+        "down under",
+        "snowed under",
+        "under",
+        "under age",
+        "under the name…",
+        "under way",
+        "underling",
+        "understand",
+        "understanding",
+        "understood"
+      ]
+    },
+    "1249": {
+      "form": "1249",
+      "display": "plain",
+      "gloss": "单色的",
+      "role": "root",
+      "wordCount": 9,
+      "variants": "plain",
+      "externalExamples": [
+        "complain",
+        "explain",
+        "flood plain",
+        "plain",
+        "plain chocolate",
+        "plain flour",
+        "plain-clothes",
+        "plain-spoken",
+        "plainly"
+      ]
+    },
+    "1330": {
+      "form": "1330",
+      "display": "certain",
+      "gloss": "肯定的",
+      "role": "root",
+      "wordCount": 8,
+      "variants": "certain",
+      "externalExamples": [
+        "ascertain",
+        "certain",
+        "certainly",
+        "certainty",
+        "to a certain degree",
+        "uncertain",
+        "uncertainly",
+        "uncertainty"
+      ]
+    },
+    "1594": {
+      "form": "1594",
+      "display": "image",
+      "gloss": "(头脑中的)形象,概念",
+      "role": "root",
+      "wordCount": 7,
+      "variants": "image",
+      "externalExamples": [
+        "brand image",
+        "image",
+        "imagery",
+        "imaging",
+        "mirror image",
+        "self-image",
+        "thermal imaging"
+      ]
+    },
+    "1647": {
+      "form": "1647",
+      "display": "patient",
+      "gloss": "患者",
+      "role": "root",
+      "wordCount": 7,
+      "variants": "patient",
+      "externalExamples": [
+        "impatient",
+        "impatiently",
+        "in-patient",
+        "inpatient",
+        "outpatient",
+        "patient",
+        "patiently"
+      ]
+    },
+    "1684": {
+      "form": "1684",
+      "display": "societe",
+      "gloss": "societe",
+      "role": "root",
+      "wordCount": 7,
+      "variants": "societe",
+      "externalExamples": [
+        "building society",
+        "co-operative society",
+        "consumer society",
+        "friendly society",
+        "high society",
+        "societal",
+        "society"
+      ]
+    },
+    "1821": {
+      "form": "1821",
+      "display": "early",
+      "gloss": "（指在通常的时间之前）早,提早,提前",
+      "role": "root",
+      "wordCount": 6,
+      "variants": "early",
+      "externalExamples": [
+        "earlier",
+        "earliest",
+        "early",
+        "early bird",
+        "early warning",
+        "early-warning"
+      ]
+    },
+    "1898": {
+      "form": "1898",
+      "display": "meet",
+      "gloss": "碰到",
+      "role": "root",
+      "wordCount": 6,
+      "variants": "meet",
+      "externalExamples": [
+        "meet",
+        "meeting",
+        "meeting house",
+        "meeting place",
+        "prayer meeting",
+        "race meeting"
+      ]
+    },
+    "2314": {
+      "form": "2314",
+      "display": "particular",
+      "gloss": "特定的",
+      "role": "root",
+      "wordCount": 5,
+      "variants": "particular",
+      "externalExamples": [
+        "particular",
+        "particularity",
+        "particularize",
+        "particularly",
+        "particulars"
+      ]
+    },
+    "2509": {
+      "form": "2509",
+      "display": "accord",
+      "gloss": "（国家、团体之间的正式）协定，协议，条约",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "accord",
+      "externalExamples": [
+        "accord",
+        "accordance",
+        "according to",
+        "accordion"
+      ]
+    },
+    "2511": {
+      "form": "2511",
+      "display": "actual",
+      "gloss": "真实的",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "actual",
+      "externalExamples": [
+        "actual",
+        "actual bodily harm",
+        "actuality",
+        "actually"
+      ]
+    },
+    "2522": {
+      "form": "2522",
+      "display": "allow",
+      "gloss": "允许",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "allow",
+      "externalExamples": [
+        "allow",
+        "allowable",
+        "allowance",
+        "disallow"
+      ]
+    },
+    "2763": {
+      "form": "2763",
+      "display": "former",
+      "gloss": "前任的",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "former",
+      "externalExamples": [
+        "former",
+        "formerly",
+        "opinion former",
+        "sixth former"
+      ]
+    },
+    "2891": {
+      "form": "2891",
+      "display": "million",
+      "gloss": "百万",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "million",
+      "externalExamples": [
+        "million",
+        "millionaire",
+        "millionth",
+        "multi-millionaire"
+      ]
+    },
+    "2990": {
+      "form": "2990",
+      "display": "remain",
+      "gloss": "保持",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "remain",
+      "externalExamples": [
+        "remain",
+        "remainder",
+        "remaining",
+        "remains"
+      ]
+    },
+    "3051": {
+      "form": "3051",
+      "display": "situate",
+      "gloss": "(尤指为了更好地理解某事)把…放在(特殊的环境中)，把…",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "situate",
+      "externalExamples": [
+        "situate",
+        "situated",
+        "situation",
+        "situation comedy"
+      ]
+    },
+    "3143": {
+      "form": "3143",
+      "display": "usual",
+      "gloss": "通常的",
+      "role": "root",
+      "wordCount": 4,
+      "variants": "usual",
+      "externalExamples": [
+        "unusual",
+        "unusually",
+        "usual",
+        "usually"
+      ]
+    },
+    "3223": {
+      "form": "3223",
+      "display": "again",
+      "gloss": "又一次",
+      "role": "root",
+      "wordCount": 3,
+      "variants": "again",
+      "externalExamples": [
+        "again",
+        "born-again",
+        "over and over again"
+      ]
+    },
+    "3233": {
+      "form": "3233",
+      "display": "along",
+      "gloss": "沿着",
+      "role": "root",
+      "wordCount": 3,
+      "variants": "along",
+      "externalExamples": [
+        "along",
+        "alongside",
+        "singalong"
+      ]
+    },
+    "3522": {
+      "form": "3522",
+      "display": "differ",
+      "gloss": "相异",
+      "role": "root",
+      "wordCount": 3,
+      "variants": "differ",
+      "externalExamples": [
+        "difference",
+        "different",
+        "differentiate"
+      ]
+    },
+    "4046": {
+      "form": "4046",
+      "display": "publican",
+      "gloss": "酒馆老板（或经理）",
+      "role": "root",
+      "wordCount": 3,
+      "variants": "publican",
+      "externalExamples": [
+        "Republican Party",
+        "publican",
+        "republican"
+      ]
+    },
+    "4566": {
+      "form": "4566",
+      "display": "become",
+      "gloss": "变成",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "become",
+      "externalExamples": [
+        "become",
+        "becoming"
+      ]
+    },
+    "5745": {
+      "form": "5745",
+      "display": "often",
+      "gloss": "常常",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "often",
+      "externalExamples": [
+        "often",
+        "oftentimes"
+      ]
+    },
+    "5762": {
+      "form": "5762",
+      "display": "ort",
+      "gloss": "升起、起源",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "ort",
+      "externalExamples": [
+        "abort",
+        "effort"
+      ]
+    },
+    "5897": {
+      "form": "5897",
+      "display": "position",
+      "gloss": "假定",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "position",
+      "externalExamples": [
+        "position",
+        "preposition"
+      ]
+    },
+    "6031": {
+      "form": "6031",
+      "display": "remember",
+      "gloss": "记得",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "remember",
+      "externalExamples": [
+        "misremember",
+        "remember"
+      ]
+    },
+    "6544": {
+      "form": "6544",
+      "display": "univers",
+      "gloss": "整体、普遍",
+      "role": "root",
+      "wordCount": 2,
+      "variants": "univers-",
+      "externalExamples": [
+        "Open University",
+        "university"
+      ]
+    },
+    "7185": {
+      "form": "7185",
+      "display": "already",
+      "gloss": "已经（使用时",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "already",
+      "externalExamples": [
+        "already"
+      ]
+    },
+    "7199": {
+      "form": "7199",
+      "display": "always",
+      "gloss": "总是",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "always",
+      "externalExamples": [
+        "always"
+      ]
+    },
+    "9579": {
+      "form": "9579",
+      "display": "example",
+      "gloss": "例子",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "example",
+      "externalExamples": [
+        "example"
+      ]
+    },
+    "10067": {
+      "form": "10067",
+      "display": "general",
+      "gloss": "gener",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "general",
+      "externalExamples": [
+        "general"
+      ]
+    },
+    "12375": {
+      "form": "12375",
+      "display": "perhaps",
+      "gloss": "可能",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "perhaps",
+      "externalExamples": [
+        "perhaps"
+      ]
+    },
+    "13590": {
+      "form": "13590",
+      "display": "several",
+      "gloss": "几个",
+      "role": "root",
+      "wordCount": 1,
+      "variants": "several",
+      "externalExamples": [
+        "several"
+      ]
+    }
+  },
+  "wordMorphemes": {
+    "745": [
+      "W000088"
+    ],
+    "4566": [
+      "W000103"
+    ],
+    "640": [
+      "W000106"
+    ],
+    "23": [
+      "W000106",
+      "W000226",
+      "W000466",
+      "W000468",
+      "W000582"
+    ],
+    "349": [
+      "W000128"
+    ],
+    "6": [
+      "W000128",
+      "W000333",
+      "W000548"
+    ],
+    "3223": [
+      "W000142"
+    ],
+    "3522": [
+      "W000165",
+      "W000517"
+    ],
+    "24": [
+      "W000165",
+      "W000208"
+    ],
+    "7199": [
+      "W000171"
+    ],
+    "704": [
+      "W000185"
+    ],
+    "241": [
+      "W000191"
+    ],
+    "11": [
+      "W000208"
+    ],
+    "134": [
+      "W000208",
+      "W000273",
+      "W000504"
+    ],
+    "2891": [
+      "W000211"
+    ],
+    "828": [
+      "W000212"
+    ],
+    "4": [
+      "W000212",
+      "W000360",
+      "W000392",
+      "W000509",
+      "W000524",
+      "W000612",
+      "W000620"
+    ],
+    "5745": [
+      "W000221"
+    ],
+    "144": [
+      "W000223",
+      "W000451"
+    ],
+    "7": [
+      "W000223",
+      "W000274",
+      "W000451",
+      "W000542",
+      "W000547",
+      "W000593"
+    ],
+    "1080": [
+      "W000226"
+    ],
+    "381": [
+      "W000228"
+    ],
+    "1821": [
+      "W000235"
+    ],
+    "12375": [
+      "W000240"
+    ],
+    "7185": [
+      "W000248"
+    ],
+    "2522": [
+      "W000251"
+    ],
+    "22": [
+      "W000256",
+      "W000360",
+      "W000475",
+      "W000495",
+      "W000502",
+      "W000537"
+    ],
+    "54": [
+      "W000256"
+    ],
+    "10": [
+      "W000273",
+      "W000384",
+      "W000445",
+      "W000586",
+      "W000618"
+    ],
+    "373": [
+      "W000274"
+    ],
+    "757": [
+      "W000277"
+    ],
+    "78": [
+      "W000277"
+    ],
+    "865": [
+      "W000285"
+    ],
+    "18": [
+      "W000285",
+      "W000429",
+      "W000551"
+    ],
+    "37": [
+      "W000295",
+      "W000350",
+      "W000470",
+      "W000530"
+    ],
+    "62": [
+      "W000295",
+      "W000360",
+      "W000470",
+      "W000586"
+    ],
+    "10067": [
+      "W000300"
+    ],
+    "277": [
+      "W000303",
+      "W000547",
+      "W000573"
+    ],
+    "152": [
+      "W000311",
+      "W000593"
+    ],
+    "13590": [
+      "W000315"
+    ],
+    "1152": [
+      "W000327"
+    ],
+    "174": [
+      "W000327"
+    ],
+    "1684": [
+      "W000333"
+    ],
+    "112": [
+      "W000350"
+    ],
+    "2990": [
+      "W000352"
+    ],
+    "5897": [
+      "W000353"
+    ],
+    "6031": [
+      "W000355"
+    ],
+    "12": [
+      "W000360"
+    ],
+    "2511": [
+      "W000362"
+    ],
+    "5": [
+      "W000362",
+      "W000442",
+      "W000460",
+      "W000491",
+      "W000537",
+      "W000561"
+    ],
+    "40": [
+      "W000367",
+      "W000504"
+    ],
+    "138": [
+      "W000367",
+      "W000530"
+    ],
+    "938": [
+      "W000383"
+    ],
+    "2": [
+      "W000383",
+      "W000529",
+      "W000532",
+      "W000534",
+      "W000564",
+      "W000573",
+      "W000599"
+    ],
+    "71": [
+      "W000384",
+      "W000510"
+    ],
+    "741": [
+      "W000392"
+    ],
+    "1647": [
+      "W000396"
+    ],
+    "26": [
+      "W000410",
+      "W000468"
+    ],
+    "239": [
+      "W000410"
+    ],
+    "86": [
+      "W000429"
+    ],
+    "16": [
+      "W000429"
+    ],
+    "663": [
+      "W000438"
+    ],
+    "1": [
+      "W000438",
+      "W000479",
+      "W000500",
+      "W000538"
+    ],
+    "256": [
+      "W000442"
+    ],
+    "302": [
+      "W000445"
+    ],
+    "2314": [
+      "W000447",
+      "W000460"
+    ],
+    "66": [
+      "W000451"
+    ],
+    "546": [
+      "W000455",
+      "W000537"
+    ],
+    "2763": [
+      "W000462"
+    ],
+    "710": [
+      "W000465"
+    ],
+    "51": [
+      "W000465"
+    ],
+    "8": [
+      "W000465"
+    ],
+    "345": [
+      "W000466",
+      "W000529"
+    ],
+    "3233": [
+      "W000467"
+    ],
+    "511": [
+      "W000468"
+    ],
+    "15": [
+      "W000469"
+    ],
+    "257": [
+      "W000469"
+    ],
+    "220": [
+      "W000469"
+    ],
+    "5762": [
+      "W000475"
+    ],
+    "509": [
+      "W000476"
+    ],
+    "1898": [
+      "W000479"
+    ],
+    "983": [
+      "W000491"
+    ],
+    "356": [
+      "W000495"
+    ],
+    "2509": [
+      "W000500"
+    ],
+    "1249": [
+      "W000502"
+    ],
+    "297": [
+      "W000509"
+    ],
+    "98": [
+      "W000509"
+    ],
+    "32": [
+      "W000510",
+      "W000544",
+      "W000612"
+    ],
+    "28": [
+      "W000517"
+    ],
+    "590": [
+      "W000518"
+    ],
+    "3051": [
+      "W000524"
+    ],
+    "483": [
+      "W000528"
+    ],
+    "131": [
+      "W000532"
+    ],
+    "9579": [
+      "W000533"
+    ],
+    "87": [
+      "W000534"
+    ],
+    "491": [
+      "W000538"
+    ],
+    "213": [
+      "W000542"
+    ],
+    "145": [
+      "W000544"
+    ],
+    "3143": [
+      "W000548"
+    ],
+    "6544": [
+      "W000551"
+    ],
+    "1330": [
+      "W000561"
+    ],
+    "49": [
+      "W000564"
+    ],
+    "1594": [
+      "W000571"
+    ],
+    "157": [
+      "W000575"
+    ],
+    "53": [
+      "W000575"
+    ],
+    "1009": [
+      "W000580"
+    ],
+    "258": [
+      "W000582"
+    ],
+    "977": [
+      "W000589"
+    ],
+    "630": [
+      "W000599"
+    ],
+    "102": [
+      "W000603"
+    ],
+    "764": [
+      "W000603"
+    ],
+    "301": [
+      "W000612"
+    ],
+    "4046": [
+      "W000618"
+    ],
+    "260": [
+      "W000620"
+    ],
+    "19": [
+      "W000620"
+    ]
+  }
+}

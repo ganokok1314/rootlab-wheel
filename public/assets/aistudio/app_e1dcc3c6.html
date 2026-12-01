@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>词根大冒险 · 游戏化词源闯关</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #dbeafe 0%, #f1f5f9 55%, #e2e8f0 100%);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      overflow: hidden;
+    }
+
+    /* 响应式手机容器：桌面端仿真框，移动端全屏 */
+    .app-viewport {
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      max-height: 100vh;
+      background: #F8FAFC;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    @media (min-width: 480px) {
+      .app-viewport {
+        height: 820px;
+        max-height: 94vh;
+        border-radius: 42px;
+        box-shadow:
+          0 28px 65px -12px rgba(15, 23, 42, 0.28),
+          0 0 0 10px #1e293b,
+          0 0 0 12px #475569;
+      }
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* =========================================
+       多邻国风 3D 触感立体按钮与词素积木
+       ========================================= */
+    .btn-3d {
+      transition: transform 0.08s ease, border-bottom-width 0.08s ease, filter 0.12s ease;
+      border-bottom-width: 5px;
+      border-style: solid;
+    }
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(4px);
+      border-bottom-width: 1px;
+    }
+    .btn-3d:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-green {
+      background-color: #22C55E;
+      border-color: #16A34A;
+      color: #FFFFFF;
+    }
+    .btn-blue {
+      background-color: #3B82F6;
+      border-color: #1D4ED8;
+      color: #FFFFFF;
+    }
+    .btn-amber {
+      background-color: #F59E0B;
+      border-color: #B45309;
+      color: #FFFFFF;
+    }
+    .btn-slate {
+      background-color: #FFFFFF;
+      border-color: #CBD5E1;
+      color: #334155;
+    }
+
+    /* 词素积木色彩体系：蓝前缀 / 黑金词根 / 橙后缀 */
+    .tile-prefix {
+      background-color: #EFF6FF;
+      border: 2px solid #93C5FD;
+      border-bottom: 5px solid #2563EB;
+      color: #1D4ED8;
+    }
+    .tile-root {
+      background-color: #FEF3C7;
+      border: 2px solid #FBBF24;
+      border-bottom: 5px solid #D97706;
+      color: #111827;
+    }
+    .tile-suffix {
+      background-color: #FFF7ED;
+      border: 2px solid #FDBA74;
+      border-bottom: 5px solid #EA580C;
+      color: #C2410C;
+    }
+
+    /* 目标积木呼吸脉冲高亮 */
+    @keyframes targetPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.45); }
+      50% { transform: scale(1.06); box-shadow: 0 0 0 8px rgba(59, 130, 246, 0); }
+    }
+    .tile-target-glow {
+      animation: targetPulse 1.4s infinite ease-in-out;
+    }
+
+    /* 磁吸合体撞击动画 */
+    @keyframes forgeSlam {
+      0% { transform: scale(0.65) translateY(-16px); opacity: 0; }
+      65% { transform: scale(1.08) translateY(2px); opacity: 1; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .animate-slam {
+      animation: forgeSlam 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* 答错摇晃反馈 */
+    @keyframes shakeError {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-6px); }
+      80% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: shakeError 0.36s ease-in-out;
+    }
+
+    /* 悬浮吉祥物上下律动 */
+    @keyframes bobFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-bob {
+      animation: bobFloat 2.4s ease-in-out infinite;
+    }
+
+    /* 飘字 +XP 特效 */
+    @keyframes floatXp {
+      0% { transform: translate(-50%, 0) scale(0.8); opacity: 1; }
+      100% { transform: translate(-50%, -48px) scale(1.15); opacity: 0; }
+    }
+    .xp-popup {
+      position: absolute;
+      left: 50%;
+      top: 42%;
+      pointer-events: none;
+      animation: floatXp 0.85s ease-out forwards;
+      z-index: 60;
+    }
+
+    /* 关卡节点环形脉冲 */
+    @keyframes ringExpand {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      100% { transform: scale(1.38); opacity: 0; }
+    }
+    .node-pulse-ring {
+      animation: ringExpand 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-viewport" id="app">
+    <!-- 礼花庆祝画布层 -->
+    <canvas id="confetti-canvas" class="pointer-events-none absolute inset-0 z-50 w-full h-full"></canvas>
+
+    <!-- 漂浮提示 / +XP 容器 -->
+    <div id="fx-layer" class="pointer-events-none absolute inset-0 z-50 overflow-hidden"></div>
+
+    <!-- 主视图挂载点（仅 2 个视图：地图视图 / 闯关聚焦视图） -->
+    <div id="screen-root" class="flex-1 flex flex-col overflow-hidden relative"></div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. Web Audio API 轻量级合成音效引擎（零外部音频依赖）
+    // =========================================================================
+    const SoundFX = {
+      muted: false,
+      ctx: null,
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      },
+      play(type) {
+        if (this.muted) return;
+        this.init();
+        if (!this.ctx) return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+
+        if (type === 'pop') {
+          // 积木吸附清脆声
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(340, now);
+          osc.frequency.exponentialRampToValueAtTime(680, now + 0.09);
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+          osc.start(now);
+          osc.stop(now + 0.11);
+        } else if (type === 'success') {
+          // 答对双音叮咚
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.setValueAtTime(659.25, now + 0.09); // E5
+          gain.gain.setValueAtTime(0.2, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+          osc.start(now);
+          osc.stop(now + 0.27);
+        } else if (type === 'error') {
+          // 答错低沉震动音
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(170, now);
+          osc.frequency.linearRampToValueAtTime(125, now + 0.22);
+          gain.gain.setValueAtTime(0.15, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.25);
+        } else if (type === 'fanfare') {
+          // 通关胜利三和弦号角
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((freq, i) => {
+            const o = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            o.type = 'triangle';
+            o.connect(g);
+            g.connect(this.ctx.destination);
+            const t = now + i * 0.1;
+            o.frequency.setValueAtTime(freq, t);
+            g.gain.setValueAtTime(0.2, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
+            o.start(t);
+            o.stop(t + 0.36);
+          });
+        }
+      }
+    };
+
+    // 英语发音（Web Speech API）
+    function speakWord(text) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-US';
+        u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      }
+    }
+
+    // =========================================================================
+    // 2. 关卡数据（Stage 1: fess / Stage 2: spect / Stage 3-4: 锁定预告）
+    // =========================================================================
+    const STAGES = [
+      {
+        id: 'fess',
+        stageNum: 1,
+        title: '言说之塔',
+        root: 'fess',
+        phonetic: '/fes/',
+        coreMeaning: '说 · 坦白',
+        originHint: '源自拉丁语，与表示“说话”的 fari 同源。掌握它就能像拼乐高一样解锁 6 个高频词！',
+        xpReward: 120,
+        status: 'current', // 'cleared' | 'current' | 'unlocked' | 'locked'
+        stars: 0,
+        offsetX: 0, // 地图S型路径水平偏移
+        runeSvg: `
+          <svg viewBox="0 0 180 120" class="w-40 h-28 mx-auto animate-bob">
+            <defs>
+              <linearGradient id="stone1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FDE68A"/>
+                <stop offset="100%" stop-color="#F59E0B"/>
+              </linearGradient>
+            </defs>
+            <polygon points="90,10 150,40 135,105 45,105 30,40" fill="url(#stone1)" stroke="#B45309" stroke-width="4"/>
+            <path d="M62 55 L118 55 C124 55 128 59 128 65 L128 77 C128 83 124 87 118 87 L82 87 L68 96 L72 87 L62 87 C56 87 52 83 52 77 L52 65 C52 59 56 55 62 55 Z" fill="#1E293B"/>
+            <circle cx="76" cy="71" r="3.5" fill="#FDE68A"/>
+            <circle cx="90" cy="71" r="3.5" fill="#FDE68A"/>
+            <circle cx="104" cy="71" r="3.5" fill="#FDE68A"/>
+          </svg>
+        `,
+        forgeTiles: [
+          { id: 'con-', label: 'con-', role: 'prefix', gloss: '全部' },
+          { id: 'pro-', label: 'pro-', role: 'prefix', gloss: '当众' },
+          { id: '-ion', label: '-ion', role: 'suffix', gloss: '名词' },
+          { id: '-al', label: '-al', role: 'suffix', gloss: '……的' },
+          { id: '-or', label: '-or', role: 'suffix', gloss: '……的人' }
+        ],
+        words: [
+          {
+            word: 'confess',
+            phonetic: '/kənˈfes/',
+            pos: 'v.',
+            meaning: '坦白，承认',
+            requiredTiles: ['con-'],
+            parts: [
+              { text: 'con-', role: 'prefix', gloss: '全部' },
+              { text: 'fess', role: 'root', gloss: '说' }
+            ],
+            bridge: 'con (全部) + fess (说) → 全部说出来',
+            sentence: 'I confess my mistake.',
+            cn: '我承认我的错误。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#EFF6FF"/>
+                <circle cx="68" cy="40" r="14" fill="#1E293B"/>
+                <path d="M46 80 C46 62, 90 62, 90 80" fill="#1E293B"/>
+                <rect x="102" y="24" width="88" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+                <text x="146" y="46" text-anchor="middle" font-size="12" font-weight="800" fill="#2563EB">全部坦白说出</text>
+              </svg>
+            `
+          },
+          {
+            word: 'confession',
+            phonetic: '/kənˈfeʃn/',
+            pos: 'n.',
+            meaning: '供认，告白',
+            requiredTiles: ['con-', '-ion'],
+            parts: [
+              { text: 'con-', role: 'prefix', gloss: '全部' },
+              { text: 'fess', role: 'root', gloss: '说' },
+              { text: '-ion', role: 'suffix', gloss: '名词后缀' }
+            ],
+            bridge: 'confess (坦白) + -ion (名词) → 说出来的话',
+            sentence: 'He made a confession.',
+            cn: '他做出了供认。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#FFF7ED"/>
+                <rect x="74" y="14" width="72" height="68" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+                <line x1="88" y1="34" x2="132" y2="34" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+                <line x1="88" y1="48" x2="132" y2="48" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+                <line x1="88" y1="62" x2="116" y2="62" stroke="#EA580C" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            `
+          },
+          {
+            word: 'profess',
+            phonetic: '/prəˈfes/',
+            pos: 'v.',
+            meaning: '宣称，公开表明',
+            requiredTiles: ['pro-'],
+            parts: [
+              { text: 'pro-', role: 'prefix', gloss: '当众向前' },
+              { text: 'fess', role: 'root', gloss: '说' }
+            ],
+            bridge: 'pro (当众) + fess (说) → 站在众人面前公开说',
+            sentence: 'He professed his love.',
+            cn: '他公开表白了。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#EFF6FF"/>
+                <rect x="86" y="50" width="48" height="34" rx="4" fill="#64748B"/>
+                <circle cx="110" cy="30" r="12" fill="#1E293B"/>
+                <path d="M132 26 Q152 18 164 30" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+            `
+          },
+          {
+            word: 'profession',
+            phonetic: '/prəˈfeʃn/',
+            pos: 'n.',
+            meaning: '职业，专业',
+            requiredTiles: ['pro-', '-ion'],
+            parts: [
+              { text: 'pro-', role: 'prefix', gloss: '当众' },
+              { text: 'fess', role: 'root', gloss: '宣讲' },
+              { text: '-ion', role: 'suffix', gloss: '名词后缀' }
+            ],
+            bridge: 'profess (宣讲) + -ion (名词) → 公开宣讲的行当',
+            sentence: 'Teaching is a noble profession.',
+            cn: '教师是一份高尚的职业。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#F0FDF4"/>
+                <rect x="38" y="24" width="42" height="48" rx="8" fill="#FFF" stroke="#2563EB" stroke-width="2"/>
+                <text x="59" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#2563EB">教师</text>
+                <rect x="89" y="24" width="42" height="48" rx="8" fill="#FFF" stroke="#EA580C" stroke-width="2"/>
+                <text x="110" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#EA580C">医生</text>
+                <rect x="140" y="24" width="42" height="48" rx="8" fill="#FFF" stroke="#1E293B" stroke-width="2"/>
+                <text x="161" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#1E293B">律师</text>
+              </svg>
+            `
+          },
+          {
+            word: 'professional',
+            phonetic: '/prəˈfeʃənl/',
+            pos: 'adj.',
+            meaning: '专业的，职业的',
+            requiredTiles: ['pro-', '-ion', '-al'],
+            parts: [
+              { text: 'pro-', role: 'prefix', gloss: '当众' },
+              { text: 'fess', role: 'root', gloss: '说' },
+              { text: '-ion', role: 'suffix', gloss: '名词' },
+              { text: '-al', role: 'suffix', gloss: '……的' }
+            ],
+            bridge: 'profession (专业) + -al (……的) → 属于某专业的',
+            sentence: 'She is a professional doctor.',
+            cn: '她是一名专业医生。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#FFF7ED"/>
+                <circle cx="110" cy="34" r="13" fill="#1E293B"/>
+                <path d="M84 80 C84 56, 136 56, 136 80" fill="#FFF" stroke="#2563EB" stroke-width="2.5"/>
+                <circle cx="150" cy="34" r="12" fill="#FEF3C7" stroke="#EA580C" stroke-width="2"/>
+                <path d="M145 34 L149 38 L156 30" stroke="#EA580C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            `
+          },
+          {
+            word: 'professor',
+            phonetic: '/prəˈfesə(r)/',
+            pos: 'n.',
+            meaning: '教授',
+            requiredTiles: ['pro-', '-or'],
+            parts: [
+              { text: 'pro-', role: 'prefix', gloss: '当众' },
+              { text: 'fess', role: 'root', gloss: '宣讲' },
+              { text: '-or', role: 'suffix', gloss: '……的人' }
+            ],
+            bridge: 'profess (宣讲) + -or (表人) → 站在讲台宣讲的人',
+            sentence: 'He is our English professor.',
+            cn: '他是我们的英语教授。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#F1F5F9"/>
+                <rect x="44" y="14" width="132" height="50" rx="6" fill="#1E293B"/>
+                <text x="110" y="43" text-anchor="middle" font-size="12" font-weight="800" fill="#FDE68A">PROFESSOR</text>
+                <circle cx="80" cy="72" r="10" fill="#EA580C"/>
+              </svg>
+            `
+          }
+        ],
+        challenges: [
+          {
+            type: 'assembly',
+            badge: '第 1 关 · 拼词破阵',
+            prompt: 'n. 供认，坦白（He made a _____.）',
+            targetWord: 'confession',
+            answerSequence: ['con-', 'fess', '-ion'],
+            pool: [
+              { text: 'con-', role: 'prefix' },
+              { text: 'pro-', role: 'prefix' },
+              { text: 'fess', role: 'root' },
+              { text: '-ion', role: 'suffix' },
+              { text: '-or', role: 'suffix' }
+            ]
+          },
+          {
+            type: 'choice',
+            badge: '第 2 关 · 语境对决',
+            prompt: 'Teaching is a noble _______.',
+            subPrompt: '选出表示“公开宣讲的职业”的词：',
+            options: [
+              { text: 'confession', sub: '供认' },
+              { text: 'profession', sub: '职业，专业' },
+              { text: 'professional', sub: '专业的 (adj.)' },
+              { text: 'professor', sub: '教授 (指人)' }
+            ],
+            answerIndex: 1
+          },
+          {
+            type: 'choice',
+            badge: '第 3 关 · 生词盲猜',
+            prompt: '根据构词法推断 confessor 的含义',
+            formula: [
+              { text: 'con-', role: 'prefix', gloss: '全部' },
+              { text: 'fess', role: 'root', gloss: '坦白' },
+              { text: '-or', role: 'suffix', gloss: '……的人' }
+            ],
+            options: [
+              { text: '忏悔者 / 听取忏悔的神父', sub: '坦白之人' },
+              { text: '大学资深教授', sub: '应为 pro-' },
+              { text: '职业资格证书', sub: '非指人后缀' }
+            ],
+            answerIndex: 0
+          },
+          {
+            type: 'choice',
+            badge: '第 4 关 · 词根共鸣',
+            prompt: '谁是“站在讲台前当众宣讲的人”？',
+            subPrompt: 'pro-(当众) + fess(宣讲) + -or(人) = ?',
+            options: [
+              { text: 'professor', sub: 'n. 教授' },
+              { text: 'confess', sub: 'v. 坦白' },
+              { text: 'profession', sub: 'n. 职业' }
+            ],
+            answerIndex: 0
+          }
+        ]
+      },
+      {
+        id: 'spect',
+        stageNum: 2,
+        title: '洞察之眼',
+        root: 'spect',
+        phonetic: '/spekt/',
+        coreMeaning: '看 · 观察',
+        originHint: '源自拉丁语 specere，核心意象是“用眼睛看”。搭配不同前缀，精准区分“往里看、回头看、向前看”！',
+        xpReward: 100,
+        status: 'unlocked',
+        stars: 0,
+        offsetX: 54,
+        runeSvg: `
+          <svg viewBox="0 0 180 120" class="w-40 h-28 mx-auto animate-bob">
+            <polygon points="90,10 150,40 135,105 45,105 30,40" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="4"/>
+            <path d="M46 62 Q90 30 134 62 Q90 94 46 62 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="3.5"/>
+            <circle cx="90" cy="62" r="14" fill="#2563EB"/>
+            <circle cx="95" cy="57" r="4.5" fill="#FFFFFF"/>
+          </svg>
+        `,
+        forgeTiles: [
+          { id: 'in-', label: 'in-', role: 'prefix', gloss: '向内' },
+          { id: 're-', label: 're-', role: 'prefix', gloss: '反复' },
+          { id: 'pro-', label: 'pro-', role: 'prefix', gloss: '向前' },
+          { id: '-or', label: '-or', role: 'suffix', gloss: '……的人' }
+        ],
+        words: [
+          {
+            word: 'inspect',
+            phonetic: '/ɪnˈspekt/',
+            pos: 'v.',
+            meaning: '检查，视察',
+            requiredTiles: ['in-'],
+            parts: [
+              { text: 'in-', role: 'prefix', gloss: '向内' },
+              { text: 'spect', role: 'root', gloss: '看' }
+            ],
+            bridge: 'in (向内) + spect (看) → 往里面仔细看',
+            sentence: 'Experts will inspect the bridge.',
+            cn: '专家们将检查这座桥梁。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#EFF6FF"/>
+                <circle cx="102" cy="44" r="20" fill="#FFF" stroke="#2563EB" stroke-width="3.5"/>
+                <line x1="117" y1="59" x2="136" y2="78" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            `
+          },
+          {
+            word: 'respect',
+            phonetic: '/rɪˈspekt/',
+            pos: 'v. / n.',
+            meaning: '尊敬，重视',
+            requiredTiles: ['re-'],
+            parts: [
+              { text: 're-', role: 'prefix', gloss: '反复' },
+              { text: 'spect', role: 'root', gloss: '看' }
+            ],
+            bridge: 're (反复) + spect (看) → 值得回头一再看',
+            sentence: 'We deeply respect our teachers.',
+            cn: '我们深深尊敬老师。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#FEF3C7"/>
+                <polygon points="110,16 119,36 141,39 125,54 129,76 110,65 91,76 95,54 79,39 101,36" fill="#F59E0B"/>
+              </svg>
+            `
+          },
+          {
+            word: 'prospect',
+            phonetic: '/ˈprɒspekt/',
+            pos: 'n.',
+            meaning: '前景，展望',
+            requiredTiles: ['pro-'],
+            parts: [
+              { text: 'pro-', role: 'prefix', gloss: '向前' },
+              { text: 'spect', role: 'root', gloss: '看' }
+            ],
+            bridge: 'pro (向前) + spect (看) → 向前远眺看到的未来',
+            sentence: 'The job offers good prospects.',
+            cn: '这份工作前景很好。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#F0FDF4"/>
+                <path d="M36 76 L88 38 L130 58 L184 22" fill="none" stroke="#16A34A" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="184" cy="22" r="5" fill="#16A34A"/>
+              </svg>
+            `
+          },
+          {
+            word: 'spectator',
+            phonetic: '/spekˈteɪtə(r)/',
+            pos: 'n.',
+            meaning: '观众，旁观者',
+            requiredTiles: ['-or'],
+            parts: [
+              { text: 'spect', role: 'root', gloss: '看' },
+              { text: '-or', role: 'suffix', gloss: '表人 (-ator)' }
+            ],
+            bridge: 'spect (看) + -ator (人) → 在场边观看的人',
+            sentence: 'Thousands of spectators cheered.',
+            cn: '成千上万的观众欢呼起来。',
+            sceneSvg: `
+              <svg viewBox="0 0 220 96" class="w-48 h-20 mx-auto">
+                <rect width="220" height="96" rx="14" fill="#FFF7ED"/>
+                <circle cx="76" cy="44" r="10" fill="#1E293B"/>
+                <circle cx="110" cy="38" r="10" fill="#2563EB"/>
+                <circle cx="144" cy="44" r="10" fill="#EA580C"/>
+              </svg>
+            `
+          }
+        ],
+        challenges: [
+          {
+            type: 'assembly',
+            badge: '第 1 关 · 拼词破阵',
+            prompt: 'v. 检查，视察（往内部仔细看）',
+            targetWord: 'inspect',
+            answerSequence: ['in-', 'spect'],
+            pool: [
+              { text: 'in-', role: 'prefix' },
+              { text: 're-', role: 'prefix' },
+              { text: 'pro-', role: 'prefix' },
+              { text: 'spect', role: 'root' }
+            ]
+          },
+          {
+            type: 'choice',
+            badge: '第 2 关 · 语境对决',
+            prompt: 'The job offers good _______.',
+            subPrompt: '向前看 (pro- + spect) 引申为“前景”：',
+            options: [
+              { text: 'inspect', sub: '检查' },
+              { text: 'prospect', sub: '前景，展望' },
+              { text: 'spectator', sub: '观众' }
+            ],
+            answerIndex: 1
+          },
+          {
+            type: 'choice',
+            badge: '第 3 关 · 生词盲猜',
+            prompt: '推断 spectacle 的核心含义',
+            formula: [
+              { text: 'spect', role: 'root', gloss: '看' },
+              { text: '-acle', role: 'suffix', gloss: '物/景象' }
+            ],
+            options: [
+              { text: '奇观，壮观景象（复数指眼镜）', sub: '值得看的东西' },
+              { text: '秘密的听众', sub: '词根非听' },
+              { text: '向后撤退', sub: '无向后前缀' }
+            ],
+            answerIndex: 0
+          },
+          {
+            type: 'choice',
+            badge: '第 4 关 · 词根共鸣',
+            prompt: '哪一个词表示“在场边观看的人”？',
+            subPrompt: 'spect (看) + -ator (人) = ?',
+            options: [
+              { text: 'spectator', sub: 'n. 观众' },
+              { text: 'respect', sub: 'v. 尊敬' },
+              { text: 'inspect', sub: 'v. 检查' }
+            ],
+            answerIndex: 0
+          }
+        ]
+      },
+      {
+        id: 'struct',
+        stageNum: 3,
+        title: '建造要塞',
+        root: 'struct',
+        coreMeaning: '建造 · 结构 (9词)',
+        status: 'locked',
+        offsetX: -52
+      },
+      {
+        id: 'chest',
+        stageNum: 4,
+        title: '词根试炼宝箱',
+        root: 'BONUS',
+        coreMeaning: '神秘词源礼包',
+        status: 'locked',
+        isChest: true,
+        offsetX: 16
+      }
+    ];
+
+    // =========================================================================
+    // 3. 全局状态（精简为 2 大视图）
+    // =========================================================================
+    const state = {
+      view: 'map',           // 'map' | 'stage'
+      streak: 12,
+      hearts: 5,
+      gems: 340,
+      activeStageIdx: 0,
+      phase: 'summon',       // 'summon' | 'forge' | 'battle' | 'victory'
+      forgeWordIdx: 0,
+      forgedTiles: [],       // 当前熔炉中已吸附的词缀 ID 列表
+      forgeCompleted: false, // 当前单词是否已成功合体
+      battleIdx: 0,
+      assembledParts: [],
+      battleAnswered: false,
+      battleCorrect: false,
+      selectedChoice: null,
+      combo: 0
+    };
+
+    // =========================================================================
+    // 4. 视觉反馈特效（飘 +XP 与礼花爆炸）
+    // =========================================================================
+    function spawnXpPopup(text = '+15 XP') {
+      const layer = document.getElementById('fx-layer');
+      const el = document.createElement('div');
+      el.className = 'xp-popup bg-amber-400 text-slate-900 font-black text-sm px-3 py-1 rounded-full shadow-lg border-2 border-white';
+      el.textContent = text;
+      layer.appendChild(el);
+      setTimeout(() => el.remove(), 900);
+    }
+
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+
+      const colors = ['#22C55E', '#3B82F6', '#F59E0B', '#EC4899', '#8B5CF6'];
+      const particles = Array.from({ length: 75 }, () => ({
+        x: canvas.width / 2,
+        y: canvas.height * 0.42,
+        vx: (Math.random() - 0.5) * 14,
+        vy: (Math.random() - 0.75) * 15,
+        size: Math.random() * 7 + 4,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * 360,
+        vRot: (Math.random() - 0.5) * 12
+      }));
+
+      let frame = 0;
+      function tick() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.42; // 重力
+          p.rot += p.vRot;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+          ctx.restore();
+        });
+        frame++;
+        if (frame < 85) requestAnimationFrame(tick);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      tick();
+    }
+
+    // =========================================================================
+    // 5. 关卡状态机操作
+    // =========================================================================
+    function enterStage(idx) {
+      const st = STAGES[idx];
+      if (!st || st.status === 'locked') {
+        SoundFX.play('error');
+        const nodeEl = document.getElementById(`map-node-${idx}`);
+        if (nodeEl) {
+          nodeEl.classList.remove('animate-shake');
+          void nodeEl.offsetWidth;
+          nodeEl.classList.add('animate-shake');
+        }
+        return;
+      }
+      SoundFX.play('pop');
+      state.view = 'stage';
+      state.activeStageIdx = idx;
+      state.phase = 'summon';
+      state.forgeWordIdx = 0;
+      state.forgedTiles = [];
+      state.forgeCompleted = false;
+      state.battleIdx = 0;
+      state.assembledParts = [];
+      state.battleAnswered = false;
+      state.selectedChoice = null;
+      state.combo = 0;
+      if (state.hearts <= 0) state.hearts = 5; // 重新入场自动补满体力
+      render();
+    }
+
+    function exitToMap() {
+      SoundFX.play('pop');
+      state.view = 'map';
+      render();
+    }
+
+    function startForgePhase() {
+      SoundFX.play('success');
+      state.phase = 'forge';
+      state.forgeWordIdx = 0;
+      state.forgedTiles = [];
+      state.forgeCompleted = false;
+      render();
+    }
+
+    // 词素熔炉点击积木交互
+    function tapForgeTile(tileId) {
+      const st = STAGES[state.activeStageIdx];
+      const wordObj = st.words[state.forgeWordIdx];
+      if (state.forgeCompleted) return;
+
+      // 判断该积木是否属于当前目标词所需积木
+      if (wordObj.requiredTiles.includes(tileId) && !state.forgedTiles.includes(tileId)) {
+        state.forgedTiles.push(tileId);
+        SoundFX.play('pop');
+
+        // 检查是否集齐本词所需全部词缀
+        const allReady = wordObj.requiredTiles.every(t => state.forgedTiles.includes(t));
+        if (allReady) {
+          state.forgeCompleted = true;
+          state.gems += 10;
+          SoundFX.play('success');
+          spawnXpPopup('+10 💎');
+          setTimeout(() => speakWord(wordObj.word), 180);
+        }
+        render();
+      } else {
+        // 点错非目标词缀，轻抖提示
+        SoundFX.play('error');
+        const btn = document.getElementById(`forge-tile-${tileId}`);
+        if (btn) {
+          btn.classList.remove('animate-shake');
+          void btn.offsetWidth;
+          btn.classList.add('animate-shake');
+        }
+      }
+    }
+
+    function nextForgeWord() {
+      const st = STAGES[state.activeStageIdx];
+      if (state.forgeWordIdx < st.words.length - 1) {
+        SoundFX.play('pop');
+        state.forgeWordIdx++;
+        state.forgedTiles = [];
+        state.forgeCompleted = false;
+        render();
+      } else {
+        // 进入 Phase 3 破译试炼
+        SoundFX.play('success');
+        state.phase = 'battle';
+        state.battleIdx = 0;
+        state.assembledParts = [];
+        state.battleAnswered = false;
+        state.selectedChoice = null;
+        render();
+      }
+    }
+
+    // Phase 3 拼词破阵积木点击
+    function tapAssemblyPart(partObj) {
+      if (state.battleAnswered) return;
+      SoundFX.play('pop');
+      state.assembledParts.push(partObj);
+      render();
+    }
+
+    function removeAssemblyPart(idx) {
+      if (state.battleAnswered) return;
+      SoundFX.play('pop');
+      state.assembledParts.splice(idx, 1);
+      render();
+    }
+
+    function selectBattleChoice(idx) {
+      if (state.battleAnswered) return;
+      SoundFX.play('pop');
+      state.selectedChoice = idx;
+      render();
+    }
+
+    function checkBattleAnswer() {
+      const st = STAGES[state.activeStageIdx];
+      const ch = st.challenges[state.battleIdx];
+      let isRight = false;
+
+      if (ch.type === 'assembly') {
+        if (state.assembledParts.length === 0) return;
+        const built = state.assembledParts.map(p => p.text).join('');
+        isRight = built === ch.targetWord;
+      } else {
+        if (state.selectedChoice === null) return;
+        isRight = state.selectedChoice === ch.answerIndex;
+      }
+
+      state.battleAnswered = true;
+      state.battleCorrect = isRight;
+
+      if (isRight) {
+        state.combo++;
+        const bonus = 15 + state.combo * 5;
+        state.gems += bonus;
+        SoundFX.play('success');
+        spawnXpPopup(`+${bonus} XP 🔥`);
+        if (ch.targetWord) speakWord(ch.targetWord);
+        else if (ch.options[ch.answerIndex]) speakWord(ch.options[ch.answerIndex].text);
+      } else {
+        state.combo = 0;
+        state.hearts = Math.max(0, state.hearts - 1);
+        SoundFX.play('error');
+        const card = document.getElementById('battle-card');
+        if (card) {
+          card.classList.remove('animate-shake');
+          void card.offsetWidth;
+          card.classList.add('animate-shake');
+        }
+      }
+      render();
+    }
+
+    function nextBattleStep() {
+      const st = STAGES[state.activeStageIdx];
+      if (state.hearts === 0) {
+        // 体力耗尽，自动回满并重开本关试炼
+        state.hearts = 5;
+        state.battleIdx = 0;
+        state.assembledParts = [];
+        state.battleAnswered = false;
+        state.selectedChoice = null;
+        render();
+        return;
+      }
+
+      if (state.battleIdx < st.challenges.length - 1) {
+        SoundFX.play('pop');
+        state.battleIdx++;
+        state.assembledParts = [];
+        state.battleAnswered = false;
+        state.selectedChoice = null;
+        render();
+      } else {
+        // 通关胜利！
+        st.status = 'cleared';
+        st.stars = 3;
+        state.gems += st.xpReward;
+        // 解锁下一关
+        const nextSt = STAGES[state.activeStageIdx + 1];
+        if (nextSt && nextSt.status === 'locked') {
+          nextSt.status = 'current';
+        }
+        state.phase = 'victory';
+        SoundFX.play('fanfare');
+        render();
+        setTimeout(launchConfetti, 80);
+      }
+    }
+
+    // =========================================================================
+    // 6. 视图 1：闯关地图（The Quest Map - 零底部栏、极简三胶囊顶栏）
+    // =========================================================================
+    function renderQuestMap() {
+      return `
+        <!-- 顶部极简三胶囊状态栏 -->
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-slate-50/90 backdrop-blur-md z-20 shrink-0">
+          <!-- 连胜火焰 -->
+          <div class="flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border-2 border-slate-200 shadow-xs">
+            <span class="text-base">🔥</span>
+            <span class="text-xs font-black text-orange-500">${state.streak}</span>
+          </div>
+
+          <!-- 体力红心 -->
+          <div class="flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border-2 border-slate-200 shadow-xs">
+            <span class="text-base">❤️</span>
+            <span class="text-xs font-black text-rose-500">${state.hearts}</span>
+          </div>
+
+          <!-- 宝石 XP -->
+          <div class="flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border-2 border-slate-200 shadow-xs">
+            <span class="text-base">💎</span>
+            <span class="text-xs font-black text-sky-500">${state.gems}</span>
+          </div>
+        </header>
+
+        <!-- 蜿蜒竖向冒险地图画布 -->
+        <main class="flex-1 overflow-y-auto no-scrollbar relative px-6 pt-4 pb-16">
+          <!-- 背景蜿蜒 SVG 冒险路径 -->
+          <svg viewBox="0 0 360 660" class="absolute inset-0 w-full h-[660px] pointer-events-none" preserveAspectRatio="xMidYMin slice">
+            <path d="M 180 75 C 180 145, 245 165, 235 235 C 225 305, 115 325, 128 395 C 140 465, 210 495, 196 565"
+                  fill="none" stroke="#E2E8F0" stroke-width="16" stroke-linecap="round" />
+            <path d="M 180 75 C 180 145, 245 165, 235 235 C 225 305, 115 325, 128 395 C 140 465, 210 495, 196 565"
+                  fill="none" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round" />
+          </svg>
+
+          <!-- 关卡岛屿节点列表 -->
+          <div class="relative z-10 flex flex-col items-center space-y-12 pt-3">
+            ${STAGES.map((st, idx) => {
+              const isCleared = st.status === 'cleared';
+              const isCurrent = st.status === 'current';
+              const isUnlocked = st.status === 'unlocked';
+              const isLocked = st.status === 'locked';
+
+              let nodeColors = 'bg-slate-200 border-slate-300 text-slate-400';
+              if (isCleared) nodeColors = 'bg-amber-400 border-amber-600 text-slate-900';
+              else if (isCurrent) nodeColors = 'bg-emerald-500 border-emerald-700 text-white';
+              else if (isUnlocked) nodeColors = 'bg-blue-500 border-blue-700 text-white';
+
+              return `
+                <div style="transform: translateX(${st.offsetX}px)" class="flex flex-col items-center relative">
+                  <!-- 当前激活关卡的跳动 START 气泡 + 词根小精灵 -->
+                  ${isCurrent ? `
+                    <div class="mb-2 flex items-center gap-1.5 bg-white px-3 py-1 rounded-2xl border-2 border-emerald-500 shadow-md animate-bob">
+                      <span class="text-sm">🦉</span>
+                      <span class="text-xs font-black text-emerald-600 tracking-wide">START</span>
+                    </div>
+                  ` : ''}
+
+                  <!-- 关卡 3D 圆形奖章按钮 -->
+                  <div class="relative flex items-center justify-center">
+                    ${isCurrent ? `<div class="absolute inset-0 rounded-full bg-emerald-400 node-pulse-ring"></div>` : ''}
+                    <button id="map-node-${idx}" onclick="enterStage(${idx})"
+                      class="btn-3d w-24 h-24 rounded-full flex flex-col items-center justify-center shadow-lg relative z-10 ${nodeColors}">
+                      ${isLocked ? `
+                        <span class="text-2xl mb-0.5">${st.isChest ? '🎁' : '🔒'}</span>
+                        <span class="text-[11px] font-black tracking-tight">${st.root}</span>
+                      ` : `
+                        <span class="text-[10px] font-extrabold uppercase opacity-80">STAGE ${st.stageNum}</span>
+                        <span class="text-2xl font-black tracking-tight leading-none my-0.5">${st.root}</span>
+                        ${isCleared ? `<span class="text-xs">👑</span>` : `<span class="text-[10px] font-bold opacity-90">${st.words.length}词</span>`}
+                      `}
+                    </button>
+                  </div>
+
+                  <!-- 关卡名称标签牌 -->
+                  <div class="mt-2.5 bg-white/95 px-3.5 py-1.5 rounded-2xl border border-slate-200/90 shadow-xs text-center">
+                    <div class="text-xs font-black text-slate-800">${st.title}</div>
+                    <div class="text-[10px] font-bold text-slate-400">${st.coreMeaning}</div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </main>
+      `;
+    }
+
+    // =========================================================================
+    // 7. 视图 2：闯关全屏专注模式（Fullscreen Focus Mode）
+    // =========================================================================
+    function renderStageGameplay() {
+      const st = STAGES[state.activeStageIdx];
+
+      // 计算总进度百分比（Phase 1: 1步 + Phase 2: words.length步 + Phase 3: challenges.length步）
+      const totalSteps = 1 + st.words.length + st.challenges.length;
+      let currentStep = 0;
+      if (state.phase === 'summon') currentStep = 1;
+      else if (state.phase === 'forge') currentStep = 1 + state.forgeWordIdx + (state.forgeCompleted ? 1 : 0.4);
+      else if (state.phase === 'battle') currentStep = 1 + st.words.length + state.battleIdx + (state.battleAnswered && state.battleCorrect ? 1 : 0.3);
+      else if (state.phase === 'victory') currentStep = totalSteps;
+
+      const progressPct = Math.min(100, Math.round((currentStep / totalSteps) * 100));
+
+      return `
+        <!-- 极简闯关顶部栏：退出 X + 粗绿进度条 + Combo + 体力 -->
+        <header class="px-4 pt-4 pb-2 flex items-center gap-3 bg-slate-50 shrink-0 z-20">
+          <button onclick="exitToMap()" class="w-9 h-9 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-500 font-black text-sm active:scale-90 transition-transform">
+            ✕
+          </button>
+
+          <!-- 分段感粗绿进度条 -->
+          <div class="flex-1 h-4 bg-slate-200 rounded-full overflow-hidden p-0.5 relative">
+            <div class="h-full bg-emerald-500 rounded-full transition-all duration-300 relative" style="width: ${progressPct}%">
+              <div class="w-full h-1 bg-white/30 rounded-full mt-0.5"></div>
+            </div>
+          </div>
+
+          <!-- 连击火焰（仅当 Combo >= 2 时显示） -->
+          ${state.combo >= 2 ? `
+            <div class="px-2 py-0.5 rounded-full bg-orange-500 text-white text-[11px] font-black animate-bounce">
+              🔥x${state.combo}
+            </div>
+          ` : ''}
+
+          <!-- 静音切换 + 红心体力 -->
+          <button onclick="SoundFX.muted = !SoundFX.muted; render();" class="text-sm opacity-70 hover:opacity-100" title="音效开关">
+            ${SoundFX.muted ? '🔇' : '🔊'}
+          </button>
+          <div class="flex items-center gap-1 text-rose-500 font-black text-sm">
+            <span>❤️</span>
+            <span>${state.hearts}</span>
+          </div>
+        </header>
+
+        <!-- 单一聚焦交互区 -->
+        <main class="flex-1 overflow-y-auto no-scrollbar px-5 py-3 flex flex-col justify-between">
+          ${state.phase === 'summon' ? renderPhaseSummon(st) : ''}
+          ${state.phase === 'forge' ? renderPhaseForge(st) : ''}
+          ${state.phase === 'battle' ? renderPhaseBattle(st) : ''}
+          ${state.phase === 'victory' ? renderPhaseVictory(st) : ''}
+        </main>
+      `;
+    }
+
+    // --- Phase 1: 唤醒词根（Summon the Root） ---
+    function renderPhaseSummon(st) {
+      return `
+        <div class="flex-1 flex flex-col justify-center items-center text-center space-y-5 animate-slam">
+          <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black tracking-wider uppercase">
+            STAGE ${st.stageNum} · 唤醒核心符文
+          </span>
+
+          <!-- 3D 发光词根符文石 -->
+          <div class="w-full bg-white rounded-3xl p-6 border-2 border-slate-200 shadow-md space-y-4">
+            ${st.runeSvg}
+
+            <div>
+              <button onclick="speakWord('${st.root}')" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl tile-root text-4xl font-black tracking-tight active:scale-95 transition-transform">
+                <span>${st.root}</span>
+                <span class="text-lg">🔊</span>
+              </button>
+              <div class="text-xl font-black text-slate-900 mt-3">${st.coreMeaning}</div>
+            </div>
+
+            <p class="text-xs font-medium text-slate-500 bg-slate-50 p-3.5 rounded-2xl border border-slate-100 leading-relaxed">
+              💡 ${st.originHint}
+            </p>
+          </div>
+        </div>
+
+        <button onclick="startForgePhase()" class="btn-3d btn-amber w-full py-4 rounded-2xl font-black text-base tracking-wide shadow-lg mt-3">
+          激活词根能量 ⚡
+        </button>
+      `;
+    }
+
+    // --- Phase 2: 词素熔炉（Morpheme Forge） ---
+    function renderPhaseForge(st) {
+      const wordObj = st.words[state.forgeWordIdx];
+      const hasPrefix = wordObj.parts.some(p => p.role === 'prefix');
+      const hasSuffix = wordObj.parts.some(p => p.role === 'suffix');
+
+      return `
+        <div class="flex-1 flex flex-col justify-between space-y-3">
+          <!-- 顶部进度提示 -->
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-slate-400">词素熔炉 (${state.forgeWordIdx + 1}/${st.words.length})</span>
+            <span class="text-xs font-extrabold text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-full">
+              目标：${wordObj.pos} ${wordObj.meaning}
+            </span>
+          </div>
+
+          <!-- 中央熔炉祭坛区 -->
+          <div class="bg-white rounded-3xl p-4 border-2 border-slate-200 shadow-sm flex flex-col items-center justify-center space-y-3 min-h-[250px] relative">
+            ${!state.forgeCompleted ? `
+              <div class="text-xs font-bold text-slate-400">点击下方发光积木，吸附到词根上合成新词！</div>
+
+              <!-- 熔炉槽位展示：[前缀槽] + [词根核心] + [后缀槽] -->
+              <div class="flex flex-wrap items-center justify-center gap-2 py-3">
+                ${wordObj.parts.map(p => {
+                  if (p.role === 'root') {
+                    return `
+                      <div class="px-4 py-3 rounded-2xl tile-root text-2xl font-black shadow-sm">
+                        ${p.text}
+                      </div>
+                    `;
+                  }
+                  const isPlaced = state.forgedTiles.includes(p.text);
+                  if (isPlaced) {
+                    const cls = p.role === 'prefix' ? 'tile-prefix' : 'tile-suffix';
+                    return `
+                      <div class="px-3.5 py-3 rounded-2xl ${cls} text-xl font-black animate-slam">
+                        ${p.text}
+                      </div>
+                    `;
+                  }
+                  return `
+                    <div class="px-4 py-3 rounded-2xl border-2 border-dashed ${p.role === 'prefix' ? 'border-blue-300 text-blue-400 bg-blue-50/40' : 'border-orange-300 text-orange-400 bg-orange-50/40'} text-sm font-black">
+                      ${p.role === 'prefix' ? '+ 前缀' : '+ 后缀'}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+
+              <div class="text-xs font-bold text-slate-500 bg-slate-50 px-3 py-1.5 rounded-xl">
+                提示线索：${wordObj.bridge.split('→')[0]}
+              </div>
+            ` : `
+              <!-- 合成成功后的高光展示卡片 -->
+              <div class="w-full text-center space-y-2.5 animate-slam">
+                <div class="flex items-center justify-center gap-1">
+                  ${wordObj.parts.map(p => {
+                    const color = p.role === 'prefix' ? 'text-blue-600' : (p.role === 'root' ? 'text-slate-900 bg-amber-200/70 px-1 rounded' : 'text-orange-600');
+                    return `<span class="${color} text-3xl font-black tracking-tight">${p.text}</span>`;
+                  }).join('')}
+                  <button onclick="speakWord('${wordObj.word}')" class="ml-2 w-8 h-8 rounded-full bg-blue-100 text-blue-600 text-sm flex items-center justify-center">🔊</button>
+                </div>
+
+                <div class="text-base font-black text-slate-900">
+                  <span class="text-orange-600 text-xs mr-1">${wordObj.pos}</span>${wordObj.meaning}
+                </div>
+
+                <div class="text-[11px] font-bold text-amber-800 bg-amber-50 py-1 px-3 rounded-full inline-block">
+                  ${wordObj.bridge}
+                </div>
+
+                <!-- 扁平场景插画 -->
+                <div class="pt-1">${wordObj.sceneSvg}</div>
+
+                <!-- 例句 -->
+                <div onclick="speakWord('${wordObj.sentence}')" class="bg-slate-50 rounded-2xl p-2.5 border border-slate-100 cursor-pointer active:scale-[0.99]">
+                  <div class="text-xs font-extrabold text-slate-800">🔊 ${wordObj.sentence}</div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">${wordObj.cn}</div>
+                </div>
+              </div>
+            `}
+          </div>
+
+          <!-- 底部操作区：未合成时显示3D词素积木盘；合成后显示下一步按钮 -->
+          ${!state.forgeCompleted ? `
+            <div class="bg-slate-100/90 rounded-3xl p-3.5 border border-slate-200/80">
+              <div class="flex flex-wrap justify-center gap-2.5">
+                ${st.forgeTiles.map(tile => {
+                  const isUsed = state.forgedTiles.includes(tile.id);
+                  const isTarget = wordObj.requiredTiles.includes(tile.id) && !isUsed;
+                  const cls = tile.role === 'prefix' ? 'tile-prefix' : 'tile-suffix';
+                  return `
+                    <button id="forge-tile-${tile.id}" onclick="tapForgeTile('${tile.id}')" ${isUsed ? 'disabled' : ''}
+                      class="btn-3d ${cls} ${isTarget ? 'tile-target-glow' : ''} px-4 py-2.5 rounded-2xl flex flex-col items-center min-w-[72px]">
+                      <span class="text-base font-black leading-none">${tile.label}</span>
+                      <span class="text-[10px] font-bold opacity-80 mt-1">${tile.gloss}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          ` : `
+            <button onclick="nextForgeWord()" class="btn-3d btn-green w-full py-4 rounded-2xl font-black text-base shadow-md">
+              ${state.forgeWordIdx < st.words.length - 1 ? '锻造下一个词 →' : '进入守卫试炼 ⚔️'}
+            </button>
+          `}
+        </div>
+      `;
+    }
+
+    // --- Phase 3: 破译试炼（Boss Battle） ---
+    function renderPhaseBattle(st) {
+      const ch = st.challenges[state.battleIdx];
+
+      return `
+        <div class="flex-1 flex flex-col justify-between space-y-3">
+          <div id="battle-card" class="bg-white rounded-3xl p-5 border-2 border-slate-200 shadow-sm space-y-4 animate-slam">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-700 text-xs font-black">
+                ${ch.badge}
+              </span>
+              <span class="text-xs font-bold text-slate-400">${state.battleIdx + 1} / ${st.challenges.length}</span>
+            </div>
+
+            <h3 class="text-lg font-black text-slate-900 leading-snug">${ch.prompt}</h3>
+            ${ch.subPrompt ? `<p class="text-xs font-bold text-slate-500">${ch.subPrompt}</p>` : ''}
+
+            ${ch.type === 'assembly' ? `
+              <!-- 拼词槽位 -->
+              <div class="min-h-[60px] rounded-2xl border-2 border-dashed border-blue-300 bg-blue-50/40 p-2.5 flex flex-wrap items-center justify-center gap-2">
+                ${state.assembledParts.length === 0 ? `<span class="text-xs font-bold text-slate-400">按顺序点击下方积木拼出单词</span>` : ''}
+                ${state.assembledParts.map((p, i) => {
+                  const cls = p.role === 'prefix' ? 'tile-prefix' : (p.role === 'root' ? 'tile-root' : 'tile-suffix');
+                  return `
+                    <button onclick="removeAssemblyPart(${i})" class="px-3.5 py-2 rounded-xl ${cls} text-base font-black animate-slam">
+                      ${p.text}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              <!-- 积木选项池 -->
+              <div class="flex flex-wrap justify-center gap-2.5 pt-2">
+                ${ch.pool.map(p => {
+                  const cls = p.role === 'prefix' ? 'tile-prefix' : (p.role === 'root' ? 'tile-root' : 'tile-suffix');
+                  return `
+                    <button onclick='tapAssemblyPart(${JSON.stringify(p)})' ${state.battleAnswered ? 'disabled' : ''}
+                      class="btn-3d ${cls} px-4 py-2.5 rounded-2xl text-base font-black">
+                      ${p.text}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            ` : `
+              <!-- 生词猜义的词素公式提示 -->
+              ${ch.formula ? `
+                <div class="flex flex-wrap items-center justify-center gap-1.5 bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                  ${ch.formula.map((f, i) => {
+                    const cls = f.role === 'prefix' ? 'tile-prefix' : (f.role === 'root' ? 'tile-root' : 'tile-suffix');
+                    return `
+                      ${i > 0 ? '<span class="font-black text-slate-300">+</span>' : ''}
+                      <span class="px-2.5 py-1 rounded-xl ${cls} text-xs font-black">${f.text} (${f.gloss})</span>
+                    `;
+                  }).join('')}
+                </div>
+              ` : ''}
+
+              <!-- 选择题 3D 卡片 -->
+              <div class="space-y-2.5">
+                ${ch.options.map((opt, i) => {
+                  let btnCls = 'btn-slate';
+                  if (state.battleAnswered) {
+                    if (i === ch.answerIndex) btnCls = 'btn-green';
+                    else if (i === state.selectedChoice) btnCls = 'bg-rose-500 border-rose-700 text-white';
+                  } else if (state.selectedChoice === i) {
+                    btnCls = 'btn-blue';
+                  }
+                  return `
+                    <button onclick="selectBattleChoice(${i})" ${state.battleAnswered ? 'disabled' : ''}
+                      class="btn-3d ${btnCls} w-full p-3.5 rounded-2xl text-left flex items-center justify-between">
+                      <span class="text-sm font-black">${opt.text}</span>
+                      ${state.battleAnswered ? `<span class="text-xs font-bold opacity-90">${opt.sub}</span>` : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            `}
+          </div>
+
+          <!-- 底部判题与反馈栏 -->
+          ${!state.battleAnswered ? `
+            <button onclick="checkBattleAnswer()" class="btn-3d btn-green w-full py-4 rounded-2xl font-black text-base">
+              确认出招 ⚔️
+            </button>
+          ` : `
+            <div class="rounded-3xl p-4 border-2 ${state.battleCorrect ? 'bg-emerald-50 border-emerald-300' : 'bg-rose-50 border-rose-300'} space-y-3 animate-slam">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-black ${state.battleCorrect ? 'text-emerald-800' : 'text-rose-800'}">
+                  ${state.battleCorrect ? '🎉 漂亮！一击破阵！' : (state.hearts === 0 ? '💔 体力耗尽，重新挑战本关！' : '💥 差一点，红心 -1')}
+                </span>
+              </div>
+              <button onclick="nextBattleStep()" class="btn-3d ${state.battleCorrect ? 'btn-green' : 'btn-amber'} w-full py-3.5 rounded-2xl font-black text-sm">
+                ${state.hearts === 0 ? '满血复活再试一次' : (state.battleIdx < st.challenges.length - 1 ? '继续下一关 →' : '领取通关宝箱 🏆')}
+              </button>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    // --- Phase 4: 通关胜利结算（Stage Victory） ---
+    function renderPhaseVictory(st) {
+      return `
+        <div class="flex-1 flex flex-col justify-center items-center text-center space-y-5 animate-slam">
+          <div class="bg-white w-full rounded-3xl p-6 border-2 border-amber-300 shadow-lg space-y-4">
+            <!-- 三颗金星 -->
+            <div class="flex justify-center gap-2 text-4xl">
+              <span class="animate-bounce" style="animation-delay: 0s">⭐</span>
+              <span class="animate-bounce text-5xl -mt-2" style="animation-delay: 0.12s">⭐</span>
+              <span class="animate-bounce" style="animation-delay: 0.24s">⭐</span>
+            </div>
+
+            <div>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black">
+                STAGE ${st.stageNum} 通关达成
+              </span>
+              <h2 class="text-2xl font-black text-slate-900 mt-2">征服「${st.title}」</h2>
+              <div class="inline-flex items-center gap-1.5 mt-2 px-4 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-600 font-black text-sm">
+                <span>+${st.xpReward} XP</span>
+                <span>💎</span>
+              </div>
+            </div>
+
+            <!-- 已收入囊中的派生词徽章 -->
+            <div class="bg-slate-50 rounded-2xl p-3.5 border border-slate-100">
+              <div class="text-[11px] font-black text-slate-400 mb-2">已掌握 [${st.root}] 词族全员：</div>
+              <div class="flex flex-wrap justify-center gap-1.5">
+                ${st.words.map(w => `
+                  <button onclick="speakWord('${w.word}')" class="px-2.5 py-1 rounded-xl bg-white border border-slate-200 text-xs font-extrabold text-slate-800 active:scale-95">
+                    ${w.word} 🔊
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button onclick="exitToMap()" class="btn-3d btn-green w-full py-4 rounded-2xl font-black text-base shadow-lg mt-3">
+          返回闯关地图 🗺️
+        </button>
+      `;
+    }
+
+    // =========================================================================
+    // 8. 主渲染调度
+    // =========================================================================
+    function render() {
+      const root = document.getElementById('screen-root');
+      if (state.view === 'map') {
+        root.innerHTML = renderQuestMap();
+      } else {
+        root.innerHTML = renderStageGameplay();
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', render);
+  </script>
+</body>
+</html>

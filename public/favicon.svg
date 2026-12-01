@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgPlum" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B1761" />
+      <stop offset="58%" stop-color="#220F45" />
+      <stop offset="100%" stop-color="#130829" />
+    </linearGradient>
+    <linearGradient id="cobaltCorner" x1="0" y1="0" x2="72" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E47A3" />
+      <stop offset="100%" stop-color="#0E1B5E" />
+    </linearGradient>
+    <linearGradient id="terraWave" x1="76" y1="0" x2="128" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D76B33" />
+      <stop offset="100%" stop-color="#8A264E" />
+    </linearGradient>
+    <linearGradient id="peachGlow" x1="28" y1="96" x2="100" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B4B8" />
+      <stop offset="100%" stop-color="#FDE2D2" />
+    </linearGradient>
+    <linearGradient id="goldText" x1="20" y1="40" x2="108" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE46B" />
+      <stop offset="100%" stop-color="#F4B816" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bgPlum)" />
+  <clipPath id="clipIcon">
+    <rect width="128" height="128" rx="30" />
+  </clipPath>
+  <g clip-path="url(#clipIcon)">
+    <path d="M-10 -8 C38 -12, 68 8, 56 36 C42 58, -4 44, -10 58 Z" fill="url(#cobaltCorner)" opacity="0.92" />
+    <path d="M88 -10 C114 4, 134 30, 128 72 C108 64, 96 42, 102 22 C86 14, 78 2, 88 -10 Z" fill="url(#terraWave)" opacity="0.88" />
+    <path d="M-8 92 C28 78, 60 98, 52 134 L-12 134 Z" fill="url(#cobaltCorner)" opacity="0.85" />
+    <path d="M46 132 C54 106, 86 102, 102 132 Z" fill="url(#peachGlow)" opacity="0.88" />
+    <text
+      x="64"
+      y="76"
+      text-anchor="middle"
+      font-family="'Songti SC', 'Noto Serif SC', 'PingFang SC', serif"
+      font-weight="800"
+      font-size="44"
+      letter-spacing="2"
+      fill="url(#goldText)"
+    >词根</text>
+  </g>
+</svg>

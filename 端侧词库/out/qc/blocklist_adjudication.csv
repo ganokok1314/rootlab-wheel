@@ -1,4 +1,0 @@
-﻿word,blocklist_pattern,current_parts,segment_level_hit,verdict
-different,fer,differ+ent,NO,子串误命中（切分正确，工具口径问题）
-offer,fer,offer,NO,子串误命中（切分正确，工具口径问题）
-exist,ist,exist,NO,子串误命中（切分正确，工具口径问题）
