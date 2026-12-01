@@ -58,9 +58,12 @@ docs/
 rootlab_flutter/          # 主工程（唯一可运行 App）
 端侧词库/                  # 词库数据工厂
 词根实验室/                # 原型与研究
+词库资源/                  # 全量词根资源；用法见 词库资源/使用说明.md
 .github/workflows/ci.yml  # PR 门禁：analyze + test + 词库完整性
 PROJECT-INSTRUCTIONS.md   # 项目指令原文，粘贴到 WorkBuddy 项目设置
 ```
+
+全量词根表、词素关联库、音频与 GIF 对照在 `词库资源/`。后续补充沿用同一目录，说明见 `词库资源/使用说明.md`。
 
 ## 协作约定
 
